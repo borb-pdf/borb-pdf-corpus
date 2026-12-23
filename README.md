@@ -31,22 +31,22 @@ The repository also includes automated metrics to help understand the overall st
 | Property      | Value |
 | ------------- | ----- |
 | Smallest PDF | 0.00 MB |
-| Average PDF | 1.49 MB |
+| Average PDF | 1.02 MB |
 | Largest PDF  | 55.19 MB |
 
 ## 2. Creation Year
 
 | Property      | Value |
 | ------------- | ----- |
-| Youngest PDF | 2025 |
-| Average PDF | 2015 |
-| Oldest PDF  | 1999 |
+| Youngest PDF | 2026 |
+| Average PDF | 2016 |
+| Oldest PDF  | 1996 |
 
 ## 3. Word Count
 
 | Property      | Value |
 | ------------- | ----- |
 | Largest PDF | 346574 |
-| Average PDF | 6702 |
+| Average PDF | 6880 |
 | Smallest PDF  | 14 |
 
