@@ -62,145 +62,95 @@ def __store_first_page_txt(src_file: pathlib.Path, dst_name: str) -> None:
 def __store_first_page_ops(
     src_file: pathlib.Path,
     dst_name: str,
-) -> None:
-    """
-    Store text operators from the first page together with their
-    approximate bounding boxes.
-    """
-
+) -> bool:
+    """Store glyph origins and bounds in the PDF's page coordinate system."""
     try:
-        from PyPDF2 import PdfReader
+        from pdfminer.layout import LTChar
+        from pdfminer.pdfdevice import PDFTextDevice
+        from pdfminer.pdfinterp import PDFPageInterpreter, PDFResourceManager
+        from pdfminer.pdfpage import PDFPage
+        from pdfminer.pdffont import PDFUnicodeNotDefined
+        from pdfminer.utils import apply_matrix_pt
 
-        out: typing.List[typing.Dict[str, typing.Any]] = []
+        class GlyphCollector(PDFTextDevice):
+            """Collect character origins in unrotated PDF page space."""
 
-        def visitor(
-            operator: bytes,
-            operands: typing.List[typing.Any],
-            cm: typing.List[float],
-            tm: typing.List[float],
-        ) -> None:
-            if operator not in (b"Tj", b"TJ"):
-                return
+            def __init__(self, resources):
+                super().__init__(resources)
+                self.glyphs: typing.List[typing.Dict[str, typing.Any]] = []
 
-            try:
-                page = reader.pages[0]
+            def render_char(
+                self, matrix, font, fontsize, scaling, rise, cid, ncs, graphicstate
+            ):
+                # The interpreter has already applied the text and graphics matrices.
+                try:
+                    text = font.to_unichr(cid)
+                except PDFUnicodeNotDefined:
+                    text = "\ufffd"
+                text = text or "\ufffd"
 
-                # tm = [a, b, c, d, e, f]
-                #
-                # For the non-rotated PDFs we're interested in:
-                #   e = x
-                #   f = y
-                x: float = float(tm[4])
-                y: float = float(tm[5])
-
-                if operator == b"Tj":
-                    text_bytes: bytes = operands[0]
-
-                    if not isinstance(text_bytes, bytes):
-                        return
-
-                    text: str = text_bytes.decode(
-                        "latin-1",
-                        errors="replace",
-                    )
-
-                    # pypdf's text visitor is the easiest way to get the
-                    # decoded text, but for the geometry we calculate the
-                    # advance directly below.
-                    width: float = 0.0
-
-                else:
-                    array: typing.List[typing.Any] = operands[0]
-
-                    text_parts: typing.List[bytes] = []
-                    width: float = 0.0
-
-                    for item in array:
-                        if isinstance(item, bytes):
-                            text_parts.append(item)
-
-                    text_bytes = b"".join(text_parts)
-
-                    text = text_bytes.decode(
-                        "latin-1",
-                        errors="replace",
-                    )
-
-                # ---------------------------------------------------------
-                # Find the current font from the page resources.
-                #
-                # This is the difficult part: visitor_operand_before gives
-                # us the text matrix, but not the current font resource.
-                #
-                # We therefore use pypdf's text visitor separately to
-                # obtain font information for the page.
-                # ---------------------------------------------------------
-
-                # The text matrix gives us the horizontal scale.
-                text_scale_x: float = float(tm[0])
-
-                if abs(text_scale_x) < 1e-9:
-                    text_scale_x = 1.0
-
-                # Fallback width.
-                #
-                # This is intentionally conservative. For comparison with
-                # borb, the caller can apply a tolerance.
-                width = float(len(text)) * 0.5 * abs(text_scale_x)
-
-                font_size: float = abs(float(tm[3]))
-
-                if font_size == 0:
-                    font_size = 1.0
-
-                height: float = font_size
-
-                bbox: typing.List[float] = [
-                    x,
-                    y - height,
-                    x + width,
-                    y,
-                ]
-
-                out.append(
-                    {
-                        "operator": operator.decode("ascii"),
-                        "text": text,
-                        "x": x,
-                        "y": y,
-                        "width": width,
-                        "height": height,
-                        "bbox": bbox,
-                        "cm": list(cm),
-                        "tm": list(tm),
-                    }
+                # Let PDFMiner compute the glyph's dimensions and text advance.
+                glyph = LTChar(
+                    matrix,
+                    font,
+                    fontsize,
+                    scaling,
+                    rise,
+                    text,
+                    font.char_width(cid),
+                    font.char_disp(cid),
+                    ncs,
+                    graphicstate,
                 )
+                x, y = apply_matrix_pt(matrix, (0, rise))
 
-            except Exception:
-                # Don't let one malformed text operator prevent the
-                # remaining operators from being collected.
-                return
+                # A glyph can map to multiple Unicode characters (e.g. a ligature).
+                # Record each at the same origin so existing per-character tests
+                # never invent positions by dividing up a text run.
+                for character in text:
+                    self.glyphs.append(
+                        {
+                            "text": character,
+                            "x": x,
+                            "y": y,
+                            "width": glyph.width,
+                            "height": glyph.height,
+                            "bbox": list(glyph.bbox),
+                            "cid": cid,
+                        }
+                    )
+                return glyph.adv
 
-        reader = PdfReader(src_file)
-
-        reader.pages[0].extract_text(
-            visitor_operand_before=visitor,
-        )
-
-        if not FIRST_PAGE_OPS_DIR.exists():
-            FIRST_PAGE_OPS_DIR.mkdir()
-
-        with open(FIRST_PAGE_OPS_DIR / dst_name, "w", encoding="utf-8") as fh:
-            fh.write(
-                json.dumps(
-                    out,
-                    indent=3,
-                    sort_keys=True,
-                )
+        # Interpret the exact first-page fixture used by the borb tests.
+        # An identity initial CTM preserves the original PDF coordinates instead
+        # of rotating the page or translating its MediaBox to the origin.
+        resources = PDFResourceManager()
+        collector = GlyphCollector(resources)
+        interpreter = PDFPageInterpreter(resources, collector)
+        with src_file.open("rb") as fh:
+            page = next(PDFPage.get_pages(fh, maxpages=1), None)
+            if page is None:
+                raise ValueError("PDF contains no pages.")
+            interpreter.render_contents(
+                page.resources, page.contents, ctm=(1, 0, 0, 1, 0, 0)
             )
 
+        FIRST_PAGE_OPS_DIR.mkdir(parents=True, exist_ok=True)
+        dst = FIRST_PAGE_OPS_DIR / dst_name
+        tmp = dst.with_suffix(".json.tmp")
+        try:
+            tmp.write_text(
+                json.dumps(collector.glyphs, indent=3, sort_keys=True, allow_nan=False),
+                encoding="utf-8",
+            )
+            tmp.replace(dst)
+        finally:
+            tmp.unlink(missing_ok=True)
+        return True
+
     except Exception as error:
-        print(f"ERROR extracting first-page operators from {src_file}: {error}")
+        print(f"ERROR extracting first-page glyphs from {src_file}: {error}")
+        return False
 
 
 #
@@ -262,10 +212,12 @@ def process_file(pdf_file: pathlib.Path) -> None:
     tmp = FIRST_PAGE_OPS_DIR / f"{n:04d}.json"
     if not tmp.exists():
         print(f"\tfirst-page-ops  : {tmp.name}")
-        __store_first_page_ops(src_file=pdf_file, dst_name=tmp.name)
+        __store_first_page_ops(
+            src_file=FIRST_PAGE_PDF_DIR / f"{n:04d}.pdf", dst_name=tmp.name
+        )
 
 
-def main():
+def main() -> None:
 
     # fill the missing fixtures without modifying existing ones
     for pdf_file in sorted(SRC_DIR.glob("*.pdf")):
