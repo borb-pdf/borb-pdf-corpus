@@ -1,0 +1,620 @@
+III-O
+G-DM:MU.S.DEPARTMENT OFCOMMERCE
+NATIONAL BUREAU OFSTANDARDS
+Washington
+(May 26,1936)Letter
+Circular
+LC-469
+publication's ontemperature measurements
+byMembers oftheStaff oftheNational Bureau ofStandards
+XP/’:
+Contents
+Page
+General information
+Thermometry:
+Liquid-in-glass thermometry
+Resistance thermometry
+Miscellaneous
+Pyrometr y:
+Thermoelectric pyrometry
+Optical andradiation pyrometry.
+Miscellaneous ..
+Thermomctric’ fixed points
+Standard samples available
+Test feeschedules5
+l
+1
+9
+9
+GENERAL INFORMATION
+This Letter Circular isalist ofselected publications on
+temperature measurements bymembers ofthest^ff oftheNational
+Bureau ofStandards, and, inaddition, contains alist ofstandard
+samples availa.ble andschedules oftest fees. Some ofthepapers
+were printed intheregular series ofpublications oftheBureau
+andothers inthevarious scientific andtechnical journals.
+Copies canusually beconsulted, attheleading libraries ofthe
+larger cities.
+Forready reference andconvenience inordering theseparate
+papers oftheBureau, these have been listed with theserial let-
+ter a.ndnumber inonecolumn, andtheprice inthesecond column.
+"O.P." indicates that thepaper isoutofprint, butmaybecon-
+sulted inlibraries asstated inthefirst paragraph. Seealso
+paragraph on"Scientific Papers" below. Acomplete list ofour
+publications (Circular No. C24-andSupplement) isalso generally
+available atsuch libraries.
+Where theprice isnoted., thepublication maybepurchased
+from theSuperintendent ofDocuments, Government Printing Office.
+Washington, D.C.Theprices quoted arefordelivery toaddresses
+intheUnited States anditspossessions, andtoCanada. Cuba,
+
+2
+Mexico, Newfoundland, thePhilippines, andtheRepublic ofPanama..
+When remitting fordelivery toother countries than those, include
+inyour remittance one-third ofthetotal cost ofthepublications
+tocover postage. Remittances; should bemade payable tothe
+"Superintendent ofDocuments,’Government Printing Office, Washing-
+ton, D.C."andsent tohimwith theorder.
+Serial letters areused todesignate Bureau publications:
+S="Scientific Paper" oftheNational Bureau ofStandards. From
+31to3329, inclusive,, thesepara.te papers ofthis series
+were known asreprints from the"Bulletin oftheBureau of
+Standards" (Bui. BS) .Subsequently, from S330 toSS72, the
+separates were known asreprints from the"Scientific Papers
+oftheBureau ofStandards" (Sci. Pap. BS) .This series
+wassuperseded bythe"Bureau ofStandard's Journal ofRe-
+search" in1928. .Each volume oftheBulletin waspublished
+infour parts called, the(quarterly oftheBulletin ofthe
+Bureau ofStandards. Most' ofthe ,Scientific Papers, SIto
+S329 ,which.are .nolonger obtainable asseparates, maystill
+besecured bypurchasing theQuarterly oftheBulletin which
+contains thepaper orpapers desired. TheQuarterly ofthe
+Bulletin sells at25cents pernumber.
+T="Technologic Paper", ofthe.National Bureau ofStandards. T1
+toT202were issued each independent oftheother with in-
+dividual pagination. Later theywere assembled tomake the
+first ISvolumes ofthis series, andsubsequent separates
+were given volume pagination (Tech. Pap. BS) .This series
+wassuperseded bythe"Bureau ofStandards Journal ofRe-
+search" in1923.
+RP="Research Paper" .These arereprints ofarticles appearing
+'inthe"Bureau of.Standards Journal ofResearch" (BSJ.
+Research); andthe"Journal ofResearch oftheNational
+Bureau ofStandards" (J.Research NBS),thelatter being
+thetitle ofthisperiodical since July 1934- (volume 13 ,
+number 1).
+G="Circular"of theNational Bureau ofStandards.
+CS="Commercial Standard" gftheNational Bureau ofStandards:
+Forpapers inother scientific ortechnical .journals,- the
+name ofthejournal oroftheorganization publishing thearticle
+isgiven inabbreviated form, with address inparentheses, toge-
+therwith thevolume number ’underscored)', page, and.year ofpub-
+lication, intheorder named .TheBureau, can.notsupply copies
+ofthese journals, orreprints from them, anditisunable to
+furnish information as t.O:their availability orprice.
+
+3
+Series
+S13
+S32
+S69
+S170
+CS
+G31
+S6g
+S124
+S200
+S2gg
+S407
+RP50STHERMOMETRY
+Liquid -in-glass Thermometry
+Price Title
+O.P. Thetesting ofclinical thermometers. 0.W.Waidner
+and. L.A.Fischer. Bui. BS1,275(1904-05).
+O.P. Heat treatment ofhigh-temperature mercurial ther-
+mometers. Hobert 0.Dickinson. Bui. BS 2_,lg9
+(1906).
+O.P. Onthestandard scale oftemperature intheinterval
+0°to100°. 0.W.Waidner and H.C.Dickinson.
+Bui .BS3;,663(1907)•
+O.P. Thecorrection for"emergent stem" ofthemercurial
+thermometer. Edgar Buckingham. Bui. BSg,239
+(1912).
+10fZ$ Testing ofthermometers. (Contains general informa-
+tion ofinterest tothose whodesire tosubmit
+thermometers totheBureau fortest.) Cir. BS,
+CS(4th ed.)(1926).
+5^ Clinical thermometers. Corn. Std. BS,GS1(1932).
+Resistance Thermometry
+O.P. Calorimetric resistance thermometers andthetransi-
+tion temperature ofsodium sulphate. H.C.Dick-
+inson andE.F.Mueller. Bui. BS1,64l(1907).
+O.P. Platinum resistance thermometry athigh temperatures.
+C.W.Waidner and G.K.Burgess. Bui. BS
+_6,l49
+(1909-10).
+O.P. Newcalorimetric resistance thermometers. H.C.
+Dickinson andE.F.Mueller. Bui. BS9>4g3(1913)
+O.P. Wheatstone bridges °ndsome accessory apparatus for
+resistance thermometry. E.F.Mueller. Bui. BS
+11 ,547(1916-17).
+5^Recent modifications intheconstruction ofplatinum
+resistance thermometers. T.S.Sligh, Jr. Sci.
+Pap. BS 17.,49(1922).
+5s^ Coiled-f ilament resistance thermometers. C.H.
+Meyers. BSJ.Research g07(1932).
+
+4
+Lowtemperature specif ip
+.heats .II.. The cpl-ibra tion ofthe
+thermometer and the"resistance ofplatinum, platinum- 10^
+rhodium endconsta.ntan between -209 and-190° .J.0.Southard
+and.R.T.Milner. J.Am.Chem. Soc. (Mills Bldg.* Washington,
+D.0.),5p,4334 (1933)-''•
+Miscellaneous
+SeriesPrice Title
+SS7 15^ On-theestablishment of.thethermodynamic scale of
+temperature bymeans oftneconstant-uressure gas
+thermometer. -Edgar Buckingham, Bui. BS3,237
+(1907 ).
+S135Ph0 Th.er.inoraetric lag. 0 .K .Harper3d.Bui. BSS,639
+(1912)•
+3210 O.P. Observations onocean, tempera tur.es inthevicinity
+oftheicebergs and.inother pa.rts oftheocean.
+0.V.Waidner, H.0.Dickinson, andJ.J.Crowe.
+Bui". BS10,267(191 4)...
+S920 10bNonflammable liquids forcryostats. C.W.Ka.nolt.
+Sci. Pap. BS20,6l9(192^-26).
+RP2251Theinternational temperature scale. George K.
+Burgess. BSJ.Research 1.,635(1923).
+RP222 01
+—1
+Thermometric lag ofaircraft thermometers, thermo-
+graphs, and.barogra )hs. H.B.Henrickson. B8J.
+Research 5.,695(1930)-
+RP234 A-precision oryostat with automatic temperature
+.regulation,- R.B.Scott and F.G.Brickwedde.
+BSJ.Research 6,401(1931).
+RP4-92 56 An.optical method formeasuring temperature distri-
+bution and.convective heat transfer. R.B.'Ken-
+nard. BSJ.Research 3,7^7(1932).
+RP693 50Reproducibility ofthe.icepoint. James L.Thomas.
+BSJ.Research 12,323 (1934 ).
+Note onplatinum resistance thermometry atlowtemperatures.
+M.S.VanDusen. J.,Am. Chem. Soc. (Mills Bldg., Washington,
+D.C.),47h326(1925)•
+
+PYR0L1ETRY5
+Thermoelectric pyrometry
+Series Price Title
+RP99 Thermoelectric temperature scales. T7.F.Roeser.
+BSJ.Research 3^3(1929)•
+RP354 5t Thepassage ofgasthrough thewalls ofpyrometer
+protection tubes athigh temperatures. 17.F.
+Roeser. B3J.Research 734o5(1931)-
+RP530 Reference tables forplatinum toplatinum-rhodium
+thermocouples. W.F.Roeser and. H.T.YTensel.
+BSJ.Research 10,275(1933).
+RPR37- Thermoelectric properties ofplatinum-rhodium alloy
+Frank R.Caldwell. BSJ.Research K),373(1133)
+RP373 Aninternational comparison oftemperature scales
+between 660° and 1,063°C. FT .F .Roeser, F.H.
+Schofield, and H.A.Moser. BSJ.Research 11,
+1(1933)•
+RP767 Standard tables forchromel-alumel thermocouples.
+W.F.Roeser, A.I.Dahl, and G.J.Gowens. J.
+Research NB3l4,239(1935)•
+RP76S5^Methods oftesting thermocouples andthermocouple
+materials, b".F.Roeser and H.T.Wensel. J.
+Research NBSl4,247(1935)-
+Optical andRadiation Pyrometry
+S3 O.P. Onthetemperature ofthearc. C.W.Waidner and
+G.K.Burgess. Bui. BS1,109(1904-05).
+S19S O.P. Amicropyrometer. G.K.Burgess. Bui. BS9.9-7B
+(1913)•
+S224 O.P. Theernissivity ofmetals andoxides. I.Nickel
+oxide (NiO) intherange 600° to1,300°C.
+G.K.Burgess and. P.D.Foote. Bui. BS11,
+(1915)•
+S24-2 O.P Theernissivity ofmetals andoxides. II.Measure-
+ments with themicropyrometer. G.K.Burgess and.
+R.G.Waltenberg. Bui. BS11,591(1915).
+
+6
+Series Price Titie
+3243 O.P. Theemissivity ofmetals andoxides. III. Thetotal
+emissivity ofplatinum andtherelation between
+total; ernissivity andresistivity. Paul D.Foote.
+Bui.' Boll7607(1915)•
+324-9 56 Theemissivity ofmetals andoxides. IV. Iron oxide.
+George K,Burgess andPaul D.Foote. Bui. BS1? ,
+33(1913-lb).
+S25O O.P. Character istics ofradiation pyrometers. George K.
+Burgess andPaul D.Foote. Bui. BS12,91 (1919-
+16).
+S26o O.P. "Center ofgravity" and"effective wave length" of
+transmission ofpyrometer color screens, andthe
+extrauola tion ofthehigh temperature scale.
+Paul D.Foote.‘Bui. BS12,433(1919-16).
+Theproper type ofana.osorptiun glass foranoptical pyrometer.
+Paul 0.Foote:, F.L.Mohler, and 0.0.Fairchild..J.Wash. ..
+Acad. Sci. (430'Ahnaip 3t.,MenaS ha,Wis.),749^9(1917)-
+Disappearance ofthefilament anddiffraction effects inimproved
+forms ofanoptical pyrometer. C.0.Fairchild andW.H.
+Hoover. J.OptunSoc. Am.&Rev. Sci. Insts. (Cornell Univ.,
+Ithaca:, N.Y.), 543 (1923 )..
+Pyrometry ofmolten brass. V.F.Roeser and C.0.Fairchild.
+Trans. Am.Foundrymen's Assn. (222 VI.Adams St., Chicago, 111.),
+5.4,679(1926).
+Characteristics ofpyrometric cones. C.0.Faircnild andM.F.
+Peters. J.Am.Ceram. Soc.(2929 II.High St., Columbus, Ohio),
+9.,701 <1926),... , .7.
+Acomparison ofthesoftening points ofsome foreign andAmerican
+pyrometric cones. R.F.Geller andE.E.Pres ler. J.Am.
+Ceram. :Soc. (2525 H.High St Columbus,
+Ohio),%744(1926).
+Temperature measurements ofmolten cost. iron. H.T.Wensel and ;.d
+W.F.Roeser. Trans. Am.Foundrymen's .Assn. (222 W.Adams St.,
+Chicago, 111.), 36 ,’191(1923).
+Miscellaneous
+Series Price Title
+S406 LO# Present status oftheconstants andverification of
+the ..laws .ofthermal radiation of a.uniformly
+heated inclosure. W.W .Coblent z.Sci. Pap. BS
+17, 7(1922).
+
+7
+Series Price Title
+T170 60^Pyrometric practice. Paul D.Foote, 0.0.Fair-
+child,' 'arid TiR.Harrison. Tech. Pap.BS, T17O
+(1921).
+.RP22-' hi1"* •
+. 1 ,
+Theinternational temperature scale. 'George -K-.
+Burgess.' B3J.Research 1.,635(1922).
+RP231 0i
+—1
+Measurement ofsurface temperatures. IV.F.Roeser
+and E.F.Mueller. BSJ.Research5.,793(1930)-
+RP325 hi TheWaidner-Burgess s.tmdard oflight. H.T.VFen-
+sel, W.F.Roeser, L.E.Barbrow, andF.R.Cald-
+well. BSJ.Research 6,1103 (1931).
+RP327 01
+—1 Special refractories foruseathigh temperatures.
+Wm. H.S.wanger andFrank R.Caldwell.. BSJ.
+Research. 6 , .1131 (1931)•
+RP506 hi Amultirange potentiometer 'a;nd itsapplication to
+themeasurement ofsmall temperature differences
+H.B.Brooks and A.h.Spinks. BSJ.Research
+2>7SrUi932)'.-!f
+RP677 hiEstablishment ofascale ofcolor tempera.ture
+.H.
+T.Wensel, Q.B.Judd, and 17.F.Roeser. BSJ.
+Research 12,527(1934).
+THERMOMETRIC., FIXED POINTS
+S62 0.p .Melting points oftheiron-group elements by a.new
+radiation method. G.'K.Burgess. Bui. BS3’745
+(1907).
+si43 O.P. Note" onthetemperature scale between 100°and500°C
+C.W.faidrier and GV'K.Burgess. Bui. BS7,1U9H)
+i;... ,•
+.•
+.
+si49 O.P. Ontheconstancy 'of'"the 'Sulphur boiling point. C.
+W.Waidner and G.K.Burgess. Bui. BS7127
+(1911 ).
+S205 hi Melting points oftherefractory elements. I.
+Elements ofatomic weight from 42to59. G. If.
+Burgess andR.G.Waltenberg. Bui. BS10,79
+(1911+).—
+S212 O.P. Melting points ofsomerefractory oxides. C.W.
+Kanolt .Bui. BS10,295(1914).
+
+g
+Series Price Title' '"-
+j;?9h"
+•;5n-:Freezing;point -ofmercury.. R.M.Wilhelm. Bui. BS
+ij,653 (1916-17 )•
+.(:.s
+S339 .Standardization ofthesulphur Boiling point. E_.F.
+Mueller and-H.A.Burgess- Sci .Pap. BS15 ,163
+(1919-20).
+3340 O.P. Astandardized rjethod forthedetermination of
+solidification points, especially ofnaphthalene
+andparaffin,: R.--M. Wilhelm- and J.L.Finkelstein.
+Sod-. Rap. BSIR,ids(1919-20) .
+T10 O.P. Themelting points offire Brick. 0.W.Kanolt.
+Tech. Pap4BSvHO (19.12)-
+RP65 01
+—1
+Anewdetermination.ofthemelting point ofpalladium
+0.0.Fairchild, W.HVHoover, andM.F.Peters.
+33J.-Research 2,931:(1929).
+RP252 The.freezing point ofnickel as.afixed point onthe
+international temperature scale. H.T.Wensel and
+W.F.Roeser .B3J.Research 5.,13^9 (1939).
+RP326b-i Thefreezing point ofplatinum..W.F.Roeser, F.R.
+Oa.ldwell, andHPT..Wensel. BSJ.Research 6,
+1119 (1931 )•
+RP597 'oi Conditions aftecxing;the.freezing teuperature of
+silver. W.F.Roeser and A.I.Dahl. BSJ.Re-
+search 10,661(1933 )•
+RP56S5^ Thefreezing point ofiridium. F.Henning and H.
+T.Wensel. BSJ.Research 10,o09(1933)*
+RP676 Thefreezing-point ofrhodium. W.,F .Roeser and
+.HrT,Wensel, BSJ.,Resear oh.12,519(193^)*
+RP735 Thefreezing point ofgallium. W.F.Roeser and
+James I.Hoffman.•J .Research NBS, 13i ,673 (193-4)•
+
+9
+STANDARD SAMPLES AVAILABLE
+Tnefollowing melting-point standards arcobtainable from
+theBureau attheprices indicated. Remittance must accompany
+order. Money orders, etc. should hepayable tothe"National
+Bureau ofStandards".
+Standard
+Sample
+Number.
+Material.
+Freezing
+temperatureApproxima te
+weightPrice
+per
+sample
+°C Gra,ms
+44c Aluminum 660.15 200 $2 .00
+45a Copper IOS3 450 2.00
+49a Lead 327-35 1650 2.00
+42b Tin 231.90 350 2.00
+43c Zinc 419.4S 350 2.00
+Acopy ofCircular C39<3, which contains general information
+concerning theabove andother standard samples, and a,copy of
+theSupplement toC39&> which isalist ofthestandard, samples
+obtainable from theBureau, maybehadfree onrequest tothe
+Bureau. Thetemperatures given above apply only forthestandard
+samples being issued onJuly 1,193&-
+TEST FEESCHEDULES
+Instruments areaccepted fortest asoutlined intheaccom-
+panying feeschedules. Aletter should beaddressed totheBureau
+describing theinstrument andtests desired.
+
+
+department ofcfierce
+national bureau ofst^wl^kls
+TestFeeSchedule 311 -Laboratory Thermometers
+Effective 'Fareh1,1936,superseding allprevious
+schedules fortheitems covered.
+Item Description
+. Fee
+311a 'Thermometers, testing atpoints inthe
+interval 0to100°C (32to212°F) for
+each point tested p0.50*
+311b Thermometers, testing atpoints above
+100andupto300° Corabove 212andup
+to600°F, foreach point tested 0.7b*
+311c Thermometers, testing atpoints above
+300° Corabove 600°F, foreach point
+tested 2,00
+311d Thermometers, testing atpoints inthe
+interval 0to-35° 0or32to-35°F, for
+each point tested 2,50
+Items -(-a) -to (.d)inclusive, apply par-
+ticularly tothetypes ofthermometers
+listed inTables 1,2,3,and4ofBureau
+Circular No. 8,3rdor4thEdition.
+311e Calorimetric thermometers, testing atin-
+tervals of2°Cor5°F 5.00*
+311fBeckmann thermometers, with 5°or6°C
+scale, testing at1°intervals bycom-
+parison with precision standards 6.00
+311ff Beckmann thermometers, calibration by
+means ofmercury threads andcomparison
+with precision standards, with thehighest
+accuracy warranted bytheconstruction
+andaction ofthethermometer 12,00
+Unless therequest fortest ofa3eckmann
+thermometer specifies test under 311ff,
+theinstrument will betested under item
+3Ilf. Thermometers soconstructed that
+unusual difficulty isencountered in
+
+-2
+separating mercury threads forcalibra-
+tionwill beeligible fortest only
+under item 311f. There issomewhat
+greater danger ofbreakage intests under
+3Uff than intests under -311f. Beck-
+mann thermometers with scales longer
+than 6°will besubject tospecial fees.
+Items (e), .(f),. and (ff)apply particu-
+larly tothetypes ofthermometers listed
+intable '5ofCircular .,8.
+311g Platinum resistance thermometers -stand-
+ardization at'the'ice, steam, andsul-
+phur-boiling points.... 30.00
+311h Platinum resistance thermometers -stand-
+ardization under 311g andattheoxygen
+boiling point 40,00
+311i Calorimetric platinum resistance ther-
+mometers'-
+‘standardize tion............... 25.00
+311 jThermocouples fortemperatures between
+-40and500dC-minimum charge' each 10.00
+311k Thermocouples forrange -40 to500° C>
+calibration perpoint 3.00
+Items (j)and (k)donotcover tests of
+multiple junction assemblies.
+Items (g)to(k)inclusive refer totests
+described inBureau ofStandards Circu-
+larNo. 8.
+311m When instruments submitted arefound by
+preliminary tests tobeunsuitable for
+test, acharge will bemade tocover the
+cost ofthepreliminary work. Mini-
+mumfee . 1.00
+31ix Copies ofcertificates orreports pre-
+viously issued orreissue ofcertificates
+orreports returned -each .25*
+311y* Minimum fee .nanytest or'transaction 1.00
+311z ifatest, notcovered byanyschedule
+item, isundertaken, itwill besubject
+toaspecial feedepending upon thenature
+andcost ofthetest.
+
+U.S.DEPARTMENT OFCOMMERCE
+NATIONAL BUREAU OFSTANDARDS
+Washington
+Test FeeSchedule 312-Clinical Thermometers.
+Effective August 1,1932, superseding allprevious schedules
+fortheitems covered.
+Itern Description Fee
+312a Foranynumber ofthermometers tested, not
+exceeding ten, total fee $1.00
+312b Foranynumber ofthermometers greater than
+ten, foreach thermometer tested 10
+312z Ifthermometers submitted are ofaform such that
+they cannot betested intheusual manner, a.fee
+will becharged depending upon thecost ofmaking
+thetest.
+Note -Clinical thermometers marked "Government
+Tested" oritsequivalent will notbeaccepted for
+test.
+
+u.s.department ofcommerce
+MATRONAL BUREAU OF-'STANDARDS
+'’lashigtoil
+Test FeeSchedule 313-Certain Type.ofIndustrial Thermom-
+eters -Effective Vugust 1,1932.
+Item Description Fee
+313aIndustrial thermometers, testing atpoints
+intheinterval 0-to100° C-{32to,;212°F.),
+foreach point tested, orminimum feefor
+each thermometer’ submitted. ,...... ..... $1.00
+313bIndustrial thermometers, testing atpoints
+above 100’° Charid up'to300°Corabove 212°F
+andupto€0O°Fv fob-each point tested 1.EO
+(Thermometers will notbetested atless
+than 2points normore than Spoints on
+the soa.le)';-up ..
+3132 If3test, notcovered bytheabove schedule
+items isundertaken, itwill besubject toa
+special feedepending upon thenature and
+cost ofthetest
+***
+Notes onthetesting ofindustrial thermometers.
+1.Forthepresent, thermometers having adepth of
+immersion ofnotless than sixinches above thetopofthebulb
+andnotmore thnntwenty-four inches immersion will beaccepted,
+fortest. Thetestwill bemade inanoilbath ofthetype now
+inuseinthelaboratory. Tests arelimited tothetypes of
+thermometers specified because itisconsidered reasonably cer-
+tain, iftheimmersion isasmuch as6inches, that theindica-
+tions ^ill besensibly thesame under theconditions oftest and
+ofuse. Thelimit of24-inches isdetermined bytheequipment
+nowavailable.
+
+U.3.DEPARTMENT OFCOMMERCE
+NATIONAL BUREAU OFSTANDARDS
+Washington
+Test FeeSchedule 321-Thermocouples °ndPyrometer
+Indicators.•
+Effective August 1,1932, superseding nllprevious schedules
+fortheitems covered.
+Itern Description Fee
+321a Standard rare metal thermocouples -calibration at
+standard fixed points $4o .OP
+321b High temperature thermocouples -temperature -emf
+test atnotmore than 15points atintegral
+millivolt values (intervals ofapproximately
+100°C) 10.00
+321c High temperature thermocouples, testing atadditional
+points, perpoint 1.00
+321d Platinum orplatinum-10% rhodium wire -
+thermoelectric comparison against laboratory
+reference standards (at1200°C unless otherwise
+specif ied) 2.00
+Note.- Used base metal thermocouples will be
+tested only when, intheopinion oftheBureau,
+such tests would bewarranted byspecial
+circumstances.
+32le Pyrometer indicator alone -
+single range 4.00
+32lf Pyrometer indicator alone -
+additional range 3-50
+321g Thermocouple andindicator asunit -
+test includes 321band321e 17-30
+321h Computed values -
+interpolated values computed and.certified,
+each 50points orfraction thereof 5.00
+(Over)
+
+3?ix
+32izCopif sofcertificates or'reports previously
+issued orreissue ofcertificates orreports
+returned -each.
+Theabove schedule refers totests described in
+Bureau ofstandards Circulars No.07andNo.^g.
+Ifatest notcovered byanyschedule item, is
+undertaken itwill besubject toaspecial fee
+depending upon thenature andcost ofthetest.
+.I,7$1 .00
+
+U.3.DEPARTMENT OFCOMMERCE
+NATIONAL BURE \UOFSTANDARDS
+VI3shingt on
+Test FeeSchedule 322 -Optical Pyrometers.
+Effective August 1,1932,superseding allprevious schedules
+fortheitems covered.
+Item Description free
+Calibration tol400°C, 29orfewer certified
+values $15-00
+322b Optical Pyrometer Lamp (Single Contact, Stand-
+ardBayonet type basewith pins removed) -
+Calibration asper 322a, 15.00
+322c Direct Reading Pyrometer-
+Calibration asper322a. 17-50
+322d Absorption Screen -
+Calibration forextrapolation to2000°C 10.00
+322e Absorption Screen -
+Calibration forextrapolation above 2000°C 15-00
+322f RedGlass Filter -
+Determination ofeffective wave length 10-00
+322g Additional Interpolated Values -
+Interpolated values computed andcertified,
+each 50points orfraction thereof 5.00
+322h Optical Pyrometer Indicator 2.50
+322x Copies ofcertificates orreports previously issued,
+orreissue ofcertificates orreports returned,
+each 1.00
+322z Ifatest notcovered byanyschedule item isunder-
+taken, itwill besubject toaspecial feedepending
+upon thenature andthecost ofthetest.
+
+U.3.DEPARTMENT OFCOMMERCE
+RATIONAL BUREAU;. OF-STANDARDS
+Washington-
+Test FeeSchedule 351 -LowTemperature Thermometers.
+Effective August 1,1932,superseding nilprevious schedules
+fortheitems covered.
+Item Description Fee
+351 a.Fundamental calibration ofaresistance
+thermometer' against primary standards
+attheoxygen point ("-1^3°G-)'.-- $10.00
+351^ Calibration ofliquid inglass, thermo-
+electric andresistrance thermometers,
+intherange extending frdm-35° to
+-70°C, perpoint. .... .. 4.00
+351c Calibration ofliquid inglass, thermo-
+electric and-resistance thermometers
+intherange extending from -70°to
+-l4o°C, perpoint 5-00
+351d Calibration ofliquid ingl°ss, thermo-
+electric andresistance thermometers
+inliquid air '(-12>g>°C to-d.'9l°C) 5.00
+351x Copies ofcertificates orreports previously
+issued, orreisueofcertificates or•••
+reports returned, each..,.. 1.00
+Ifatest notcovered bya,nyschedule item,
+isundertaken itwill besubject toaspecial
+feedepending upon thenature andcost ofthe
+test . v351z

@@ -1,0 +1,103 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 10  Draft  Ok to Print
+AH XSL/XML Fileid: … i1099a&c/202504/a/xml/cycle08/source (Init. & Date) _______
+Page 1 of 6  8:52 - 14-Mar-2025
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Forms 
+1099 -A and 1099 -C
+(Rev. April 2025)
+Acquisition or Abandonment of Secured Property and Cancellation of Debt
+Section references are to the Internal Revenue Code 
+unless otherwise noted.
+Future Developments
+For the latest information about developments related to 
+Forms 1099-A and 1099-C and their instructions, such as 
+legislation enacted after they were published, go to 
+IRS.gov/Form1099A  and IRS.gov/Form1099C .
+Y ou can get the General Instructions for Certain 
+Information Returns  at IRS.gov/1099GeneralInstructions .
+What’s New
+Mortgage and student loan forgiveness relief expires 
+in 2025. The exclusion from income of discharged 
+mortgage debt for qualified principal residence 
+indebtedness and qualified student loan debt under 
+section 108(f)(5) expires on December 31, 2025.
+Reminders
+In addition to these specific instructions, you should also 
+use the current General Instructions for Certain 
+Information Returns. Those general instructions include 
+information about the following topics.
+•Who must file.
+•When and where to file.
+•Electronic reporting.
+•Corrected and void returns.
+•Statements to recipients.
+•T axpayer identification numbers (TINs).
+•Backup withholding.
+•Penalties.
+•Other general topics.
+Continuous-use revision. Use these instructions for tax 
+year 2025 and subsequent years until a superseding 
+revision is issued.
+Online fillable Copy B. T o ease statement furnishing 
+requirements, Copy B has been made fillable online in a 
+PDF format available at IRS.gov/Form1099A . Y ou can 
+complete the copy online for furnishing statements to 
+recipients and for retaining in your own files.
+Guidance for creditors regarding discharged student 
+loans under section 6050P . Rev. Proc. 2020-11 
+establishes a safe harbor extending relief under Rev. Proc. 
+2015-57; Rev. Proc. 2017-24, 2017-7 I.R.B. 916; and Rev. 
+Proc. 2018-39. See Rev. Proc. 2020-11, available at 
+IRS.gov/irb/2020-06_IRB#REV-PROC-2020-11 , to 
+determine whether a creditor or taxpayer qualifies for 
+relief. See Student loan indebtedness  under Exceptions , 
+later.Specific Instructions for Form 1099-A
+File Form 1099-A, Acquisition or Abandonment of 
+Secured Property, for each borrower if you lend money in 
+connection with your trade or business and, in full or 
+partial satisfaction of the debt, you acquire an interest in 
+property that is security for the debt, or you have reason to 
+know that the property has been abandoned. Y ou need 
+not be in the business of lending money to be subject to 
+this reporting requirement.
+Coordination With Form 1099-C
+If, in the same calendar year, you cancel a debt of $600 or 
+more in connection with a foreclosure or abandonment of 
+secured property, it is not necessary to file both Form 
+1099-A and Form 1099-C, Cancellation of Debt, for the 
+same debtor. Y ou may file Form 1099-C only. Y ou will 
+meet your Form 1099-A filing requirement for the debtor 
+by completing boxes 4, 5, and 7 on Form 1099-C. 
+However, if you file both Forms 1099-A and 1099-C, do 
+not complete boxes 4, 5, and 7 on Form 1099-C. See the 
+Specific Instructions for Form 1099 -C, later.
+Property
+“Property” means any real property (such as a personal 
+residence), any intangible property, and tangible personal 
+property except the following.
+•No reporting is required for tangible personal property 
+(such as a car) securing a loan to an individual and held 
+for personal use. Y ou are still required to report when the 
+property is held for investment or used in a trade or 
+business.
+•No reporting is required if the property securing the loan 
+is located outside the United States and the borrower has 
+furnished the lender a statement, under penalties of 
+perjury, that the borrower is an exempt foreign person 
+(unless the lender knows that the statement is false).
+Who Must File
+In addition to the general rule specified above, the 
+following rules apply.
+Multiple owners of a single loan. If there are multiple 
+owners of undivided interests in a single loan, such as in 
+pools, fixed investment trusts, or other similar 
+arrangements, the trustee, record owner, or person acting 
+in a similar capacity must file Form 1099-A on behalf of all 
+the owners of beneficial interests or participations. In this 
+case, only one form for each borrower must be filed on 
+behalf of all owners with respect to the loan. Similarly, for 
+bond issues, only the trustee or similar person is required 
+to report.
+Instructions for Form 1099A (Rev. 4-2025)  Catalog Number 27991U
+Mar 14, 2025 Department of the T reasury  Internal Revenue Service   www.irs.gov

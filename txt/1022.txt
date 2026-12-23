@@ -1,0 +1,452 @@
+NATX
+i'^ST.STAND
+m//if?,f!«-r.c.
+i
+rxiisrNIST
+PUBLICATIONS
+United States Department ofCommerce
+Technology Administration
+National Institute ofStandards andTechnology
+N/ST Technical Note1384
+5753
+0.1384
+1996Dielectric Measurements Using
+aReentrant Cavity:
+Mode-Matching Analysis
+James Baker-Jarvis
+BillF.Riddle
+L(
+
+
+NIST Technical Note1384
+Dielectric IVIeasurements Using
+aReentrant Cavity:
+IVIode-IVIatching Analysis
+James Baker-Jarvis
+BillF.Riddle
+Electromagnetic Fields Division
+Electronics and Electrical Engineering Laboratory
+National Institute ofStandards andTechnology
+325Broadway
+Boulder, Colorado 80303-3328
+November 1996
+.^<^
+'—^—7 *
+>;ss&:
+*^4TESO^
+U.S.DEPARTMENT OFCOMMERCE, Michael Kantor, Secretary
+TECHNOLOGY ADMINISTRATION, Mary L.Good, Under Secretary forTechnology
+NATIONAL INSTITUTE OFSTANDARDS ANDTECHNOLOGY, Arati Prabhakar, Director
+
+National Institute ofStandards andTechnology Technical Note
+Natl. Inst. Stand. Technol., Tech. Note 1384, 16pages (November 1996)
+CODEN:NTNOEF
+U.S.GOVERNMENT PRINTING OFFICE
+WASHINGTON: 1996
+ForsalebytheSuperintendent ofDocuments, U.S.Government Printing Office, Washington, DC20402-9325
+
+Dielectric Measurements Using aReentrant Cavity:
+Mode- Matching Analysis
+James Baker-Jarvis and BillF.Riddle
+Electromagnetic Fields Division, National Institute ofStandards andTechnology, Boulder, CO
+80303-3328
+Abstract
+The coaxial reentrant cavity dielectric measurement technique isexamined. Afull-mode
+model forthecavity isdeveloped andsolved numerically. Analytical expressions forwall losses
+arepresented. The filling factor duetoapartially-filled cavity isdiscussed. Dielectric results
+arepresented andcompare very closely toprevious round-robin results.
+Keywords: cavity; coaxial; dielectric constant; lossfactor; microwave measurements; per-
+meability measurement; permittivity measurement; reentrant; resonant
+1.Introduction
+Inthisreport wedevelop thetheory underlying thereentrant-cavity dielectric measurement tech-
+nique.Afull-mode model forthecavity isdeveloped andsolved numerically. Analytical expres-
+sions forreentrant- cavity characterization arepresented.
+Many radio-frequency applications require anaccurate value ofthecomponent ofthepermit-
+tivity normal totheplane ofthematerial. Thereentrant cavity isunique since itispossible
+toaccurately measure materials atfrequencies from 100MHz to1GHz with axial electric field
+[1,2].Thereentrant cavity consists ofacoaxial lineorother transmission linewithend walls,
+andagap intheinner electrode where asample ispositioned. Ifthegap isateither endofthe
+cavity, then thesystem isasingly reentrant cavity; otherwise itisadoubly reentrant cavity. The
+doubly reentrant cavity hasastronger electric field inthegapthan thesingly reentrant cavity and
+
+M 2b- H
+122a
+.3
+2cZ=dn
+z=di
+z=
+z=-de
+Figure 1:Thereentrant cavity with regions 1,2,and3denoted. Thecoaxial lineinner andouter
+diameters 2aand2b,andsample diameter 2careindicated inthefigure.
+ismore useful forpermittivity determination. Applications include measurements ofsubstrates,
+circuit boards, printed-wiring boards, andbulk materials.
+Twoapproaches havebeenused formodeling thereentrant cavity. The first isalumped-circuit
+approximation [1,2].Theother approach, which wedevelop indetail, isarigorous mode-matching
+technique [3-5].Ourapproach differs from previous work inthatwedevelop thefullmode-matched
+solution forthedoubly reentrant cavity andpresent thedetails ofthecalculations.
+2.Mode-Matching Theory
+Thereentrant cavity method canbeused tomeasure either permittivity orpermeability. Per-
+meability ismost accurately measured byplacing thesample inthestrong magnetic fieldnear
+anendplate. Permittivity ismost accurately measured inaregion ofstrong electric field, such
+asinagap inthecenter conductor away from theendplates. Wewill restrict ouranalysis to
+permittivity determination; however, theequations arevalid forarbitrary permeability. Thema-
+terial under test isassumed tohave permittivity ofe*= [e'^-j^rj^o—(-*^oandpermeability
+/^s—[^^'r~JfJ'r]l^o =/^*/^o, where €oand //qarethepermittivity andpermeability ofvacuum. The
+
+dimensions ofthecavity areshown infigure 1.The coaxial sections have inner andouter radii
+aand 6,respectively. Thesample hasradius c,whichmaybesmaller than theinner conductor
+radius. Thesample thickness isd\.Inthemode-matching technique thefrequency
+LJ=Ur+JLOr/2Q, (1)
+where u>risthemeasured resonant frequency andQisthequality factor iscomplex.
+Weassume thatonlyTMom modes areexcited inthecavity. TheTEMmode isexcluded
+because ofthegap inthecenter conductor. The fields canbederived from eitherH^orE^inall
+regions. Themagnetic field satisfies thevector Helmholtz equation
+V'^H+PH=0. (2)
+Symmetry requires thatonlyanazimuthal magnetic field isexcited. H^satisfies
+inregions where i=1,2, or3,kf=u>'^e*-fi*Jcl, and c^isthespeed oflight relative tovacuum.
+The electric fieldcomponents areEzandEp.
+Theboundary conditions onthefields are
+Ez{a,z) =0,{d2> z>di,0>z>-ds),
+E,{b,z) =0,id2>Z>-d3),
+Epip,d2) =Ep{p,-d3) =0,ia<p<b),
+Ep{p,di) =Ep{p,0) =0,(0</9<a),
+EAa^+\z) =E,{a^-\z), {0<z<d^),
+H^{c^+\z) =H^{c^-\z), (0<^<rfi),
+/^^(a(+\^) =H^{a^-\z), (0<z<rfi),
+E,{c(^\z) =E,{c^-\z), {0<z<di). (4)
+Theboundary-value problem defined ineqs(3)and (4)canbeshown tobeunique.
+2.1.Fields
+Inthissection wedevelop expressions forTMon fieldstructure inthereentrant cavity. The electric
+fieldhascomponents EpandEz,andthemagnetic fieldhascomponent H^.Thegeneral solution
+canbewritten intheform
+H4>(i)ip, Z)=Y1^nU)K(t)ip)fn(t){-)- (5)
+
+Theeigenfunctions satisfy
+^^2-KUz). (6)
+Sincewerequire Eptovanish ^Xz——d-^and z=(^2wemust have
+f(.=.,)=f(.=-.3)=0; (7)
+therefore inregion 1
+!n{\){z) =cos(((/2-z)ni^jL), (8)
+where X=c?2+c?3andn=0,1,2... Inregions 2and 3,theeigenfunctions satisfy eq(6)with
+thesame boundary conditions, butontheends oftheinner conductor instead ofonthecavity
+endplates. Inregions 2and 3,
+/n(2)(^) =cos(n7rz/rfi). (9)
+Themagnetic field inregion 1is
+-^<^(i)(p)^) =
+m=o Jkl-{rmr/Ly
+Xcos{(d2 -z)m7r/L). (10)
+Ji,^h^Jqiand A^oareBessel functions ofcomplex argument. Equation (10) iswritten inaform
+tobeconsistent with previous publications [3].Theother fieldcomponents canbegenerated by
+jue*pdp
+These are
+Ep{i){p,z)
+=EAmi^)-T-^^^^^^^^'^^^A'-i^^/Lyp) +QxmN,{yJkl -(m;r/X)V)]
+m=i yjk\-{rmr/Ly
+xsin{(d2 -z)m-K/L), (13)
+Ez{i){p,z)
+EA^^,po{^Jkl-{m7:/LYp) +Q^mNoiy/kj -(m7r/X)V)]
+m=0
+Xcos{mTr{d2 -z)/L). (14)
+
+Thecondition thatEpvanishes ontheouter conductor requires
+JoiJkj -{mn/Lm
+Q\m=
+/• (15)
+Noi^kl-^m-KlLfh)
+Inregion 2,thefields are
+E,{2){p,z) =-Y^Am{2)[Mykj -{rmr/difp)
+m=0
++Q2mNo{^Jkl-(mx/diyp)] cos{rmrz/di), (16)
+E,i2){p.z) =f;A^^,)^^^/^^^[M^kl-imn/d,rp)
+m=i Jkl-{mi:jdiY
+-\-Q2mNiiyJkj -{rmr/diyp)]sm{rmrz/di), (17)
+HmiP,^) --E^m(2) .^""'^[M^kl-imi^ld.fp)
+m=0 Jk\-{Vfl-KI
+diY
++<52miVi(^A;2 _(m7r/di)2p)]cos(m7r^/di). (18)
+Inregion 3,where thesample resides, thefields are
+OO
+Ez(3){p,^) =-XI^mi3)MyH-{rmr/difp)cos{Tmrz/di), (19)
+m=0
+E.isM^) =EA^(3)^""""^^^-^M^kl-{mn/d,yp)sm{m7rz/d,), (20)
+m=iY^l-{im:IdiY
+H4>(3){p,z)
+OO •#
+=-E-^m(3)/—^^Ji{^kl-[mi:ldrYp)cos{mivzld^). (21)
+m=o \lk\-{mi:IdiY
+
+2.2.Matching between Regions
+Ifweequate expansions fori/^between regions 1and 2,atp=aineqs(10)and (18), multiply
+each sidebyanaxial eigenfunction, andintegrate over [0,(ii], weobtain thefollowing system of
+equations
+^(1+^no)An(2)^'^[JiiJkl -{nir/d.ya) +Q2nNiiJkj -{nx/d^)^a)] (22)
+°°€*I I=^A^(i)^^,^='[M\lkl-(m7r/i)2a) +Q,mN,{^kj -(mir/D^a)]. (23)
+m=o Jkj-(nnr/Ly
+Equation 23mayberearranged andexpressed invector form
+A2=UAi, (24)
+where
+Bmn .,;*.^jMJki-{m7T/L)^a) +Q^mN^iJkl-imiTlLfa)]
+T_ y/K^-^m-Kjl^) V V/Ol^^-LiSmn—;// —•
+1^3;
+f(1+^no)^j=^^j^[.h{^Jkl-[ni^ld.fa) +Q2nN,{^kl -{ni^ld^fa)]
+Similarly, ifweequate eqs(14)and(16)between regions 1and 2,multiply each sidebyanaxial
+eigenfunction, andintegrate over [—d^,d2\, weobtain
+^(1+<5no)A„(i)[Jo(V'^^2-(n7r/i)2a) +Q^^No^^Jkl -[ni:ILfa)]
+oo
+=Y.A^^2)Bmn[MyJkl-[mixld^fa) +Q2mNo{yJkl-[mirld^)^a% (26)
+771=0
+or
+Ai-L6-42, (27)
+where
+^6mn—Bmn[Jo{\Jkl -(m7r/c/i)2a) +Q2mNo{yJkl-(m7r/di)^a)]
+f(l+6no)[JoiyJki-{niT/Lya) +QmMy/kj -{nir/L)^a)](28)
+Requiring thisintegration tobe over d\<z<d2and—^3<^<incorporates theboundary
+condition £"2=ontheinner conductor.
+
+The coefficients Bmncanbecalculated analytically. Forn=m,Bmn=^i,otherwise
+Bmn=/COS(nirz/di) COS{Tmr{d2 —z)/L)dz
+Jo
+_rfiZsin(7r(^- ^+n)) rfilsin(7r(^ -^-n))
+27r(rfim +Zn) 27r(dim -Ln)
+-^^1T^ V-r^^^^(7rd2m/i). (29)
+7r(aim —Ln)[d\m +Ln)
+Since themodal fields decouple between regions 2and3atp=c,wecanwrite
+Am(2)[M^Jkl-{mi:ld,fc) +g2miVo(y^i-(m7rM)2c)] =A^ojiofT^l^^Tw^c), (30)
+andtherefore,
+e-^^kl-irmr/di)^ r-——-
+^m(3) / =Ji{\/H -[mn/diyc)
+€*^Jkl -{rmr/diy
+=Am(2)[M\/^-{m7r/d,)^c) +Q2mN,(^kl-{m7r/d,)^c)]. (31)
+Wecandetermine thecoefficients Q2mfrom eqs(30)and(31)
+ZJoi^Jkj -{m^/d,yc) -M^kj -(m7r/di)2c)
+Q2m-/ / , (32)
+Niiyjkl -(m7r/di)2c) -ZNoiyJkl -{mir/dij^c)
+where
+_e*^k', -{mn/d.YM^kl -(m7r/di)2c)]
+-/ / —•
+{^^)
+^2\/H~irmr/di)'^.Jo{Jkl -{mTC /di)'^ c)
+Equations (24)and(27)canbecombined toform
+A2=L5L6I2. (34)
+Inorder tohaveanontrivial solution tothishomogeneous system ofequations, thedeterminant
+ofthecoefficients
+det(I-L5L6) =0, (35)
+must vanish. Equation (35)yields 63,given complex resonant frequency andquality factor. There
+aremany roots totheequation, butuseofanaccurate initial guess allows convergence tothe
+correct solution. Alternatively, given £3,thecomplex resonant frequency canbedetermined.
+Thematrices L5andLghave infinite dimension. Incalculations, thematrices must betrun-
+cated. Numerical calculation shows that inregions 2and 3,only 2to4eigenfunctions arerequired
+
+since thefields arestrongly evanescent. Thiscanbeseenbyexamination oftheargument ofthe
+Bessel function inregion 3,Jk^—{mir/diy. Since diisusually onlyafewmillimeters, this
+quantity hasalarge imaginary component which produces astrong damping. Inregion 1,since
+thedimensions arelarger, there islessdamping, andmore eigenfunctions arerequired toobtain
+aconverged solution. Inregion 1,20to90eigenfunctions arerequired foraccurate calculation of
+permittivity.
+3.Cavity Losses
+Inthissection wesummarize thetheory forcalculation ofdielectric losses inthereentrant cavity
+[4].Losses incavities originate from imperfectly conducting walls, sample loss,andcoupling port
+losses. Theanalysis ofcavity loss ismore complicated than theanalysis oftheempty cavity when
+thecavity ispartially filled with material.
+Inthetimedomain, theelectric fields inalossy cavity areoftheform
+E^exp {jujt-at)Eo, (36)
+where aisanattenuation factor duetodielectric, coupling port,andcavity wall losses.
+Thestored electric andmagnetic energy inacavity is
+Use
+^sm^-Re ID-EdV, (37)
+jRe fB-HdV. (38)
+4
+Since thestored electric andmagnetic energies areequal atresonance,
+f/,e=/'-^\E\'dV =J^\H\'dV =Usm. (39)
+Therefore thetotal stored energy inacavity is
+Us=2Use=Wsm. (40)
+The total stored energy dissipated inacavity evolves intime as
+or
+Usit)=Usoex-p{-2at). (42)
+
+Intheforthcoming analysis itisnecessary tostudy both thecases where thecavity iscom-
+pletely filled with material andwhere thecavity ispartially filled. Thepower dissipated ina
+material thatcompletely fillsacavity is
+Wd^l^\E\'dV^j^\H\'dV, (43)
+where a^istheeffective conductivity ofthedielectric, a^=ujc"+a,andaisdefined byJ=aE.
+Thequality factor duetoadielectric thatcompletely fillsthecavity isused todefine theloss
+tangent ofthematerial under test
+ijj(average stored energy) i^Usf (^^^o 1 /,,x
+power losspercycle W^f Cd tanS'
+where thesubscript /refers tofilled cavity. Generally, thematerials under test willonly partially
+fillthecavity. Since thedielectric doesnotcompletely fillthecavity, acorrection must beapplied.
+Inwhat follows weoutline theprocedure forcalculating thecorrection duetopartial dielectric
+filling. Thecorrection isobtained byconsidering losses inboth theair-filled and dielectric-filled
+sections ofthecavity separately.
+Thepower dissipated inwalls andendplates isgiven byintegration ofthePoynting vector
+overthesurfaces[5]
+W^=^l\H^\'dS, (45)
+where thesurface resistance isRs=a/cJ/772^ —Ifdoyj, a^istheconductivity ofthewalls, and
+distheeffective penetration depth intothewalls.
+The total quality factor inthecavity istheratio ofenergy stored incavity and dielectric to
+power dissipated inwalls, endplates, dielectric, andcoupling ports
+where Usd istheenergy stored inthedielectric, Uga isenergy stored inairsection ofthecavity
+that contains asample, andWcp isthelossduetocoupling ports. Thecoupling-port losses can
+beobtained bycircle-fit procedures [6].Thequality factor without sample loss isQ[
+''WT''Cp
+Inthenonmagnetic case, ifwewriteWd=ptanS, where pisaparameter identified after
+performing theintegration ineq(43)over thesample volume, then thenetlosstangent canbe
+
+calculated using eqs(46)and(47)given expressions for Ug-, Usa-,^w,^ndWcpandeq(47). Itcan
+beputintheform
+Q[isnotdirectly measurable, however, atheoretical value forQ[canbecalculated from eq(47),
+ifthewallpenetration depth isknown. Anestimate ofwallpenetration depth canbecalculated
+from quality-factor measurement ontheempty cavity:
+d=„';V' ,•:,.. (50)therefore, thepenetration depth is
+Thecalculated penetration depth canthenbeused ineq(47) foruseineq(48).
+3.1.Wall Losses
+Equation (45)yields thewall losses given thesurface conductivity. Theintegrals canbecalculated
+analytically ontheouter walls, endplates, andinner conductor. The radial integration isslightly
+more complicated since theradial functions arenotorthogonal.
+The total wall loss is
+P^=^^ j\H^\'dS
+=irRslYl BlJA^^,)-—^'"''IM^kj -{mi^lLYb) +Qi^7Vi(v/^f-(m7r/Z)26)]|
+m=o Jk\-[m-KJLY
+oo•,
+m-o Jkj-{tti-kIly
+/IY,A^(i)^=4=i=[.A( J^-2-(m7r/I)2a) +Q,mN,{Jkl -{mn/Lya)]
+Jo^0 ^k1-{mixlLY
+Xcos((^2—z)rm: IL)^dz
++2'/PlE ^rnix)I^""'^=\h{^k\ -[mi^ilfp) +Q,mN,{^kl -[mi: ILfp)]\^dp
+Jom=o,2,.. yJk^-imTr/L)^
++2/%| J2 -4^(2) /-^"^'^[M^kl-{m7r/L)^p) +Q2mN,{^kl-{m7r/Lrp)]\\lp
+•^'^m=o,2,.. ^Jk]-{rmr/LY
++2/%|^^^3) /•^'^''JA^kl-{m7:/L)^p)]\'dp]. (51)
+10
+
+The losscharacteristics ofvarious metals used incavity construction aregiven intable 1.
+Table 1:Conductivities ofmetals
+Material Conductivity, aSkinDepth, d(10GHz)
+(xlO^S/m) (xlO-^)m
+6.60
+8.26
+6.42
+7.85
+12.70Cu 5.80
+Al 3.72
+Ag 6.17
+Au 4.10
+70-30 brass 1.57
+4.Measurements
+Permittivity measurements were performed onanumber ofwell-characterized materials. The
+results aregiven intable 2.Uncertainties were calculated bycomparison with previous measure-
+ments ofthese materials. Numerical experimentation wasperformed ontheconvergence ofthe
+solution asafunction ofthenumber ofTMom modes used intheexpansions. 20to90axial
+eigenfunctions inregion 1and 2eigenfunctions inregions 2and3were required forthese mea-
+surements. Higher permittivity requires more expansion functions inregion 3.Uncertainties are
+produced from anumber ofsources and willbeanalyzed inmore detail inafuture publication.
+Uncertainties forthemeasurements were calculated byasensitivity analysis ofsample thickness,
+resonant frequency, andquality factor. Thesmall airgapbetween sample andelectrodes produces
+aslightly lower measured permittivity. Corrections forthegaparesummarized in[7].Thegap
+effects ontherealpartofthepermittivity canbemitigated byelectroplating sample surfaces with
+copper byapplying conducting pastes, orbyusing tinfoilwithpetroleum jelly asadhesive [8].In
+themeasurement oflossfactor, gapmitigation methods willproduce extraneous loss. Therefore,
+Table 2:Dielectric measurements
+Material Frequency Calculated (f'^, c'/)
+Crosslinked polystyrene 915MHz (2.524± 0.020, 0.003± 0.002)
+Polytetrafluoroethylene 905MHz (2.072± 0.020, 0.0025± 0.002)
+1723Glass 840MHz (6.253± 0.045 ,0.0217± 0.003)
+11
+
+thelossmeasurement should beperformed before thepermittivity measurement.
+5.Conclusions
+The goal ofthisreport wasthedevelopment ofthetheory forthemode-matching solution for
+resonance inareentrant cavity andthepresentation ofnumerical results. Themode matching
+results inadeterminantal equation. The roots ofthisequation yield thepermittivity ofthe
+sample. Afull-mode model forthecavity wasdeveloped andsolved numerically. The solution
+allows accurate measurement ofpermittivity. Analytical expressions forwall losses were presented.
+Thetheoretical approach tocharacterization ofthereentrant cavity waspresented.
+6.Acknowledgments
+Wethank Michael D.Janezic forhelpwith software andDavid Hillfordiscussions.
+References
+[1]R.D. Harrington, R.C. Powell, andP.H.Haas, "Are-entrant cavity formeasurement ofcom-
+plexpermeability inthevery-high frequency region," J.Res. Nat.Bur. Stand. (U.S.), vol.56,
+no.3,pp.129-133, 1956.
+[2]C.N.Works, T.W. Dakin, andF.W. Boggs, "Aresonant cavity method formeasuring dielectric
+properties atultra-high frequencies," AIEE Trans., vol.63,pp.1092-1098, 1944.
+[3]W.Xi,W.R. Tinga, W.A.G. Voss, andB.Q. Tian,"New results forcoaxial re-entrant cavity
+with partially dielectric filled gap,"IEEE Trans. Microwave Theory Tech., vol.MTT-40,
+pp.747-753, April 1992.
+[4]R..].Cook, Microwave cavity methods, pp.12-27. IPCScience andTechnology Press, 1973.
+[5]J.D.Jackson, Classical Electrodynamics. NewYork: JohnWiley andSons, 1974.
+[6]E.J.Vanzura, R.G. Geyer, andM.D. Janezic, "TheNIST 60-millimeter diameter cylindrical
+cavity resonator: Performance evaluation forpermittivity measurements," Natl. Inst. Stand.
+TechnoL, Tech. Note 1354,August 1993.
+[7]J.Baker- Jarvis, "Transmission/reflection andshort-circuit linepermittivity measurements,"
+Natl. Inst. Stand. TechnoL, Tech. Note 1341, July 1990.
+12
+
+[8]J.V.L. Parry, "Measurement ofpermittivity andpower factor ofdielectrics atfrequencies from
+300to600Mc/s," Proc. IRE, vol.98,pp.303-311, 1951.
+13
+>U.S.GOVCRNMCNT PRINTING OrriCK It*«-0-S7S-<l I•/«00S*
+
+
+NIST Technical Publications
+Periodical
+Journal ofResearch oftheNational Institute ofStandards andTechnology— Reports NIST research
+anddevelopment inthose disciplines ofthephysical andengineering sciences inwhich theInstitute is
+active. These include physics, chemistry, engineering, mathematics, andcomputer sciences. Papers
+cover abroad range ofsubjects, withmajor emphasis onmeasurement methodology andthebasic
+technology underlying standardization. Also included from time totime aresurvey articles ontopics
+closely related totheInstitute's technical andscientific programs. Issued sixtimes ayear.
+Nonperiodicals
+Monographs —Major contributions tothetechnical literature onvarious subjects related totheInstitute's
+scientific andtechnical activities.
+Handbooks— Recommended codes ofengineering andindustrial practice (including safety codes)
+developed incooperation with interested industries, professional organizations, andregulatory bodies.
+Special Publications— Include proceedings ofconferences sponsored byNIST, NIST annual reports, and
+other special publications appropriate tothisgrouping such aswall charts, pocket cards, and
+bibliographies.
+Applied Mathematics Series— Mathematical tables, manuals, andstudies ofspecial interest tophysicists,
+engineers, chemists, biologists, mathematicians, computer programmers, andothers engaged inscientific
+andtechnical work.
+National Standard Reference DataSeries— Provides quantitative dataonthephysical andchemical
+properties ofmaterials, compiled from theworld's literature andcritically evaluated. Developed under a
+worldwide program coordinated byNIST under theauthority oftheNational Standard DataAct(Public
+Law90-396). NOTE: TheJournal ofPhysical andChemical Reference Data(JPCRD) ispublished bi-
+monthly forNIST bytheAmerican Chemical Society (ACS) andtheAmerican Institute ofPhysics (AIP).
+Subscriptions, reprints, andsupplements areavailable fromACS, 1155 Sixteenth St.,NW,Washington,
+DC20056.
+Building Science Series— Disseminates technical information developed attheInstitute onbuilding
+materials, components, systems, andwhole structures. The series presents research results, test
+methods, andperformance criteria related tothestructural andenvironmental functions andthedurability
+andsafety characteristics ofbuilding elements andsystems.
+Technical Notes— Studies orreports which arecomplete inthemselves butrestrictive intheir treatment
+ofasubject. Analogous tomonographs butnotsocomprehensive inscope ordefinitive intreatment of
+thesubject area. Often serve asavehicle forfinal reports ofwork performed atNIST under the
+sponsorship ofother government agencies.
+Voluntary Product Standards— Developed under procedures published bytheDepartment ofCommerce
+inPart 10,Title 15,oftheCode ofFederal Regulations. Thestandards establish nationally recognized
+requirements forproducts, andprovide allconcerned interests with abasis forcommon understanding of
+thecharacteristics oftheproducts. NIST administers thisprogram insupport oftheefforts ofprivate-
+sector standardizing organizations.
+Consumer Information Series— Practical information, based onNIST research andexperience, covering
+areas ofinterest totheconsumer. Easily understandable language andillustrations provide useful
+background knowledge forshopping intoday's technological marketplace.
+Order theabove NIST publications from: Superintendent ofDocuments, Government Printing Office,
+Washington, DC20402.
+Order thefollowing NIST publications— FIPSandNISTIRs—from theNational Technical Information
+Service, Springfield, VA22161.
+Federal Information Processing Standards Publications (FIPSPUB)— Publications inthisseries
+collectively constitute theFederal Information Processing Standards Register. TheRegister serves asthe
+official source ofinformation intheFederal Government regarding standards issued byNIST pursuant to
+theFederal Property andAdministrative Services Actof1949 asamended. Public Law89-306 (79Stat.
+1127), andasimplemented byExecutive Order 11717 (38FR12315, datedMay 11,1973) andPart6of
+Title 15CFR(Code ofFederal Regulations).
+NIST Interagency Reports (NISTIR)— Aspecial series ofinterim orfinal reports onwork performed by
+NIST foroutside sponsors (both government andnon-government). Ingeneral, initial distribution is
+handled bythesponsor; public distribution isbytheNational Technical Information Service, Springfield,
+VA22161. inpaper copy ormicrofiche form.
+
+U.S.Department ofCommerce
+National Institute ofStandards andTechnology
+325Broadway
+Boulder, Colorado 80303-3328
+Official Business
+Penalty forPrivate Use,$300

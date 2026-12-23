@@ -1,0 +1,61 @@
+PLOS ONE | https://doi.org/10.1371/journal.pone.0320837  April 4, 2025 1 / 16
+ 
+This is a Registered Report and may have an 
+associated publication; please check the article 
+page on the journal site for any related articles.
+ OPEN ACCESS
+Citation: Xu Q, Wang X, Yang M, Wang B, 
+Yang D, Li M, et al. (2025) The big three 
+perfectionism scales: A psychometric 
+characterization of a Chinese music student 
+population. PLoS ONE 20(4): e0320837. 
+https://doi.org/10.1371/journal.pone.0320837
+Editor: Kenji Hashimoto, Chiba Daigaku, Japan
+Received:  March 29, 2024
+Accepted:  February 26, 2025
+Published: April 4, 2025
+Copyright:  © 2025 Xu et al . This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : All data files 
+are available from the OSF database ( https://
+osf.io/6uq72/?view_only=565c764b -
+8c4a4924895004b5548c88fb ).
+Funding: The author(s) received no specific 
+funding for this work.REGISTERED REPORT PROTOCOL
+The big three perfectionism scales: 
+A psychometric characterization of a 
+Chinese music student population
+Qiujian Xu1,2, Xiaoyu Wang2*, Mingyi Yang2, Bo Wang1, Dan Yang2, Meihui Li2, Shilin Liu2,  
+Xiubo Ren2, Yintong Liu2, Siqi Liu1, Minghe Song3, Xiaoxuan Bao2*
+1 School of Arts and Design, Y anshan University, Qinhuangdao, China, 2 Music College, Catholic 
+University of Daegu, Hayang-eup, Gyeongsan-si, Gyeongsangbuk-do, Republic of Korea, 3 Design 
+College, Catholic University of Daegu, Hayang-eup, Gyeongsan-si, Gyeongsangbuk-do, Republic of Korea 
+* baoxiaoxuanstudy@163.com
+Abstract 
+Background
+Perfectionism as a multidimensional personality trait, is closely related to many import -
+ant factors affecting mental, emotional, and daily life, and thus has received extensive 
+attention from researchers around the world. The Big Three Perfectionism Scale (BTPS) 
+is a widely recognized tool in global research, providing a comprehensive framework for 
+assessing perfectionism through three higher-order factors and ten dimensions.
+Objectives
+This study aims to translate and validate the BTPS in the context of music student popula -
+tion in mainland China, assessing its cross-cultural reliability and psychometric properties 
+to ensure its applicability within this specific population.
+Methods
+This study evaluated the factor structure, convergent validity, predictive validity, and overall 
+validity of the Chinese version of the BTPS. The methodology involved translating the 
+BTPS into Chinese and conducting cross-cultural validation through experiments with a 
+substantial sample of musical expertise from Chinese mainland (n ≥  442).
+Results
+The results aimed to support the hypothesis that the three-factor structural model of the 
+BTPS demonstrates invariance within this population. Preliminary experimental results 
+indicated that the Chinese version of the BTPS has good validity in the musical expertise 
+population in Chinese mainland (Cronbach’s alpha coefficients of 0.86, 0.95 and 0.94 
+for the three dimensions, respectively), and the significance of the data (KMO >  0.6, p 
+<  0.05) suggests that it can be further analyzed by exploratory factor analysis (EFA) and 
+validation factor analysis (CFA).

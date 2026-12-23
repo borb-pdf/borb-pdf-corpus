@@ -1,0 +1,113 @@
+Userid: CPM Schema: instrx Leadpct: 100% Pt. size: 9 Draft  Ok to Print
+AH XSL/XML Fileid: … ns/I5735/201301/A/XML/Cycle02/source (Init. & Date) _______
+Page 1 of 5  16:58 - 23-Jan-2013
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Form 5735
+(Rev. January 2013)
+American Samoa Economic Development Credit
+Department of the Treasury
+Internal Revenue Service
+Section references are to the Internal Revenue Code unless 
+otherwise noted.
+What's New
+Section 330 of the American Taxpayer Relief Act of 2012 has 
+modified and expanded the American Samoa economic 
+development credit for tax years beginning after December 31, 
+2011. This revision reflects those changes. For information on 
+the credit for tax years beginning before January 1, 2012, see 
+the March 2007 revision of Form 5735 and the separate 
+instructions.
+General Instructions
+Purpose of Form
+Form 5735 is used to figure the American Samoa economic 
+development credit under section 30A. The credit is generally 
+allowed against income tax imposed by Chapter 1 (see 
+Restrictions  below for exceptions).
+Who Must File
+A domestic corporation (other than an S corporation) must 
+complete Form 5735 for each year the American Samoa 
+economic development credit election is in effect.
+Where To File
+Attach Form 5735 to the corporation's income tax return and file 
+the return with the Internal Revenue Service, P.O. Box 409101, 
+Ogden, UT 84409.
+Qualifying for the Credit
+To qualify for the American Samoa economic development 
+credit, a corporation must meet the qualified production activities 
+income (QPAI) requirement. A corporation meets this 
+requirement if it has qualified production activities income 
+(defined below).
+The corporation does not qualify for the American 
+Samoa economic development credit unless it has a 
+positive QPAI.
+Restrictions
+The credit is not allowed against the following taxes:
+1.Tax on accumulated earnings (section 531).
+2.Personal holding company tax (section 541).
+3.Additional tax for recovery of foreign expropriation losses 
+(section 1351).
+4.Recapture of investment credit (section 50).
+5.Recapture of low-income housing credit
+(section 42(j)(4)(D)).
+6.Recapture of Indian employment credit
+(section 45A).
+IC-DISC or FSC
+A corporation cannot take the American Samoa economic 
+development credit for any tax year it is an IC-DISC or former 
+IC-DISC, or for any tax year in which it owns stock in an IC-DISC 
+or FSC, or former IC-DISC or former FSC (section 936(f)).
+CAUTION!Alternative Minimum Tax
+Income eligible for the American Samoa economic development 
+credit is not taxed under the alternative minimum tax rules. See 
+Form 4626, Alternative Minimum Tax—Corporations.
+Source of Gross Income, etc.
+See sections 638, 861-864, and 936 to determine if the source 
+of gross income, deductions, and taxable income is in or outside 
+American Samoa. Amounts received in American Samoa may 
+be considered sourced outside American Samoa if they are from 
+sources outside American Samoa and received from an 
+unrelated person in the active conduct of a trade or business. 
+See section 936(b).
+Qualified Production
+Activities Income (QPAI)
+Note. For tax years beginning in 2012, the corporation does not 
+report its QPAI on Form 5735. However, the corporation must 
+have positive QPAI in order to qualify for the American Samoa 
+economic development credit. For tax years beginning in 2012, 
+corporations should calculate their QPAI and keep it for their 
+records in order to prove to the IRS (in the case of an audit) that 
+they qualify for the credit.
+Figuring QPAI. QPAI is the excess (if any) of:
+1.Domestic production gross receipts (DPGR), over
+2.The sum of:
+a.Cost of goods sold allocable to DPGR, and
+b.Other expenses, losses, or deductions which are properly 
+allocable to DPGR.
+Oil-related qualified production activities income. 
+Oil-related qualified production activities income is QPAI 
+attributable to the production, refining, processing, 
+transportation, or distribution of oil or gas, or any primary product 
+from oil or gas (section 927(a)(2)(C), as in effect before its 
+repeal).
+Primary products from oil. Primary products from oil are 
+crude oil and all products derived from the destructive distillation 
+of crude oil, including volatile products, light oils such as motor 
+fuel and kerosene, distillates such as naphtha, lubricating oils, 
+greases and waxes, and residues such as fuel oil.
+A product or commodity derived from shale oil, which would 
+be a primary product from oil if derived from crude oil, is 
+considered a primary product from oil.
+Primary products from gas.  Primary products from gas are 
+all gas and associated hydrocarbon components from gas or oil 
+wells, whether recovered at the lease or upon further 
+processing, including natural gas, condensates, liquefied 
+petroleum gases such as ethane, propane, and butane, and 
+liquid products such as natural gasoline.
+See Temporary Regulations section 1.927(a)-1T(g)(2) for 
+additional information.
+Domestic Production Gross Receipts (DPGR)
+Generally, your gross receipts (defined later) derived from the 
+following activities are DPGR.
+1.Construction of real property you perform in American 
+Samoa in your construction trade or business.
+Jan 23, 2013 Cat. No. 20920T

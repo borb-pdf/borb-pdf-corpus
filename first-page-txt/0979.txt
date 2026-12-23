@@ -1,0 +1,38 @@
+RESEARCH ARTICLE
+Event Recognition Based on Deep Learning in
+Chinese Texts
+Yajun Zhang *, Zongtian Liu, Wen Zhou, National Natural Science Foundation of China
+(NSFC)¶
+Shanghai University, School of Computer Engineering and Science, Shanghai, China
+¶ Membership of the NSFC is provided in the Acknowledgments.
+*zyj1985email@163.com
+Abstract
+Event recognition is the most fundamental and critical task in event-based natural language
+processing systems. Existing event recognition methods based on rules and shallow neuralnetworks have certain limitations. For example, extracting features using methods basedon rules is difficult; methods based on shallow neural networks converge too quickly to alocal minimum, resulting in low recognition precision. To address these problems, we pro-pose the Chinese emergency event recognition model based on deep learning (CEERM).Firstly, we use a word segmentation system to segment sentences. According to event ele-ments labeled in the CEC 2.0 corpus, we classify words into five categories: trigger words,participants, objects, time and location. Each word is vectorized according to the followingsix feature layers: part of speech, dependency grammar, length, location, distance betweentrigger word and core word and trigger word frequency. We obtain deep semantic featuresof words by training a feature vector set using a deep belief network (DBN), then analyzethose features in order to identify trigger words by means of a back propagation neural net-work. Extensive testing shows that the CEERM achieves excellent recognition perfor-mance, with a maximum F-measure value of 85.17%. Moreover, we propose the dynamic-supervised DBN, which adds supervised fine-tuning to a restricted Boltzmann machinelayer by monitoring its training performance. Test analysis reveals that the new DBN
+improves recognition performance and effectively controls the training time. Although the F-
+measure increases to 88.11%, the training time increases by only 25.35%.
+Introduction
+Natural-language organized texts express higher-level semantic information through events.
+Recognizing those events can help computers easily understand the exact meaning of texts and
+lay a solid foundation for realizing event-based natural language processing (NLP) systems [ 1,
+2]. We use trigger words to label events in texts. Typically, a trigger word is a major indicator
+of an event occurring and contains the maximum amount of information in a sentence. For
+example, in the sentence “Wenchuan suffered an earthquake on July 20, 2008. ”,“earthquake ”
+PLOS ONE | DOI:10.1371/journal.pone.0160147 August 8, 2016 1/1 8a11111
+OPEN ACCESS
+Citation: Zhang Y, Liu Z, Zhou W, National Natural
+Science Foundation of China (NSFC) (2016) EventRecognition Based on Deep Learning in ChineseTexts. PLoS ONE 11(8): e0160147. doi:10.1371/journal.pone.0160147
+Editor: Thomas Boraud, Centre national de la
+recherche scientifique, FRANCE
+Received: March 23, 2016
+Accepted: July 14, 2016
+Published: August 8, 2016
+Copyright: © 2016 Zhang et al. This is an open
+access article distributed under the terms of theCreative Commons Attribution License , which permits
+unrestricted use, distribution, and reproduction in anymedium, provided the original author and source arecredited.
+Data Availability Statement: All files are available
+from https://github.com/shijiebei2009/CEC-Corpus .
+Funding: This study is supported by the National
+Natural Science Foundation of China (NSFC),No.61305053, No.61273328, and No.71203135.
+Competing Interests: The authors have declared
+that no competing interests exist.

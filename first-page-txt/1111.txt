@@ -1,0 +1,62 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0346172  December 2, 2026 1 / 11
+ 
+ OPEN ACCESS
+Citation: Dias Alves M, Dulaurent E, Lafond 
+S, Mougin G, Vion-Dury J (2026) Baroque 
+music in depressive disorder‘s anxiety: A 
+phenomenological approach. PLoS One 21(12): 
+e0346172. https://doi.org/10.1371/journal.
+pone.0346172
+Editor: Tara Rajendran, Annamalai University 
+Faculty of Fine Arts, INDIA
+Received:  August 21, 2025
+Accepted:  October 13, 2026
+Published: December 2, 2026
+Copyright:  © 2026 Dias Alves et al . This is an 
+open access article distributed under the terms 
+of the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : The data 
+underlying this study cannot be made publicly 
+available due to restrictions imposed by the 
+study promotor, which retains ownership 
+of the data, and concerns regarding the 
+effective anonymization of the dataset. Given 
+the sensitive nature of the data, sharing the RESEARCH ARTICLE
+Baroque music in depressive disorder‘s anxiety: 
+A phenomenological approach
+Manuel Dias Alves1,2,4*, Esther Dulaurent3, Sophie Lafond4, Gaëlle Mougin5,  
+Jean Vion-Dury1,2,4
+1 Centre Hospitalier Intercommunal de Toulon La Seyne-sur-Mer, Toulon, France, 2 Aix Marseille Univ, 
+CNRS, PRISM, Marseille, France, 3 Département Universitaire de Médecine Générale, Faculté des 
+Sciences Médicales et Paramédicales, Marseille, France, 4 Délégation à la Recherche Clinique et à 
+l’Innovation, Centre Hospitalier Intercommunal de Toulon La Seyne-sur-Mer, Toulon, France, 5 IPHEX, 
+Institut de Phénoménologie Expérientielle, Marseille, France, 
+* manuel.diasalves@gmail.com
+Abstract 
+Major depressive disorder (MDD) is a common heterogeneous condition that limits 
+psychosocial functioning and impairs quality of life. Music-based interventions are 
+increasingly opted as complementary therapy for patients with MDD. The objective of 
+this study was to describe the effects of Baroque music listening on anxiety symp -
+toms in patients with MDD and associated anxious distress. A mixed-methods study 
+was conducted using five self-administered questionnaires, two psychometric scales 
+and experiential phenomenological interviews, in France from May 2021 to February 
+2022. Eighteen patients completed the: i) State-Trait Anxiety Inventory (STAI)-State, 
+ii) Quantified Assessment of Fluidity of Consciousness (QAFC)-State and iii) the 
+Beck Depression Inventory-II (BDI-II) questionnaires followed by the STAI-Trait and 
+QAFC-Trait questionnaires before and after listening to a 31-minute baroque music 
+playlist with seven musical pieces. Patients were interviewed after the intervention 
+to describe their listening experiences. Most patients were female (66.67%), had 
+a mean age of 51.28 ± 14.78 years, had severe depressive symptom (mean BDI-II 
+score = 34.77 ± 9.78), and high levels of anxiety (mean STAI-Trait score = 65.72 ± 7.84) 
+at baseline. The mean QAFC-Trait score was 48.5 ± 9.15. The mean STAI-State 
+score was lower after listening to Baroque music (p ≤ 0.001), and the mean QAFC-
+State score was higher (p ≤ 0.001). Phenomenological analysis of the interviews 
+revealed participants’ expressions of imagination and emotion. Our findings provide 
+preliminary, exploratory evidence that listening to Baroque music may be associated 
+with reduced anxiety in patients with MDD, warranting further investigation of music-
+based interventions in this population.
+Trial registration
+ClinicalTrials.gov NCT04903522

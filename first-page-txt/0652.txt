@@ -1,0 +1,112 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 10  Draft  Ok to Print
+AH XSL/XML Fileid: … orm-1120-c/2025/a/xml/cycle06/source (Init. & Date) _______
+Page 1 of 35  14:24 - 15-Jan-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+2025
+Instructions for Form 1120 -C
+U.S. Income Tax Return for Cooperative Associations
+Section references are to the Internal Revenue Code 
+unless otherwise noted.
+Future Developments
+For the latest information about developments related to 
+Form 1120-C and its instructions, such as legislation 
+enacted after they were published, go to IRS.gov/
+Form1120C .
+What’s New
+Increase in penalty for failure to file. For tax returns 
+required to be filed in 2026, the minimum penalty for 
+failure to file a return that is more than 60 days late has 
+increased to the lesser of the tax due or $525. See Late 
+filing of return , later.
+Gain from the sale or exchange of qualified farmland 
+property to qualified farmers. P .L. 119-21, commonly 
+known as the One Big Beautiful Bill Act, created new 
+section 1062 regarding the gain from the sale or exchange 
+of qualified farmland property to qualified farmers. Section 
+1062 allows taxpayers to elect to pay the net income tax 
+attributable to the gain from the sale or exchange of 
+qualified farmland property to a qualified farmer in four 
+equal annual installments. This election is available for 
+sales and exchanges of qualified farmland property to a 
+qualified farmer in tax years beginning after July 4, 2025. 
+For more information, see section 1062 and new Form 
+1062, Deferral of T ax on Gain From the Sale or Exchange 
+of Qualified Farmland Property to Qualified Farmers, when 
+it is available.
+T o report the section 1062 applicable net tax liability 
+and the installment due in the first tax year, two lines were 
+added on Form 1120-C. Report the full amount of section 
+1062 applicable net tax liability on line 30i. Report the first 
+installment due in tax year 2025 on Form 1120-C, line 29. 
+For more information, see the instructions for line 29  and 
+line 30i .
+Relief from additions to tax for underpayment of esti-
+mated income tax by taxpayers making an election 
+under section 1062. The IRS will waive a portion of the 
+penalty imposed under section 6655 for failure to make 
+estimated tax payments attributable to a qualified sale or 
+exchange of qualified farmland to qualified farmers for 
+which an election under section 1062(a) is properly made. 
+T axpayers that elect under section 1062 to defer payment 
+of tax may calculate required estimated tax payments 
+using the guidance in Notice 2026-3. See Notice 2026-3, 
+2026-02 I.R.B. 307, available at IRS.gov/irb/
+2026-02_IRB#NOT -2026-3 .
+Extension of relief from additions to tax underpay-
+ments applicable to the corporate alternative mini-
+mum tax (CAMT). For tax year 2025, the IRS will continue to waive the penalty imposed under section 6655 
+for failure to make estimated tax payments attributable to 
+a CAMT liability. See Notice 2025-27, 2025-26 I.R.B. 
+1611, available at IRS.gov/irb/
+2025-2026_IRB#NOT -2025-2027 . Also, see the 
+instructions for line 32 .
+Electronic payments. If the cooperative has access to 
+U.S. banking services or electronic payment systems, it 
+should use direct deposit for any refunds and pay 
+electronically for any payments, whenever possible.
+Direct deposit. Direct deposit fields have been added 
+to the form on lines 35c, 35d, and 35e. If there is an 
+overpayment on line 34, enter the amount the cooperative 
+wants refunded on line 35b and complete the direct 
+deposit information on lines 35c, 35d, and 35e. Instead of 
+a direct deposit of the cooperative’s refund, it can still 
+choose to have all or part of the overpayment credited to 
+next year’s estimated tax by completing line 35a. See 
+Line 34 , later, for more information.
+Making a payment. If there is a balance due on 
+line 33, go to IRS.gov/Payments  for more information on 
+how to make a payment. See T ax Payments  and the 
+instructions for line 33 , later, for more details.
+Certain qualified sound recording productions. P .L. 
+119-21 amends section 181 to include qualified sound 
+recording production costs as an elective expense 
+deduction. A cooperative can elect to deduct certain costs 
+of qualified sound recording productions that commence 
+before January 1, 2026, in tax years ending after July 4, 
+2025. Also, qualified sound recording productions are 
+eligible for the special depreciation allowance under 
+section 168(k) if they commence in tax years ending after 
+July 4, 2025. Qualified sound recording productions 
+acquired after January 19, 2025, are eligible for 100% 
+special allowance depreciation under the amendments to 
+section 168(k) by P .L. 119-21. Qualified sound recording 
+productions acquired before January 20, 2025, and 
+commencing in tax years ending after July 4, 2025, are 
+also eligible for the special depreciation allowance at the 
+applicable phased down percentage rates under section 
+168(k)(6). See sections 181 and 168(k).
+Domestic research and experimental expenditures. 
+P .L. 119-21 adds new section 174A to the Internal 
+Revenue Code. Section 174A(a) allows corporations to 
+deduct amounts paid or incurred for domestic research 
+and experimental expenditures in tax years beginning 
+after 2024. Alternatively, under section 174A(c), a 
+corporation may elect to charge such expenditures to 
+capital account and amortize such expenditures ratably 
+over a period of not less than 60 months, beginning with 
+the month in which the corporation first realizes benefits 
+from such expenditures. In addition, section 70302(f) of 
+P .L. 119-21 provides corporations with various transition 
+Instructions for Form 1120-C (2025)  Catalog Number 17211X
+Jan 15, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

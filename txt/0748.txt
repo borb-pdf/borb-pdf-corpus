@@ -1,0 +1,1073 @@
+UNITS) STATES
+PARTMENT OF
+OMMERCE
+JBUCATION
+*«WIS o«'
+NBSTECHNICAL NOTE767
+Microelectronic
+Interconnection Bonding
+With Ribbon Wire
+U.S.
+PARTMENT
+OF
+COMMERCE
+National
+D"-eau
+of
+ds IOO
+5153
+i^nr3
+
+NATIONAL BUREAU OFSTANDARDS
+TheNational Bureau ofStandards1was established byanactofCongress March 3,
+1901. TheBureau's overall goal istostrengthen andadvance theNation's science and
+technology and facilitate their effective application forpublic benefit. Tothisend, the
+Bureau conducts research andprovides: (1)abasis fortheNation's physical measure-
+ment system, (2)scientific andtechnological services forindustry andgovernment, (3)
+atechnical basis forequity intrade, and (4)technical services topromote public safety.
+TheBureau consists ofthe Institute forBasic Standards, theInstitute forMaterials
+Research, theInstitute forApplied Technology, theCenter forComputer Sciences and
+Technology, andtheOffice forInformation Programs.
+THEINSTITUTE FORBASIC STANDARDS provides thecentral basis within the
+United States ofacomplete andconsistent system ofphysical measurement; coordinates
+thatsystem withmeasurement systems ofother nations; andfurnishes essential services
+leading toaccurate anduniform physical measurements throughout theNation's scien-
+tificcommunity, industry, andcommerce. The Institute consists ofaCenter forRadia-
+tionResearch, anOffice ofMeasurement Services andthefollowing divisions:
+Applied Mathematics —Electricity—Mechanics—Heat—Optical Physics—
+Linac Radiation-—Nuclear RadiationL>—Applied Radiation=—Quantum
+Electronics'—Electromagnetics'—Time andFrequency°—Laboratory
+Astrophysics:—Cryogenics3
+.
+THEINSTITUTE FORMATERIALS RESEARCH conducts materials research lead-
+ingtoimproved methods ofmeasurement, standards, anddataontheproperties of
+well-characterized materials needed byindustry, commerce, educational institutions, and
+Government; provides advisory andresearch services toother Government agencies;
+anddevelops, produces, and distributes standard reference materials. The Institute con-
+sistsoftheOffice ofStandard Reference Materials andthefollowing divisions:
+Analytical Chemistry—Polymers—Metallurgy—Inorganic Materials—Reactor
+Radiation—Physical Chemistry.
+THEINSTITUTE FORAPPLIED TECHNOLOGY provides technical services topro-
+mote theuseofavailable technology and tofacilitate technological innovation inindus-
+tryandGovernment; cooperates with public andprivate organizations leading tothe
+development oftechnological standards (including mandatory safety standards), codes
+andmethods oftest;andprovides technical advice andservices toGovernment agencies
+upon request. The Institute alsomonitors NBS engineering standards activities and
+provides liaison between NBS and national and international engineering standards
+bodies. The Institute consists ofaCenter forBuilding Technology and thefollowing
+divisions and offices:
+Engineering andProduct Standards—Weights andMeasures—Invention and
+Innovation—Product Evaluation Technology—Electronic Technology—Techni-
+calAnalysis—Measurement Engineering—Building Standards andCode Serv-
+ices4—Housing Technology4—Federal Building Technology4—Structures, Mate-
+rials and Life Safety4—Building Environment4—Technical Evaluation and
+Application4—FireTechnology.
+THEINSTITUTE FORCOMPUTER SCIENCES ANDTECHNOLOGY conducts re-
+search andprovides technical services designed toaidGovernment agencies inimprov-
+ingcosteffectiveness intheconduct oftheirprograms through theselection, acquisition,
+and effective utilization ofautomatic dataprocessing equipment; andserves astheprin-
+cipal focus within theexecutive branch forthedevelopment ofFederal standards for
+automatic data processing equipment, techniques, andcomputer languages. TheCenter
+consists ofthefollowing offices and divisions:
+Information Processing Standards—Computer Information—Computer Services—Systems Development —Information Processing Technology.
+THEOFFICE FORINFORMATION PROGRAMS promotes optimum dissemination
+and accessibility ofscientific information generated withinNBS andother agencies of
+theFederal Government; promotes thedevelopment oftheNational Standard Reference
+Data System andasystem ofinformation analysis centers dealing with thebroader
+aspects oftheNational Measurement System; provides appropriate services toensure
+thattheNBS staff hasoptimum accessibility tothescientific information oftheworld,
+and directs thepublic information activities oftheBureau. The Office consists ofthe
+following organizational units:
+Office ofStandard Reference Data—Office ofTechnical Information and
+Publications—Library—Office ofInternational Relations.
+1Headquarters andLaboratories atGaithersburg, Maryland, unless otherwise noted ;mailing address
+Washington, D.C. 20234.
+2Part oftheCenter forRadiation Research.
+3Located atBoulder, Colorado 80302.
+•Part oftheCenter forBuilding Technology.
+
+l>&MICROELECTRONIC INTERCONNECTION
+BONDING WITH RIBBON WIRE
+H.K.Kessler andA.H.Sher
+Electronic Technology Division
+Institute forApplied Technology
+National Bureau ofStandards
+Washington, D.C. 20234
+This research wassupported bythe
+Advanced Research Projects Agency
+oftheDepartment ofDefense under
+ARPAORDER 1889
+M.Chernoff, ARPA Agent/Project Officer
+Directorate ofTechnology/SYS
+Space andMissile Systems Organization
+AirForce UnitPost Office
+LosAngeles, CA90045
+SAMSO MIPRFY76167100331
+NBSTechnical Notes aredesigned tosupplement the
+Bureau's regular publications program. They provide a
+means formaking available scientific data thatareof
+transient orlimited interest. Technical Notesmaybe
+listed orreferred tointheopen literature.7
+U.S.DEPARTMENT OFCOMMERCE, Frederick B.Dent, Secretary
+NATIONAL BUREAU OFSTANDARDS, Richard W.Roberts, Director
+Issued April 1973
+
+National Bureau ofStandards Technical Note767
+Nat.Bur. Stand. (U.S.), Tech. Note 767,31pages (Apr. 1973)
+CODEN: NBTNAE
+Cover photograph. SEMphotomicrograph ofbonds
+made with 3-by0.5-mil aluminum (1% silicon) wireon
+5-mil square aluminum pads. Thecapability ofplacing
+ribbon-wire bonds oneontopofanother isshown. Four
+bonds arestacked atthecenter oftheletter "B"(Magnification 60X)
+ForsalebytheSuperintendent ofDocuments, U.S.Government Printing Office, Washington, D.C.20402
+(Order bySDCatalog No. C13.46:767).
+Price $0.50 domestic postpaid or$0.35 G.P.O. Bookstore.
+
+TABLE OFCONTENTS
+PAGE
+Foreword vi
+1.Introduction 1
+1.1. Units 2
+2.Fabrication andTesting ofWire Bonds 2
+2.1. Fabrication ofBonding Pads 2
+2.2. Procedures Used toMeasure Bond Pull and
+Wire Tensile Strengths 3
+3.Exploratory Studies 3
+3.1. Ribbon Wire Bonder 3
+3.2. Bonding Tools 4
+3.3. Ribbon Wire 4
+3.4. HardWire Bonds 5
+3.5. Ribbon Wire Bonds -Initial Results 6
+4.Results 8
+4.1. Comparison ofRibbon andRound Wire Pull
+Strength 8
+4.2. Pull Strength asaFunction ofLoop Height.... 13
+4.3. Magnesium-Doped Wire 17
+4.4. GoldWire 17
+5.Bonding Equipment 18
+5.1. Wire Clamps 18
+5.2. Tools 19
+6.Conclusions 23
+7.Acknowledgements 23
+8.References 23
+iii
+
+LIST OFFIGURES
+PAGE
+SEMphotomicrograph ofbonds made with 3-by
+0.5-mil aluminum (1%silicon) wire cover
+1.SEMphotomicrograph ofarectangular wire-feed
+hole inanultrasonic bonding tool 5
+2.SEMphotomicrograph ofaribbon wire first bond
+made with lowpower andlong time 7
+3.SEMphotomicrograph ofaribbon wire first
+bondmade with high power andrelatively short
+time 7
+4.SEMphotomicrograph ofthree bonds madewith
+aluminum ribbon wire onabonding pad5-mils
+square 9
+5.SEMphotomicrograph ofthree stacked bonds
+made with aluminum ribbon wire 9
+6.Pull strength ofribbon wire bonds asafunction
+oftime andtool tipdisplacement 11
+7.Pull strength ofround wire bonds asafunction
+oftime andtool tipdisplacement 11
+8.Pull strength ofribbon wire bonds asafunction
+oftime andtool tipdisplacement; bonding force of
+35gf 13
+9.Time andtool tipdisplacement settings that
+yield bonds with apull strength of7gfor
+greater 14
+10. Time andtool tipdisplacement settings that
+yield bonds with apull strength of10gfor
+greater 15
+11.Pull strength ofribbon wire bonds asafunction
+ofloop height 16
+12. SEMphotomicrograph oftwoviews ofabonding
+tool showing rough surface finish 20
+
+13. SEMphotomicrograph oftwoviews ofabonding
+toolwith arelatively smooth surface finish .
+14. SEMphotomicrograph oftwoviews ofabonding
+tool showing pinholes inthesurface finish .
+15. SEMphotomicrograph oftwoviews ofa
+tungsten carbide bonding tool showing build-up
+ofgold atthewire-feed holePAGE
+.20
+.21
+21
+LIST OFTABLES
+Specifications ofWire StudiedPAGE
+5
+2.Comparison ofPull Strengths ofRibbon
+andRound Wire Bonds 12
+
+FOREWORD
+This technical note isthefinal report totheAdvanced
+Research Projects Agency fortheperiod June 1,1971 toMay31,
+1972 onastudy designed toshow thefeasibility ofusing
+aluminum ribbon wire forultrasonic bonding ofsemiconductor
+microelectronic device interconnections. Thework wascarried
+outunder contract number MIPR FY76167100331 (ARPA Order Number
+1889), M.Chernoff ARPA Agent/Project Officer.
+
+MICROELECTRONIC INTERCONNECTION BONDING
+WITH RIBBON WIRE
+H.K.Kessler andA.H.Sher
+Electronic Technology Division
+Institute forApplied Technology
+National Bureau ofStandards
+Washington, D.C. 20234
+Thefeasibility ofusing aluminum ribbon wire for
+ultrasonic bonding ofsemiconductor microelectronic
+interconnections wasstudied, andseveral advantages
+over theuseofround wire ofequivalent cross-sectional
+areawere found. Ribbon wire bonds exhibited little
+deformation orheel damage, andagreater percentage
+ofbonds ofacertain quality (asjudged bypull strength
+andappearance) could bemade overmuch greater ranges
+ofthebonding machine parameters, time andtool tip
+displacement, using ribbon wire thanwaspossible with
+round wire. Theease ofpositioning ribbon wire was
+indicated bymaking multiple ribbon wire bonds side-by-
+side ona5-mil square ^ad, orbystacking uptofour
+bonds oneontopofanother. However, bonding with harder
+than normal wire, previously thought tooffer certain
+advantages with respect tohigher bond tensile strength,
+yielded inconsistent results.
+KeyWovds: Aluminum wire; bonding; fabrication (wire
+bonds); microelectronics; ribbon wire; round wire; test-
+ing(wire bond); ultrasonic bonding; wire bond.
+1.INTRODUCTION
+Atthestart ofthis study, there wasnoreported industrial useof
+aluminum ribbon wire formicroelectronic ultrasonic bonding norwere
+ribbon wire bonding machines andsuitable aluminum ribbon wire generally
+available. Prior exploratory work atNBShadindicated that theuseof
+
+ribbon wire offered significant advantages over theconventionally used
+round wire [1,2]. Thepresent study wasundertaken inorder toinvesti-
+gate theuseofaluminum ribbon wire forultrasonic bonding insemicon-
+ductor microelectronics, with emphasis ontheadvantages over round wire
+andtheproblems thatmight beencountered inconverting presently used
+round wire bonding equipment toribbon wire use.
+Thecriteria used inevaluating bond quality were, primarily, pull
+strength and, secondarily, appearance. Thepull strength wasmeasured
+using adouble bond, destructive pull test. Theappearance criterion
+wasbased upon asubjective evaluation ofthesurface finish ofthe
+resulting bond andthedegree ofdeformation attheheel asobserved
+under highmagnification, usually with ascanning electron microscope
+(SEM).
+1.1.Units
+Thefollowing units which areingeneral usage inthebonding
+field areused rather than theInternational System (SI) ofunits in
+this report: (1)mils (1mil=25.4 um)fordimensions ofthewire,
+bond loop, bond spacing, substrate, andtool, and (2)grams-force
+(1gf=9.8mN)fortheforce exerted onthewire orwire bond.
+2.FABRICATION ANDTESTING OFWIRE BONDS
+Except where otherwise noted, wire bonds studied inthepresent
+work were fabricated onacommercial ultrasonic wire bonder equipped
+with atungsten carbide tool. This bonder, which hadbeenmodified to
+improve itsmechanical stability andtemperature characteristics [3],
+wasfurther modified tofacilitate theuseofribbon wire. Some
+exploratory studies were performed using bonds made onadifferent
+bonder, onethat wasintended forribbon-wire usebutlater found not
+togive optimum results. Unless otherwise specified, thenominal value
+ofbond loop height was10mils, bond-to-bond spacing was40mils, and
+bonding force was25gf.
+2.1.Fabrication ofBonding Pads
+Bonding padswere fabricated on10-mil thick, 1-inch diameter
+silicon wafers coated with a0.8- to1.0-um thick film ofsteam-grown
+
+oxide anda0.8- to1.0-ym thick film ofevaporated aluminum. The
+aluminum wasetched toleave 5-mil square bonding pads on10-mil centers
+bymeans ofstandard photolithographic techniques. After etching, the
+array ofsquare bonding pads wassintered inahelium atmosphere at550°C
+for15min. Such anarray isshown inthecover photograph.
+2.2. Procedures Used toMeasure Bond Pull andWire Tensile Strengths
+Inallofthemeasurements reported here, thepulling force was
+applied normal totheplane ofthesingle-level substrates. Pulling was
+accomplished with anelectrolytically-etched wirehook driven bya
+switch-controlled adjustable speed motor atapull rate of1gf/s. The
+hook wasmounted onamicropositioner sothat itcould beprecisely
+aligned with respect tothewire. Thepulling force wasmeasured bya
+gram-gage dynamometer.
+Thewire wasprepared formeasurement oftensile strength by
+affixing oneendofa10-to15-mm length ofwire toabase plate with
+room-temperature curing epoxy andplacing aball oftheepoxy onthe
+other end. Asmall fork placed under theepoxy ball wasused toapply
+thetest force. Using thepulling apparatus, each oftenwire specimens
+waspulled tobreaking andtheresults averaged. Only specimens that
+exhibited abreak inthewire were counted incalculating theaverage.
+3.EXPLORATORY STUDIES
+3.1. Ribbon Wire Bonder
+Initial efforts toachieve optimum performance andreliability
+with abonder manufactured forusewith ribbon wire were hampered by
+avertical jumping motion ofthebonding tool after thefirst bond had
+been made. This tended tocause severe cracking inthebond heel.
+Considerable reduction oftheundesired motion wasachieved byregrind-
+ingtheappropriate camsurfaces byhand.
+Another problem with thebonder wasaconsiderable variability
+ofbond tail-length that itwould produce. Thiswasreduced byafactor
+oftwobyimproving thewire-feed mechanism. This tail-length variation,
+which isofonly cosmetic concern tobonding onalaboratory basis, must
+becontrolled before themachine canbeused inproduction since long
+
+wire tails inactual devices maycause short circuits.
+3.2. Bonding Tools
+Afeature ofthebonding tool thatwasconsidered desirable but
+notessential fortheinitial studies wasarectangular wire-feed hole.
+Atthetime these studies were tobegin, commercial tools with rectangular
+feed holes could notbelocated. However, onecompany agreed tomake
+such tools ifsupplied with tungsten wire ofrectangular cross section
+required fortheelectrical-discharge-machining operation tofabricate
+such holes. Asimple procedure wasdeveloped toform thetungsten ribbon
+wire. Lengths of1-mil and2-mil diameter round wirewere flattened by
+placing thetungsten wire inapress between glass plates andapplying
+aload to45to76MN/m^ for1-mil diameter wire, or103to145MN/m2 for
+2-mil diameter wire. Theresulting ribbon wasnotgenerally uniform, but
+pieces could beselected forthedesired sizes ofrectangular holes.
+Atalater time, asupplier oftools with rectangular feedholes was
+located. AnSEMphotomicrograph oftherectangular feed hole inoneof
+thecommercially-available tools isshown infigure 1.
+3.3. Ribbon Wire
+Thealuminum ribbon wire used formost oftheexperimental work
+wasdoped with onepercent silicon andhadcross-sectional dimensions
+of1.5by0.5mils. This results inabout thesame cross-sectional
+area fortheribbon wire asfor1-mil diameter round wire. Aluminum
+wire doped with onepercent magnesium, silicon-doped aluminum wire of
+larger dimensions, andundoped goldwire were also studied. Table 1
+lists thecomposition, tensile strength, andnominal cross-sectional
+dimensions forthevarious ribbon wire used.
+Thedesired variation ofthecross-sectional dimensions wasequal
+toorless than 10percent. Difficulty wasencountered inobtaining
+wirewith this degree ofcontrol. Contacts with three manufacturers of
+ultrasonic bonding wire were required, andnearly half oftheperiod for
+this study passed, before satisfactory wire wasobtained.
+Theribbon wire wasobtained on0.5-in. or2-in. diameter spools.
+Wirewound onthe2-in. spools showed less twisting andbinding and
+
+(mils) Range (gf)
+AAl(1%SI) 1.5x0.5 13.0 -13.5a
+BAl(1%Mg) 1.5x0.5 vL4
+CAl(1%Mg) 1.5x0.5 23.1 -23.5
+a
+DAu 1.5x0.8 ^15
+EAl(1%Si) 1.0(dia.) 12.5 -13.2
+aFigure 1:SEMphotomicrograph ofarectangular wire-feed
+hole inanultrasonic bonding tool. (There isaslight
+build upofaluminum intheupper left corner ofthehole.
+Magnification: about 750X.)
+Table 1:Specifications ofWire Studied
+Lot Composition Dimensions Tensile Strength Comments
+partially annealed
+partially annealed
+hardwire,
+partially annealed,
+partially annealed
+a
+lowandhigh values ofbreaking strength asmeasured inthe
+laboratory (see text)
+b
+bymanufacturer
+exhibited better feeding characteristics through thetransducer horn,
+wire clamp, andbonding tool. Thetail length andloopheight were also
+more uniform inbonds made fromwire wound onthelarger spools. Only
+minor modification ofthebonders wasneeded toaccommodate thelarger
+spools.
+3.4. Hard-Wire Bonds
+Ithadbeen speculated [1]thathigh tensile strength ("hard")
+ribbon wire could beused toachieve considerably higher bond strengths
+5
+
+thanwith round wire. Theexpectation wasthat significant damage to
+thesubstrate would notoccur with thehigher ultrasonic power andbonding
+force required when using hardwire because lessdeformation ofthe
+ribbon wire occurred. However, inapreliminary testbonding with hard
+wire (Lot C)proved tobevery difficult, andinconsistent results were
+obtained. Thepower range inwhich bonds ofhigh pull strength could be
+obtained wasnarrow, andtheother bonding parameters were critical in
+order toaccomplish alowvariability inmean pull strength. Onlifted
+bonds (those carefully peeled from thesubstrate) ,cratering wasobserved
+inthesubstrate duetotheincreased bonding force required toobtain
+adherent bonds. Though this experiment wasperformed using magnesium-
+doped wire, nosignificant difference would beexpected using silicon-
+doped wire (seeSection 4.3.). Because ofthehigh quality ofbonds
+later found with stress-relieved wire, nofurther attempts tobondwith
+hardwirewere made during subsequent phases ofthework.
+3.5. Ribbon Wire Bonds -Initial Results
+About 2000 bonds weremadewith LotAwire onseveral single-level
+bonding substrates inorder toinvestigate thepull strength andappear-
+ance ofbonds madewith different bonding power andtime. Thebond-to-
+bond spacing was40mils, similar tothatused intypical devices. A
+single tool wasused tomake allthebonds.
+Abetter appearance wasobtained with lowultrasonic power and
+relatively longbonding time (figure 2)thanwith thehigher ultrasonic
+power andshorter bonding timeusually employed inround-wire bonding.
+Inthelatter case, thebond surface appearance wasrough andirregular,
+andasignificant heel crack appeared inthefirst bond (figure 3).
+Thebond shown infigure 2,typical ofthose madewith thelow-power,
+long time schedule, hadapull strength approximately 1.5times that of
+thebond shown infigure 3,typical ofthose made with thehigh-power,
+short-time schedule.
+Atestwasconducted toestablish that thepositioning and
+deformation ofthebonded ribbon wire could becontrolled sufficiently
+topermit theuseofthesame sizebonding padthatwould berequired
+forround wire ofcross-sectional area equivalent totheribbon wire.
+6
+
+Figure 2:SEMphotomicrograph ofaribbon wire first bond
+made with lowpower [20-yin. (0.5-ym) peak-to-peak tip
+amplitude] andlong time [155 ms] (Magnification ^470X).
+Figure 3:SEMphotomicrograph ofaribbon wire first
+bondmade with high power [82-yin. (2.1-pm) peak-to-peak
+tool tipamplitude] andrelatively short time [40ms]
+(Magnification ^500X).
+
+Three bonds were madewith 1.5- by0.5-mil aluminum (1%silicon) ribbon
+wire side-by-side onabonding pad 5mils square. Theresult, pictured
+infigure 4,dispelled anyconcern that larger bonding padsmaybe
+required ifribbon wire isused. Figure 5shows that ribbon wire bonds
+canbestacked directly oneontopofanother. This, along with the
+cover photograph, further illustrates thedegree ofcontrol inbond
+placement that theuseofribbon wire offers. This canbeanimportant
+consideration indevice repair orreplacement, especially forhybrid
+devices, andforhigh frequency devices inwhich lead inductance must be
+minimized.
+4.RESULTS
+Measurements were carried outusing aluminum (1%silicon) wire:
+(1)tocompare directly thepull strengths ofribbon andround wire
+with equivalent cross-sectional areas, (2)todetermine thebonding
+parameters (time, bonding force, andtool tipdisplacement) necessary
+toobtain optimum bonds, and (3)toexamine theeffects ofchanges in
+thebonding parameters onbond appearance anddeformation. Theresults
+ofthese measurements aregiven below. Results ofbond pull strength
+measurements using aluminum (1%magnesium) ribbon wire andgold ribbon
+wire ultrasonically bonded toaluminum pads arealso reported.
+4.1. Comparison ofRibbon andRound Wire Pull Strengths
+Because theexploratory studies showed thathigh quality bonds
+could bemadewith ribbon wire, theinvestigation wasbroadened to
+compare ribbon andround wire bonds over awide range ofpower and
+time settings foraconstant bonding force of25gf .Using thesame
+bonding machine andtool ,wire bonds ofboth types (wire LotsAand
+E)weremade with bond-to-bond spacings of40mils andloopheights of
+10mils side-by-side onthesamemetallized silicon substrate inorder to
+minimize anyinfluence ofdifferences inbonding conditions orsubstrate
+characteristics.
+*
+Theuseofthesame tool (with round feed hole) forboth round
+andribbon wire results inless thanoptimum conditions forbonding
+ribbon wire (seeSection 5.2.).
+
+Figure 4:SEMphotomicrograph ofthree bonds made with
+aluminum ribbon wire with cross-sectional dimensions
+1.5by0.5mils onabonding pad5-mils square. (The
+bonding schedule waslowpower [32-yin. (0.8-ym) peak-
+to-peak tool tipamplitude] andmedium time [80ms].
+Magnification ^460X).
+Figure 5:SEMphotomicrograph ofthree stacked bonds
+(shown byarrows) madewith aluminum ribbon wirewith
+cross-sectional dimensions 3by0.5mils ona5-mil
+square bonding pad(Magnification ^200X)
+
+Foreach combination ofdisplacement andtime, 10bonds were made
+andtheir pull strengths determined bypulling vertically atthemid-
+point oftheloop. Theaverage pull strength foreach group isplotted
+against both time andtipdisplacement infigures 6and 7forribbon
+andround, wire bonds, respectively. Thedata points havebeen connected
+bystraight lines todefine planes each ofwhich includes groups ofbonds
+made ataconstant time butwith arange ofpower (tool tipdisplacement).
+Forconvenience, different symbols areused forgroups withmean pull
+strength less than 7,7to10,andgreater than 10gf.Forclarity the
+variance isnotindicated inthefigures. Open points andshort dashed
+lines indicate portions ofaplane lying behind another. Ingeneral, at
+thelower displacements, themajor mode ofthebond failure wasbond lift
+offwhile athigher power itwasbreakage attheheel ofthebond.
+Theresults ofastatistical analysis ofthebond data considered
+asawhole aresummarized .intable 2.Theentries inthis table arethe
+averages ofthemean pull strength ofbond groups withmean pull strength
+inthespecified range andthepooled sample standard deviation forthe
+means. Thenumber ofgroups included ineach category isalso given.
+Themean pull strength ofbonds made using ribbon wire wasastatisti-
+cally significant eight percent higher than themean pull strength of
+bonds madewith round wire intherange ofpull strengths greater than
+10gf .About 90percent oftheribbon-wire bonds showed pull strengths
+greater than 7gfwhile only 42percent oftheround-wire bonds didfor
+thepower andtime settings studied.
+Also shown intable 2aretheresults from acomparable series of
+ribbon-wire bonds using LotAwiremade onadifferent substrate using
+abonding force of35gf. Figure 8shows plots ofthese data inaform
+similar tothat offigures 6and 7.Interms ofthebond pull strength,
+theuseofhigher force appears toresult inmore ofthebonds having
+pull strengths greater than 10gf .However, microscopic examination of
+thesubstrate used fortheseries with higher bonding force after removal
+ofthebonds andmetallization indicated aslight amount ofdamage
+beneath themetallization. Such damage wasnotobserved inthesubstrate
+used fortheseries with thelower force.
+10
+
+Figure 6:Pull strength ofribbon wire bonds asa
+function oftime andtool tipdisplacement. (Bond
+pull strength range isshown bysymbols: •,Q> 10gf;
+A,A7-10 gf;andB,D<7 gf.)
+otP
+Figure 7:Pull strength ofround wire bonds asa
+function oftime andtool tipdisplacement. (Bond
+pull strength range isshown asinfigure 6.)
+11
+
+CO
+ft3ou
+y-ioo -* LO CM
+o i-\
+XJ
+•s
+CO 42oo
+T> s5343
+a oo 43
+PQ
+•H
+aj PS43 <t vt r-^
+u4-1 • • •
+•H 60/-.ooo
+E3 3M-l +i +1 +1
+a)mo 00 <J\
+X) M^ • • •
+34-1 i-H 00 en
+3 C/2H
+O
+Pi
+X)3
+cd
+co
+43 CO
+43 P.
+•H 3
+Pi O
+4-1 14-100 HO
+XICN \£>H
+to •3
+43 cdOO
+4-> X)JS43
+t>0 sc 3
+CD OU ed43 CM r~~ r-U 4-1 • • •
+C/3 00/-.ooo
+34-1 +1 +1 +1H a)oo u~> r~- COH H"-' • • •
+34-1o 00m
+PL! C/3 iH
+4-)
+o
+ao
+CO
+•Hn CO
+ca ft
+ft 3
+6 oo uo 4400
+o 00 <Ti CN
+1 T>
+•3
+CM cfl
+soo
+5343
+a) oH 42
+43 43
+n! •HH Prf43 r^- <r <f
+4-1 • • •
+00-^Ooo
+34-1 +1 fi +!
+a)oon r^ r-»
+n--' • • •
+CD iH
+00/-no344H 1 r-
+n)oo
+Pi^ A r-~ V4-4
+00
+m 4-1
+CM 00
+4-1 u-iOCO
+0) 4-4
+ooHo CD
+4-1ou
+00o3 4-1
+•H
+X) 0033O •H
+43 T3
+3
+cflO
+43
+43
+4-1 a)
+•H
+!S 43
+4-1
+Cl) •H
+4J>
+cd
+l-i CD
+4-J 4-1
+CO cd
+43 !-i
+3 4->
+CO CO
+43
+CD3e CO
+ni
+CO 4J
+3
+<D <p
+43M
+4-1 CD
+4-13 4-1O •H
+X)
+a>
+*a CO
+n)
+63O
+CDu CD
+CDX)
+13 cc)
+CO
+gCDEU3 CD
+iH&O
+CJ3sO3&.-1
+4-)Oa
+CD
+CO CO
+CD •H
+43 43
+4-J 4J
+33
+•rl •H
+X) X)
+CD CD
+4-1 4-1
+33
+CD CD
+(0 CO
+CD CDMn
+ft ft
+CD CDUu
+CO CO
+XJ X)33oom P3
+12
+
+"•j '06
+oa
+Figure 8:Pull strength ofribbon wire bonds asa
+function oftime andtool tipdisplacement; bonding
+force of35gf. (Bond pull strength range isshown
+asinfigure 6.)
+Theexperiments reported above show that amajor advantage of
+using ribbon over round wire isthatwith ribbon wire lessprecise
+control ofbonding machine parameters isrequired toyield bonds ofa
+certain quality than isrequired with round wire. This isillustrated
+graphically infigures 9and10which delineate theregions oftime and
+tool tipdisplacement where bonds ofpull strength greater than 7gfand
+10gf ,respectively, were obtained. Inboth cases, these regions are
+much smaller fortheround wire bonds than fortheribbon wire bonds.
+Although ribbon wire bonds with high pull strength were obtained over
+amuch wider range ofpower andtime thanwasindicated intheinitial
+experiments, observations confirmed that, aspreviously reported, the
+best appearance wasobtained atlowpower andlong time.
+4.2. Pull Strength asaFunction ofLoop Height
+Measurements ofribbon wire bond pull strengths asafunction of
+bond loop height were made. Asshown infigure 11,uptoaloop height
+ofabout 10mils, thevariation ofpull strength asafunction ofloop
+height isingood agreement with themechanical resolution offorces
+analysis (solid curve) [4]. Above 10mils, themeasured pull strength
+13
+
+260
+200
+E
+in2
+100
+-ROUND WIRERIBBON WIRE
+I 1
+20 40 60 80
+TOOL TIPDISPLACEMENT (filn.)100
+Figure 9:Time andtool tipdisplacement settings
+used inthiswork thatyield bonds with apull
+strength of7gforgreater.
+14
+
+260
+200
+lil
+100RIBBON WIRE
+ROUND WIRE
+1 I 1 1
+20 40 60 80
+TOOL TIPDISPLACEMENT (/dn.)100
+Figure 10: Time andtool tipdisplacement settings used
+inthiswork that yield bonds with apull strength of
+10gforgreater.
+15
+
+8 10
+LOOP HEIGHT (in.)12 14 16x10*-3
+Figure 11:Pull strength ofribbon wire bonds asa
+function ofloop height. (Thedata points represent
+themean forupto10bonds. Solid circles include
+only bonds which ruptured attheheel; open circles
+include both bonds which ruptured attheheel and
+which failed bylift off. Error bars represent one
+sample standard deviation. Thesolid curve iscal-
+culated from resolution-of-forces using thewire
+tensile strength indicated bythearrow.)
+16
+
+islower than thepredicted value. Thesolid data points areaverage
+pull strengths forgroups ofnominally 10bonds each, excluding those
+bonds that failed duetolift offofoneofthebond pairs. Theerror
+bars represent onesample standard deviation above andbelow themean.
+Toobtain thetwoopen data points atthetwohighest loopheights used,
+pull strengths ofbonds which failed bylift offwere included inthe
+average pull strength calculation. Astheloop height becomes increas-
+ingly higher, more vertical pulling force isexerted onthebonds. The
+experimental data, where bond failure known tobeduetocomplete lift
+offisincluded, suggest somepeeling ofthebond before breakage atthe
+heel caused bytheincreased vertical pulling force might account for
+themeasured pull strength being less than predicted. This conclusion
+isinagreement with theresults ofmeasurements ofpull strength of
+round wire bonds asafunction ofloopheight [5].
+4.3. Magnesium-Doped Wire
+Thepull strength andappearance ofbonds madewith LotBaluminum
+(1%magnesium) ribbon wire were investigated using single-level bonding
+substrates. Asingle toolwith around feedhole wasused forallbonds.
+Measurements ofpull strength ofbonds made with various values
+ofultrasonic power (tool tipdisplacement) andtime showed that, in
+agreement with theresults obtained onaluminum (1%silicon) ribbon wire,
+theuseofalow-power, long-time bonding schedule resulted inhigher
+pull strengths andbetter appearance than ahigh-power, short-time bond-
+ingschedule. Thehighest average pull strengths andsmallest varia-
+tions areobtained attool tipvibration amplitudes of25to35yin.
+(0.6 to0.9 urn)andtimes of110to285ms. These groups ofbonds made
+atlowpower andlong time showmean pull strengths offrom 11.0 to
+12.2 gfwith anaverage standard deviation of±4percent about themean.
+Thus, there appears tobenosignificant differences between aluminum
+(1%magnesium) andaluminum (1%silicon) ribbon wire ofcomparable
+tensile strength.
+4.4. Gold Wire
+Aseries ofexperiments wasundertaken todetermine thefeasibility
+17
+
+ofultrasonically bonding gold ribbon wire (Lot D)toaluminum pads. It
+wasfound that bonds withmean pull strengths of11.0 gfcould beobtain-
+edbyusing high power, about 95-pin .(2.4-um) peak-to-peak tool tip
+displacement, long time, from 150and275ms,andabonding force of
+35gf .Thelargest standard deviation was10.7percent foragroup of
+tenbonds.
+5.BONDING EQUIPMENT
+Theresults oftheprevious section showed that ribbon-wire bonds
+with high pull strengths andagood appearance could beobtained. These
+weremade onanexisting round-wire bonding machine with only slight
+modifications which arediscussed inthis section.
+5.1. Wire Clamps
+Themajor difference between round andribbon wire ultrasonic
+bonders isinthewire-feed andwire-clamp mechanisms. Round wire
+clamps usually open andclose inthehorizontal plane while ribbon wire
+clamps usually open andclose inthevertical plane inorder togrip
+thewire across itslargest dimension. During thecourse ofthepro-
+gram, three companies developed ribbon wire clamps forevaluation. In
+general, twotypes ofrelatively simple modifications were found neces-
+sary inorder toobtain optimum performance from these clamps. They
+involved theclamping surfaces andtheclamping force onthewire.
+Theclamping surfaces were lapped plane-parallel andpolished to
+prevent damage tothewire. Itwasalso found advisable tomill away
+aportion oftheclamp that comes closest tothesubstrate sothat
+bonds could bemade inareas onthesubstrate such asthose, forexample,
+near theedge ofapackage notreadily accessible otherwise. These
+modifications canbeperformed during manufacture oftheclamp.
+Itwasfound that ribbon wire clamps should have adjustable clamp
+pressures sothat thepressure canbesetatapoint where thebonding
+surfaces ofthewire arenotwork hardened byexcessive pressure. One
+oftheclamps examined didnothave provision foreasily adjusting the
+clamping pressure. Another hadapneumatic control thatproved satis-
+factory forthis purpose. Inonecase, theclamp linkage hadtobe
+18
+
+modified sothat theclamping surfaces were farenough apart when open
+that thewire could move freely between, otherwise unwanted variation
+inbond loopheight wasfound toresult.
+5.2. Tools
+Inaddition totheexperiment previously described where asingle
+toolwasused, ultrasonic bonding tools made from different materials
+andfrom different vendors were used formaking aluminum andgold ribbon
+wire bonds. Bonding tools from fourvendors were usedwith round and
+rectangular feed holes intungsten carbide, titanium carbide, andalloy-
+tiptools. Rectangular feed holes proved better than round feed holes
+infeeding theribbon wire through thebonding tool, andyielded more
+uniform tail lengths, loop heights, andless twisting ofthewire under
+thetool. Inaddition, with arectangular feed hole, positioning the
+wire onasmall bonding padiseasier toaccomplish (seefigures 4and
+5).
+Thesurfaces ofthebonding tools supplied byagiven company
+aswell asontools obtained from different sources appeared tovary
+significantly. Some tungsten carbide tools were nothomogeneous
+andhadarough surface finish asshown infigure 12.Another tungsten
+carbide tool from thesame source had amuch smoother surface finish
+asshown infigure 13. Both tools were used forbonding both aluminum
+andgoldribbon andround wire. Some gold build-up isapparent onthe
+tool shown infigure 12.None appears onthetool shown infigure 13.
+Some titanium carbide tools thatwere obtained hadpinholes onthe
+bonding surface, andthesurface finish waspoor (figure 14). The
+titanium carbide material appeared tobesofter andtoexhibit more
+wear than other materials. Alloy-tip bonding tools showed gold build-
+uponthebonding surface, andsome gold particles attheexit ofthe
+wire feed-hole duetotheroughness ofthemachined hole asshown in
+figure 15.During thebonding operation, inmany cases, somewire
+shavings were observed tocome offtheround orribbon wire andwere
+found aslittle curls onthebonding substrate. Inaddition, thetail
+length oftheribbon wire varied considerably when using anytoolwith
+aroughly-machined feed-hole. Foronetool, after polishing thefeed-
+19
+
+SsSJP:
+Figure 12: SEMphotomicrograph (magnification
+^240X) oftwoviews ofabonding tool showing
+rough surface finish.
+Figure 13: SEMphotomicrograph (magnification
+^200X) oftwoviews ofabonding toolwith a
+relatively smooth surface finish.
+20
+
+Figure 14: SEMphotomicrograph (magnification
+M.90X) oftwoviews ofabonding tool showing pin
+holes inthesurface finish.
+Figure 15: SEMphotomicrograph (magnification
+^200X) oftwoviews ofatungsten carbide bonding
+tool showing build-up ofgold atthewire feed hole.
+21
+
+holewith anylon filament and3-um diamond polishing compound,
+thetail length variation decreased, andtheshaving ofthewire was
+virtually eliminated.
+Tools with different footlengths, andfront andback radii were
+examined forusewith ribbon wire. Inorder toachieve optimum repro-
+ducible pull strength from ribbon wire bonds itisimportant tomake
+those bonds with atool having thecorrect foot length. Inround wire
+bonding, thetool sinks into thewire asitdeforms andincreases the
+length (and area) ofcontact toinclude much ofthefront radius ofthe
+toolwhich istypically 1.5mils. This increases theactual weld length
+(and area). However, ribbon wire bonds show lessdeformation than round
+wire bonds, andtheextra length provided bythefront radius over the
+foot length does notcontribute tothebond length. Atoolwith a
+specified foot length ofnoless than 4.5mils hasbeen found togive a
+satisfactory weld length ofapproximately 3mils. Tools with shorter
+foot lengths tend toproduce weaker bonds andbond loops which typically
+fail inbond pull tests onthesecond bond. Studies also revealed that
+thetoolheel radius should benolonger thanapproximately 0.2mils,
+otherwise thewire cutoff operation maybeimpaired.
+22
+
+6.CONCLUSIONS
+Theadvantages that areobtained from theuseofribbon wire rather
+than round wire canbesummarized asfollows:
+1.Bonds ofadesired pull strength canbemadewith ribbon
+wire over amuch greater range ofbonding time andpower (tool tip
+displacement) than cancomparable round-wire bonds.
+2.Ribbon wire bonds canbemade oneontopofanother. This
+implies that device repair orreplacement, asinhybrid devices,
+canbesimply achieved using ribbon wire bonds.
+3.Location ofribbon wire bonds canbereadily controlled and
+such bonds caneasily beplaced side-by-side onasmall bonding pad
+because there isless tendency forribbon wire totwist orroll out
+from under thetool tipduring bonding than forround wire.
+Theresults presented inthis report have demonstrated thebasic
+feasibility andprincipal advantages ofusing aluminum ribbon wire for
+semiconductor microelectronic ultrasonic bonds.
+7.ACKNOWLEDGEMENTS
+This report hasbenefited considerably from discussions with
+W.M.Bullis, G.G.Harman, andH.A.Schafft. Oneofthese (GGH)
+contributed significantly totheproject during thefirst half ofthe
+contract period. Thework ofMrs. S.A.Davis andMrs. E.Y.Trager
+intyping thevarious manuscripts andL.R.Williams inpreparing the
+illustrations isgratefully acknowledged.
+8.REFERENCES
+References 1,2,3,and 5arecontained inquarterly reports of
+theNBSSemiconductor Technology Program issued intheNBSTechnical
+Note series under thetitle, Methods ofMeasurement forSemiconductor
+Materials, Process Control, andDevices, W.M.Bullis, editor.
+1.G.G.Harman, H.K.Kessler, andK.0.Leedy, NBSTechnical Note 488,
+pp.24-25 (July 1969).
+2.K.0.Leedy, NBSTechnical Note 495, pp.24-25 (September 1969).
+23
+
+3.G.G.Harman andH.K.Kessler, NBSTechnical Note 527, p.39
+(May 1970).
+4.H.A.Schafft, Testing andFabrication ofWire-Bond Electrical
+Connections -AComprehensive Survey, NBSTechnical Note 726,
+pp.60-68 (September 1972).
+5.K.0.Leedy, A.H.Sher ,andC.A.Main, NBSTechnical Note 743,
+pp.27-28 (December 1972).
+aU.S.GOVERNMENT PRINTING OFFICE :1973—511-325/225
+24
+
+form NBS-114A (1-711
+U.S.DEPT. OFCOMM.
+BIBLIOGRAPHIC DATA
+SHEET1.PUBLICATION ORREPORT NO.
+NBSTN-7672.Gov't Accession
+No.3.Recipient's Accession No.
+4.TITLE ANDSUBTITLE
+Microelectronic Interconnection Bonding with Ribbon Wire5.Publication Date
+April 1973
+6.Performing Oiganization Code
+7.AUTHOR(S)
+H.K.Kessler andA.H.Sher8.Performing Organization
+9.PERFORMING ORGANIZATION NAME ANDADDRESS
+NATIONAL BUREAU OFSTANDARDS
+DEPARTMENT OFCOMMERCE
+WASHINGTON, D.C. 2023410.Project/Task/Work UnitNo.
+11.Contract/Grant No.
+12.Sponsoring Organization Name andAddress
+Advanced Research Projects Agency
+1400Wilson Blvd.
+Arlington, VA. 2220913.Type ofReport &Period
+Covered
+Final Report:
+6/1/71 to5/31/72
+14.Sponsoring Agency Code
+15.SUPPLEMENTARY NOTES
+M.Chernoff ,ARPA Agent/Project Officer; Directorate ofTechnology/ SYS; Space and
+Missile System Organization; AirForce Unit Post Office; LosAngeles, CA90045
+16.ABSTRACT (A200-word orless factual summary ofmost significant information. Ifdocument includes asignificant
+bibliography orliterature survey, mention ithere.)
+Thefeasibility ofusing aluminum ribbon wire forultrasonic bonding ofsemiconductor
+microelectronic interconnections wasstudied, andseveral advantages over theuseof
+round wire ofequivalent cross-sectional areawere found. Ribbon wire bonds exhibited
+little deformation orheel damage, andagreater percentage ofbonds ofacertain
+quality (asjudged bypull strength andappearance) could bemade overmuch greater
+ranges ofthebonding machine parameters, time andtool tipdisplacement, using
+ribbon wire than waspossible with round wire. Theease ofpositioning ribbon wire
+wasindicated bymaking multiple ribbon wire bonds side-by-side ona5-mil square
+pad, orbystacking uptofour bonds oneontopofanother. However, bonding with
+harder thannormal wire, previously thought tooffer certain advantages with respect
+tohigher bond tensile strength, yielded inconsistent results.
+17.KEYWORDS (Alphabetical order, separated bysemicolons)
+Aluminum wire; bonding; fabrication (wire bonds) ;microelectronics; ribbon wire;
+round wire; testing (wire bond); ultrasonic bonding: wire bond.
+18.AVAILABILITY STATEMENT
+mUNLIMITED.
+Z|FOROFFICIAL DISTRIBUTION. DONOTRELEASE
+TONTIS.19.SECURITY CLASS
+(THISREPORT)
+UNCLASSIFIED
+20.SECURITY CLASS
+(THIS PAGE)
+UNCLASSIFIED21.NO.OFPAGES
+31
+22.Price
+.50Domestic postpaid
+.35G.P.0. Bookstore
+USCQMM-DC 66Z44-P7
+
+
+NBSTECHNICAL PUBLICATIONS
+PERIODICALS
+JOURNAL OFRESEARCH reports National
+Bureau ofStandards research anddevelopment in
+physics, mathematics, andchemistry. Comprehensive
+scientific papers givecomplete details ofthework,
+including laboratory data, experimental procedures,
+andtheoretical andmathematical analyses. Illustrated
+with photographs, drawings, and charts. Includes
+listings ofotherNBS papers asissued.
+Published intwosections, available separately:
+•Physics andChemistry (Section A)
+Papers ofinterest primarily toscientists working in
+these fields. This section covers abroad range of
+physical andchemical research, withmajor emphasis
+onstandards ofphysical measurement, fundamental
+constants, and properties ofmatter. Issued sixtimes
+ayear.Annual subscription: Domestic, $17.00; For-
+eign, $21.25.
+•Mathematical Sciences (Section B)
+Studies and compilations designed mainly forthe
+mathematician and theoretical physicist. Topics in
+mathematical statistics, theory ofexperiment design,
+numerical analysis, theoretical physics andchemistry,
+logical design andprogramming ofcomputers and
+computer systems. Short numerical tables. Issued quar-
+terly.Annual subscription: Domestic, $9.00; Foreign,
+$11.25.
+TECHNICAL NEWS BULLETIN
+The best single source ofinformation concerning the
+Bureau's measurement, research, developmental, co-
+operative, and publication activities, thismonthly
+publication isdesigned forthe industry-oriented
+individual whose dailywork involves intimate contact
+with science andtechnology—
+forengineers, chemists,
+physicists, research managers, product-development
+managers, andcompany executives. Includes listing of
+allNBS papers asissued. Annual subscription: Do-
+mestic, $6.50; Foreign, $8.25.NONPERIODICALS
+Applied Mathematics Series. Mathematical tables,
+manuals, and studies.
+Building Science Series. Research results, test
+methods, andperformance criteria ofbuilding ma-
+terials, components, systems, and structures.
+Handbooks. Recommended codes ofengineering
+and industrial practice (including safety codes) de-
+veloped incooperation with interested industries,
+professional organizations, andregulatory bodies.
+Special Publications. Proceedings ofNBS confer-
+ences, bibliographies, annual reports, wall charts,
+pamphlets, etc.
+Monographs. Major contributions tothetechnical
+literature onvarious subjects related totheBureau's
+scientific andtechnical activities.
+National Standard Reference Data Series.
+NSRDS provides quantitative dataonthephysical
+andchemical properties ofmaterials, compiled from
+theworld's literature and critically evaluated.
+Product Standards. Provide requirements forsizes,
+types, quality, andmethods fortesting various indus-
+trial products. ,These standards aredeveloped co-
+operatively with interested Government andindustry
+groups andprovide thebasis forcommon understand-
+ingofproduct characteristics forboth buyers and
+sellers. Their use isvoluntary.
+Technical Notes. This series consists ofcommuni-
+cations and reports (covering both other-agency and
+NBS-sponsored work) oflimited ortransitory interest.
+Federal Information Processing Standards
+Publications. This series isthe official publication
+within theFederal Government forinformation on
+standards adopted andpromulgated under thePublic
+Law89—306, andBureau oftheBudget Circular A—86
+entitled, Standardization ofData Elements andCodes
+inData Systems.
+Consumer Information Series. Practical informa-
+tion, based onNBS research andexperience, cover-
+ingareas ofinterest totheconsumer. Easily under-
+standable language and illustrations provide useful
+background knowledge forshopping intoday's tech-
+nological marketplace.
+BIBLIOGRAPHIC SUBSCRIPTION SERVICES
+Thefollowing current-awareness andliterature-survey bibliographies areissued periodically bythe
+Bureau:
+Cryogenic Data Center Current Awareness Service (Publications andReports ofInterest inCryogenics).
+Aliterature survey issued weekly. Annual subscription :Domestic, $20.00; foreign, $25.00.
+Liquefied Natural Gas.Aliterature survey issued quarterly. Annual subscription: $20.00.
+Superconducting Devices andMaterials. Aliterature survey issued quarterly. Annual subscription: $20.00.
+Send subscription orders andremittances forthepreceding bibliographic services totheU.S.Department
+ofCommerce, National Technical Information Service, Springfield, Va.22151.
+Electromagnetic Metrology Current Awareness Service (Abstracts ofSelected Articles onMeasurement
+Techniques andStandards ofElectromagnetic Quantities fromD-C toMillimeter- Wave Frequencies). Issued
+monthly. Annual subscription: $100.00 (Special rates formulti-subscriptions). Send subscription order and
+remittance totheElectromagnetic Metrology Information Center, Electromagnetics Division, National Bureau
+ofStandards, Boulder, Colo. 80302.
+Order NBS publications (except Bibliographic Subscription Services)
+from: Superintendent ofDocuments, Government Printing Office, Wash-
+ington, D.C. 20402.
+
+U.S.DEPARTMENT OFCOMMERCE
+National Bureau ofStandards
+Washington, D.C.20234
+OFFICIAL BUSINESS
+Penalty forPrivate Use,S300POSTAGE ANDFEES PAID
+U.S.DEPARTMENT OFCOMMERCE
+215

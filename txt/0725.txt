@@ -1,0 +1,437 @@
+RESEA RCH ARTICL E
+Unzipping Zipf's law
+Sander Lestrade*
+Centre forLanguage Studies, Radboud University, Nijmegen, The Netherlan ds
+*s.lestrade@ let.ru.nl
+Abstract
+Inspite ofdecades oftheorizing, theorigins ofZipf's lawremain elusive. Ipropose thataZip-
+fiandistribution straightforwardly follows from theinteraction ofsyntax (word classes differ-
+inginclass size) andsemantics (words having tobesufficiently specific tobedistinctive and
+sufficiently general tobereusable). These factors areindependently motivated andwell-
+established ingredients ofanatural-language system. Using acomputatio nalmodel, itis
+shown thatneither ofthese ingredients suffices toproduce aZipfian distribution onitsown
+andthattheresults deviate from theZipfian ideal only inthesame way asnatural language
+itself does.
+Introduction
+George Kingsley Zipf (1902-1950) famously observed that thefrequency ofoccurrence of
+words isneither uniformly nornormally distributed, butinversely related totheir frequency
+rank instead [1].That is,using atextdependent parameter C,thefrequency ofwordicorre-
+sponds tothedivision ofCbytherank position ofi:
+frequecyaiC=rkcZi 1
+The corresponding pidfikctiboriMuoiDc isgiven ontheApanel ofFig1.Itismore com-
+monly presented indouble-log space (panel B)inwhich itforms thestraight linethat ischar-
+acteristic forpower laws [2].Zipf's lawisaspecial type ofpower law, however, namely onein
+which theslope ofthislineinaplot with equal axes is±45Ê; adefining, butoften overlooked
+characteristic. Onpanel C,anatural-language distribution isshown forcomparison (viz. Mel-
+ville'shDMaPiyZ). Ascanbeseen, natural language seems tobehave according toZipf's law
+indeed.
+Zipf's empirical observation oftherelation between thefrequency ofoccurrence ofaword
+and itsfrequency rank probably isªthe most well-known statement ofquantitative linguisticsº
+[3].First observed inlinguistics, thedistribution wassoon recognized inother disciplines too.
+Infact, Zipfian distributions areclaimed tobeªabout asprevalent insocial sciences asGauss-
+iandistributions areinthenatural sciences [...],which implies that Zipf's Law captures avery
+fundamental regularity intheuniverse surrounding human beingsº [4].Ascould beexpected
+then, there isavast literature onZipfian distributions. Butasseveral reviews conclude, inspite
+oftheamount ofwork onZipf's law, nosatisfactory account hasbeen given and itsorigins still
+remain controversial (cf.[5±7]). Forexample, Piantadosi notes that ªessentially allofthework
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01819 87 August 9,2017 1/13a1111111111
+a1111111111
+a1111111111
+a1111111111
+a1111111111
+OPEN ACCESS
+Citation: Lestrade S(2017) Unzipping Zipf's law.
+PLoS ONE12(8): e0181987. https://doi.o rg/
+10.1371/ journal.pone. 0181987
+Editor: Zhiqiang Cai,TheUnivers ityofMemphis,
+UNITED STATES
+Received: June 13,2016
+Accepted: July11,2017
+Published: August 9,2017
+Copyright: ©2017 Sander Lestrade. Thisisan
+open access article distributed under theterms of
+theCreative Commons Attributio nLicense, which
+permits unrestricte duse,distribu tion,and
+reproduction inanymedium, provided theoriginal
+author andsource arecredited.
+Data Availabilit yStatement: Data areavailable
+from http://ww w.nltk.org/nltk _data/ (Brown), http://
+wordnet.pr inceton.edu/ (WordNet ),http://corpus .
+nytud.hu/mn sz/index_en g.html (HNC), tst-cent rale.
+org(CGN), gutenberg.org (Melville's Moby Dick).
+Funding: Thiswork wassupported byNetherlands
+Organisation forScientifi cResearch (nwo.nl) grant
+275-78-00 1forSL.Thefunders hadnorolein
+study design, datacollection andanalysis, decision
+topublish, orpreparation ofthemanuscript.
+Competing interests :Theauthor hasdeclared that
+nocompeting interests exist.
+inlanguage research hasfocused solely onderiving thelawitself inprinciple; very little work
+hasattempted toassess theunderlying assumptions ofthehypothesized explanationº [7].
+What iscrucially needed, Piantadosi argues, isproviding evidence forthecognitive validity
+oftheproposal. This paper directly responds tothiscalltoaction, proposing alinguistically
+informed explanation inwhich thedistribution follows from theinteraction between syntax
+and semantics. After briefly explaining theidea, Iwillshow how itqualifies both descriptively
+kct interms ofthevalidity ofitsingredients.
+Materials and methods
+Zipf's lawfollows from theinteraction between syntax and semantics, and neither ofthem is
+sufficient. Asforsyntax, language makes useofdifferent word classes tobuild sentences.
+Whereas these word classes, ordkrobDfbdeeyS (,gm), areused with acomparable overall fre-
+quency, they differ hugely inclass size. Forexample, there areonly three articles inEnglish
+(oSeGkGkc)butprobably more than 10,000 nouns. Therefore, anarticle willbemore frequently
+used than theaverage noun. Within word classes, some words apply more often than others
+because oftheir meaning. AsoSicN isamore general noun thanbuMHkrice (the setofobjects
+theformer canrefer toinfactincludes thereferent setofthelatter), itcanbeexpected tobe
+used more often. Words shouldn't betoogeneral, however, asthiswould lead toambiguity. In
+order tobecome frequent (within aword class), aword should bespecific enough tosingle out
+itsreferent incontext and general enough tobeapplied todifferent referents.
+Forboth ofthese observations there isindependent andwell-established evidence. Inthe
+next sections, itwillfirst beshown how syntax andsemantics canbemodeled andthat neither
+ofthem issufficient toexplain Zipf's lawonitsown. Next, Iwillshow their interaction does pro-
+duce anear-Zipfian distribution, only deviating from theideal intheway natural language does.
+Syntax
+With thepresent availability oflarge language corpora that areannotated forPOS, itiseasy to
+show that word classes vary insizebyorders ofmagnitude. Forpresent purposes, itisirrele-
+vant which word classes areused how frequently exactly; theimportant point isthat allnatural
+languages make useofdifferent word classes, and that thenumber ofitems inthese classes is
+extremely different indeed. Table 1gives anoverview ofthemajor POS classes that arerecog-
+nized intheCDrdubDfmdDZecPuoyS (C-l, 8.6M words; [8]), theBrown corpus (1.1M words;
+Fig1.Zipf's law. A:Predicted frequenc ybyrank. B:Predicted frequenc ybyrank indouble -logspace. C:Frequenc ydevelop ment inMelville's Moby
+Dick.
+https://do i.org/10.1371/j ournal.pone .0181987.g00 1
+Unzipping Zipf's law
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01819 87 August 9,2017 2/13
+[9]), and theHungarian National Corpus (wlC, 187M words ofwhich only theHungarian-
+press subcorpus isused; [10]; alldata used inthispaper areopen-access available through
+third parties; cf.Section S2Fileforrepositories.) Ascanbeseen, ineach language thediffer-
+ence inoverall class frequency isnegligible incomparison with thedifference inclass size.
+Ifword class wastheonly factor atplay, aZipfian distribution would follow from sampling
+anumber ofitems from each class that isproportional totheoverall class frequency. Forexam-
+pleforDutch, tosimulate acorpus of100words, weshould randomly draw (with replacement)
+sixarticles from asetoffive, 18pronouns from asetof86,etc.(cf.Table 1).Fig2shows the
+results ofthisprocedure. Ascanbeseen, thedifferent parts ofspeech, represented bythenum-
+bers intheplot (1isforarticles, 2forpronouns, therestisunintelligible because ofoverlap),
+occupy frequency regions that seem tobeoftheright order ofmagnitude. Butunlike innatural
+language, thedifferent frequency bands donotlineup.Also, theword classes form distinct
+groups, whereas innatural language, classes overlap (e.g. themost frequent Noutranks the
+least frequent Pbyfar). Insum, distinguishing between word classes does notsuffice toexplain
+Zipf's law.
+Semantics
+Aspointed outabove, inorder tobecome frequent, aword should bespecific enough tosingle
+outitsreferent incontext and general enough tobeapplied todifferent referents [11]. Asimple
+way ofapproximating thedegree ofspecification isbydetermining thedepth ofembedding of
+aword inaword taxonomy such asWordNet [12], assuming that aword inherits allofthe
+specifications ofitsparent including those that setitapart from itssisters. (Note that thisis
+only used asaninitial proxy toshow how meaning specificity matters; meaning willbeopera-
+tionalized differently intheremainder.) InWordNet, meanings areorganized insynonym
+sets, groups ofwords with approximately thesame meaning. Various lexical relations are
+determined between these sets. Forourpurposes, themost important relation isthebuder/
+buMDrtickoe ortheibTkrelation. Forexample, wefind 17subsequent superordinate setsfor
+buMHkrice, starting withbuMHerbiMxeG buMHerbiMxe wkrbSid, and only twoforoSicN, viz.
+dSabiykxecoioaecoioa, thetopnode ofthenoun taxonomy. Ifwenow look upthetotal fre-
+quency intheBrown corpus forallnouns inthetwomeaning sets, wefind, notunexpectedly,
+that thelatter ismore frequent than theformer (with 484against 178attestations, inwhich allTable 1.Overall frequency per100words and size ofmain POS classes inDutch (CGN), English (Brown), and Hungarian (HNC). Sorted byaverage
+expected word frequency. ForHungarian, only theHungarian -press subcorpu sisused. POS abbreviations: ART article, PRO pronoun, CON connectiv e,P
+adpositio n,INTinterjection, ADV adverbial, NUM numeral, Vverb, Aadjective, Nnoun. [8±10].
+Dutch (8.6M) English (1.1M) Hungarian (71M)
+pos freq members pos freq members pos freq members
+ART 6.02 5ART 1.43 6DET 12.59 2
+PRO 17.79 86 CON 2.17 66 CON 7.14 71
+CON 6.66 33 DET 2.04 72 PRO 4.84 216
+P 9.09 72 P 4.16 164 P 1.82 289
+INT 9.01 774 PRO 2.77 146 NUM 2.83 3,937
+ADV 11.99 1,121 ADV 7.50 2,225 Adv 7.67 11,896
+NUM 1.40 466 V 23.72 12,130 V 10.98 34,679
+V 17.48 24,371 A 11.45 8,435 A 11.14 58,765
+A 6.45 15,681 NUM 2.36 1,747 N 29.43 193,25 2
+N 13.09 91,762 N 37.60 34,017
+https://do i.org/10.1371/j ournal.pone .0181987.t001
+Unzipping Zipf's law
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01819 87 August 9,2017 3/13
+178hitsforsubmarine infactwere duetothesynonym buM, which ishomonymous and whose
+frequency isduetoitsother meaningbuMboiouoe). (Note that thisprocedure does notdistin-
+guish within homonymic orpolysemic sets, which isnotaproblem, asthesimple word counts
+ittries toaccount for,such astheoneinFig1,also ignore this.) Wecancheck whether the
+intuition about therelation between meaning specificity/embedding depth and frequency of
+usage isright ingeneral bydoing thesame forallnouns inWordNet. The toppanel inFig3
+shows thedistribution oftwodifferent ªspecificityº classes over theoverall frequency distribu-
+tion ofnouns intheBrown corpus, viz.nouns that have anembedding depth between 3and 9
+(HetiuH; redcircles), and nouns that areeither ontoportowards thelower ends ofthetaxon-
+omy (SiNS/xDw; blue pluses). Words that were notattested inthecorpus were removed. As
+canbeseen, themost frequently used concepts indeed aremodestly specified with adepth of
+embedding of3±9; that is,specific enough tobedistinctive while general enough tobereus-
+able. Onthebottom panel, thedistributions ofthelogrank perspecificity class isshown.
+Words with modest specification have alower rank (orhigher frequency) onaverage and span
+theentire range; words with ahigh/low degree ofspecification have higher ranks only.
+Instead ofusing embedding asanapproximation, thedegree ofmeaning specification of
+words canalso besimulated, bygenerating anabstract lexicon inwhich words arespecified for
+anumber ofmeaning dimensions. The first dimension could betaken torepresent aproperty
+that allconcrete objects doand abstract objects donothave (i.e., itisactivated inthevector
+Fig2.Attempt togenerate aZipfian distrib ution with syntax only. Togenerate these results, theclass
+frequenc iesandclass sizes reported forDutch inTable 1areused. Numbers correspo ndtoword classes
+when ordered byexpected frequenc y.
+https://d oi.org/10.1371/j ournal.pon e.0181987.g0 02
+Unzipping Zipf's law
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01819 87 August 9,2017 4/13
+representations ofconcrete objects only), thesecond dimension represents something ani-
+mates objects doand inanimates donothave, etc.(cf.[13±16] forapplications). Note that
+qualitatively, thisisvery different from thevector-semantics approach used inmodern compu-
+tational linguistics (e.g. [17, 18]), inwhich vectors represent behavior intexts rather than the
+underlying semantics that causes thisbehavior. Rather, thevectors used here should beunder-
+stood asrepresentations ofactivation inaneural-network model ofthebrain [19, 20].
+Fig3.Frequen cydistribution sofdifferent specifit yclasses intheBrown corpus. Top panel:
+distribu tionover overall distribut ionofnouns. Degree ofmeaning specification isapproxi mated by
+automatica llydetermining thedepth ofembeddi ngintheWordNet noun taxonomy. Words with lowest ranks
+areallmoderate lyspecified with anembedding of3±9(red circles). Bottom panel: boxplots offrequenc yranks
+perspecificity class.
+https://d oi.org/10.1371/j ournal.pon e.0181987.g0 03
+Unzipping Zipf's law
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01819 87 August 9,2017 5/13
+Using thisimplementation, theusage ofwords ismodeled byrandomly generating contexts
+with atarget object and asetofdistractors that arefully specified forallmeaning dimensions.
+Next, aword from thelexicon isselected that suffices tosingle outthetarget object. Forexam-
+ple,wemay have twowords inourlexicon, thefirst ofwhich,k,isspecified forallthree mean-
+ingdimensions, with values 0,0,and 1respectively, whereas thesecond,M,isspecified for
+dimensions D1and D3only, with values 0and 1(cf.Table 2).Ifthetarget object isa001,
+both words match inprinciple. Incontexts with distractor objects that allhappen todiffer
+from thetarget oneither D1orD3(the first four distractors inTable 2),both wordskandM
+canbeused; butwhenever there isadistractor object that issimilar tothetarget onboth D1
+and D3(the fifth distractor), wordkisnecessary touniquely refer tothetarget.
+Inasimulation whose results areshown inFig4,alexicon of1,000 words with tenmeaning
+dimensions isused, from which words areselected for10,000 contexts with randomly gener-
+ated targets and 5randomly generated distractors. Aswith thenatural-language example in
+theprevious figure, words ofmoderate specification areused most frequently.
+Given thematch between theresults from thecombined WordNet/Brown study and the
+computer simulation, wecangoonestep further and develop amathematical model ofthe
+dependence ofusage frequency ondegree ofspecification. Assuming binary meaning dimen-
+sions, theprobability dkthat aword isapplicable inprinciple is.5cPiH,withcPiH being the
+number ofmeaning dimensions forwhich that word isspecified [21]. Asthisholds forboth
+target and distractor objects alike, theprobability that aword canactually beused incontext is
+dependent onthenumber ofdistractor objectsc:The probability dtthat there isnodistractor
+object towhich aword could apply is(1−dk)c,hence theprobability duthat aword willbe
+used isdkdt.Wecannow randomly generate words, assign them adegree ofspecification
+(without specifying themeaning dimensions), and calculate theexpected usage frequency
+given agiven number ofdistractor objects. The results areshown inFig5.The close similarity
+with theprevious figure strongly suggest wehave successfully modeled theinteraction between
+meaning specification and usage frequency.
+Importantly, astheresults inFig3already showed, semantics alone does notsuffice toyield
+aZipfian distribution: The frequency distribution within nouns isnotthestraight linethrough
+double-log space Zipf's lawprescribes.
+Combining syntax and semantics
+InFig6,theresults areshown when combining thetwoingredients discussed above, using 10
+word classes with 5,30,50,100, 500, 500, 1,000, 15,000, 25,000, and 100,000 members, ofequalTable 2.Toy example ofabstract lexicon and context .Words arespecified forthree dimension sorless,
+referential objects arealways fully specified. Todistinguish thetarget from thefirstfour distractor s,words a
+andbcanboth beused, inthepresence ofthefifthdistractor ,however, only asuffices.
+word D1 D2 D3
+a 0 0 1
+b 0 ± 1
+...
+target 0 0 1
+distracto rs 1 0 1
+1 0 0
+1 1 1
+0 1 0
+0 1 1
+https://d oi.org/10.1371/j ournal.pon e.0181987.t00 2
+Unzipping Zipf's law
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01819 87 August 9,2017 6/13
+frequency. The maximum number ofdimensions anitem isspecified forisaround 20(given
+thirty optional meaning dimensions), and thenumber ofdistractors tocalculate theusage
+probability is5.Ascanbeseen, thefrequency development approximately follows Zipf's law.
+Equally importantly, thefrequency ranges ofthedifferent word classes overlap (although this
+isonly visible forthelower ranks), justlikeinnatural language.
+Fig4.Frequen cydistribution ofdifferent specific ityclasses inacomputer simulation. The lexicon
+consists of1,000 words with tenoptional meaning dimension s,from which words areselected for10,000
+contexts with random lygenerated targets and5random lygenerated distractor s.Words with lowest ranks are
+allmodera telyspecified (2±4 dimension s;redcircles). Bottom panel: boxplots offrequenc yranks per
+specificit yclass.
+https://d oi.org/10.1371/j ournal.pon e.0181987.g0 04
+Unzipping Zipf's law
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01819 87 August 9,2017 7/13
+Ithasoften been observed that natural language does notalways behave neatly according to
+Zipf's law(unlike Melville's hDMaPiyZ shown inFig1).Fig7illustrates that thefrequency dis-
+tributions intheCGN and Brown corpus, represented bythegrey circles, deviate considerably
+from Zipf's ideal. Interestingly, themodel proposed here deviates from itinexactly thesame
+way, butonly ifweusethecorresponding class sizes and frequencies shown inTable 1(blue
+Fig5.Distribut ionofprobabilit yofusage ofdifferent specific ityclasses inacomputa tional model.
+The lexicon consist sof1,000 words with tenoptional meaning dimension s.Probability ofusage depends on
+degree ofspecific ation andnumber ofdistractor sassumed (here 5).Asintheprevious figures, words with
+lowest ranks areallmoderately specified (3±6 dimension s;redcircles). Bottom panel: boxplots offrequency
+ranks perspecificity class.
+https://d oi.org/10.1371/j ournal.pon e.0181987.g0 05
+Unzipping Zipf's law
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01819 87 August 9,2017 8/13
+triangles). Ifwemix thenumbers, using theCGN class parameters tosimulate acorpus ofthe
+Brown sizeand theother way around, there isnomatch (red pluses).
+Discussion
+Inthispaper Ihave shown how aZipfian distribution canbeexplained bytheinteraction
+ofsyntax and semantics, thus providing alinguistically informed explanation ofZipf's law.
+Words arefrom different parts-of-speech classes, which differ insizebyorders ormagnitude.
+Within classes, words differ inmeaning bybeing differentially specified foranumber ofmean-
+ingdimensions. Ifaword isspecified forafewdimensions only, itbecomes ambiguous; ifitis
+overly specific, itwillhardly ever beapplicable. Itwasshown that neither ofthese ingredients
+suffices toproduce Zipf's law, buttogether they can.
+Where theresults differ from theZipfian ideal, they dosointheway natural language does.
+Thus, themodel does notªoverfitº Zipf's lawbutreally seems tocapture theunderlying lan-
+guage mechanisms that drive it.This isallthemore important asthere aremany ways ofderiv-
+ingaZipfian distribution [22], whereas therealinterest isofcourse inthenatural-language
+phenomenon.
+According toPiantadosi, aª[t]rue psychological accountº ofZipf's lawshould bebased on
+independently testable phenomena and mechanisms that fitwith known psychological pro-
+cesses ofword production and language use[7].One should thus notonly derive thelawbut
+Fig6.Generat ingZipf's lawbycombinin gsyntax and semantics. 10word classes ofequal freque ncyare
+used with 5,30,50,100, 500, 500, 1,000, 15,000, 25,000, and100,000 memb ers;items canbespecified for
+maxima lly30meaning dimension s(mean 8.3,sd2.0), andthenumber ofdistractor sis5.
+https://d oi.org/10.1371/j ournal.pon e.0181987.g0 06
+Unzipping Zipf's law
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01819 87 August 9,2017 9/13
+motivate theunderlying assumptions. Byhaving provided independent evidence fortheingre-
+dients (the most frequently used words were shown tobemoderately specified and POS differ-
+ences were established forthree different languages), theecological validity oftheproposed
+mechanisms should beclear. Itisequally important toshow that thisdoes nothold forsome of
+thecompeting proposals. InS2Text, anumber ofmodels arediscussed that more orlessspan
+therange from explaining Zipf's lawasastatistical quirk [23±25] tounderstanding itasthe
+inherent result ofacommunication system [6,21,26±29]. Foramore elaborate review, Irefer
+theinterested reader tothereview byPiantadosi, who (indeed) concludes that many proposals
+focus onthesimple lawrather than thelesssimple data and donotaccount forpsychological
+processes oflanguage production [7].Ihope tohave shown that neither ofthese concern
+applies tomyproposal.
+Two puzzles stillremain tobeexplained: Why aslope of±1indouble logspace and what
+about Zipf's lawinother, non-linguistic domains, where itisoften reported too? Starting with
+thelatter, such distributions infactseem toªsuffer from alack ofsufficient statistics inthe
+region corresponding tothehigh values oftherank variableº, according toMontemurro [3].
+Heclaims that Zipf's lawonly applies tothefirst subset ofthemeasurements; fortheremain-
+derofthedata, anew power regime holds (the parameters ofwhich depend oncorpus size).
+Also Newman observes that ª[f]ew real-world distributions follow [the same] power lawover
+their entire range, and inparticular notforsmaller values ofthevariable being measuredº
+[22]. Crucially, thismeans that Zipf's lawneed notbeaªuniversal lawforcomplex systemsº
+Fig7.Frequency distribu tion inCGN (left) and Brown corpus (right). Blue triangles show theresults ofthemodel simulation using the
+corresponding parame tersfrom Table 1;redplusses show theresults when mixing theCGN andBrown parame ters.
+https://doi.o rg/10.1371/j ournal.pone .0181987.g007
+Unzipping Zipf's law
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01819 87 August 9,2017 10/13
+[30] butthat alanguage-specific explanation may beappropriate indeed. Asforthefirst ques-
+tion, thedistinctive slope canbeexplained asanaccidental result oftherelative sizes ofword
+classes: Itfollows logically from open classes being magnitudes oforders larger insizethan
+closed classes (cf.S1Text forformal proof).
+Conclusion
+Zipf's lawcanbeexplained through theinteraction between syntax and semantics. Byusing
+these ingredients, theecological validity ofthemodel iswarranted. Moreover, themodel pre-
+dictions deviate from theZipfian ideal inexactly thesame way asnatural language does.
+Supporting information
+S1File. Scripts.
+(R)
+S2File. Data.
+(R)
+S3File. Alternative models.
+(R)
+S1Text. Derivation oftheslope.
+(PDF)
+S2Text. Alternative models.
+(PDF)
+S1Fig. Simulation ofMiller's proposal.
+(PDF)
+S2Fig. Mandelbrot's law.
+(PDF)
+S3Fig. Results forreplication ofJaÈgerand van Rooij.
+(PDF)
+S4Fig. Results forreplication ofManin.
+(PDF)
+Acknowledgmen ts
+Thanks totwoanonymous reviewers, Geertje vanBergen, Helen deHoop, and themembers
+oftheCognitive Modeling group foruseful comments and discussion onprevious versions of
+thispaper. Also, thanks toSebastian Collin forhelpful sanity checks and Erwin Komen ofthe
+Technical Support Group oftheHumanities Labforchecking themathematical rewritings
+inS1Text. This research wasmade possible bytheNetherlands Organisation forScientific
+Research (NWO; Veni grant 275-78-001 TSeexkdokoiDc DfkrNuHeco HkrZicN). Forthispaper,
+Rhasbeen used [31].
+Author Contributions
+Conceptualization: Sander Lestrade.
+Data curation: Sander Lestrade.
+Unzipping Zipf's law
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01819 87 August 9,2017 11/13
+Formal analysis: Sander Lestrade.
+Funding acquisition: Sander Lestrade.
+Investigation: Sander Lestrade.
+Methodology: Sander Lestrade.
+Project administration: Sander Lestrade.
+Resources: Sander Lestrade.
+Software: Sander Lestrade.
+Supervision: Sander Lestrade.
+Validation: Sander Lestrade.
+Visualization: Sander Lestrade.
+Writing ±original draft: Sander Lestrade.
+Writing ±review &editing: Sander Lestrade.
+References
+1. ZipfGK. Human behavio randtheprinciple ofleast effort. Anintroduc tiontohuman ecology. New York
+andLondon: Hafner publishing compan y;1949.
+2. Mitzenma cher M.Abrief history ofgenerativ emodels forpower lawandlognormal distributions .Inter-
+netmathemat ics.2004; 1(2):226±2 51.https://doi.or g/10.108 0/15427951.20 04.10129088
+3. Montemurr oMA. Beyond theZipf-Mand elbrot lawinquantita tivelinguisti cs.Physic aA.2001; 300:567±
+578. https://do i.org/10.1016 /S0378-437 1(01)0035 5-7
+4. Pustet R.Zipfandhisheirs. Langua geSciences. 2004; 26:1±25 .https://doi.or g/10.101 6/S0388-00 01
+(03)00018 -4
+5. Kello CT,Brown GDA, Ferrer-i-Ca ncho R,Golden JG,Linkenkae r-Hansen K,Rhodes T,etal.Scaling
+laws incognitive sciences. Trends inCognitive Sciences. 2010; 14(5):223 ±232. https://doi.or g/10.101 6/
+j.tics.2010.02 .005 PMID: 20363176
+6. Manin DY.Zipf's Law andavoidance ofexcessive synonm y.Cognitive Science. 2008; 32:1075±1098 .
+https://doi.or g/10.108 0/0364021080 202000 3PMID: 21585444
+7. Piantados iST.Zipf's word frequency lawinnatural language :Acritical review andfuture directions .
+Psychonom icBulletin &Review. 2014; 21:1112±1130 .https://doi.or g/10.3758/ s13423-014- 0585-6
+8. Oostdijk N.The Spoken Dutch Corpus. Overvie wandFirst Evaluation. In:Proceedings ofthe2ndInter-
+national Conferen ceonLangua geResources &Evaluati on;2000.
+9. Francis WN, Kučera H.AStandard Corpus ofPresent-D ayEdited American English, forusewith Digital
+Computers (Brown). Providence, Rhode Island: Brown University ;1964, 1971, 1979.
+10. Oravecz C,VaÂradiT,Sass B.The Hungarian Gigawo rdCorpus. In:Proceedings ofLREC 2014; 2014.
+p.1719±1723 .
+11. Rosch E.Principles ofcategoriza tion. In:Rosch E,Lloyd BB,editors. Cognition andcategorizat ion.
+Hillsdale, New Jersey: Lawrence Erlbaum; 1978. p.27±48.
+12. Princeton Univers ity.WordNet; 2010. Available from: http://w ordnet.prince ton.edu.
+13. Lestrade ,S.Simulating thedevelop ment ofbound person marking. In:Baayen ,H,JaÈger, G,KoÈllner, M,
+Wahle, J,Baayen-Ou dshoorn T,editors. Procee dings ofthe6thConference onQuantitative Invest iga-
+tions inTheore tical Linguisti cs.Tuebing en:University ofTuebingen; 2015.
+14. Lestrade S.The Emergenc eOfArgument Marking. In:Roberts SG, Cuskley C,McCroh onL,Barcelo Â-
+Coblijn L,FeheÂrO,Verhoef T,editors. The Evolutio nofLanguag e:Proceedings ofthe11th Interna tional
+Conferen ce(EVOLA NG11); 2016. Availab lefrom: http://evolan g.org/n eworleans /papers/36. html.
+15. Lestrade S.Acase ofcultural evolution: The emergenc eofmorphologic alcase. Linguisti csintheNeth-
+erlands. 2015; 32:105±115. https:// doi.org/10.10 75/avt.32.08 les
+16. Lestrade S.The emergenc eofdifferential case marking. In:SerzÏantIA,Witzlack-Mak arevich A,Mann
+K,editors. The Diachroni cTypology ofDifferentia lArgument Marking. Langua geScience Press; (to
+appear).
+Unzipping Zipf's law
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01819 87 August 9,2017 12/13
+17. Deerwes terS,Dumais ST,Furnas GW, Landauer TK,Harshm anR.Indexing bylatent semantic analy-
+sis.Journal oftheAmerican Society forInformatio nScience. 1990; 41(6):391± 407. https://doi.or g/10.
+1002/(SIC I)1097-457 1(199009) 41:6%3C39 1::AID-AS I1%3E3.0.C O;2-9
+18. Mikolov T,Chen K,Corrado G,Dean J.Efficient Estimation ofWord Representa tions inVector Space;
+2013. ArXiv:130 1.3781 [cs.CL].
+19. Rumelhart DE,McClelland JL,thePDP Researc hGroup. Parallel distribut edprocessing :Explorations
+inthemicrostruc ture ofcognition. Camb ridge, Mass.: MIT Press; 1986.
+20. Paul Smolensky GL.The harmonic mind: From neural computation tooptimality- theoretic grammar .
+Cambridge ,Mass.: MIT Press; 2006.
+21. Guiraud P.The semic matrices ofmeaning. Social scienc einformation. 1968; 7(2):131±1 39.https://doi.
+org/10.1177/ 05390184680 0700206
+22. Newman MEJ. Power laws, Pareto distribut ions andZipf's law. Contem porary physics. 2005; 46(5):
+323±351. Availab lefrom: arxiv.org /pdf/cond- mat/04120 04.https://doi.or g/10.108 0/
+00107510500 052444
+23. Miller GA. Some effects ofintermitte ntsilence. The American Journal ofPsychology. 1957; 70:311±
+314. https://do i.org/10.2307 /1419346 PMID: 13424784
+24. Howes D.Zipf's Law andMiller's Random-M onkey Model. The American Journal ofPsychology. 1968;
+81(2):269± 272. https:// doi.org/10.23 07/14212 75
+25. Conrad B,Mitzenmac herM.Power Laws forMonkey sTyping Randomly: The Case ofUnequal Proba-
+bilities. IEEE Transaction soninformation theory. 2004; 50(7):1403 ±1414. https://doi.or g/10.110 9/TIT.
+2004.83075 2
+26. Mandelb rotB.Aninformational theory ofthestatistical structure oflanguage s.In:Jackson W,editor.
+Commun ication Theory. Betterwort h;1953. p.486±500.
+27. Ferrer iCancho R,SoleÂRV.Least effort andtheorigins ofscaling inhuman language. PNAS. 2003;
+100(3):788 ±791. https:// doi.org/10.10 73/pnas.0 335980100 PMID: 12540826
+28. Tullo C,Hurford JR.Modellin gZipfian Distribution sinLanguage; 2003. Paper presente dattheLan-
+guage Evolutio nandComputation Workshop/ Course atthe15th European Summer School onLogic
+Language andInformatio n,Vienna.
+29. JaÈgerG,vanRooij R.Language structure: Psychologi calandsocial constraints .Synthese. 2007;
+159(1):99± 130. https:// doi.org/10.10 07/s1122 9-006-907 3-5
+30. Silagadze ZK.Citations andtheZipf-Mand elbrot Law. Complex System s.1997; 11:487± 499.
+31. RCore Team. R:ALanguage andEnvironm entforStatistical Computing. Vienna, Austria ;2012. Avail-
+able from: http://www.R -project.org/.
+Unzipping Zipf's law
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01819 87 August 9,2017 13/13

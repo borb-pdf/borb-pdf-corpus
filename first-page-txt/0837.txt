@@ -1,0 +1,107 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 9.5 □ Draft □ Ok to Print
+AH XSL/XML Fileid: … orm-8908/202612/a/xml/cycle08/source (Init. & Date) _______
+Page 1 of 4  15:40 - 9-Dec-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Form 8908
+(Rev. December 2026)
+Energy Efficient  Home Credit
+Section references are to the Internal Revenue Code unless 
+otherwise noted.
+General Instructions
+Future Developments
+For the latest information about developments related to 
+Form 8908 and its instructions, such as legislation enacted 
+after they were published, go to IRS.gov/Form8908 .
+What’s New
+Termination date. P .L. 119-21, commonly known as the 
+One Big Beautiful Bill Act, changed the termination date 
+for the section 45L new energy efficient home credit from 
+December 31, 2032, to June 30, 2026. Y ou can’t claim the 
+credit for qualified new energy efficient homes acquired after 
+June 30, 2026.
+Items A, B, and C were revised to reflect the termination 
+date of the credit. See Item A , Item B , and Item C , in the 
+specific instructions, later.
+Reminders
+Part III. Part III requires you to provide the address of the 
+first 20 homes for which you are claiming the credit.
+Form 7220. If you are claiming a credit on line 3b or 4b, 
+you must complete and attach to your tax return Form 
+7220, Prevailing Wage and Apprenticeship (PWA) Verification 
+and Corrections, to provide the required information when 
+claiming the increased credit amount on these lines.
+Purpose of Form
+Eligible contractors use Form 8908 to claim a credit for each 
+qualified new energy efficient home acquired by another 
+person during the tax year for use as a residence. The credit 
+is based on the energy saving requirements of the home. The 
+credit is part of the general business credit.
+Partnerships and S corporations must file this form to 
+claim the credit. All other taxpayers aren’t required to 
+complete or file this form if their only source for this credit 
+is a partnership or an S corporation. Instead, they can report 
+this credit directly on line 1p in Part III of Form 3800, General 
+Business Credit.
+Which Revision To Use
+Use the December 2026 revision of Form 8908 and 
+instructions for tax years beginning in 2026. Use prior 
+revisions of the form and instructions for earlier tax years. 
+All revisions are available at IRS.gov/Form8908 .
+Who May Claim the Credit
+An eligible contractor may claim the credit for a qualified new 
+energy efficient home that is acquired by a person from that 
+contractor during the tax year for use as a residence.Definitions
+Acquired
+The term “acquired” includes the term “purchased.” Also, 
+a qualified new energy efficient home that is leased by a 
+person from an eligible contractor for use as a residence 
+during the tax year is considered acquired. A qualified new 
+energy efficient home is not acquired by a person from an 
+eligible contractor if the eligible contractor retains the home 
+for use as a residence.
+A qualified new energy efficient home that is a 
+manufactured home may be acquired directly or indirectly 
+from an eligible contractor. A qualified new energy efficient 
+home that is a manufactured home is acquired indirectly from 
+an eligible contractor for use as a residence if the person that 
+produced the manufactured home sells it to an intermediary 
+(for example, a dealer of manufactured homes) and the 
+intermediary (or the last of multiple intermediaries) sells or 
+leases the manufactured home to another person for use as 
+a residence. See section 7.03 of Notice 2023-65 for a safe 
+harbor permitting an eligible contractor to rely on a dealer’s 
+statement concerning a sale by the dealer of manufactured 
+homes.
+Eligible Contractor
+An eligible contractor is the person or business that 
+constructed the qualified new energy efficient home and 
+owned and had a basis in the home during its construction, 
+or, in the case of a qualified new energy efficient home 
+that is a manufactured home, the person that produced the 
+home and owned and had a basis in the home during its 
+production. For example, if a person that owns and has a 
+basis in a qualified new energy efficient home during its 
+construction hires a third-party contractor to construct the 
+home, the person that hires the third-party contractor is 
+the eligible contractor and the third-party contractor isn’t an 
+eligible contractor.
+Certifier
+A certifier is a person eligible to issue a certification under 
+the respective Energy Star or zero energy ready home 
+(ZERH) program requirements. For more information, see 
+Notice 2023-65, section 6.04, available at IRS.gov/pub/irs-
+drop/n-23-65.pdf .
+Information about Energy Star certifier requirements 
+is available at www.energystar.gov/partner_resources/
+residential_new/working/energy_rating_cos .
+Information about ZERH certifiers is 
+available at www.energy.gov/eere/buildings/doe-recognized-
+zerh-certification-organizations .
+Qualified New Energy Efficient Home
+A qualified new energy efficient home is a dwelling 
+unit located in the United States whose construction is 
+substantially completed after August 8, 2005. The home must 
+be certified and meet certain energy saving requirements. 
+Instructions for Form 8908 (Rev. 12-2026)  Catalog Number 66390D
+Sep 30, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

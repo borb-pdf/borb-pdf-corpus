@@ -1,0 +1,68 @@
+RESEA RCH ARTICL E
+Providing longer post-fledging periods
+increases offspring survival attheexpense of
+future fecundity
+David LoÂpez-Idia Âquez1,2*,Pablo Vergara1²,Juan Antonio Fargallo1,JesuÂsMartõ Ânez-
+Padilla3
+1Department ofEvolutionary Ecology, Museo Nacional deCiencias Naturales, Madrid, Spain, 2Department
+ofEcology, Universidad Comp lutense deMadrid, Spain, 3Research Unit ofBiodiversity (OU, CSIC, PA),
+Oviedo Univers ity,Mieres, Spain
+²Deceas ed.
+*davididi aquez@gmail .com
+Abstract
+The cost ofreproduction isakeyconcept inlife-history trade-offs. However, ourunderstand-
+ingofthereproductive costs isbiased towards measures ofreproductive effort obtained
+before offspring independence. During thepost-fledgin gdependence period (PFDP), itis
+well known thatparents feed andprotect their offspring. However, theeffort devoted to
+thisreproductive activity hasnever been considered inthecontext ofofthecosts ofrepro-
+duction. Moreover, thepotential fitness benefits andcosts foroffspring andparents,
+respectively, oftheduration ofthePFDP arelargely unknown. Weestimated theduration
+ofthePFDP over 5years using wild common kestrels (Falco tinnunculus) andstudied its
+association with survival probability andfuture parental reproductive performance. Our
+results show thatlonger PFDPs increase thesurvival probability offledglings, probably due
+tothebenefits obtained from parental care. Inaddition, wefound thatproviding longer
+PFDPs was associated with reduced clutch sizes butnotthenumber offledglings inthe
+subsequent breeding season inmales. Wesuggest thatincreased parental expenditures
+onoffspring during thePFDP may represent apotential cost ofreproduction inbreeding
+males.
+Introduction
+Life history theory posits that since resources arelimited, thedifferent strategies orlife-history
+traits may bebound together through trade-offs, whose balance determines individual fitness
+[1].The effect ofcurrent onfuture reproduction isoneofthebest studied trade-offs across dif-
+ferent taxa [2±7]. Life-history trade-offs aremediated bythecosts incurred from simulta-
+neously producing and maintaining different traits [3,4,8±10]. Particularly, thecost of
+reproduction implies that increasing current reproductive effort willreduce future reproduc-
+tion orsurvival [1].Given thecosts ofparental care [11], adult breeders may besubject to
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02031 52 September 10,2018 1/13a1111111111
+a1111111111
+a1111111111
+a1111111111
+a1111111111
+OPEN ACCESS
+Citation: LoÂpez-Idia Âquez D,Vergara P,Fargallo JA,
+MartõÂnez-Padilla J(2018) Providing longer post-
+fledging periods increases offspring survival atthe
+expense offuture fecundity. PLoS ONE13(9):
+e0203152. https://d oi.org/10.1371/j ournal.
+pone.020315 2
+Editor: Charles R.Brown, Univers ityofTulsa,
+UNITED STATES
+Received: February 14,2018
+Accepted: August 15,2018
+Published: Septembe r10,2018
+Copyright: ©2018 LoÂpez-Idia Âquez etal.Thisisan
+open access article distributed under theterms of
+theCreative Commons Attributio nLicense, which
+permits unrestricte duse,distribu tion,and
+reproduction inanymedium, provided theoriginal
+author andsource arecredited.
+Data Availabilit yStatement: Allrelevant dataare
+deposited atURI:http://hdl.ha ndle.net/10261/
+169111; DOI:http://dx.doi .org/10.203 50/
+digitalCSIC /8561.
+Funding: Thelong-term monitoring associated to
+thisstudy wasfunded byprojects CGL2004-
+04479/BOS ,CGL2007- 61395/BOS, CGL2010-
+15726/BOS andCGL2015-70 639-P from the
+Ministerio deEconomõ ÂayCompetitiv idad. The
+funders hadnoroleinstudy design, datacollection

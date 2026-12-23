@@ -1,0 +1,107 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 10 □ Draft □ Ok to Print
+AH XSL/XML Fileid: … orm-8867/202611/a/xml/cycle07/source (Init. & Date) _______
+Page 1 of 6  12:17 - 11-Dec-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Form 8867
+(Rev. November 2026)
+Paid Preparer’s Due Diligence Checklist for the Earned Income Credit, American 
+Opportunity Tax Credit, Child Tax Credit (Including the Additional Child Tax Credit 
+and Credit for Other Dependents), and/or Head of Household Filing Status
+Section references are to the Internal Revenue Code 
+unless otherwise noted.
+Future Developments
+For the latest information about developments related 
+to Form 8867 and its instructions, such as legislation 
+enacted after they were published, go to IRS.gov/
+Form8867 .
+What’s New
+Valid social security number (SSN) required to 
+claim the American opportunity tax credit (AOTC). 
+Beginning in 2026, individuals claiming the AOTC must 
+meet new SSN requirements. The individual or their 
+spouse, if filing jointly, must have an SSN that is valid 
+for work and issued by the Social Security Administration 
+(SSA) before the due date of the return (including 
+extensions). In cases where the student is not the 
+individual claiming the credit or their spouse, the student 
+must also have a valid SSN to qualify for the credit.
+Reminders
+Multiple Forms 8867. Multiple Forms 8867 may be 
+submitted electronically for one return. See Multiple Forms 
+8867 for one return , later.
+Primary or secondary taxpayer SSN required for 
+child tax credit (CTC) or additional child tax credit 
+(ACTC). A taxpayer must have a valid SSN to claim the 
+CTC or the ACTC. A valid SSN is one that is valid for 
+employment and that is issued by the SSA before the due 
+date of the return (including extensions). On a joint return, 
+only one filer (primary or secondary taxpayer) must have 
+a valid SSN. The other filer must have either an SSN or 
+an individual taxpayer identification number (ITIN), and it 
+must have been issued on or before the due date of the 
+return.
+Child SSN required to claim CTC or ACTC. Children 
+identified by an IRS ITIN or adoption taxpayer 
+identification number (ATIN) can no longer be claimed for 
+the CTC or ACTC. A taxpayer must include on the tax 
+return the valid SSN for each qualifying child for whom the 
+CTC or the ACTC is claimed. However, children without an 
+SSN but with an ITIN or ATIN may still qualify your client 
+for the nonrefundable credit for other dependents (ODC).
+Head of Household (HOH) filing status. For more 
+information on eligibility to claim HOH filing status, see 
+Pub. 501.
+Earned income credit (EIC) rules for taxpayers with a 
+qualifying child. If your client is claiming the EIC with a 
+qualifying child, you should follow the rules that apply to 
+filers with a qualifying child or children when determining whether your client is eligible to claim the EIC even if none 
+of your client’s qualifying children have a valid SSN issued 
+on or before the due date of your client’s return (including 
+extensions). However, in determining the amount of the 
+credit, only qualifying children with valid SSNs make your 
+client eligible for an increased credit amount.
+EIC rules for taxpayers without a qualifying child. 
+Y our client may be able to qualify for the EIC under the 
+rules for taxpayers without a qualifying child even if your 
+client has a qualifying child for the EIC who is claimed as a 
+qualifying child by another taxpayer. For more information, 
+see Pub. 596.
+American opportunity tax credit (AOTC). For 
+information on eligibility for the AOTC, see Pub. 970.
+General Instructions
+Purpose of Form
+Form 8867 covers the EIC, the CTC/ACTC/ODC, the 
+AOTC, and/or HOH filing status. Y ou should check 
+the boxes corresponding to all benefits for which you 
+determined the taxpayer is eligible.
+Only paid tax return preparers should complete this 
+form. If you were paid to prepare a return for any taxpayer 
+claiming the EIC, the CTC/ACTC/ODC, the AOTC, and/or 
+HOH filing status, you must complete Form 8867 and 
+meet the other due diligence requirements described 
+later.
+Form 8867 must be filed with the return. Form 8867 
+must be filed with the taxpayer’s return or amended return 
+claiming the EIC, the CTC/ACTC/ODC, the AOTC, and/or 
+HOH filing status.
+Signing tax return preparers. 
+•If you are the paid tax return preparer signing the 
+return and you are filing the return electronically, file the 
+completed Form 8867 electronically with the return.
+•If you are the paid tax return preparer signing the 
+return and you are not electronically filing the return, or 
+mailing the return to the IRS for the taxpayer, provide the 
+completed Form 8867 to the taxpayer with instructions to 
+file this form with their return.
+•If you are the paid tax return preparer signing the 
+return and you are mailing the return to the IRS for the 
+taxpayer (which should only be done after  the taxpayer 
+has reviewed and signed the paper return), mail the 
+completed Form 8867 to the IRS with the return.
+Nonsigning tax return preparers. If you are the paid 
+tax return preparer for the EIC, the CTC/ACTC/ODC, the 
+AOTC, and/or HOH filing status covered by Form 8867, 
+but you are not required to sign the return as preparer, 
+Instructions for Form 8867 (Rev. 11-2026)  Catalog Number 59407V
+Oct 22, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

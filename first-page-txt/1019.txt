@@ -1,0 +1,49 @@
+ELH:EGL: ANK
+1-6DEPARTMENT 0^COMMERCE
+BUREAU OFSTANDARDS Circular
+LC-335Letter
+WASHINGTON
+July 11,1932(Replacing LC171
+2S0&314).
+USES OFTRANSMISSIONS 0?STANDARD RADIO FREQUENCIES
+This pamphlet gives methods offrequency measurement for
+utilizing thestandard frequencies transmitted byradio bythe
+National Bureau ofStandards. Itisinthree parts.
+Part 1gives methods ofusing the5000-kc transmissions for
+thecalibration ofstandard oscillators in'simple cases, where
+thefrequencies have such numerical values .astobereadily
+checked directly interms ofthetransmissions.
+Part 2gives specific information fortheuseofthetrans-
+missions tocheck with great accuracy thefrequency standard
+used inanybroadcasting station (e.g., themonitor required by
+F.R.C.Rule 145). Thediscussion isdivided into three sections,
+A,B,and C,progressing indifficulty ofmeasurement. Section
+Adeals with twofrequencies, 1000 and1250 kc,which could
+readily bemeasured asexplained inSection B.Very little
+apparatus isrequired formeasurements atthese frequencies.
+Section Aincludes information onthemeasurements required
+when astation standard isused which differs from theassigned
+frequency by500or1000 cycles persecond. Section Bgives the
+method ofmeasurement when anauxiliary generator isrequired.
+Themethod described inthis Section applies when thefrequency
+inkilocycles isamultiple of50•Section Cgives themethod
+ofmeasurement foranybroadcast frequency (multiples often).
+Part 3isabibliography, inwhich references toother
+methods offrequency measurement maybefound, anddevices
+foruseinfrequency measurements aredescribed. Theref-
+erences give other methods, which range from those using
+very simple apparatus giving results accurate toonepercent,
+tothose using complicated andexpensive apparatus giving
+results accurate tobetter than apart inamillion.
+TheStandard FrequencyTransmis sions. -TheBureau of
+Standards transmits standard frequencies from itsstation
+WWV, Washington, D.C., every Tuesday. Thetransmissions are
+on5000 kilocycles, andaregiven continuously from, 2:00 to
+4:00 P.M.,andfrom 10:00 P.U. to12:00 midnight, Eastern
+Standard Time. (From October, 1931 ,"toMarch, 1932, inclu-
+sive, theevening schedule wastwohours earlier). The
+transmissions canbeheard andutilized bystations equipped
+forcontinuous-wave reception throughout theUnited States,
+although notwith certainty insome places. Theaccuracy of
+thefrequency isatalltimes better than onecycle infive
+million.

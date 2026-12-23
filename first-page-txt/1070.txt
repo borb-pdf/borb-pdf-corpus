@@ -1,0 +1,42 @@
+RESEARCH ARTICLE
+Feature Integration and Task Switching:
+Diminished Switch Costs after Controlling forStimulus, Response, and Cue Repetitions
+James R. Schmidt *, Baptist Liefooghe
+Department of Experimental Clinical and Health Psychology, Ghent University, Ghent, Belgium
+*james.schmidt@ugent.be
+Abstract
+This report presents data from two versions of the task switching procedure in which the
+separate influence of stimulus repetitions, response key repetitions, conceptual responserepetitions, cue repetitions, task repetitions, and congruency are considered. Experiment 1used a simple alternating runs procedure with parity judgments of digits and consonant/vowel decisions of letters as the two tasks. Results revealed sizable effects of stimulus andresponse repetitions, and controlling for these effects reduced the switch cost. Experiment2 was a cued version of the task switch paradigm with parity and magnitude judgments ofdigits as the two tasks. Results again revealed large effects of stimulus and response repeti-
+tions, in addition to cue repetition effects. Controlling for these effects again reduced the
+switch cost. Congruency did not interact with our novel “unbiased ”measure of switch costs.
+We discuss how the task switch paradigm might be thought of as a more complex version ofthe feature integration paradigm and propose an episodic learning account of the effect. Wefurther consider to what extent appeals to higher-order control processes might be unneces-sary and propose that controls for feature integration biases should be standard practice intask switching experiments.
+Introduction
+Mental flexibility is a hallmark of executive functioning [ 1–3]. That is, our ability to shift our
+thinking from one concept to another is deemed a crucial aspect of higher-order cognitive
+functioning. In attempting to measure such cognitive control processes, however, many lowerlevel learning or memory biases are often a concern. For instance, it is known that the repeti-
+tion of stimulus or response features can have a considerable effect on performance [ 4,5].
+These repetition effects can often represent confounds in “cognitive control ”tasks (e.g., pro-
+portion congruent and congruency sequence tasks), because they are often not equally distrib-
+uted among the various conditions in an experiment (e.g., [ 6]). For instance, it has been argued
+that one supposed cognitive control phenomenon, the congruency sequence effect, might beexplained by unintentional confounding of feature repetitions in the task [ 7–9] (for a review,
+see [10]).
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 1/2 4
+OPEN ACCESS
+Citation: Schmidt JR, Liefooghe B (2016) Feature
+Integration and Task Switching: Diminished Switch
+Costs after Controlling for Stimulus, Response, andCue Repetitions. PLoS ONE 11(3): e0151188.doi:10.1371/journal.pone.0151188
+Editor: Eva Van den Bussche, Vrije Universiteit
+Brussel, BELGIUM
+Received: August 28, 2015
+Accepted: February 24, 2016
+Published: March 10, 2016
+Copyright: © 2016 Schmidt, Liefooghe. This is an
+open access article distributed under the terms of theCreative Commons Attribution License , which permits
+unrestricted use, distribution, and reproduction in anymedium, provided the original author and source arecredited.
+Data Availability Statement: All relevant data are
+within the paper and its Supporting Information files.
+Funding: This research was supported by a
+postdoctoral researcher mandate (1211814N) of theResearch Foundation –Flanders (FWO –
+Vlaanderen) to JRS, and funds from Grant BOF09/01M00209 from Ghent University to BL. The fundershad no role in study design, data collection andanalysis, decision to publish, or preparation of themanuscript.
+Competing Interests: The authors have declared
+that no competing interests exist.

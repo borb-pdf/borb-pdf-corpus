@@ -1,0 +1,61 @@
+May
+1959U.S.DEPARTMENT OFCOMMERCE
+NATIONAL BUREAU OFSTANDARDS
+WASHINGTON 25, D.C.Letter
+Circular
+LC-1033
+UseoftheInterha tional InchforReporting Lengths ofGage Blocks
+TheDirectors ofthenational standards laboratories ofAustralia, Canada, NewZealand,
+South Africa, theUnited Kingdom, andtheUnited States have agreed that onandafter July 1,
+1959 these laboratories will useuniform definitions oftheyard, thepound, andtheir multiples
+andsubmultiples inallnon-metric calibrations forscience andtechnology. These definitions
+ofunits areasfollows:
+1international yard =0.9144 meter
+hence 1international inch *25.4millimeters
+1international pound =0.453 59237kilogram
+Effective July 1,1959, inconformity with theabove agreement, thelengths ofgageblocks
+submitted totheNational Bureau ofStandards forcalibration will bereported interms ofthe
+international inch of25.4millimeters. Unless otherwise requested, reports issued prior to
+that date give thelengths ofthegageblocks interms oftheU.S.inch. TheU,S.inch is
+based ontherelation 39.37 inches equal 1meter, exactly, fromwhich 1inch equals 25.4000508
+millimeters, approximately.
+Since theinternational inch isshorter than theU.S„inch, thelength ofanyobject such
+asagageblock expressed ininternational inches isgreater than that expressed inU.S.inches.
+There arealways agreater number ofanysmall units inafixed space ordimension than there
+areofalarger unit. Thedifference between lengths expressed intheU.S,and ininternational
+units amounts to2microinches (2millionths ofaninch) perinch oflength.
+Anyone having areport showing thelengths ofgageblocks expressed inU.S.inches may
+convert tolengths ininternational inches bvaddinv
+amounts shown below tothedeviation from
+nominal length given intheoriginal report.
+Conversely, anyone desiring toconvert thelengths ofgageblocks expressed ininternational
+inches tolengths inU,S.inches maydosobysubtracting theamount shown below from thevalues
+inthereport.
+Nominal Length of Change in
+Gage Block Microinches
+0.010 to0.250 inch inclusive none
+0.300 to0.750 inch inclusive 1
+0.800 to1.000 inch inclusive 2
+2.000 inch 4
+3.000 inch 6
+4.000 inch 8
+5.000 inch 10
+6.000 inch 12
+7.000 inch 14
+8.000 inch 16
+10.000 inch 20
+12.000 inch 24
+16.000 inch 32
+20.000 inch 40
+Example 1,A3-inch gageblock having adeviation from nominal length i'nU.S.inches of
++2microinches hasadeviation from nominal length ininternational inches of+2+6='+8micro-
+inches. 'Thelength ofthisblock is3.000002 U.S,inches or3.000008 international inches.
+Example 2.An0.5-inch gagoblock having adeviation from nominal length inU.S.inches
+of-4microinches hasadeviation from nominal length ininternational inches of-4+1 =-3
+microinches. Thelength ofthisblock is0.499996 U.S.inch or0.499997 international inch.
+Prepared by:JSB/lgj
+Length Section
+Optics andMetrology Division
+National Bureau ofStandards
+USC0MM-NBS-DC
+

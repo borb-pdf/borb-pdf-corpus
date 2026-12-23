@@ -1,0 +1,117 @@
+Userid: CPM Schema: instrx Leadpct: 100% Pt. size: 9 Draft  Ok to Print
+AH XSL/XML Fileid: … 3-x-(sp)/202602/a/xml/cycle03/source (Init. & Date) _______
+Página 1 de 26  15:04 - 3-Mar-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instrucciones para el 
+Formulario 943 -X
+(Rev. febrero de 2026)
+Ajuste a la Declaración del Impuesto Federal Anual del Empleador de Empleados 
+Agropecuarios o Reclamación de Reembolso
+Las secciones a las cuales se hace referencia abajo 
+corresponden al Código Federal de Impuestos Internos a menos 
+que se indique de otra manera.
+Acontecimientos Futuros
+Para obtener la información más reciente sobre los 
+acontecimientos relacionados con el Formulario 943-X y sus 
+instrucciones, como legislación promulgada después de que 
+dichos documentos se hayan publicado, acceda a IRS.gov/
+Form943XSP .
+Formularios, instrucciones y publicaciones en español. 
+Para descargar, ver o imprimir formularios, instrucciones y 
+publicaciones que están disponibles en español, acceda a 
+IRS.gov/SpanishForms .
+Consejo: Antes de continuar con estas instrucciones y 
+completar el Formulario 943-X, necesitará una copia de las 
+Instrucciones para el Formulario 943 porque estas instrucciones 
+no repiten toda la información incluida en las Instrucciones para 
+el Formulario 943. Por ejemplo, estas instrucciones no discuten 
+quién es elegible para reclamar el crédito por los salarios de 
+licencia por enfermedad y familiar calificados o el crédito de 
+asistencia para las primas de COBRA . Las más recientes 
+Instrucciones para el Formulario 943 están disponibles en 
+IRS.gov/Form943SP . Si necesita una revisión previa de las 
+Instrucciones para el Formulario 943, seleccione el enlace para 
+“T odas las revisiones del Formulario 943” bajo “Otros artículos 
+que le podrían ser útiles”.
+Qué Hay de Nuevo
+Retención del impuesto federal sobre los ingresos sobre la 
+paga por horas extras calificada. Para los años tributarios 
+que comienzan después de 2024 y terminan antes de 2029, la 
+Public Law 119-21  (Ley Pública 119- 21 o P .L. 119-21 , por sus 
+siglas en inglés), comúnmente conocida como la One Big 
+Beautiful Bill Act  (Ley de la Bella y Enorme Medida Legislativa u 
+OBBBA , por sus siglas en inglés), les permite a los individuos 
+(empleados y otros trabajadores no tratados como empleados) 
+deducir hasta $12,500 ($25,000, si presentan una declaración 
+conjunta) en horas extras calificadas en su declaración de 
+impuestos. Los empleadores tienen que utilizar el Formulario 
+W-4, Certificado de Retenciones del Empleado, actualizado de 
+un empleado si éste es presentado por el empleado, y los 
+procedimientos de retención del impuesto federal sobre los 
+ingresos en la Publicación 15-T , Federal Income T ax Withholding 
+Methods  (Métodos de retención del impuesto federal sobre los 
+ingresos), para permitir que el empleado tome en cuenta su 
+deducción esperada y reciba más dinero en cada cheque de 
+paga en lugar de esperar hasta presentar su declaración de 
+impuestos para obtener el beneficio completo de esta 
+deducción. Sin embargo, si no calculó esta deducción 
+correctamente cuando retuvo el impuesto federal sobre los 
+ingresos de sus empleados, no puede presentar el Formulario 
+943-X para corregir la retención del impuesto federal sobre los 
+ingresos de años anteriores por errores no administrativos. En 
+otras palabras, usted no puede corregir el impuesto federal sobre los ingresos realmente retenido de un empleado en un 
+año anterior si descubre que no retuvo la cantidad correcta. Por 
+ejemplo, usted no puede corregir el impuesto federal sobre los 
+ingresos en un año anterior porque utilizó la tabla de retención 
+de impuestos sobre los ingresos incorrecta, o no trató 
+correctamente un pago como tributable o no tributable. La paga 
+por horas extras aún está sujeta tanto a la parte correspondiente 
+al empleador como a la parte correspondiente al empleado del 
+impuesto del Seguro Social y del impuesto del Medicare . Para 
+más información sobre la paga por horas extras calificada y los 
+procedimientos de retención del impuesto federal sobre los 
+ingresos, vea la Publicación 15, Guía T ributaria para 
+Empleadores, y la Publicación 15-T .
+Declarantes de declaraciones agregadas tienen que identi-
+ficarse. Los declarantes de declaraciones agregadas tienen 
+que usar la nueva sección Sólo Declarantes de 
+Declaraciones Agregadas  en el Formulario 943-X para 
+identificar si están presentando una declaración agregada como 
+agente conforme a la sección 3504, organización de 
+empleadores profesionales certificada ( CPEO , por sus siglas en 
+inglés) u otro tercero. Para más información sobre estos tipos de 
+declarantes de declaraciones agregadas, vea Programa de 
+certificación para las organizaciones de empleadores 
+profesionales ( PEO ) y Es posible que tenga que adjuntar el 
+Anexo R (Formulario 943) a su Formulario 943 -X, más adelante. 
+Para más información sobre cómo completar esta nueva sección 
+en el Formulario 943-X, vea Sólo Declarantes de Declaraciones 
+Agregadas , más adelante.
+Limitación en las correcciones del crédito por retención de 
+empleados relacionado con el COVID-19 y extensión del 
+período de evaluación. La Ley Pública 119-21 impide la 
+concesión del crédito por retención de empleados o el 
+reembolso correspondiente para el tercer y cuarto trimestre de 
+2021, a menos que la solicitud se haya presentado a más tardar 
+el 31 de enero de 2024. La Ley Pública 119-21 también extiende 
+el período de evaluación para el tercer y cuarto trimestre de 
+2021 a 6 años después de que se haya reclamado el crédito o 
+desde la fecha en que se presentó la declaración original, lo que 
+ocurra más tarde. Por lo tanto, los registros relacionados con los 
+salarios calificados para el crédito por retención de empleados 
+relacionado con el COVID-19 pagados después del 30 de junio 
+de 2021 y antes del 1 de enero de 2022 deben conservarse al 
+menos 7 años.
+Recordatorios
+Precaución: Si una línea en el Formulario 943-X no le 
+corresponde, déjela en blanco. Si está corrigiendo un año antes 
+de 2021, tiene que dejar en blanco las líneas 15b, 15c, 15d, 
+24b, 24c, 31, 32, 33, 34, 35 y 36.
+Referencias correspondientes a otros formularios. A 
+menos que se indique lo contrario, las referencias a lo largo de 
+estas instrucciones al Formulario W-2 incluyen los Formularios 
+W-2AS, W-2CM, W-2GU, W-2VI y 499R-2/W-2PR; las 
+referencias al Formulario W-2c incluyen el Formulario 
+499R-2c/W-2cPR; las referencias al Formulario W-3 incluyen el 
+Instructions for Form 943-X (sp) (Rev. 2-2026)  Catalog Number 93550F
+Mar 3, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

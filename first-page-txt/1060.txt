@@ -1,0 +1,130 @@
+Userid: CPM Schema: 
+instr xL eadpct: 100% Pt. size: 10 □ Draft □  Ok to Print
+AH XSL/XML Fileid: … -form-1042/2026/a/xml/cycle05/source (Init. & Date) _______
+Page 1 of 15  13:04 - 2-Dec-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+2026
+Instructions for Form 1042
+Annual Withholding Tax Return for U.S. Source Income of Foreign Persons
+Section references are to the Internal Revenue Code 
+unless otherwise noted.
+F
+uture Developments
+For the latest information about developments related 
+to Form 1042 and its instructions
+, such as legislation 
+enacted after they were published, go to IRS.gov/
+Form1042 .
+What’s New
+Section 871(m) transition. On June 17, 2024, Notice 
+2024 -44, 2024
+-25 I.R.B. 1737, available at IRS.gov/irb/
+2024-25_IRB#NOT -2024-44 , was published announcing 
+the Depar tment of the T
+reasury and the IRS intention to 
+amend the section 871(m) regulations to further delay 
+the effective/applicability date of certain rules in those 
+final regulations and certain requirements of a qualified 
+derivatives dealer (QDD), generally through 2026. Notice 
+2026-61, 2026-43 I.R.B. 518, available at IRS.gov/irb/
+2026-43_IRB#NOT -2026-61 , extends the transition relief 
+in Notice 2024 -44 f
+or an additional 2 years.
+Reminders
+Due dates. If the filing due date in these instructions 
+falls on a Satur
+day, Sunday, or legal holiday, you will be 
+considered to have timely filed if you file by the next day 
+that is not a Saturday, Sunday, or legal holiday. Legal 
+holidays for this purpose are legal holidays in the District 
+of Columbia or a statewide legal holiday where the return 
+is required to be filed.
+E-filing. E-filing requirements apply to Form 1042. 
+For gener
+al information about e-filing, see Pub. 4163 , 
+Moderniz ed e-File (MeF) Inf
+ormation for Authorized IRS 
+e-File Providers for Business Returns. Also see Where 
+and When T o File , later, for more information on the 
+e-filing r equir
+ements for Form 1042.
+Electronic payments. The IRS added another option 
+for withholding agents to mak
+e federal tax deposits and 
+make balance due payments using IRS Direct Pay. Go to 
+IRS.gov/Payments  to see all your payment options.
+Direct deposit. If you have access to U.S. banking 
+services
+, you should use direct deposit for any refunds. 
+Y ou can have your refund directly deposited into your 
+checking or savings account at any U.S. bank or other 
+financial institution instead of having a check sent to you. 
+Line 71 has been expanded by adding lines 71b, 71c, and 
+71d for direct deposit information.
+Credit forward framework. After December 31, 2024, 
+withholding agents (including a QSL) ma y no longer 
+use the cr
+edit forward framework set forth in Notice 
+2010-46, 2010-24 I.R.B. 757, for substitute dividends paid in a series of security loans or stock repurchase 
+agreements
+. See FAQ 26 under the General compliance 
+section of FATCA - FAQs general, available at IRS.gov/
+FATCAFAQsGeneral .
+Reliance on proposed regulations reducing burden 
+under FATCA and chapter 3. On December 18, 2018, 
+the IRS and the Depar
+tment of the T reasury issued 
+proposed regulations (83 FR 64757) to reduce the burden 
+on taxpayers of certain requirements under chapters 3 
+and 4 of the Internal Revenue Code. The proposed 
+regulations provide that, under section 7805(b)(1)(C), 
+taxpayers may generally rely on the proposed regulations 
+until final regulations are issued. Specifically, for purposes 
+of these instructions, a withholding agent may rely on 
+the following provisions of these proposed regulations in 
+connection with completing Form 1042.
+•Withholding and reporting in a subsequent year. 
+A partnership or trust that is permitted to withhold in 
+a subsequent y ear with r
+espect to a foreign partner’s 
+or beneficiary’s share of income for the prior year 
+may designate the deposit of the withholding as 
+attributable to the preceding year and report the 
+associated amounts on Forms 1042 and 1042-S for 
+the preceding year. See Foreign partners of U.S. 
+partnerships and foreign beneficiaries of U.S. trusts , 
+later .
+•A
+djustments to overwithholding under the 
+reimbursement and set-off procedures. A 
+withholding agent may mak
+e adjustments to 
+overwithholding using either the reimbursement or 
+set-off procedure until the extended due date for filing 
+Form 1042-S (unless the Form 1042-S has already 
+been filed or furnished). Additionally, a withholding 
+agent may use the extended due date for filing a Form 
+1042 to claim a credit for any adjustments made to 
+overwithholding.
+Claim for credit or refund of amounts withheld on 
+certain borrow fees. On October 23, 2025, Notice 
+2025 -63, 2025
+-46 I.R.B. 709, available at IRS.gov/irb/
+2025-46_IRB#NOT -2025-63 , was released announcing 
+that the Depar tment of the T
+reasury and the IRS intend to 
+issue proposed regulations providing that certain borrow 
+fees, as defined in the notice, are sourced based on 
+the residence of the recipient. Notice 2025-63 provides 
+that taxpayers can rely on the sourcing rule described in 
+the notice with respect to securities lending transactions 
+and sale-repurchase transactions entered into before 
+the forthcoming proposed regulations are published. A 
+withholding agent relying on Notice 2025-63 to claim a 
+collective refund permitted under an applicable agreement 
+with the IRS for amounts that it withheld on borrow fees 
+(for example, a QI claiming a collective refund under 
+its QI agreement) must attach copies of the Form(s) 
+1042-S received to support such claim, attach a statement 
+Instructions for Form 1042 (2026)  Catalog Number 54843T
+Oct 27, 2026 Department of the T reasury  Internal R e venue Service   www.irs.gov

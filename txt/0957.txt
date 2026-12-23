@@ -1,0 +1,923 @@
+NATL INST. OFSTAND &TECH
+REFERENCi
+,iiids TflsamNET
+PUBLICATIONS
+*I>=1United States Department ofCommerce
+National Institute ofStandards andTechnology
+NIST Technical Note 1280
+Absolute Specular Reflectometer withan
+Autocollimator Telescope and
+Auxiliary Mirrors
+TieMingWang, Kenneth L.Eckerle, andJack J.Hsia
+
+
+NIST Technical Note 1280
+Absolute Specular Reflectometer withan
+Autocollimator Telescope and
+Auxiliary Mirrors
+TieMingWang
+Kenneth L.Eckerle
+Jack J.Hsia
+Radiometric Physics Division
+Center forRadiation Research
+National Institute ofStandards andTechnology
+Gaithersburg, MD20899
+August 1990
+° IT, >*
+~afe^
+U.S.Department ofCommerce
+Robert A.Mosbacher, Secretary
+National Institute ofStandards andTechnology
+JohnW.Lyons, Director
+
+National Institute ofStandards U.S.Government Printing Office ForsalebytheSuperintendent
+andTechnology Washington: 1990 ofDocuments
+Technical Note1280 U.S.Government Printing Office
+Natl. Inst.Stand. Technol. Washington, DC20402
+Tech. Note1280
+31pages (Aug. 1990)
+CODEN: NTNOEF
+
+TABLE OFCONTENTS
+Page
+ABSTRACT v
+1.Introduction 1
+2.Instrumentation 1
+3.Reflectometer withV-WAccessory andACTAM 2
+4.Adjustment ofV-WAccessory intheIRSpectrophotometer 4
+4.1 ThePosition oftheV-WAccessory 4
+4.2 Adjustment Procedure fortheV-WAccessory 5
+5.UseoftheACTAM toAlign theSample intheV-WAccessory .... 6
+5.1 Principle ofOperation ofACT 6
+5.2 Adjustment oftheSample Mirror with theACTAM 6
+5.3 Angular Accuracy oftheV-WAccessory withACTAM 7
+6.Uncertainty andResults 8
+6.1 Alignment Error oftheV-WAccessory 8
+6 .2
+Uncertainty 9
+6.3 Comparison with Previously Published Values 10
+7.
+Summary 10
+8.References 11
+9.Acknowledgment 11
+APPENDIX A 23
+ill
+
+LIST OFTABLES
+Page
+1.Polarization Study forTwoSetups oftheReflectance Attachment . .12
+2.Results andUncertainty forMeasurements ofanElectroplated
+Gold Mirror 13
+3.Reflectance Values foraFreshly Evaporated Gold Coating [Ref. 4] .14
+LIST OFFIGURES
+1. Optical Diagram oftheSpectrophotometer showing theACTAM with
+theVGeometry andW-Geometry. TheKeyElements areDefined
+intheText 15
+2. Equivalent Optical Diagram Showing Critical Points inthe
+Spectrophotometer. TheDimensions areExpressed inmm 16
+3. Slit andLight Beam atPoint E 17
+4. TheVandWGeometries with Angle ofIncidence a 18
+5.Diagram Showing HowtheACTAM Interacts with theV-WAccessory
+intheSpectrophotometer 19
+6A.Autocollimator Telescope Interacting with aMirror Tilted
+byanAngle A9/2 20
+6B. Field ofView ofAutocollimator Telescope
+"a"istheReference Bright Spot and
+"b"istheReflected Bright Spot 21
+7.Diagram Showing ACTAM with Mirrors intheVandWGeometries ... 22
+Al .Mirrors Ma'andMsMounted onHolder 24
+A2. Arrangement forMaking Ma'Parallel toMs25
+IV
+
+ABSOLUTE SPECULAR REFLECTOMETER WITH ANAUTOCOLLIMATOR TELESCOPE
+ANDAUXILIARY MIRRORS
+TieMing Wang+, Kenneth L.Eckerle, Jack J.Hsia
+Radiometric Physics Division
+National Institute ofStandards andTechnology
+ABSTRACT
+TheStrong method formeasuring reflectance isused inmany laboratories.
+However, anuncertainty intheangular position ofthesample canlead tolarge
+errors. Anovel useofanautocollimator telescope with twoauxiliary mirrors
+(ACTAM) canreduce thisangular uncertainty andlead tomoreaccurate measurement
+ofreflectance. Theinstrumentation, itsadjustment, measurement procedure,
+results, anduncertainties arediscussed. Thetotal uncertainty for the
+reflectance measurement ofagoldmirror wasfound tobeless than 0.0025 over
+thewavelength region 2to22/zm.
+Keywords: alignment; autocollimator telescope; auxiliary mirrors; specular
+(regular) reflection; strong (vw)method; uncertainty
++Guest scientist fromShanghai Institute ofTechnical Physics, Academia Sinica,
+China.
+
+
+1.
+INTRODUCTION
+TheStrong [1]or"V-W" method ofmeasuring absolute specular reflectance
+iswell known. Inthis method, thelight isreflected twice from thesample;
+andthus, theabsolute reflectance isasquare root oftheratio ofsignals of
+sample inandsample out. However, ithasthedisadvantage that thelight beam
+must make three reflections inthe "W"geometry. Thus, thedevice isvery
+sensitive toangular settings. The"V-W" accessory isusually anaccessory which
+isinserted into thesample compartment ofaspectrophotometer. Therefore, the
+light path relative totheoptic axis ofthehost spectrophotometer canbe
+different fortheVgeometry andWgeometry. Themethod used inthepresent
+apparatus uses anautocollimator telescope andtwoauxiliary mirrors (ACTAM) to
+align themirrors oftheV-Waccessory when changing from theVgeometry tothe
+Wgeometry. Thismethod ismore accurate than theconventional one, especially
+whenusing apparatus which doesnothave aradiation averaging detection system.
+2.
+INSTRUMENTATION
+Acommercial IRspectrophotometer isused, andadiagram oftheoptical
+system withACTAM isshown infigure 1.Thespectrophotometer isadouble beam
+instrument. Theoptical system consists ofthree sections: thesource, the
+sample area, andinterior optical system,
+(a)Thesource:
+Beam source -S
+Chopper -Cx
+Concave mirrors -Mx,Mx'
+(b)Thesample area
+(c)Theinterior optical system:
+Concave Mirrors -M<, ,M7,andM9
+Flat Folding Mirrors -M2,M2',M5,M6,andM8
+Semi-circular Rotating FlatMirror -C2
+Optical Filter toRemove High Orders oftheGratings andReduce Stray
+Radiant Energy -OF
+Entrance Slit -Sx
+Four Gratings forDifferent Spectral Regions -Grating Table
+Exit Slit -S2
+
+Detector -D
+First, consider thealignment ofthespectrophotometer when thesample area does
+notcontain theV-Waccessory andACTAM. Thesource Sisimaged atEbythe
+ellipsoid mirror Mx,and Eisimaged attheentrance slit Sxbythetoroidal
+mirror MA.Theplane mirrors M2andM5areused tofold thebeam paths.
+Figure 2shows anequivalent diagram oftheoptical path formirrors MxandM4
+inthehorizontal plane. Foralignment purposes, avisible source Bisplaced
+between theslit S1andtheparabolic mirror M7with Bplaced asclose as
+possible totheentrance slit Sx(shown infig. 1) .Abright image oftheslit
+Sxisformed atE .Thedistance between Eandthecover oftheinterior
+optical system isfound tobeabout 14mm. Theimages ofboth Sand Sxareat
+E,buttheimage sizes arequite different, since Sand S1aremagnified by
+different amounts. Since themagnification ofSxis1,theimage size Sx'is
+thesame asthesize ofSx.Theheight ofSxis12mm. Thewidth ofSxisabout
+0.5mmat1050 cm"1wavenumber (the largest width ofSxis2.184 mmat
+400cm"1wavenumber). (See fig. 3.) Theheight ofsource Sis8mmandthe
+width ofSis4mm. Themagnification ofSis236/95 or2.5. Theheight of
+S'is20mm,andthewidth ofS'is10mm. (See fig. 3.)
+Thus, theimage S'ofthesource SatEislarger than theimage Sx'of
+theslit S1atE .Therefore, theposition ofS'isnotcritical with these
+optical parameters, andtheeffect onthesignal tonoise will besmall with a
+minimal measurement error forreflectance. Thereason forthis will become
+evident later when itisshown that thebeam path isthesame forthecases of
+sample inthebeam (Wgeometry) andsample outofthebeam (Vgeometry) .The
+beam flux through Eisthesame even ifthecenter ofS'ismoved away from
+theoptical axis (orE)byapproximately 3.9mm. This conclusion assumes the
+beam flux atS'isnearly uniform. Thespatial relationship between the
+entrance slit S1tothegratings andIRreceiving system wasnotchanged after
+theIRspectrophotometer wascalibrated. Therefore, weadjust theV-Waccessory
+with Sxrather thanwith S',theformer casebeing more accurate. (See
+sec .4.)
+3.REFLECTOMETER WITH V-WACCESSORY ANDACTAM
+TheV-W accessory isplaced inthe sample compartment ofthis IR
+spectrophotometer. TheV-Waccessory consists offlatmirrors M10,Ma,andH11
+aswell asaconcave mirror M12.MTandMT',areauxiliary mirrors used with
+
+theautocollimator telescope (ACT) andtogether comprise ACTAM. Infigure 4,
+thebeams drawn with dashed lines illustrate theWgeometry andthesolid lines
+illustrate theVgeometry. Infigure 4,only themirror Maisused fortheV
+geometry, buttwomirrors, Ma'andMs,areused fortheWgeometry. Byusing
+arotatable mount, MaandMa'canbethesamemirror used attwopositions. It
+will beshown insection 4that theoptic axis andbeam paths oftheIR
+spectrophotometer canbethesame with andwithout theV-Waccessory inthe
+sample area. Also, when theVgeometry andWgeometry areinterchanged, ACTAM
+reduces angular error inalignment.
+Thesignal Svwith theVgeometry andthesignal Swwith theWgeometry are
+given by
+Sv=K4>K (1)
+Sw=K<f>RaRs (2)
+where Kistheinstrumental response function,<f>istheincident flux, Rais
+thereflectance ofthesamemirror used asMaandMa',andRs,isthe
+reflectance ofthesample mirror Ms,.From eqs (1)and (2),weobtain
+Rs=(Sw/Sv)1/2
+. (3)
+Itisnecessary thatMsandMa'beparallel toMatokeep theerror ofthe
+incident angle, a,assmall aspossible. Themirrors Ma'andMshavebeen made
+parallel external totheACTAM. Foradiscussion ofthisprocedure, seeappendix
+A.Themechanical mount that isused candegrade themeasurement accuracy of
+Rs.TheACTAM isanoptical feedback system tomonitor andtocorrect the
+angular positions ofthemirrors. This decreases themeasurement error inRs
+since thepositioning accuracy with theACTAM isbetter than themechanical
+positioning accuracy oftherotatable mirror mount.
+Insection 4,adjustment oftheV-Waccessory after insertion into the
+spectrophotometer isoutlined. This includes positioning andalignment ofthe
+mirrors intheV-Waccessory. Insection 5,alignment oftheauxiliary mirrors
+andtheautocollimator telescope arepresented aswell ashowtouseACTAM to
+
+align test samples intheV-Wmeasurement.
+4.ADJUSTMENT OFV-WACCESSORY INTHEIRSPECTROPHOTOMETER
+TheV-Waccessory isplaced inthesample compartment. Theresulting beam
+paths intheinterior optical system, after insertion, must bethesame with
+andwithout theV-Waccessory inthesample compartment. Iftheadjustment of
+theV-Waccessory meets this requirement, light throughput, theS/N(signal to
+noise ratio) ,andmeasurement accuracy willbeoptimum. Theadjustment procedure
+isnowdescribed. There aretworectangular holes, HxandU1'
+,onthecover of
+theinterior optical system. Hx'allows thereference beam topass through the
+cover, andHxallows thesample beam topass through thecover. According to
+theconjugate principle ofoptical image theory, theobject andtheimage can
+beinterchanged. Letusassume that theentrance slit S1andsource Sare
+geometrical points. Thepoint Eisnotonly animage oftheentrance slit Sa
+formed bythemirror MAbutalso animage ofthesource Sformed bymirror Mx.
+When theV-Waccessory isplaced inthesample compartment, itmust reimage the
+beam atpoint E .
+4.1 Theposition oftheV-Waccessory.
+Anoptical diagram oftheV-Waccessory isshown infigure 5.Itconsists
+oftwofolding mirrors, M10andMxx,anoff-axis parabolic mirror M12>asample
+mirror Msand anarrow mirror Ma.Since this accessory uses first surface
+mirrors, itsfocusing effects arethesame atallwavelengths e.g., visible and
+infrared. Theoptical axis passes through S,Dand Ewithout theV-W
+accessory. When theV-Waccessory isintheIRspectrophotometer, theoptical
+axis passes through S ,D ,Dx,D2,D3,DAandEintheVgeometry. Theoptic
+axis intheWgeometry passes through points S,D,Dx,Cx,D2',C2,D3,DAand
+
+E .TheVgeometry isdiscussed first. Mirrors M10,MlxandM12areadjusted
+until thelength DXD2equals thelength Dj^E,, andthelength D2D3equals the
+length D3D4E .Mirrors M10andMaareadjusted until theimage ofSisatthe
+surface ofMa.Inasimilar way, M12andMX1areadjusted until theimage of
+SisatE .Letthemirror Maturn 180° around theaxiswhich isvertical to
+thehorizontal plane through C .Themirror Maismoved toposition Ma'.Then,
+thesample mirror Msisinserted. Ma'andMsareseparated bythelength D2'C .
+TheVgeometry isthuschanged totheWgeometry. Thereflecting surface ofthe
+sample mirror Mscoincides with theplane "P"which isperpendicular tothe
+horizontal plane. Thesize ofS'andtheposition Earenotchanged when the
+Vgeometry ischanged into theWgeometry. Thereflecting surfaces ofMaand
+Ma'areequidistant totheplane Pandalso thereflecting surface ofMs
+coincides with theplane "P."
+4.2 Adjustment procedure fortheV-Waccessory.
+Theadjustment procedures stated insections 4.1aresummarized here.
+4.2a Avisible source Bisplaced between theslit Sxandthemirror M7,as
+close aspossible toslit Sx.(See fig. 1.) Theposition Ewhich is
+theimage position oftheslit Sxisfound.
+4.2b MsandMa'aremounted onopposite sides ofthisholder, whose faces are
+nearly parallel. Ma'isaligned using theACTandthree mirrors external
+totheinstrument until itisparallel toMs.(Seeappendix A.)
+4.2c Theimage position ofthesource Scanbefound atD2onthesurface
+ofthemirror Ma.(See fig. 5.) Theimage length (D3DA+DAE)ofM12
+isequal theobject length D2D3ofM12.Theobject size atD2andthe
+image size atEonthereflecting surface ofMawill then beequal. (Of
+course thefocal length ofmirror M12equals D2D3/2.)
+
+4.2dThelight flux from source Swhich passes through theV-Waccessory and
+Eisimaged ontheentrance slit Sx.Maismoved along the00'axis and
+themirror Mxxrotated about thepoint DAslightly until theimage ofthe
+source Sontheentrance slit Sxisofmaximum brightness, andthecenter
+oftheimage ofSlies onEaswell.
+4.2e Themirror Maisrotated toposition Ma'andthesample mirror atposition
+Msisinserted (see fig. 5)i.e., theVgeometry ischanged totheW
+gerometry.
+5.USEOFTHEACTAM TOALIGN THESAMPLE INTHEV-WACCESSORY
+5.1 Principle ofOperation ofACT.
+There aretwobright image spots which canbeseen inthefield ofview of
+theautocollimator telescope. (See figs. 6Aand6B.) Onebright spot "a,"
+formed byaplane mirror intheautocollimator, inthemiddle ofthefield of
+view isfixed. Spot "b"isformed bythereflected beam from anoutside mirror
+M. Thecollimated beam which comes from theautocollimator telescope is
+projected onto thesurface ofthemirror M.Ifthereflecting surface ofMis
+perpendicular totheincident beam, thespot "b"will coincide with spot "a."
+Theautocollimator telescope canbeused todetermine theangular position of
+amirror andtokeep itsorientation fixed when thismirror ismoved.
+5.2Adjustment oftheSample Mirror with theACTAM.
+There isonly onemirror MaintheVgeometry. ButintheWgeometry,
+there aremirrors Ma'andMs(shown infig. 7).Thelength CD2isequal tothe
+length CD2'when theVgeometry andtheWgeometry areinterchanged since Ma,
+Ma',andMsaremounted onthesame holder.
+
+5.2a Themirror MT'intheVgeometry isshown infigure 7.Thecenter rays
+from theACTAM arereflected toD2onthemirror Ma.Theangle Iin
+figure 7must belarger than theangle ainfigure 5sothat themirrors,
+MT'andMT,donotblock thesource beam from S .
+5.2b Themirror MTispositioned such that itisperpendicular tothecollimated
+beam which comes from theautocollimator telescope andiseither folded
+bythemirror Ma,orbythecombination ofmirror Ma'andthesample Ms.
+This will occur when thetwobright spots coincide.
+5.2c When thetwobright spots coincide, thebeam direction andthebeam path
+forthefolding mirrors MT'andMTareunchanged when theVgeometry and
+Wgeometry areinterchanged. Ifthetwobright spots donotcoincide,
+themovement error ofthemechanical mount oftheV-Waccessory isthe
+cause. Therefore, theadjustment ofthemechanical mount oftheV-W
+accessory must bemeticulous inorder toachieve high accuracy specular
+reflectance measurements.
+5.3 Angular accuracy oftheV-Waccessory with ACTAM.
+IftheVgeometry andtheWgeometry areinterchanged without using the
+ACTAM tomonitor andtoadjust their positions, onecannot assess howmuch error
+inthereflectance Rsisduetoposition errors. After alignment oftheV-W
+accessory inthesample compartment oftheIRspectrophotometer with theACTAM
+iscompleted, measurement ofthereflectance Rsofthespecular sample according
+toeq(3)canbeperformed andtheerror inRsduetomisalignment isknown.
+IfMaintheVgeometry istilted byanangle 15,thereflected light isrotated
+byanangle 2fi. Theautocollimator telescope hasaresolution of10sofarc
+sothat thebeam direction passing through theaccessory andinto theinterior
+optical system isaccurate to10/2 or5sofarc.
+
+6.UNCERTAINTY ANDRESULTS
+After theV-Waccessory wasoperational, tests were performed using
+anelectroplated goldmirror Standard Reference Material (SRM) No.16which has
+beencertified from 0.6to2.5 /zmc3k]
+,andatestaluminum mirror. Theabsolute
+reflectance ofthegoldmirror SRMwasmeasured between thewavelength 2/zmto
+22.22 /xm.Thetestaluminum mirror (Ms)isnottobeconfused with thealuminum
+mirror (Ma)which isused asapart oftheV-Waccessory. Besides being used
+tocompare attwowavelengths, thegold mirror SRMwasalso used toevaluate
+setup andalignment errors. Thetestaluminum mirror wasused todetermine the
+error caused bymisalignment between theVandWgeometries, andtheerror caused
+bynonuniformity oftheother aluminum mirror (Ma)used intheVandWgeometries
+tomeasure thegoldmirror SRM. Themeasurements aremade inaconvergent beam
+with thecentral rayincident atanangle of12.8 degrees. The"equivalent f/no"
+(image distance divided bymirror diameter) is4.5.
+6.1Alignment error oftheV-Waccessory
+Fourpairs ofspectral reflectance measurements ofthegoldmirror SRMwere
+made. Each pair consists ofonevalue with thepolarizer (Pinfig. 1)inthe
+0°position, Randtheother value with thepolarizer inthe90°position, R90-
+TheV-Waccessory wasthen removed from thesample compartment after thefour
+pairs were measured (Setup 1) .TheV-Waccessory wasinserted again andfour
+more pairs ofmeasurements (Setup 2)were made after theV-Waccessory was
+realigned. Theresults areshown intable 1.There wasasystematic difference
+between themeasurements resulting from thetwoalignments. This systematic
+difference wasattributed tothefact that thelight beam isnotperfectly
+uniform andtheslits which openandclose depending onthesensitivity function
+ofthespectrophotometer, maynotreproduce theexact settings.
+8
+
+Foreach Setup, thefourvalues ofspectral measurements foreach
+polarization were averaged togive theRvalues intable 1.Theindividual
+pairs ofvalues forthe 0°and90°polarizations forSetups 1and 2were
+averaged toyield RxandR2with standards deviations ARXandAR2.Rxand
+R2with respective standard deviations, AR±andAR2areshown intable 2.The
+value |RX-R2|/2represents themaximum difference from theaverage, andisan
+upper bound forthesystematic error (3a) fortheaverage ofSetup 1andSetup
+2,(R1+R2)/2. Thetotal uncertainty, ART,isdiscussed below.
+6 .2Uncertainty
+Factors which were considered intheerror analysis were thealignment
+error after insertion oftheV-Waccessory, angle sensitivity asdetermined by
+theACTAM, linearity, stray light, wavelength errors, scattering, random
+uncertainty, andnonuniformity ofthesmall aluminum mirror used inthe
+measurements.
+From section 6.1, thewhole V-Waccessory alignment uncertainty is
+estimated by|R1-R2|/2intable 2(3a).
+Theangle sensitivity uncertainty wasestimated bymeasuring thetest
+aluminum mirror with adeliberate misalignment oftheACTAM. Amisalignment of
+onespot diameter intheACTAM intheup,down, left andright directions
+caused variations of0.00077, 0.00028, 0.00001, and0.00029 inRwhen compared
+tothealignment spot centered. Forthis test Rwasagain measured byfour
+pairs ofRandR90foreach condition i.e., centered down, left, andright.
+Therefore upper bounds forthevertical uncertainty were estimated tobe
+0.0008(3a) andthelateral uncertainty wasestimated as0.0003(3a). This test
+wasdone at1000 cm"1or10/zmwavelength.
+Thelinearity wasmeasured bythedouble aperture method [2]. The
+reflectances ofthegold andtest aluminum mirrors arehigher than 0.98. There
+islittle error caused bynonlinearity ,since thesignal intheVgeometry is
+very near tothesignal intheWgeometry. This uncertainty wasestimated to
+be0.00013(3a).
+Instrumental stray light andwavelength errors werenegligible since these
+mirrors arespectrally neutral inthemidinfrared range.
+
+Quality mirrors areknown toscatter light several orders ofmagnitude less
+than themain specular component andtheerror duetoscattering isassumed to
+benegligible.
+Thestandard error (standard deviation ofthemean) forRxandR2was
+calculated from thefour pairs ofpolarized measurements.
+4
+SE=[S (Rji-R)2]/[n(n-l)]1/2
+i=l
+with n=4and j=1or2,
+andstandard error fortheaverage Rispropagated as:
+SE=(1/2) [(SE)1Z
++(SE)22
+]1/2
+where (SE)Xand (SE)2arethestandard errors calculated above. Three times
+SEistherandom uncertainty with aconfidence level of99.7%.
+Theimage oftheilluminating beam isreversed fortheVandWgeometries.
+Therefore, ifthesmall aluminum mirror isnonuniform, anerror isintroduced.
+This error wasestimated byrotating thesmall aluminum mirror 180° about its
+ownaxis andcomparing signals at0°and180°. Therange was0.00020, andthis
+wastaken tobeanestimate oftheuncertainty (3a).
+These uncertainties were added inquadrature (square root ofthesumof
+squares) with theresult ARTintable 2.ARTvaries between 0.0014 to0.0024
+inthewavelength range of2to22.22 /zm. Theuncertainty ofinstruments which
+donotuseACTAM aretypically 0.01 to0.02.
+6.3 Comparison with previously published values.
+Twovalues for12.8degree incidence inparenthesis intable 2result from
+interpolation from values at6°and30°angle ofincidence fortheSRMNo. 16
+gold mirror. Theagreement iswithin thecombined uncertainty. Thevalues for
+afreshly evaporated quality gold coating, which arealways greater than those
+foranelectroplated mirror, serve asanupper bound andareshown intable 3
+forthiswavelength region. [5]
+7 .SUMMARY
+Ithasbeen shown that theACTAM canbeused toposition theVgeometry
+andWgeometry inavery reproducible way. Therefore, oneofthemostuncertain
+10
+
+features ofthis type ofmeasurement isreduced andquantified. Anexample of
+measuring agoldmirror standard gives results within thecombined uncertainties.
+Finally, theuncertainty ofthemeasurements ofthegoldmirror SRMusing this
+reflectance accessory iscalculated andshown tobeless than 0.0025 atall
+wavelengths tested from 2to22/zm.
+8.
+REFERENCES
+[1] Strong, J.,Procedures inExperimental Physics Prentice Hall, Inc.,
+Englewood Cliffs, NJ1938. p.376
+[2] Mielenz, K.D.,andEckerle ,K.L. ,"Spectrophotometer Linearity Testing
+Using theDouble Aperture Method," Appl .Opt. 11(10) (Oct. 1972).
+[3] Weidner, V. R. and Hsia, J. J. "NBS Specular Reflectometer-
+spectrophotometer, "Appl. Opt. 19(8)(April 1980).
+[4] NIST Certificate forStandard Reference Material (SRM) 2011.
+[5] Hass, G.inKingslake, ed. "Applied Optics andOptical
+Engineering," vol.Ill, pp.309-330, Academic Press, Inc., NewYork, NY
+(1965).
+9.
+ACKNOWLEDGMENT
+Thiswork waspartially supported bytheElectro-Optics Working Group
+oftheCalibration Coordination Group (CCG) oftheU.S.Military Services.
+11
+
+Table 1.Measured specular reflectance at12.8° ofgold mirror SRMNo.
+16fortwoorientations ofthepolarizer fortwoSetups ofthereflectance
+attachment. Eachvalue istheaverage offour independent runs.
+Setup
+1Setup
+2Setup
+1Setup
+2
+No. f(cm_1
+) A(/zm) R:90
+^9
+1. 5000 2.000
+2. 4800 2.083
+3. 4600 2.174
+4. 4400 2.273
+5. 4200 2.381
+6. 4000 2.500
+7. 3200 3.125
+8. 2800 3.570
+9. 2000 5.000
+10. 1500 6.666
+11. 1000 10.00
+12. 800 12.50
+13. 700 14.30
+14. 500 20.00
+15. 400 22.220.9831
+0.9822
+0.9824
+0.9828
+0.9828
+0.9828
+0.9847
+0.9847
+0.9870
+0.9868
+0.9879
+0.9889
+0.9890
+0.9890
+0.9900.9855 .9819
+.9862 .9832
+.9864 .9833
+.9860 .9832
+.9857 .9836
+.9868 .9839
+0.,9884 0,.9850
+0,.9883 0,.9852
+0.,9879 0,.9870
+0,,9885 0,,9878
+0,,9890 0,,9879
+0..9915 0,,9888
+0,.9923 0,,9896
+0.,9908 0,9893
+0.9931 0.98980.9865
+0.9873
+0.9868
+0.9871
+0.9873
+0.9880
+0.9883
+0.9889
+0.9895
+0.9895
+0.9897
+0.9934
+0.9939
+0.9917
+0.9938
+12
+
+Table 2.RxandR2arethespecular reflectances at12.8° ofthegoldmirror
+SRMNo. 16fortheaverage ofthepaired combinations of0°and 90°
+polarizations forSetups 1and 2.ARXandAR2aretheir standard deviations.
+(R1-R2)/2isthemagnitude ofthesystematic difference from theaverage
+(R1+R2)/2. ARTisthetotal uncertainty asdefined insection 5.Thetwo
+values inparenthesis aretaken from thecertificate forNIST SRM2011.
+No. »/(cm" )A(/an) Ri ARi R2 AR2 |Ri-R 21/2 (R1+R2)/2 ART
+1. 5000 2.000 0.9825 0.00030 0.9860 0.00010 0.0017 0.9843
+(0.9812)0.0023
+2. 4800 2.083 0.9827 0.00050 0.9867 0.00053 0.0020 0.9847 0.0024
+3.4600 2.174 0.9828 0.00063 0.9866 0.00022 0.0022 0.9847 0.0020
+4. 4400 2.273 0.9830 0.00063 0.9866 0.00059 0.0018 0.9848 0.0023
+5. 4200 2.381 0.9832 0.00078 0.9865 0.00062 0.0017 0.9849 0.0022
+6. 4000 2.500 0.9834 0.00020 0.9874 0.00038 0.0020 0.9854
+(0.9803)0.0023
+7. 3200 3.125 0.9848 0.00034 0.9883 0.00076 0.0018 0.9866 0.0022
+8.. 2800 3.570 0.9850 0.00074 0.9886 0.00079 0.0018 0.9868 0.0024
+9. 2000 5.000 0.9870 0.00022 0.9887 0.00026 0.0008 0.9878 0.0014
+10. 1500 6.667 0.9873 0.00018 0.9891 0.00034 0.0009 0.9882 0.0014
+11. 1000 10.00 0.9879 0.00088 0.9894 0.00042 0.0008 0.9887 0.0016
+12. 800 12.50 0.9888 0.00044 0.9923 0.00067 0.0017 0.9906 0.0022
+13. 700 14.30 0.9893 0.00036 0.9931 0.00037 0.0019 0.9912 0.0023
+14. 500 20.00 0.9891 0.00031 0.9913 0.00076 0.0011 0.9902 0.0017
+15. 450 22.22 0.9899 0.00065 0.9935 0.00036 0.0018 0.9917 0.0022
+13
+
+Table 3.Reflectance values forafreshly evaporated gold coating [Ref. 4]
+A(/im) R(%)
+2 99.1
+3 99.3
+4 99.4
+5 99.4
+6 99.4
+7 99.4
+8 99.4
+9 99.4
+10 99.4
+15 99.4
+20 99.4
+14
+
+4-1
+QJX
+rC QJ
+4-1 4-1
+42 QJ
+4-142
+•H 4-1
+[5
+(2
+$j•H
+HT3O QJ
+<Jc
+•H
+0)M-l
+X! OJ
+4-113
+00 QJ
+a>-i
+•H ccj
+SOCO
+434-1
+COa
+QJMe
+QJ QJ
+4-1.H
+(1)QJ
+eo>»
+4-1 QJ
+oA!
+4=
+(HiQJo42uH
+4J
+CJ
+CU•
+P,!^
+C/> !-i
+4-1
+QJ QJ
+4=e
+4-1o
+QJm00
+o 1
+es6
+cdT3
+J-i C2
+00 cd
+CO
+•H>»Qu
+4-1
+i-\ QJ
+cd
+CJO
+•H QJ
+4-1CJ
+P.O>
+p
+CJ)H
+15
+
+CD
+43u •
+cg
+•H
+c
+cn•H
+•U
+c'O
+•H CD
+Cfia CO
+a)H j-i
+CO(X
+CJXH Q)
+4J
+•H 0)
+H V-i
+CJ CO
+t>0 CO
+ac
+•Ho
+13•H
+OW
+43c
+in 0)
+e
+e•H
+cOT3
+>-<
+GO CD
+CO43
+•HH
+T3
+rH .
+«Mo CD
+•H4J
+4-1 0)aSoo
+4-1uo
+C43
+0)Q*
+rHO
+crjU
+>4J
+•Ha
+3 cd
+cra
+flj CO
+CN
+S3oH
+16
+
+I
+E
+E
+CO
+i
+somm
+/
+S0-5mm
+EO
+FIGURE 3.Slit andlight beam atpoint EI
+E
+E
+O
+17
+
+FIGURE 4.TheVandWgeometries with angle ofincidence a.
+18
+
+•u•
+•H J-i
+^(U
+4-)
+W0)
+4->Sao
+CO 4-)no
+a)x:
+o
+S-i
+< <uhau en<
+JZ4-1
+4J
+5s-H
+00o
+o
+encO
+B3
+CO IU>
+60
+CO<D
+•H43QJ->
+OM
+fX4
+19
+
+UJ
+>-
+CM
+co
+•H<
+•u
+CJ0)
+COrH
+4-> CO
+C
+•HC
+CO
+a;
+O^5o
+a;a)
+iH4J
+OCO
+CJ
+OX.
+4-J 4-1
+< J5
+<!
+VO
+W
+Pi
+OM
+Pn
+20
+
+FIGURE 6B. Field ofview ofautocollimator telescope;
+"a"isthereference bright spot and
+"b"isthereflected bright spot.
+21
+
+FIGURE 7.Diagram showing ACTAM with mirrors
+intheVandWgeometries.
+22
+
+APPENDIX A:ADJUSTMENT OFMIRROR HOLDER
+Mirror Ma'andsample Msareheld ontwosides ofthesameholder (see
+fig. Al).
+Theprocedures forchecking andadjusting parallelism ofMa'andMsareas
+follows:
+(a)Atest arrangement (See fig. A2) issetupwith mirrors Kx,K2,K3and
+autocollimator telescope (ACT) without Ma'andMs.Thebeam from the
+ACT isreflected frommirrors Kx,K2andK3andthenback totheACT
+forming onebright spot atthecenter ofthefield ofview oftheACT
+inaddition tothereference spot. This test arrangement isshown in
+figure A2.
+(b)Next, theholder with mirrors Ma'andMsisplaced inthebeam path of
+thetest arrangement (See fig. A2)with thecoated surface ofMs
+against theholder. Theholder isthen adjusted until Msis
+perpendicular tothebeam from K3.Theimage spot reflected byMsand
+bymirrors K3,K2andKxissuperimposed onthereference spot atthe
+center ofthefield ofview oftheACT.
+(c)After Msisremoved, thebeam from theACTisdirected toMa'.This
+beam isreflected byMa'back totheACT. Ma'isadjusted (See fig.
+Al)sothat theimage spot issuperimposed onthereference spot also.
+ThusMa'isparallel toMssince both images aresuperimposed onthe
+reference spot.
+23
+
+FIGURE Al. Mirrors M'andMmounted onholder,3 s
+24
+
+K3
+M
+ACTK2
+FIGURE A2. Arrangement formaking M'parallel toM
+a. S
+25
+
+INSTRUCTIONS
+FORM NBS-114A: BIBLIOGRAPHIC DATA SHEET. This bibliographic data sheet meets thestandards
+adopted forusebyallU.S.Government agencies. Itisneeded forNTIS processing andmustaccompany all
+NBS papers, those appearing innongovernmental media aswellasthose inNBSseries, since allreports of
+NBS technical work arenormally entered intotheNTIS system. For allGPO publications, itbecomes an
+integral partofthedocument and iswidely used bylibrarians andabstractors.
+Items 1,2—Complete ifinformation isavailable; otherwise Publ ications Office willcomplete later. If
+non-NBS publication, state "see item 10"(En;er other agency sponsor's report number if
+requested todoso,andenterN8SIR number under item 2).
+Item 3 —Complete ifknown; otherwise Publications Office willcomplete.
+Items 4,5-Complete asshown onmanuscript. When NBS-II4A isresubmitted along withNBS-266,
+following publication ofnon-NBS media papers, these items must agree withpublished paper.
+Item 6 —IfnotNBS, blank outandenter Grantee/Contractor name and address, or ifperformed
+jointly, show both.
+Item 7 —Complete when applicable.
+Item 8 —Enter "Interim," "Final," orperiod covered.
+Item 9 —Enter allsponsors' names andaddresses. Include NBS ifalso asponsor.
+Item 10 —Enter other relevant information, i.e., related orsuperseded documents. Alsoused by
+Publications Office forLibrary ofCongress catalog number, andentry ofnon-N BSmedia
+citation upon receipt ofForm NBS-266 from author. Check block ifappropriate andattach
+SFI85.
+Item 11,12—Prepare abstract andkeywords with special care. These arepublished separately byNBS, NTIS,
+and other bibliographic services, and arevital elements inguiding readers toyour paper.
+Thekeywords will beused asentries inasubject index. SeeNBSCommunications Manual
+foradditional guidance.
+Item 13 —Indicate "Unlimited" —foropen-literature documents cleared underNBS editorial procedures,
+or"For official distribution. Donotrelease toNTIS" —forlimited, restricted, orneed-to-
+know material (SeeCommunications Manual). Publications Office willmark appropriate
+"order" boxandcomplete Stock Number when known.
+Items 14,15-Leave blank. Tobecompleted byPublications Office orcallPrinting andDuplicating for
+NBSIR's.
+FC*M NBS-1 14A(REV 1184) USCOMMOC 85-6006
+
+FOOMNBS-1MA IREV11gj|
+U.S.DEPT. OFCOMM.
+BIBLIOGRAPHIC DATA
+SHEET (See instructions;1.PUBLICATION OR
+REPORT NO.
+NIST/TN-12802.Performing Organ. Report No. 3.Publication Date
+August 1990
+4.TITLE ANDSUBTITLE
+Absolute Specular Reflectometer with anAutocolliraator Telescope and
+Auxiliary Mirrors
+5.AUTHOR(S)
+TieMing Wang, Kenneth L.Eckerle, Jack. J.Hsia
+6.PERFORMING ORGANIZATION (Ifjoint orother thanNBS. seeinstruct/on s)
+NATIONAL INSTITUTE OFSTANDARDS ANDTECHNOLOGY
+(formerly NATIONAL BUREAU OFSTANDARDS)
+U.S.DEPARTMENT OFCOMMERCE
+GAfTHERSBURCL MD208997.Contract/Grant No.
+8.Type ofReport &Period Covered
+Final
+9.SPONSORING ORGANIZATION NAMEANDCOMPLETE ADDRESS (Street. City, State, ZIP)
+SAME ASITEM #6
+10.SUPPLEMENTARY NOTES
+Document describes acomputer program; SF-185, FlPS Software Summary, isattached.
+11.ABSTRACT (A200-word orless factual summary ofmost significant information. Ifdocument includes asignificant
+bibliography orliterature survey, mention ithere)
+TheStrong method formeasuring reflectance isused inmany laboratories.
+However, anuncertainty intheangular position ofthesample canlead tolarge
+errors. Anovel useofanautocollimator telescope with twoauxiliary mirrors
+(ACTAM) canreduce thisangular uncertainty andlead tomore accurate measurement
+ofreflectance. Theinstrumentation, itsadjustment, measurement procedure,
+results, anduncertainties arediscussed. Thetotal uncertainty for the
+reflectance measurement ofagoldmirror wasfound tobeless than 0.0025 over
+thewavelength region 2to22nm.
+12.KEYWORDS (Six totwelve entries; a/phobeuco/ order; capitalize onlyproper names; andseparate <eywords bysemicolons)
+alignment; autocollimator telescope; auxiliary mirrors; specular (regular)
+reflection; strong (vw)method; uncertainty
+13.AVAILA8ILITY
+!_XjUnlimited
+[~ForOfficial Distribution. DoNotRelease toNTIS
+1X^Order From Superintendent ofDocuments. U.S.Government Printing Office, Washington, DC
+20402.
+AOrder From National Technical Information Service (NTIS), Springfield, VA 2216114.NO.OF
+PRINTED PAGES
+31
+15.Price
+USCOMM 0C856006
+
+
+
+
+NIST Technical Publications
+Periodical
+Journal ofResearch oftheNational Institute ofStandards andTechnology —Reports NIST research
+anddevelopment inthose disciplines ofthephysical andengineering sciences inwhich theInstitute
+isactive. These include physics, chemistry, engineering, mathematics, andcomputer sciences.
+Papers cover abroad range ofsubjects, withmajor emphasis onmeasurement methodology and
+thebasic technology underlying standardization. Also included from time totime aresurvey articles
+ontopics closely related totheInstitute's technical and scientific programs. Issued sixtimes ayear.
+Nonperiodicals
+Monographs —Major contributions tothetechnical literature onvarious subjects related tothe
+Institute's scientific andtechnical activities.
+Handbooks —Recommended codes ofengineering andindustrial practice (including safety codes) de-
+veloped incooperation with interested industries, professional organizations, andregulatory bodies.
+Special Publications —Include proceedings ofconferences sponsored byNIST, NIST annual reports,
+andother special publications appropriate tothisgrouping such aswall charts, pocket cards, and
+bibliographies.
+Applied Mathematics Series—Mathematical tables, manuals, andstudies ofspecial interest tophysi-
+cists, engineers, chemists, biologists, mathematicians, computer programmers, andothers engaged in
+scientific andtechnical work.
+National Standard Reference Data Series—Provides quantitative dataonthephysical andchemical
+properties ofmaterials, compiled from theworld's literature and critically evaluated. Developed un-
+deraworldwide program coordinated byNIST under theauthority oftheNational Standard Data
+Act(Public Law 90-396). NOTE: TheJournal ofPhysical andChemical Reference Data(JPCRD)
+ispublished quarterly forNIST bytheAmerican Chemical Society (ACS) andtheAmerican Insti-
+tuteofPhysics (AIP). Subscriptions, reprints, andsupplements areavailable fromACS, 1155 Six-
+teenth St.,NW., Washington, DC20056.
+Building Science Series—Disseminates technical information developed attheInstitute onbuilding
+materials, components, systems, andwhole structures. The series presents research results, test
+methods, andperformance criteria related tothestructural andenvironmental functions andthe
+durability andsafety characteristics ofbuilding elements andsystems.
+Technical Notes—Studies orreports which arecomplete inthemselves butrestrictive intheir treat-
+ment ofasubject. Analogous tomonographs butnotsocomprehensive inscope ordefinitive in
+treatment ofthesubject area.Often serve asavehicle forfinal reports ofwork performed atNIST
+under thesponsorship ofother government agencies.
+Voluntary Product Standards—Developed under procedures published bytheDepartment ofCom-
+merce inPart 10,Title 15,oftheCode ofFederal Regulations. Thestandards establish nationally
+recognized requirements forproducts, andprovide allconcerned interests with abasis forcommon
+understanding ofthecharacteristics oftheproducts. NIST administers thisprogram asasupplement
+totheactivities oftheprivate sector standardizing organizations.
+Consumer Information Series—Practical information, based onNIST research andexperience, cov-
+ering areas ofinterest totheconsumer. Easily understandable language and illustrations provide use-
+fulbackground knowledge forshopping intoday's technological marketplace.
+Order theaboveNIST publications from: Superintendent ofDocuments, Government Printing Office,
+Washington, DC20402.
+Order thefollowing NIST publications —FIPSandNISTIRs—from theNational Technical Information
+Service, Springfield, VA22161.
+Federal Information Processing Standards Publications (FIPSPUB)—Publications inthisseries col-
+lectively constitute theFederal Information Processing Standards Register. TheRegister serves as
+theofficial source ofinformation intheFederal Government regarding standards issued byNIST
+pursuant totheFederal Property andAdministrative Services Actof1949 asamended, PublicLaw
+89-306 (79Stat. 1127), andasimplemented byExecutive Order 11717 (38FR12315, datedMay 11,
+1973) andPart6ofTitle 15CFR(Code ofFederal Regulations).
+NIST Interagency Reports (NISTIR)—Aspecial series ofinterim orfinal reports onwork performed
+byNIST foroutside sponsors (both government andnon-government). Ingeneral, initial distribu-
+tion ishandled bythesponsor; public distribution isbytheNational Technical Information Service,
+Springfield, VA22161, inpaper copy ormicrofiche form.
+
+U.S.Department ofCommerce
+National Institute ofStandards andTechnology
+(formerly National Bureau ofStandards)
+Gaithersburg, MD20899
+Official Business
+Penalty forPrivate Use$300

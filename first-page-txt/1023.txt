@@ -1,0 +1,172 @@
+Userid: CPM Schema: instrx Leadpct: 100% Pt. size: 9 Draft  Ok to PrintAH XSL/XML Fileid: … orm-1023/202412/a/xml/cycle04/source (Init. & Date) _______
+Page 1 of 41  13:48 - 7-Jan-2025
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Form 1023
+(Rev. December 2024)
+Application for Recognition of Exemption Under Section 501(c)(3) of the Internal 
+Revenue Code
+Section references are to the Internal Revenue 
+Code unless otherwise noted.
+Contents Page
+Future Developments ............ 1
+Overview of Organizations 
+Described in Section 501(c)
+(3) ..................... 1
+General Instructions ............. 2
+Answers .................... 3
+Purpose of Form ............... 3
+What T o File .................. 3
+When T o File ................. 4
+Filing Assistance ............... 4
+Signature Requirements .......... 4
+Authorized Representative ........ 4
+Public Inspection ............... 5
+Foreign Organizations ........... 5
+Specific Instructions ............. 6
+Part I. Identification of Applicant ..... 6
+Part II. Organizational Structure ..... 6
+Part III. Required Provisions in 
+Y our Organizing Document ..... 7
+Part IV . Y our Activities ............ 8
+Part V . Compensation and Other 
+Financial Arrangements ...... 10
+Part VI. Financial Data .......... 11
+Part VII. Foundation 
+Classification ............. 14
+Part VIII. Effective Date .......... 15
+Part IX. Annual Filing 
+Requirement ............. 15
+Part X. Signature .............. 16
+Schedule A. Churches .......... 16
+Schedule B. Schools, Colleges, 
+and Universities ........... 17
+Schedule C. Hospitals and 
+Medical Research 
+Organizations ............. 18
+Schedule D. Section 509(a)(3) 
+Supporting Organizations ..... 20
+Schedule E. Effective Date ....... 22
+Schedule F . Low-Income Housing ... 23
+Schedule G. Successors to Other 
+Organizations ............. 23
+Schedule H. Organizations 
+Providing Scholarships, 
+Fellowships, Educational 
+Loans, or Other Educational 
+Grants to Individuals and 
+Private Foundations 
+Requesting Advance Approval 
+of Individual Grant 
+Procedures .............. 23
+Appendix A: Sample Conflict of 
+Interest Policy ............. 26
+Appendix B: States With Statutory 
+Provisions Satisfying the 
+Requirements of Internal 
+Revenue Code Section 
+508(e) .................. 28Contents Page
+Appendix C: Glossary of T erms .... 30
+Appendix D: National T axonomy of 
+Exempt Entities (NTEE) 
+Codes ................. 38
+Index ..................... 41
+Note. Keep a copy of the completed Form 
+1023 for your permanent records.
+Future Developments
+For the latest information about 
+developments related to Form 1023 and 
+its instructions, such as legislation 
+enacted after they were published, go to 
+IRS.gov/Form1023 .
+What's New
+Organizations requesting recognition of 
+tax-exempt status under section 501(c)(3) 
+must complete and submit their Form 
+1023 (or Form 1023-EZ, if eligible) 
+applications electronically (including 
+paying the correct user fee) using Pay.gov .
+Continuous-use form and instructions. 
+Form 1023 and these instructions have 
+been converted from an annual reversion 
+to continuous use. Use these instructions 
+for tax year 2024 and subsequent years 
+until a superseding revision is issued.
+Reminder
+Don't include social security numbers 
+on publicly disclosed forms.  Because 
+the IRS is required to disclose approved 
+exemption applications and information 
+returns, don't include social security 
+numbers on this form. Documents subject 
+to disclosure include supporting 
+information filed with the form and 
+correspondence with the IRS about the 
+filing.
+Phone Help
+If you have questions and/or need help 
+completing Form 1023, please call 
+877-829-5500. This toll-free telephone 
+service is available Monday through 
+Friday.
+Email Subscription
+The IRS provides a subscription-based 
+email service for tax professionals and 
+representatives of tax-exempt 
+organizations. We send subscribers 
+periodic updates regarding exempt 
+organization tax law and regulations, 
+available services, and other information. 
+T o subscribe, visit IRS.gov/Charities .How To Get Forms and 
+Publications
+Internet. Y ou can access the IRS website 
+24 hours a day, 7 days a week, at IRS.gov 
+to do the following.
+•Download forms, instructions, and 
+publications.
+•Order IRS products online.
+•Research your tax questions online.
+•Search publications by topic or 
+keyword.
+•Use the online Internal Revenue Code, 
+regulations, or other official guidance.
+•View Internal Revenue Bulletins (IRBs) 
+published since 1995.
+•Sign up at IRS.gov/Charities-Non-
+Profits  to receive local and national tax 
+news by email.
+Tax forms and publications. Y ou can 
+download or print all of the forms and 
+publications you may need at IRS.gov/
+FormsPubs . Otherwise, you can go to 
+IRS.gov/OrderForms  to place an order and 
+have forms mailed to you. Y ou should 
+receive your order within 10 business 
+days.
+Overview of Organizations 
+Described in Section 
+501(c)(3)
+How To Request Recognition of 
+Tax-Exempt Status Under 
+Section 501(c)(3)
+Section 501(c)(3) describes organizations 
+organized and operated exclusively for 
+religious, charitable, scientific, testing for 
+public safety, literary, or educational 
+purposes, or to foster national or 
+international amateur sports competition, 
+or for the prevention of cruelty to children 
+or animals. Unless an exception applies, 
+an organization must file Form 1023 or 
+Form 1023-EZ (if eligible) to obtain 
+recognition of exemption from federal 
+income tax under section 501(c)(3). Y ou 
+can find information about eligibility to file 
+Form 1023-EZ at IRS.gov/Charities .
+Organizations not required to 
+obtain recognition of exemption. The 
+following types of organizations may be 
+considered tax exempt under section 
+501(c)(3) without filing Form 1023 (or 
+Form 1023-EZ).
+Instructions for Form 1023 (Rev. 12-2024)  Catalog Number 17132z
+Jan 7, 2025 Department of the T reasury  Internal Revenue Service   www.irs.gov

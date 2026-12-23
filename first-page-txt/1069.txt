@@ -1,0 +1,67 @@
+RESEA RCH ARTICL E
+Onthedevelopment ofgestural organization:
+Across-sectional study ofvowel-to-vowel
+anticipatory coarticulation
+Elina Rubertus1*,Aude Noiray1,2
+1Department ofLinguistics, University ofPotsdam, Potsdam, Germany ,2Haskins Laboratorie s,New
+Haven, Connec ticut, United States ofAmerica
+*rubertus @uni-potsd am.de
+Abstract
+Inthefirstyears oflife,children differ greatly from adults inthetemporal organization oftheir
+speech gestures influent language production. However, dissent remains astothematura-
+tional direction ofsuch organization. The present study sheds new light onthisprocess by
+tracking thedevelopment ofanticipatory vowel-to-vowel coarticulation inacross-sectional
+investigation of62German children (from 3.5to7years ofage) and13adults. Itfocuses on
+gestures ofthetongue, acomplex organ whose spatiotemporal control isindispensa blefor
+speech production. The goal ofthestudy was threefold: 1)investigate whether children as
+well asadults initiate thearticulation foratarget vowel inadvance ofitsacoustic onset, 2)
+testiftheidentity oftheintervocalic consonant matters andfinally, 3)describe age-related
+developments ofthese lingual coarticulatory patterns. Toachieve thisgoal, ultrasound ton-
+gueimaging was used torecord lingual movements andquantify changes incoarticulation
+degree asafunction ofconsonantal context andage. Results from linear mixed effects mod-
+elsindicate thatlikeadults, children initiate vowels' lingual gestures well ahead oftheir
+acoustic onset. Second, while theidentity oftheintervocalic consonant affects thedegree of
+vocalic anticipation inadults, itdoes notinchildren atanyage. Finally, thedegree ofvowel-
+to-vowel coarticulation issignificantly higher inallcohorts ofchildren than inadults. How-
+ever, among children, adevelopmental decrease ofvocalic coarticulation isonly found for
+sequences including thealveolar stop /d/which requires finer spatiotempor alcoordination
+ofthetongue's subparts compared tolabial andvelar stops. Altogether, results suggest
+greater gestural overlap inchild than inadult speech andsupport theview ofanon-uniform
+andprotracted maturation oflingual coarticulation calling forthorough considerations ofthe
+articulatory intricacies from which subtle developme ntaldifferences may originate.
+Introduction
+Inspoken language, speech segments overlap with each other. These coarticulatory effects
+have been detected intheacoustic output ofspeech aswell asintheshapes, positions, and
+movements oftheactive articulators ofspeech, thelips, thetongue, thevelum, and thelarynx
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 1/21a1111111111
+a1111111111
+a1111111111
+a1111111111
+a1111111111
+OPEN ACCESS
+Citation: Rubertus E,Noiray A(2018) Onthe
+developm entofgestural organization: Across-
+sectional study ofvowel-to- vowel anticipat ory
+coarticula tion.PLoS ONE13(9): e0203562. https://
+doi.org/10.13 71/journal.pone .0203562
+Editor: Marcus Perlman, University ofBirmingha m,
+UNITED KINGDOM
+Received: February 12,2018
+Accepted: August 22,2018
+Published: Septembe r14,2018
+Copyright: ©2018 Rubertus ,Noiray. Thisisan
+open access article distributed under theterms of
+theCreative Commons Attributio nLicense, which
+permits unrestricte duse,distribu tion,and
+reproduction inanymedium, provided theoriginal
+author andsource arecredited.
+Data Availabilit yStatement: Thedatasetis
+incorporated assupporting information.
+Funding: Thiswork wassupported bythe
+Deutsche Forschung sgemeinscha ftgrants nÊ:
+1098 and255676067. http://www .dfg.de. We
+arealsograteful forthesupport oftheDeutsche
+Forschungs gemeinschaft andOpen Access
+Publishing Fund ofUniversity ofPotsdam.
+Competing interests :Theauthors have declared
+thatnocompeting interests exist.

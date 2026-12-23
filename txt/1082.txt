@@ -1,0 +1,616 @@
+-vinngi Hureau o15tandards
+NBStaken from the library.
+TECHNICAL NOTE
+295
+DISCLOSURES ON:
+ATransrotor Engine,
+HighTemperature Platinum Resistance Thermometer,
+Dynamic Analog Correlation System, and
+Combination Metering andSafety Valve forFilling
+Sonde Ballons WithHydrogen(I
+W
+%
+)4
+Q1"
+\..^'
+:i^U.S.DEPARTMENT OFCOMMERCE
+National Bureau ofStandards
+
+THENATIONAL BUREAU OFSTANDARDS
+TheNational Bureau ofStandards^ provides measurement and technical information ser\ices
+essential totheefficiency and effectiveness ofthework oftheNation's scientists andengineers. The
+Bureau serves also asafocal point intheFederal Government forassuring maximum application of
+thephysical andengineering sciences totheadvancement oftechnology inindustry andcommerce. To
+accomplish thismission, theBureau isorganized intothree institutes covering broad program areas of
+research andservices:
+THEINSTITUTE FORBASIC STANDARDS . ..provides thecentral basis within theUnited
+States foracomplete andconsistent system ofphysical measurements, coordinates thatsystem with the
+measurement systems ofother nations, andfurnishes essential services leading toaccurate anduniform
+physical measurements throughout theNation's scientific community, industry, andcommerce. This
+Institute comprises aseries ofdivisions, each serving aclassical subject matter area:—Applied Mathematics —Electricity—Metrology—Mechanics—Heat—Atomic Physics—Physical
+Chemistry—Radiation Physics—Laboratory Astrophysics' —Radio Standards Laboratory,- which
+includes Radio Standards Physics andRadio Standards Engineering —Office ofStandard Refer-
+ence Data.
+THEINSTITUTE FORMATERIALS RESEARCH . ..conducts materials research andprovides
+associated materials services including mainly reference materials anddataontheproperties ofma-
+terials. Beyond itsdirect interest totheNation's scientists andengineers, this Institute yields services
+which areessential totheadvancement oftechnology inindustry andcommerce. This Institute isor-
+ganized primarily bytechnical fields:—Analytical Chemistry—Metallurgy—Reactor Radiations—Polymers—Inorganic Materials—Cry-
+ogenics-—Materials Evaluation Laboratory—Office ofStandard Reference Materials.
+THEINSTITUTE FORAPPLIED TECHNOLOGY ...provides technical services topromote the
+useofavailable technology and tofacilitate technological innovation inindustry andgovernment. The
+principal elements ofthis Institute are:—Building Research—Electronic Instrumentation —Textile andApparel Technology Center—
+Technical Analysis—Center forComputer Sciences andTechnology—Office ofWeights andMeas-
+ures—Office ofEngineering Standards Services— Office ofInvention andInnovation—Clearing-
+house forFederal Scientific andTechnical Information.*
+1Headquarters andLaboratories atGaithersburg, Maryland, unless otherwise noted; mailing address Washington, D.C.
+20234.
+2Located atBoulder, Colorado, 80302.
+3Located at5285 PortRoyal Road, Springfield, Virginia, 2215L
+
+UNITED STATES DEPARTMENT OFCOMMERCE •John T.Connor, Secretary
+NATIONAL BUREAU OFSTANDARDS •A.V.Astin, Director
+<^^TECHNICAL NOTE 295
+ISSUED OCTOBER 21,1966
+DISCLOSURES ON:
+ATransrotor Engine,
+HighTemperature Platinum Resistance Thermometer,
+Dynamic Analog Correlation System, and
+Combination Metering andSafety Valve forFilling
+Sonde Ballons WithHydrogen
+Editors: David Robbins andAlvin J.Englert
+NBS Technical Notes aredesigned tosupplement the
+Bureau's regular publications program. They provide a
+means formaking available scientific data thatareof
+transient orlimited interest. Technical Notes may be
+listed orreferred tointheopen literature.
+ForsalebytheSuperintendent ofDocuments, Government Printing Office
+Washington, D.C., 20402 -Price 25cents
+
+
+TABLE OFCONTENTS
+Title
+ATransrotor EngineAuthor Page
+Seymour Henig 1
+National Bureau ofStandards
+Vvashington, D.C.20234
+HighTemperature Platinum
+Resistance ThermometerLeslie A.Guildner
+Richard L.Anderson
+National Bureau ofStandards
+Washington. D.C.20234
+Dynamic Analog Correlation
+SystemRobert W.Hubbard
+Environmental Science
+Services Administration
+Boulder, Colorado 80301
+Combination Metering and William AA/.Richardson
+Safety Valve forFilling Weather Bureau
+Sonde Balloons withHydrogen Environmental Science
+Services Administration
+Washington, D.C.2091016
+111
+
+Thisbooklet presents descriptions anddrawings offourdevices,
+embodying interesting andunusual solutions toproblems frequently en-
+countered intheir respective fields: atransrotor engine, adynamic
+analog correlation system, ahightemperature platinum resistance ther-
+mometer, andacombination metering andsafety valve forfilling sonde
+balloons withhydrogen.
+Other disclosures onvarious subjects maybefound inNBS
+Technical Notes 237, 253, 263, 282and287.
+Allproperty rights inthedevices, methods, andsystems de-
+scribed intheabove disclosures, unless otherwise noted, havebeen
+retained bytheUnited States Government asrepresented bytheSecre-
+tary ofCommerce.
+Tech. Note No.295,October 14,1966
+iv
+
+ATRANSROTOR ENGINE
+Seymour Henig
+VIEW /^
+SECTION C-C
+Tiq~. 4-SECTION B-B
+Fij.:l
+SECTION D-D
+Fig:.
+Tech. Note No.295,October 14,1966
+1
+
+ATRANSROTOR ENGINE
+Seymour Henig
+COMPRESSION
+CHAMBBR
+COM.
+PRESS IONMIN.CHf^MBEfi -Mlhi
+INTAKE
+EXHAUSTEXP/^MStON
+MAX
+CH/iMBtR
+Fij.5 Fij6
+Tech. Note No.295,October 14,1966
+2
+
+ATRANSROTOR ENGINE
+Seymour Henig*
+This notedescribes anengine ofinherent rotational balance which
+retains theoperating characteristics ofafour-stroke cycle internal
+combustion reciprocating engine. Sine thekinematics oftheengine's
+mechanism feature simple rotation, with theabsence ofreciprocation,
+itmaybeconsidered tooperate onafour-phase cycle.
+Theengine employs twosets ofgerotor components 10,II(Fig. 5)
+and 12,13(Fig. 6)thatarepositioned incircular cavities 14and 15,
+respectively, inengine block 16(Fig. 1).Theinner gerotor compo-
+nents 10and12arekeyed toacommon shaft 17,buttosimplify the
+drawings thetwosets ofgerotor components areshown separate from
+their cavities. Each setisshown intwopositions ofrotation toshow
+thephase-limit chamber size relationship.
+Each inner rotorcomponent 10and12rotates onanaxiscoinci-
+dentwith theaxis ofrotation ofoutput shaft 17.Theaxis ofrotation
+oftheouter gerotor components 11and13aredesignated as20and 21,
+respectively, (Fig. 4)andarelocated onthecenter axis oftheir
+related cavities. Relative tothecenter oftheoutput shaft, theaxes
+oftheouter gerotor components aredisplaced 90°fromeach other.
+This 90°angular displacement isillustrative andnotarequirement.
+*
+Allrights intheengine described inthisNotehavebeen retained by
+Seymour Henig, subject toanonexclusive, irrevocable, royalty-free
+license totheGovernment withpower togrant licenses forallgovern-
+mental purposes.
+Tech. Note No, 295,October 14,1966
+3
+
+spark plug 30ismounted sothat itselectrodes haveaccess to
+transfer passageway 26.Sealbearings 24areshown symbolically.
+Acombustible mixture isfedtoinlet port 25(Fig. 2)byaconven-
+tional arrangement such asacarburetor, notshown. Rotation ofshaft
+17causes thefuel-air mixture tobedrawn through theport intoan
+enlarging chamber formed byopposing tooth spaces ofgerotor compo-
+nents 10and 11(Fig. 5).Thechamber attains maximum volume after
+180° ofrotation where theinlet portandtheintake phase end. Further
+rotation causes thischamber, intraversing thenext sector, toreduce
+involume. Because there isnovent inthissector ofcavity 14,the
+combustible mixture iscompressed. Thecompression phase ends after
+thechamber travels some degrees lessthan 360°, where, nearing its
+minimum volume, itreaches arcuate passageway 26and isvented
+through tocavity 15.Coincidentally, achamber formed bygerotor
+components 12and13starts toenlarge atthepassageway fromwhich
+thecharge isreceived.
+Thecharge isfired byspark plug 30approximately atthetime of
+thecompression chamber's minimum volume. Spark synchronization is
+notcritical since some ofeachcompressed charge remains inpassage-
+way26inastate ofcombustion andserves asapilot toignite thenext
+charge.
+Tech. Note 295,October 14,1966
+4
+
+Passageway 26ispositioned soastobeclosed ontheentry
+sidebythetrailing tooth ofgerotor component 11,which hasbounded
+thecompression chamber before thelatter' sreaching minimum volume.
+Ascombustion proceeds, andtends toincrease thecharge's pressure,
+itisrelieved ontheexitside ofthepassageway totheopening chamber
+formed bygerotor components 12and 13.This isthestart oftheex-
+pansion phase (Fig. 6)which continues until thechamber reaches the
+point ofmaximum enlargement after about 180° ofrotation. Here the
+chamber starts venting atthebeginning oftheexhaust port27(Fig. 3).
+Theexhaust phase proceeds while thechamber isreducing forapproxi-
+mately the180°remainder ofthisrotational cycle.
+Inthisway, afour-phase cycle foreach charge iscompleted
+aftertworevolutions. Each phase isperformed inanapproximate 180°
+increment; intake andcompression inachamber bound bygerotor
+components 11and 12,andexpansion andexhaust inacooperating
+chamber bound bygerotor components 12and 13.
+Tech. Note No.295,October 14,1966
+5
+
+HIGHTEMPERATURE PLATINUM RESISTANCE THERMOMETER
+Leslie A.Guildner
+Richard L.Anderson
+W:
+13/£^S£lh ,11 1Z 1hJ H
+/2V--^/£Fij.i
+(u^^:"^,\'z'^'^f<:/:}?:'^'}}u7^^ ^^^vA:////,y,i>>,^.'¥> :^ „v',v//'././///, '.'<//,,,' '/,,; .'{/„•'
+,','A-'^,','/, -%',',;W/, W,','S..:.'.:<'.<A176
+//,t,^f. ''.'.'........'...'.'. ..... ... .,...'— ....... ......'..'.... ...'.. .. . .'w
+^y•'/'•//>
+y//'////y/ ^///////////y^/////// //////////////////
+//y'/''~- •,'/J,•,/y/rrr. '.•//y/j,'ysy>/,': .^
+yyr^.^^
+:;'
+^7^,,16
+ZZ22ZZI2ZL16
+Tech. Note No. 295,October 14,1966
+
+HIGH TEMPERATURE PLATINUM RESISTANCE THERMOMETER
+Leslie A.Guildner
+Richard L.Anderson
+This isahigh precision platinum resistance thermometer capable of
+operating above theupper temperature limit (approximately 630°C)
+ofconventional platinum resistance thermometers.
+Asshown inFig. 1,'thethermometer comprises acoilform 10,a
+plurality ofinsulators 11andlinks 12,asheath 13,andheader 14,
+Thecoilform 10,shown indetail inFigs. 2,3,and 5,isa
+tubular ceramic member of"C"-shaped cross section. Aplurality of
+longitudinally-extending holes 15areprovided intheform 10,anda
+platinum wire 16isloosely threaded through theholes 15fromoneend
+ofthe"C"totheother endthereof. Bythisdesign, theplatinum
+wire 16issupported inastrain-free manner within asmall space, and
+theends ofthewire 16,where thelargest voltage drop occurs, are
+well-insulated fromeach other bythegaporbreak inthe'C"-shaped
+form 10.
+Theceramic material employed fortheform 10should have the
+following characteristics atelevated temperatures (above 630°G),
+Theresistivity oftheceramic should behigh toprovide good electrical
+insulation between adjacent parallel portions ofthewire 10,and
+between thewire 16andsheath 13;thedimensional stability ofthe
+ceramic should behigh toavoid stretching thewire 16;thethermal
+conductivity andthermal diffusivity oftheceramic should behigh to
+minimize temperature gradients along thewire 16andtominimize the
+time required toattain asteady state withrespect tothesurroundings;
+and, thematerial should notcontaminate theplatinum wire 16,nor
+require thepresence ofoxygen toprevent contamination thereof. This
+combination ofcharacteristics isapproached insintered high-purity
+beryllium oxide, which isthepreferred material forconstructing the
+form 10.
+Tech. Note No. 295,October 14,1966
+7
+
+Referring again toFig, 2,itwillbeseen thattheends ofthe
+platinum wire 16areeachconnected totwoleads 17,18(thecurrent and
+potential leads) intheconventional manner. These leads 17,18are
+carried bytheinsulator 11,which advantageously isidentical tothe
+coilform 10.Asshown inFig. 4,theleads 17and18aredisposed in
+pairs ofholes onopposite sides oftheairgapintheinsulator, to
+obtain themaximum electrical insulation between thetwopairs ofleads.
+Thecoilform 10andinsulator 11areconnected byalink 12,
+Fig. 2,comprising arodofalowthermal conductivity ceramic material,
+such assintered high-purity aluminum oxide. Theuseofsuch amaterial
+forthelink 12minimizes theconduction ofheatalong theaxis ofthe
+thermometer. Fig. 1.Toattach thelink 12tothemembers 10and 11,
+there areprovided twoceramic pins 19which extend through matching
+transverse holes inthemembers 10,11andthelink 12.
+From theforegoing itwillbeseen that thisthermometer iseasily
+assembled using units ofonly three ceramic parts, namely, the"C"-
+shaped members (10or11),thelinks 12andpins 19.These elements
+arelinked together toformanassembly ofanydesired length, with the
+assembly having sufficiently flexibility toavoid fracturing ofthe
+ceramics upon slight bending ofthesheath 13,Fig. 1.Theselected
+ceramic materials andshapes thereof aresuch thatthethermometer has
+favorable electrical andthermal behaviors.
+Tech. Note No.295, October 14,1966
+8
+
+DYNAMIC ANALOG CORRELATION SYSTEM
+Robert W.Hubbard
+1_J
+1
+\\/O o
+OJ~CVJM
+C5^2Oa.
+oj-*—
+^^-^
+M ^tu-^^ Qto
+tj XJ
+CVJ^^
+, cu
+It ^
+?^^
+X^0W)^
+iL
+t^
+Mi"•^?J
+?5^\Tm
+>o
+oj(05)0-*
+f^
+>-^ > 'T
+lO1
+^M
+)
+OQ>^
+//N ^<D
+^-./yr-
+V"\ >* .A7f^\ (^o-o ^^-^
+siMb T^ "><M
+^o
+ir>X M ^v,^V ^*"^
+\D ^Xr-J
+s?CM
+Tech. Note No.295,October 14,1966
+9
+
+DYNAMIC ANALOG CORRELATION SYSTEM
+Robert W.Hubbard
+-o-o,
+FROM
+FlOi.ax
+-J- r
+(^ySUMMING
+CIRCUIT
+DIFFERENCE
+CIRCUIT
+50,
+DlFfER.EMTML
+SERVO
+AMPLIFIER
+SERVO
+MOTOR.
+5Zax^by /^.
+SaUARlMQ
+CIRCUITCax-hby) a5
+PiVERaQING
+CIRCUIT
+4-7
+q^l) .ax-by^(aX'by) '^
+SaUARlNO
+CIRCUITAVERAQING
+CIRCUIT
+2„Z .u^Z^Zaa^-hbcry+2aba-xy^
+a^dr i-b^crS -ZabcTx'y 'xy
+2^2^ J,2^2 ^2(a"cr/-^bV/J
+61VARIABLE
+ATTENUATOR.A-ab C^^
+S3,
+DC.SOURCE
+.J_. POTENTIOMETER.
+7.
+Fij.Z5P-SUMaOD
+DIFFERENCE
+CIRCUIT
+7A-^
+<Txy
+RECORDER
+35
+Tech. Note No. 295,October 14,1966
+10
+
+DYNAMIC ANALOG CORRELATION SYSTEM
+Robert ^A/.Hubbard
+Thissystem maybeused toobtain thecorrelation between twotime-
+varying signals. This relationship isfound continuously and isnormal-
+izedautomatically.
+Consider tworandom orperiodic signals, bothfunctions oftime,
+2 2
+x(t)and y(t)andbothmean zero signals Letaandarepresent theX y
+variances ofxand y,respectively, andaandathestandard devia-
+tions. Then, thevariance ofthedifference ofxandyandthevariance
+oftheirsumareasfollows:
+(J'=a^+a^ -2paa (1)x-y Xy Xy
+(7^^ =a^^a^+2pcTa (2) x+yx+y ^xy
+where
+(J
+P=XV
+acrXy'correlation coefficient.
+Thesumanddifference ofthevariances inequations (1)and (2)
+are:
+{<jI+y)+{G^x-y)=2(aJ +jf)(3)
+(a^^) -(a^ )-4paa=4a . (4)x+y x-y Xy xy
+Tech. Note No.295,October 14,1966
+11
+
+2 2
+Ifthetwosignals x(t)and y(t)have theproperty a-Qover the
+averaging period ofInterest, then (3)becomes
+2(a^+0-) =4aa (5)Xy Xy^'
+andtheratio ofequations (4)and (5)yield thedesired correlation
+coefficient
+4a
+JCY_
+4aaXy--P. (6)
+Inthepresent system, thevariances ofxandyarecomputed and
+aservo loop isused tohold thevariances equal over aselected averag-
+ingperiod. Signals axandby,where aandbareamplification factors,
+arederived from thelatter loopandareused toobtain therelationships
+expressed inequations (3)and (4).Aself-balancing servo loop isthen
+employed tocompute theratio ofequations (4)and (5). Thus, asignal
+thatrepresents thecorrelation coefficient (p)isobtained, and Isrecorded
+inanalog form.
+Thefunction(p)maythus becomputed andrecorded asafunction
+oftime (t)with fixed time lag (t),orasacontinuous function of (t)
+forfixed datasample lengths. Adynamic time lagistranslated tothe
+computer through theuseofaspecial magnetic tape transport mech-
+anism.
+Tech. Note No. 295,October 14,1966
+12
+
+With reference toFig. 1,thetime lagstorage binandthemain
+storage binareindicated by18and 19,respectively. During recording
+thearms ofswitches 20and21arethrown tothe leftinFig. 1,and
+magnetic tape 22isdriven bycapstan 23and isguided bycapstan 24
+androllers 25pastread-record heads 26and 27.Thesignals tobe
+correlated, signals x'and y',arethenrecorded simultaneously on
+separate channels oftape 22.During play-back, thearms ofswitches 20
+and21arethrown totheright, themagnetic tape isdriven bycapstans
+23and24,andheads 26and27generate signals xand y,respectively.
+Thisarrangement isused tointroduce adynamic time lagofsignal y
+with respect tosignal x.When themagnetic tape istautthetime lag
+Iszero, andwhen capstan 23isdriven ataslower speed thancapstan
+24thetape piles upincontainer 18andthetime lagincreases linearly
+with time.
+Signals xandyareapplied tothevariable gain operational ampli-
+fiers 30and31whose outputs arefedtosquaring circuits 32and33to
+22 22obtain signals axandby.The latter signals aretransmitted through
+22 22averaging circuits 34and35,developing signals aaandbo ,which
+areapplied todifferential servo amplifier 36.Theoutput ofthisampli-
+fiercontrols servo motor 37which inturncontrols thegain ofamplifiers
+22 2230and31insuch amanner that aaismaintained equal tobaoverX y
+theaveraging period selected forcircuits 34and 35. Itshould benoted
+22that aaancX
+respectively.22 2230and31insuch amanner that aaismaintained equal tobaoverX y
+)dselected forci
+22 22that aaandboareequal tothevariances ofsignals axandby.
+Tech. Note No.295,October 14,1966
+13
+
+Signals axandby,developed byamplifiers 30and 31,are
+applied tosumming circuit 40anddifference circuit 41inFig. 2.
+Signal ax+by,theoutput ofcircuit 40, issentthrough squaring
+2circuit 42togenerate signal (ax+by),which isapplied toaveraging
+22 22circuit 43.Theoutput ofthelatter circuit issignal aa+bJ+2abaX y xy
+and isapplied tothesumanddifference circuit 44.Likewise, signal
+(ax-by)appears intheoutput ofdifference circuit 41and istrans-
+2mitted through squaring circuit 47todevelop signal (ax-by) ,which
+isapplied toaveraging circuit 48.The latter circuit develops signals
+22 22aa+ba-2aba ,which issent tocircuit 44.X y xy
+Thesumanddifference circuit 44provides asumsignal
+22 222(a cr+bC7),that isfedtodifferential servo amplifier 50andaX y*^
+difference signal 4abor ,that isfedtovariable attenuator 51.The ^xy
+gain oftheattenuator isl/K. Theoutput ofamplifier 50isapplied to
+servo motor 52which controls theshaft ofattenuator 51insuch away
+thatthesumanddifference output signals ofcircuit 44aremaintained
+equal. Hence
+Sincel/K(4aba )-2(a^a^ +b^(7^).xy X y
+22,22aa=bgX y
+1/K(4aba )=2(2a^a^) =4(aa •acTJ=4abaa'xyXX x' Xy
+vxy
+aaXy
+Tech. Note No.295, October 14,1966
+14
+
+D.C.source 53isconnected across center-tapped potentiometer
+54,Servo motor 52controls thearm ofthepotentiometer togenerate a
+signal across thearmtoground thathasamagnitude dependent upon
+thevalue ofK.The latter signal, representing thecorrelation coeffi-
+cient, isrecorded asafunction oftimebymeans ofrecorder 55.
+Tech. Note No.295,October 14,1966
+15
+
+COMBINATION METERING ANDSAFETY VALVE FORFILLING SONDE
+BALLOONS WITHHYDROGEN
+William W.Richardson
+50N0aBALLOON
+CONTROL ^2Z
+PANtLBKPLOSION-PROOf- "^SOLENOID
+SUNCTION BOX \JP\L\/E:
+HWDKOOBN
+TAKIK
+Tech. Note No. 295,October 14,1966
+16
+
+COMBINATION METERING ANDSAFETY VALVE FORFILLING SONDE
+BALLOONS WITHHYDROGEN
+William M.Richardson
+Tech. Note No. 295,October 14,1966
+17
+
+COMBINATION METERING ANDSAFETY VALVE FORFILUNG SONDE
+BALLOONS WITHHYDROGEN
+William M.Richardson
+CONTROL P/^NEL JUNCTION BOX-
+Fiq:3
+'-d'-
+Tech. Note No.295,October 14,1966
+18
+
+COMBINATION METERING ANDSAFETY VALVE FORFILUNG SONDE
+BALLOONS WITH tlYDROGEN
+William M,Richardson
+Thisvalve automatically meters apredetermined amount ofhydrogen
+gastoasonde balloon, andinterrupts theflow intheevent thatthe
+balloon bursts before filling.
+InFig. 1,thesonde balloon 10tobefilled withhydrogen is
+attached toafilling nozzle 11which isconnected byaflexible tube 12
+andsolenoid-operated, explosion-proof valve 13toatank 14ofhydro-
+gengas. Thenozzle 11isphysically restrained byacord 15that is
+tied toashortcolumn 16.This short column 16telescopically slides
+within alonger column 17carrying aselected number ofweights 18.
+Aswillbedescribed below, themovement ofthecolumns 16and17
+operates electrical switches which arebrought outtoanexplosion-
+proof junction box 19.Thejunction box19isconnected byexplosion-
+proof conduits 20and21tothesolenoid valve 13,andtoacontrol
+panel 22located inaremote bunker. Thecontrol panel 22isconnected
+toanacpower linebyaconduit 23,andhasanon-off switch 24,a
+push-button switch 25andindicator light 26.
+Asshown inFig. 2,thecolumns 16and17areeach coaxially
+disposed onatube 30thatprojects from thejunction box 19.The
+tube 30issealed atitsupper end31,andcontains twomagnetically-
+operated reedswitches 33and 34.Thecontacts ofthelower reed
+switch 33arenormally heldclosed byapairofpermanent magnets 35
+thatarefitted intoholes drilled intothelongcolumn 17.Thecontacts
+oftheupper reed switch 34arenormally open, andareclosed when the
+shortcolumn 16islifted, asindicated bythedashed lines 36,causing
+apairofpermanent magnets 37disposed inthecolumn 16toassume
+positions adjacent thereedswitch 34.
+Tech. Note No. 295, October 14,1966
+19
+
+Referring toFig. 3,itwillbeseen thattheswitches 33and34
+areconnected inseries with arelay coil40andalowvoltage dcsource
+41,Thecontacts 42oftherelay 40serve toclose thesolenoid coil 13
+across theacinput line, andthereby open thesolenoid valve andallow
+hydrogen fromtank 14(Fig. 1)toflow tothesonde balloon 10.
+Intheoperation ofthepresent valve, theballoon 10isattached
+tothefilling nozzle 11,andanumber ofweights 18corresponding to
+thedesired liftoftheballoon areplaced onthecolumn 17(theweights
+ofthecolumns 16and17areincluded inthetotal weight. Themain
+switch 24isthen closed, andthepush-button switch 25isdepressed.
+Asshown inFig. 3,thisswitch 25isinparallel with thenormally-open
+upper reedswitch 34.Hence themanually-closed switch 25andthe
+normally-closed lower reedswitch 33complete thecircuit forrelay 40,
+causing thesolenoid valve 13toopenandpermit thehydrogen toflow
+intotheballoon 10.Theopening ofthesolenoid valve 13isindicated
+bythelighting ofthelamp 26,seeFigs. 1and 3.
+With push-button 25helddepressed, theballoon partially fills
+andexerts sufficient buoyancy tolifttheshort upper column 16.The
+column 16isrelatively light, andeasily lifted totheraised position
+indicated bydashed lines 36ofFig. 2.Inthisraised position, the
+magnets 37close thecontacts ofthereedswitch 34,sothattherelay
+40,Fig. 3,isthenenergized through switches 33and 34,Thepush-
+button switch 25thusmaybereleased bytheoperator, andtheballoon
+willcontinue tobefilled with hydrogen.
+Tech. Note No. 295,October 14,1966
+20
+
+When theballoon 10hasreceived sufficient hydrogen toliftthe
+columns 16,17andweights 18,thecolumn 17willmove upward along
+thetube 30avery small amount. Thisupward movement will liftthe
+magnets 35fromadjacent theclosed lower reedswitch 33,causing the
+switch toopen. Ascanbeseen from Fig. 3,opening ofswitch 33
+opens thecircuit ofrelay 40,andthusopens thecircuit ofsolenoid
+valve 13, Inthismanner, theflow ofhydrogen gas isautomatically
+terminated when theballoon receives thepredetermined amount ofgas.
+Thevalve thus provides anautomatically-metered filling.
+Inaddition, thevalve provides anautomatic termination ofthe
+hydrogen flow intheevent thattheballoon bursts during thefilling
+process. Aswillberecalled, theoperator manually depresses the
+switch 25until theballoon raises theupper column 16,afterwhich
+theswitch 25isreleased. Itwillreadily beapparent thatbursting of
+theballoon would cause thecolumn 16todrop, which inturnwould
+cause themagnets 37todropfromadjacent thereedswitch 34,and
+thereby open theswitch 34.From Fig. 3,itwillbeseen thatthe
+opening ofswitch 34(switch 25being open) would release relay 40and
+therefore cause thesolenoid valve 13toclose. Thehydrogen gaswould
+thusbeclosed atthesolenoid 13,rather thancontinue toflow tothe
+nozzle 11andballoon.
+InFig. 2,thecolumns 16and 17areillustrated asbeing in
+sliding contact with thetube 30containing thereedswitches 33,34.
+Tominimize thefriction, thecolumns mayeach beprovided linear
+ball-bearing bushings.
+Tech. Note No.295,October 14,1966
+21
+
+There isanalternative method forinitiating theflow ofhydrogen
+totheballoon until theballoon canraise column 16. Inthisalternative
+method, thecolumn 16isprovided withanysuitable mechanical latch-
+ingmechanism (notshown) forholding thecolumn 16intheraised
+position 36,Fig. 2.Theoperation isthenasfollows: Theswitch 24
+isturned on,andtheoperator approaches theballoon andlatches the
+column 16inthe"up" position. Thiscloses switch 34,which actuates
+therelay 40andsolenoid 13,permitting thegastoflow intotheballoon.
+When theoperator observes thattheballoon hasreceived sufficient gas
+tohold thecolumn 16up,heunlatches thecolumn 16,sothatthe
+column isfreetodrop intheevent ofaballoon burst. "WTien theballoon
+fills, ittends toliftcolumn 17andopen switch 33andtherefore solenoid
+13,asdescribed previously.
+Tech. Note No.295,October 14,1966»u.s. government printing off,ce= 1966-251-020/32
+22
+
+
+
+
+United States
+Government Printing Office
+DIVISION OFPUBUC DOCUMCWTS
+Washington. D.C.20402
+official businessP08TAGC ANDFEES PAID
+UA.GOVERNMCNT PRINTING OFFICE

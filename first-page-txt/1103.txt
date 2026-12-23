@@ -1,0 +1,113 @@
+Userid: CPM Schema: instrx Leadpct: 100% Pt. size: 9 Draft  Ok to Print
+AH XSL/XML Fileid: … 4-x-(sp)/202602/a/xml/cycle03/source (Init. & Date) _______
+Página 1 de 27  11:23 - 3-Mar-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instrucciones para
+el Formulario 944 -X
+(Rev. febrero de 2026)
+Utilice con la revisión de abril de 2025 del Formulario 944-X
+Ajuste a la Declaración del Impuesto Federal ANUAL del Empleador o Reclamación 
+de Reembolso
+Las secciones a las cuales se hace referencia abajo 
+corresponden al Código Federal de Impuestos Internos a menos 
+que se indique de otra manera.
+Acontecimientos Futuros
+Para obtener la información más reciente sobre los 
+acontecimientos relacionados con el Formulario 944-X y sus 
+instrucciones, como legislación promulgada después de que 
+dichos documentos se hayan publicado, acceda a IRS.gov/
+Form944XSP .
+Consejo: Antes de continuar con estas instrucciones y 
+completar el Formulario 944-X, necesitará una copia de las 
+Instrucciones para el Formulario 944 porque estas instrucciones 
+no repiten toda la información incluida en las Instrucciones para 
+el Formulario 944. Por ejemplo, estas instrucciones no explican 
+quién es elegible para reclamar el crédito por los salarios de 
+licencia por enfermedad y familiar calificados o el crédito de 
+asistencia para las primas de COBRA . Las Instrucciones para el 
+Formulario 944 actuales están disponibles en IRS.gov/
+Form944SP . Si usted necesita una revisión anterior de las 
+Instrucciones para el Formulario 944, seleccione el enlace para 
+“T odas las revisiones del Formulario 944 ” bajo “ Otros artículos 
+que le podrían ser útiles ”.
+Formularios, instrucciones y publicaciones en español. 
+Para descargar, ver o imprimir formularios, instrucciones y 
+publicaciones que están disponibles en español, acceda a 
+IRS.gov/SpanishForms .
+Qué Hay de Nuevo
+Retención del impuesto federal sobre los ingresos sobre la 
+paga por propinas calificadas y la paga por horas extras 
+calificada. Para los años tributarios que comienzan después de 
+2024 y terminan antes de 2029, la Public Law 119-21  (Ley 
+Pública 119-21 o P .L. 119-21 , por sus siglas en inglés), 
+comúnmente conocida como la One Big Beautiful Bill Act  (Ley 
+de la Bella y Enorme Medida Legislativa o OBBBA , por sus 
+siglas en inglés), permite que empleados e individuos que 
+trabajan por cuenta propia puedan deducir hasta $25,000 de 
+propinas calificadas recibidas en ocupaciones que habitual y 
+regularmente recibían propinas en o antes del 31 de diciembre 
+de 2024 en sus declaraciones de impuestos. La Ley Pública 
+119-21 también permite a individuos (empleados y otros 
+trabajadores no tratados como empleados) que puedan deducir 
+hasta $12,500 ($25,000, si presentan una declaración conjunta) 
+en paga por horas extras calificada en su declaración de 
+impuestos. Los empleadores tienen que utilizar el Formulario 
+W-4, Certificado de Retenciones del Empleado, actualizado de 
+un empleado si éste es presentado por el empleado, y los 
+procedimientos de retención del impuesto federal sobre los 
+ingresos en la Publicación 15-T , Federal Income T ax Withholding 
+Methods  (Métodos de retención del impuesto federal sobre los 
+ingresos), para permitir que el empleado tome en cuenta su deducción esperada y reciba más dinero en cada cheque de 
+paga en lugar de esperar hasta presentar su declaración de 
+impuestos para obtener el beneficio completo de esta 
+deducción. Sin embargo, si no calculó estas deducciones 
+correctamente cuando retuvo el impuesto federal sobre los 
+ingresos de sus empleados, no puede presentar el Formulario 
+944-X para corregir la retención del impuesto federal sobre los 
+ingresos de años anteriores por errores no administrativos. En 
+otras palabras, usted no puede corregir el impuesto federal 
+sobre los ingresos realmente retenido de un empleado en un 
+año anterior si descubre que no retuvo la cantidad correcta. Por 
+ejemplo, usted no puede corregir el impuesto federal sobre los 
+ingresos en un año anterior porque utilizó la tabla de retención 
+de impuestos sobre los ingresos incorrecta, o no trató 
+correctamente un pago como tributable o no tributable. Las 
+propinas generalmente aún están sujetas tanto a la parte 
+correspondiente al empleador como a la parte correspondiente 
+al empleado del impuesto del Seguro Social y del impuesto del 
+Medicare  si las propinas recibidas son $20 o más por mes. La 
+paga por horas extras generalmente aún está sujeta tanto a la 
+parte correspondiente al empleador como a la parte 
+correspondiente al empleado del impuesto del Seguro Social y 
+del impuesto del Medicare . Para más información sobre las 
+propinas calificadas, la paga por horas extras calificada y los 
+procedimientos de retención del impuesto federal sobre los 
+ingresos, vea la Publicación 15, Guía T ributaria para 
+Empleadores, y la Publicación 15-T .
+Limitación en las correcciones del crédito por retención de 
+empleados relacionado con el COVID-19 y extensión del 
+período de evaluación. La Ley Pública 119-21 impide la 
+concesión del crédito por retención de empleados o el 
+reembolso correspondiente para el tercer y cuarto trimestre de 
+2021, a menos que la solicitud se haya presentado a más tardar 
+el 31 de enero de 2024. La Ley Pública 119-21 también extiende 
+el período de evaluación para el tercer y cuarto trimestre de 
+2021 a 6 años después de que se haya reclamado el crédito o 
+desde la fecha en que se presentó la declaración original, lo que 
+ocurra más tarde. Por lo tanto, los registros relacionados con los 
+salarios calificados para el crédito por retención de empleados 
+relacionado con el COVID-19 pagados después del 30 de junio 
+de 2021 y antes del 1 de enero de 2022, deben conservarse al 
+menos 7 años.
+Recordatorios
+Precaución: Si una línea en el Formulario 944-X no le 
+corresponde, déjela en blanco. Si está corrigiendo un año antes 
+de 2021, tiene que dejar en blanco las líneas 17b, 17c, 17d, 
+26b, 26c, 33, 34, 35, 36, 37 y 38.
+Referencias correspondientes a otros formularios. A 
+menos que se indique lo contrario, las referencias en estas 
+instrucciones al Formulario W-2 incluyen los Formularios 
+W-2AS, W-2CM, W-2GU, W-2VI y 499R-2/W-2PR; las 
+referencias al Formulario W-2c incluyen el Formulario 
+Instructions for Form 944-X (sp) (Rev. 2-2026)  Catalog Number 51903G
+Mar 3, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

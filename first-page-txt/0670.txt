@@ -1,0 +1,106 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 9.5 □ Draft □ Ok to Print
+AH XSL/XML Fileid: … rm-720-x/202606/a/xml/cycle04/source (Init. & Date) _______
+Page 1 of 2  14:37 - 24-Jul-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Form 720 -X
+(Rev. June 2026)
+Section references are to the Internal Revenue Code unless 
+otherwise noted.
+Future Developments
+For the latest information about developments related to 
+Form 720-X and its instructions, such as legislation enacted 
+after they were published, go to IRS.gov/Form720X .
+What’s New
+Sustainable Aviation Fuel (SAF) mixture credit. The 
+Sustainable Aviation Fuel (SAF) mixture credit under section 
+6426(k) has been terminated and will no longer apply to any 
+sale or use for any period after September 30, 2025.
+Excise tax on remittance transfers. The One Big Beautiful 
+Bill Act (OBBBA) created new section 4475, which imposes 
+a 1% tax on certain remittance transfers that occur after 
+December 31, 2025. Don’t use Form 720-X to claim amounts 
+when a remittance transfer is cancelled or expired. Instead, 
+the sender may file a claim for refund when a remittance 
+transfer is cancelled or expired on Form 8849, Schedule 
+6. See instructions for Form 8849, Schedule 6 for more 
+information. A Remittance T ransfer Provider (RTP) may use 
+Form 720-X to correct transcription or calculation errors 
+made on a previously filed Form 720.
+Direct deposit. Direct deposit lines have been added to 
+the Form 720-X, lines 5c through 5e, to allow taxpayers to 
+securely and electronically receive overpayments of Form 
+720 quarterly excise taxes. Although the form has been 
+updated the Direct Deposit functionality is not yet available. 
+Please see IRS.gov/Form720X  for further updates regarding 
+Direct Deposit availability.
+Reminders
+Expiration of sections 6426 and 6427 biodiesel and re ­
+newable diesel credits and payments. The section 6426 
+and section 6427 credits and payments for mixtures of 
+biodisel, renewable diesel, and agri-biodiesel expired for 
+sales, uses, or removals after 2024.
+Expiration of section 6426 alternative fuel credit and 
+alternative fuel mixture credit, and section 6427 alter ­
+native fuel payment. The section 6426 and section 6427 
+credits and payments for alternative fuels and alternative fuel 
+mixtures expired for sales, uses, or removals after 2024.
+General Instructions
+Purpose of Form
+Use Form 720-X to make adjustments to liability reported on 
+Forms 720 you have filed for previous quarters. Don’t use 
+Form 720-X to make changes to claims made on Form 720, 
+Schedule C, except for the section 4051(d) tire credit and 
+section 6426 credits. An RTP may use Form 720-X to correct 
+transcription or calculation errors made on a previously filed 
+Form 720. Don’t use Form 720-X to claim amounts when a 
+remittance transfer is cancelled or expired.Caution: Y ou must include in gross income (income tax 
+return) any overpayment from line 4 of Form 720-X if you 
+took a deduction on the income tax return that included the 
+amount of the taxes and that deduction reduced the income 
+tax liability. See Pub. 510, Excise T axes, for more information.
+When To File
+Generally, adjustments that decrease your tax liability for a 
+prior quarter must be made within 3 years from the time the 
+return was filed or 2 years from the time the tax was paid, 
+whichever is later.
+Where to File
+If you’re filing Form 720-X separately, send Form 720-X to:
+Department of the T reasury
+Internal Revenue Service
+Cincinnati, OH 45999-0009
+Otherwise, attach Form 720-X to your next Form 720.
+Private delivery services. Y ou can use certain private 
+delivery services (PDS) designated by the IRS to meet the 
+“timely mailing as timely filing” rule for tax returns. Go to 
+IRS.gov/PrivateDeliveryServicesPDS  for the current list of 
+designated services. The PDS can tell you how to get written 
+proof of the mailing date. For the IRS mailing address to use 
+if you’re using PDS, go to IRS.gov/PDSStreetAddresses .
+Caution: Private delivery services can’t deliver items to P .O. 
+boxes. Y ou must use the U.S. Postal Service to mail any item 
+to an IRS P .O. box address.
+Specific Instructions
+P .O. box. If the post office doesn’t deliver mail to the street 
+address and you have a P .O. box, show the box number 
+instead of the street address.
+Foreign address. Don’t abbreviate the country name. 
+Follow the country’s practice for entering the postal code and 
+the name of the province, country, or state.
+Line 1
+Report each adjustment separately on line 1. Y ou can use 
+line 6 for your explanation or you can attach additional sheets 
+with your name and Employer Identification Number (EIN) as 
+needed.
+Column (a). Enter the quarter ending date of the Form 720 
+you’re amending. If you’re amending more than one quarter, 
+make sure each quarter is clearly identified. Enter the date in 
+the MMDDYYYY format. For example, if you’re adjusting the 
+first quarter return for 2026, enter 03312026.
+Column (d). Enter the tax amount for the IRS No. entered 
+in column (b) as originally reported on Form 720 or as later 
+adjusted by you or the IRS.
+Column (e). Enter the adjusted tax liability that should have 
+been reported for the IRS No. in column (b).
+Instructions for Form 720-X (Rev. 6-2026)  Catalog Number 96252C
+Jul 23, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

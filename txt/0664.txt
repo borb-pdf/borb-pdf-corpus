@@ -1,0 +1,631 @@
+NBS
+Hemr@nc@ pubii-
+llllMrilll'i^i-.°''STAND &TECH "^tiOHS
+AlllDS TflSflSi
+NBSTECHNICAL NOTE1044
+*^'?fAU OT''
+U.S.DEPARTMENT OFCOMMERCE /National Bureau ofStandards
+WR10Millimeter Wave
+IVIicrocalorimeter
+lUO
+.U5753
+1981
+
+NATIONAL BUREAU OFSTANDARDS
+TheNational Bureau ofStandards' wasestablished byanactotCongress onMarch 3,1901.
+TheBureau's overall goal istostrengthen andadvance theNation's science andtechnology
+and facilitate their effective application forpublic benefit. Tothisend, theBureau conducts
+research andprovides: (1)abasis fortheNation's physical measurement system, (2)scientific
+andtechnological services forindustry andgovernment, (3)atechnical basis forequity in
+trade, and (4)technical services topromote public safety. TheBureau's technical work isper-
+formed bytheNational Measurement Laboratory, theNational Engineering Laboratory, and
+theInstitute forComputer Sciences andTechnology.
+THENATIONAL MEASUREMENT LABORATORY provides thenational system of
+physical andchemical andmaterials measurement; coordinates thesystem withmeasurement
+systems ofother nations andfurnishes essential services leading toaccurate anduniform
+physical andchemical measurement throughout theNation's scientific community, industry,
+andcommerce; conducts materials research leading toimproved methods ofmeasurement,
+standards, anddataontheproperties ofmaterials needed byindustry, commerce, educational
+institutions, andGovernment; provides advisory andresearch services tootherGovernment
+agencies; develops, produces, and distributes Standard Reference Materials; andprovides
+calibration services. TheLaboratory consists ofthefollowing centers:
+Absolute Physical Quantities' —Radiation Research—Thermodynamics and
+Molecular Science—Analytical Chemistry —Materials Science.
+THENATIONAL ENGINEERING LABORATORY provides technology andtechnical ser-
+vices tothepublic and private sectors toaddress national needs and tosolve national
+problems; conducts research inengineering andapplied science insupport ofthese efforts;
+builds andmaintains competence inthenecessary disciplines required tocarry out this
+research and technical service; develops engineering dataandmeasurement capabilities;
+provides engineering measurement traceability services; develops testmethods andproposes
+engineering standards andcode changes; develops andproposes newengineering practices;
+anddevelops andimproves mechanisms totransfer results ofitsresearch totheultimate user.
+TheLaboratory consists ofthefollowing centers:
+Applied Mathematics —Electronics and Electrical Engineering- —Mechanical
+Engineering andProcess Technology' —Building Technology —FireResearch—
+Consumer Product Technology —Field Methods.
+THEINSTITUTE FORCOMPUTER SCIENCES ANDTECHNOLOGY conducts
+research andprovides scientific andtechnical services toaidFederal agencies intheselection,
+acquisition, application, and useofcomputer technology toimprove effectiveness and
+economy inGovernment operations inaccordance with Public Law89-306 (40U.S.C. 759),
+relevant Executive Orders, andother directives; carries out thismission bymanaging the
+Federal Information Processing Standards Program, developing Federal ADP standards
+guidelines, andmanaging Federal participation inADP voluntary standardization activities;
+provides scientific andtechnological advisory services andassistance toFederal agencies; and
+provides thetechnical foundation forcomputer-related policies oftheFederal Government.
+The Institute consists ofthefollowing centers:
+Programming Science andTechnology —Computer Systems Engineering.
+'Headquarters andLaboratories atGaithersburg, MD, unless otherwise noted;
+mailing address Washington, DC 20234.
+'Some divisions within thecenter arelocated atBoulder, CO 80303.
+
+TIOMAL BUaBAX'
+orSTAKDABU8
+LIBRAHT
+AUG 11981
+WR10Millimeter Wave Microcalorimeter ^oo
+no. jo'^c(
+Manly P.Weidman
+Paul A.Hudson
+Electromagnetic Technology Division
+National Engineering Laboratory
+National Bureau ofStandards
+Boulder, Colorado 80303
+7
+""^aWJ^..
+^lfeS 4tckAuc(Ll AtoH^
+U.S.DEPARTMENT OFCOMMERCE, Malcolm Baldrige, Secretary
+NATIONAL BUREAU OFSTANDARDS, Ernest Ambler, Director
+Issued June 1981
+
+NATIONAL BUREAU OFSTANDARDS TECHNICAL NOTE 1044
+Nat. Bur.Stand. (U.S.), Tech. Note 1044, 16pages (June 1981)
+CODEN: NBTNAE
+U.S.GOVERNMENT PRINTING OFFICE
+WASHINGTON: 1981
+ForsalebytheSuperintendent ofDocuments, U.S.Government Printing Office, Washington, D.C.20402
+Price $2.00 (Add25percent forother than U.S. mailing)
+
+WR10MILLIMETER WAVE MICROCALORIMETER
+by
+Manly P.Weidman
+and
+Paul A.Hudson
+Amicrocalorimeter hasbeen built inWR10waveguide,
+75-110 GHz, toserve asapower standard attheNational
+Bureau ofStandards (NBS) .Included here isanevaluation
+oftheerrors inusing themicrocalorimeter forthemeasure-
+ment ofeffective efficiency ofbolometer mounts.
+Theerror analysis shows asystematic uncertainty of
+±.83percent andarandom uncertainty of.37percent.
+KeyWords: calorimeter; millimeter wave; power; standard.
+1.INTRODUCTION
+Thestandards forwaveguide power measurement attheNational
+Bureau ofStandards (NBS) inthemicrowave andmillimeter wave region
+areaseries ofmicrocalorimeters which evolved from thework of
+MacPherson andKerns [1],Engen [2],andHarvey [3]. This paper de-
+scribes thelatest addition totheseries, theWR10waveguide unit
+which isidentical indesign andconstruction totheWR15microcalo-
+rimeter developed byHarvey [3]. Theonly difference between theWR10
+andWR15models isthewaveguide size andthethermistor mounts used as
+working standards.
+Details ofconstruction (andoperation) ofthemicrocalorimeter are
+notincluded inthis paper since they aredescribed inreference [3].
+Themain purpose ofthis paper istodocument theevaluation of
+uncertainties intheWR10microcalorimeter. Allofthework wasdone
+inatwopercent band centered at95GHz.
+2.PRINCIPLE OFOPERATION
+Acomplete derivation oftheoperating principle ofthemicro-
+calorimeter isgiven inreference [2]. However, forthesake ofcom-
+pleteness, abrief summary isgiven below.
+While theNBSmicrocalorimeter isnotatrue calorimeter (i.e., it
+measures rate rather than total quantity ofheat) ,thecalorimetric
+principle isnevertheless used todetermine theeffective efficiency of
+bolometric detectors such aswaveguide thermistor mounts. Thelatter
+consist ofathermistor (temperature sensitive resistor) mounted ina
+shorted section ofwaveguide, thecombination forming aterminating load
+totheincident microwave ormillimeter wave energy. Connections tothe
+sensing thermistor aremade viaalowpass filter sothat itbecomes,
+forexample, onearmofaWheatstone bridge. When dcpower isapplied
+tothebridge (and thus tothethermistor) thepower absorbed bythe
+
+thermistor causes Itstemperature toincrease anditsresistance de-
+creases (negative temperature coefficient). Thus, byadjusting thedc
+power, thebridge maybebrought toabalanced condition andthether-
+mistor resistance (typically 200S7) isdetermined bythebridge para-
+meters. Inrecent years, self-balancing circuits have been developed
+which automatically keep thebridge balanced. With negligible error, it
+canbeassumed that allofthedcpower input tothemount isabsorbed
+bythethermistor bead.
+Whenmmwave power issupplied tothethermistor, theself-balancing
+circuit automatically withdraws aportion ofthedcbias power tomaintain
+thebridge inbalance. However, some oftheinput mmwave energy does
+notreach thethermistor bead, instead itisabsorbed inthemount
+structure. Thus, thedcpower withdrawn from thethermistor bead is
+smaller than therfinput power tothemount since only that energy
+which actually reaches thethermistor contributes toitsheating. This
+leads totheconcept ofmount efficiency, t],which isless than unity.
+Asecond problem istheso-called rf-dc substitution error which isdue
+todifferences intheheating effect onthethermistor forequal amounts
+ofRFversus dcpower. This isequivalent toafurther change inmount
+efficiency butmaybeeither positive ornegative. Themicrocalorimeter
+measures thecombination ofthetwoeffects which isdefined aseffec-
+tive efficiency, r| .
+Theheat generated inthethermistor bead isconducted, convected,
+andradiated tothemount structure sothat themount temperature, T,
+rises above theambient, T .With dcpower only inthethermistor, this
+o2temperature will beT, .Whenmmwave power isapplied tothemount, IR
+anddielectric losses inthemount structure generate additional heat
+andthetemperature ofthestructure rises above TtoT„. Thediffer-
+encebetween T„and T,isrelated tothedifference between r|and
+•*. 2 1 eunxty.
+Itistheabove effects that themicrocalorimeter isdesigned to
+detect andmeasure. Theprinciple components ofthecalorimeter area
+waveguide flange which mates with thethermistor mount tobemeasured, a
+metal reference ringwhich surrounds this flange butisthermally
+isolated from itanda47junction copper-constantan thermopile con-
+nected between thetwo. Thethermopile generates voltages e,ande^
+which areproportional toT^-T„ andT^-T„, respectively.
+Thebolometer units used asworking standards intheWR10system
+arecommercially available thermistor mounts. Nomodification was
+required ofthecommercial design incontrast with theWR15mounts,
+which were also commercial units butNBSmodified toreduce mmwave
+leakage onthedcleads. Instead, theWR10mounts have been improved
+bythemanufacturer toreduce millimeter wave leakage byanorder of
+magnitude (0.1 to0.2%) andtheresultant design isactually animprove-
+ment over theWR15mounts. TheWR10working standard thermistor
+mounts have ashorter input waveguide lead andbetter thermal coupling
+tothecalorimeter flange; they also have alower reflection coefficient
+than theWR15mounts.
+
+3.ERROR ANALYSIS
+Theequation used tocalculate theeffective efficiency (n )of
+theworking standard thermistor mount using themicrocalorimeter is[2]
+g[l-(V„/V )^]
+\=2'(1>
+where Visthebridge voltage used forbiasing thethermistor toits
+operating resistance andeisthethermopile output voltage. Subscripts
+1and 2inequation (1)denote mm-wave (millimeter wave) power OFFand
+ONrespectively. Theterm gisanalgebraic correction forsystematic
+effects andwasdefined inreference [2].
+Inorder toobtain avalue forthesystematic correction g,equa-
+tion (3)inreference [2]
+^2=^(^2dc^g^rf)^2)
+canbeexpanded to
+e„=k(P_, +aP^,+bP^+cP^^+dP^.) (3)2 2dc rfb rfw rff rfi
+Inequation (3), thecoefficients a...d aretherelative effective-
+ness ofheating from sources, other than thethermistor bead, onthe
+thermopile response ascompared toheating from thethermistor bead and
+power dissipation initsimmediate vicinity. Here, P„ isthedcpower
+inthebeadwithmmwave power applied, P^,themmwave power dissipated
+inthebead anditsimmediate vicinity, P^themmwave power dissipated
+inthebolometer unit walls, P themmwave power dissipated atthe
+calorimeter-bolometer flange interface, andP^.themmwave power dis-
+sipated inthethermal isolation andflange waveguide sections.
+Itisassumed thatmmwave heating inthevicinity ofthethermistor
+bead hasthesame effect one„asP„, sothat a=l.
+2 2dc
+Themmwave powers, P^, ,P^ ,P^^,P j- .canbeexpressed asrfb rfw rff rfx
+percentages ofP_(the total mmwave power dissipated inthebolometer
+unit) .Comparing equations (2)and (3)
+gP^=aP^,+bP^+cP^^+dP^. (4)^rf rfb rfw rff rfi
+
+(5)and
+P =rPrfw rf
+P^^=sP^rff rf
+P^.=tP^rfi rf
+where q...t represent that fraction ofthetotal mmwave power dis-
+sipated inthebolometer mount which isdissipated inthevarious places
+asoutlined intheabove definitions ofP^,...P ^.Inthis caserfb rf
+q+r+s=1 (6)
+assuming P^,,P^,andP^j:account forallpower dissipated within
+thebolometer mount. (Note that P isdissipated outside thebolo-
+meter mount) .Using equations (4)and (5)
+g=aq+br+cs+dt (7)
+Thefactors b...d andq...t areevaluated inthefollowing sections.
+3.1 Bolometer Unit Walls andFlange
+Agiven quantity ofmillimeter wave energy absorbed (i.e., con-
+verted into heat) inthethermistor mount between theinput flange and
+thethermistor bead will have agreater effect onthethermopile output
+than thesame quantity ofenergy absorbed inthethermistor bead. The
+systematic correction which compensates forthis effect iscontained in
+theterms csandbrinequation (7).
+Inorder toevaluate this correction, measurements were madewith a
+heat source (small dcheater with input power, P,)atthemicrocalorimeter-
+thermistor mount flange interface. This showed that theheat source at
+theflange (worst case condition) hadanapproximately onepercent
+greater effect onthethermopile output than thesame amount ofpower,
+P,inthethermistor bead. Thedifference inthermopile response between
+thetwolocations fortheheat source issmall owing tothelarge thermal
+conductivity ofthethermistor mount. Theshort input waveguide lead
+(9mmlong) andthethermal coupling through themount viaanequivalent
+metal, thick-walled (25mm diam.) cylinder accounts forthesmall differ-
+encebetween heat source locations.
+Using flange lossmeasurements inthemicrowave andmillimeter wave
+region upto60GHz, anextrapolated value of0.3percent oftheinput
+mmwave power (P )wasobtained forflange loss at95GHz. These ts
+lead tothevalues c=1.01 and s=0.003 inequation (7).
+
+Acombination oftheory andextrapolation fromWR15waveguide loss
+measurements at60GHzwasused toarrive atafigure of0.0039 dB/mm
+forwaveguide loss at95GHz. Inthe 9mmdistance between flange and
+thermistor bead thiswould lead totheestimate that 0.035 dBor0.8per-
+cent oftheinput power isdissipated intheinput guide, orr=0.008
+inequation (7). Assuming uniform distribution oftheloss, anestimate
+of1/2times theincreased effect ofheating attheflange would be
+appropriate. This implies that b=1.005 inequation (7)forinput
+guide wall losses.
+3.2 Thermal Isolation Section
+Thethin-wall thermal isolation waveguide section which terminates
+inaflange forms a9mmlong input waveguide ahead ofthebolometer-
+microcalorimeter flange interface. Theloss inthis thin-wall section
+which includes thedistance through theflange "thickness" contributes
+tothesystematic uncertainty. Based onthemicrocalorimeter geometry,
+anestimated 75%oftheassociated heat isconducted andconvected to
+theflange causing anincrease ine„. Since this source ofheat is
+outside thebolometer mount, acorrection must beapplied. Avalue for
+this correction isarrived atusing thesame arguments asforthebolo-
+meter unitwall losses intheprevious section.
+Thepower dissipation ina9mmlength waveguide section, already
+calculated insection 3.1, is0.8percent and75percent ofthis yields
+0.006 forthevalue oftinequation (7). Fordinequation (7)the
+value of0.5percent isused fortheincreased heating effect inthis
+region (one-half theeffect attheflange) .Thismeans that dinequa-
+tion (7)is1.005.
+3.3 Calculation andUncertainty forg
+From thepreceding sections, r=0.008 and s=0.003, andfrom
+equation (6)this implies q=0.989 or98.9 percent ofthemm-wave power
+dissipated inthebolometer unit isdissipated inthevicinity ofthe
+thermistor bead.
+Using thepreceding values fora...d andq...t andequation (7)
+yields g=1.0061. Ifitisassumed that thecontributions togarein
+error by±100 percent (i.e., 1-g-1.0122) theuncertainty ingis±0.61
+percent. The±100 percent uncertainty isprobably conservative, but
+waveguide andflange losses andheating effects aredifficult tomeasure
+inthemm-wave frequency range, andacautious approach iswarranted.
+Asummary ofthese results islisted inTable I.
+3.4Millimeter Wave Leakage Effects
+Millimeter wave leakage from thebolometer mount viathedcbias
+leads causes asystematic error inthemeasurement of riinthemicro-
+e
+calorimeter. Since nisdefined asP,/P^where P,isthesubsti-e dcrf dc
+tuted dcpower andP^isthetotal mm-wave power dissipated inthe
+bolometer unit, theleakage power asapercentage ofP_should bea
+
+correction to riasmeasured inthemicrocalorimeter .When thebolo-e
+meter isused outside ofthemicrocalorimeter, itisassumed tomeasure
+allofthemm-wave power atitsinput flange. Thecorrection canbe
+seen byrelating twovalues for riasfollows:
+n=P,/P . (8)e dcrf
+notaccounting forleakage and
+'e^ P^+P.rf £""^^
+(9)
+where P„istheleakage power.
+Then if
+where uisthefraction ofleakage power andusing equations (8)-(10)
+Theleakage measurement wasmade bychanging theorientation ofthe
+dcbiasing leads tothethermistor withmillimeter wave power applied at
+thewaveguide input andnoting thepercentage change insubstituted dc
+power. Thismeasurement showed aneffect ofapproximately ±0.02 percent
+which suggests that atleast 0.02 percent oftheinput power wasleaking
+outviathedcleads. Since thismeasurement gives only anindication
+ofactual leakage, this result ismultiplied byafactor of10for
+estimating leakage with anuncertainty of±100%. Inequation (11)
+(1+u)=1.002 ±0.002.
+Theleakage correction islisted inTable I.
+3.5Instrumentation
+Since thebridge voltages andthermopile voltages occur inratios
+inequation (1)there isnosignificant contribution tosystematic
+error. Instrumentation effects will appear intheoverall random error.
+3.6 Thermopile Nonproportionality
+Calculation of T]from equation (1)assumes that theratio, e„/e^,
+islinear with power ratio, P^/P-, ,where P-isthepower absorbed inthe
+thermistor mount withmmwave power plus dcand P,istheabsorbed power
+with dconly. Linearity ofe^/e ,isassured ifitcanbeshown that e,
+ande^areindividually linear with thetemperature difference between
+thethermopile hotandcold junctions, T,andthat Tvaries linearly
+with P.
+
+Thermocouple output, e,is,infact, somewhat nonlinear (increasing)
+with respect toT.Also, nonlinear cooling duetoradiation causes Tto
+besmaller thanwould bethecase forlinear cooling (i.e., conduction).
+Itisshown intheappendix, however, that these nonlinear effects on
+e„/e^ arenegligible.
+3.7 Thermistor Radiation andConvection
+Asdescribed in[3], this isasmall contribution tothesystematic
+error (0.001 percent). TheWR10mounts have awhite, low-loss dielec-
+tric thermal barrier inthewaveguide sothat radiation andconvection
+ofheat outofthebolometer mount arereduced andhave even less effect.
+3.8 Imprecision
+Effects such asinstrumentation error, temperature instability, and
+flange non-repeatability areallincluded intheestimated value for
+random error.
+Thecombined long-term andshort-term random uncertainty wasesti-
+mated from repeat measurements onthetwoworking standard bolometers at
+94.0, 94.5, and95.0 GHz, each onthree occasions. Thepooled value for
+thestandard deviation ofthemean foreither working standard bolometer
+atanyoftheabove frequencies wascalculated tobe0.10%.
+Theestimate forrandom error hasapproximately 6degrees offreedom
+leading toatvalue of3.707 atthe99%confidence level. Therefore,
+therandom error atthe99%level is±0.37%.
+4.SUMMARY
+Thesystematic corrections andtheir uncertainties arelisted in
+Table 1.Thetotal estimated systematic correction, ^j—
+,— ,is1.0041.
+1+u
+Thesumofsystematic andrandom uncertainties is±1.2 percent for
+effective efficiency ascompared to0.25 to0.30 percent forthemicro-
+calorimeters inthelarger waveguide sizes WR15,WR28andWR42.
+Table 1
+Systematic Corrections andLimits ofUncertainty
+^=_A_[1-('2--1)-]
+"^e 1+ue2/e^ -(V^/V^)^
+
+CorrectionSystematic
+Uncertainty
+Thermopile Nonproportionality
+g=ag+br+cs+dt
+=1(.0.989) +1.005 (0.008) +
+1.010 (0.003) +1.005 (0.006)
+Millimeter Wave Leakage (1+u)
+Thermal Leakage
+Totals0.0000
+1.0061
+1.0020
+0.000
+1.0041±0.02%
+±0.61%
+±0.20%
+±.001%
+±0.83%
+5.REFERENCES
+[1]MacPherson, A.C., andKerns, D.M., "AMicrowave Microcalorimeter",
+Rev. Sci. Instrum., Vol. 26,No. 1,pp.27-33 (January 1955).
+[2]Engen, G.F., "ARefined X-Band Microwave Microcalorimeter",
+J.Res., NBS, (U.S.), 63C, No. 1,pp.77-82 (1959).
+[3]Harvey, M.E., "WR15Microwave Calorimeter andBolometer Unit",
+NBSTech. Note, No.618, (May 1972).
+[4] Souders, Mott; TheEngineers Companion ,JohnWiley andSons,
+NewYork, 1966, p.197.
+[5]Meyler, D.S. andSutton, CO., ACompendium ofMathematics and
+Physics ,D.VanNorstrand Company, NewYork, 1957, p.325.
+
+Appendix
+Analysis ofThermopile Nonproportionallty
+Nonlinear cooling effects ontheflange Inthemicrocalorlmeter are
+duemainly tothermal radiation. Asmentioned previously, when dc
+power, P ,isapplied tothethermistor mount being measured, theequi-
+librium temperature oftheflange rises from T„,thebath temperature,
+toT- .This temperature difference gives rise toathermopile output,
+e^ .Whenmmwave power issubstituted foraportion ofthedcpower,
+thetotal power absorbed inthethermistor bead andmount increases to
+P„,theflange temperature rises toT„andthethermopile output in-
+creases toe„.
+Since itisrequired that ebealinear function ofthedcand
+mmwave powers, theanalysis will becarried outintwosteps. First
+will becalculation ofthenonlinearity ofewith respect toTand
+second therelationship between TandP.
+A.Nonlinearity ofewith respect toT.
+Forthis analysis, only asingle thermocouple will beconsidered
+because ofthelinear relationship between theoutput voltage ofthermo-
+couples andthermopiles.
+Theresponse, e,ofacopper-cons tantan thermocouple asafunction
+ofAt,thetemperature difference between thehotandcold junctions, is
+shown below (NBSCircular 508).
+AT(°C) e(yV) e/AT (yV/°C)
+1 38 38.0
+10 389 38.9
+20 787 39.35
+30 1194 39.80
+Ascaneasily beseen, theresponse isnonlinear. Themodel forthe
+response isclosely approximated bytheempirical equation
+e=37.91(AT) +0.09(AT)^ -0.009(AT)-^
+Thetemperature rise, AT,oftheflange (hotjunctions) relative tothe
+reference ring (cold junctions) isapproximately 0.05K. Substituting
+thisvalue into theabove equation
+e=37.91 (0.05) +(0.09 (0.05)^ (0.009) (0.05)^
+=1.895 +0.00023 -0.000001
+
+Thenonlinear fraction ofeinpercent isgiven by
+1• ^0.00023T„^„„,„nonlxnear percent =——„ x100=0.012
+J-.by _)
+Thus, inassuming that thethermopile output, e,islinear foratempera-
+turedifference ofapproximately 0.05K, anerror of0.012 percent results,
+B. Analysis ofNonlinear Cooling Effects
+Atthermal equilibrium, therate ofheat loss from theflange is
+equal totherate ofheat input which, inturn, isproportional to
+power, P.Iftheheat losswere dueentirely toconduction, then lin-
+earity between flange temperature, T,andPwould beassured. However,
+5/4other heat lossmechanisms exist, namely convective, K,AT ,andradia-
+4 4tive, K„(T, -T„ )where T,andT„areabsolute temperatures.
+Calculating theconvective heat loss [4]
+2
+q=hAATwatt/m K
+Forairinlaminar flow around avertical cylinder
+h=0.29(AT/L)-'-'''^
+,1/4
+1/4=0.29(2.5)^
+=0.365
+and
+q—36b L^T-4-1.025
+=9.12X10'-3X3.14X10"-4
+2.87X10"-6
+^3yW
+Thetotal power absorbed bythethermistor bead andmount structure
+isapproximately 25mW(25,000 yW)andthus convective cooling isofthe
+order of0.012 percent ofthetotal.
+Turning nowtocalculation ofcooling byradiation, weusethe
+Stefan-Boltzmann lawfornetradiated power loss, E,[5].
+E^=^-^(T^ -V)
+10
+
+where T=5.67 x10 watts/cm -K ,and eistheemissivity ofthe
+surfaces relative toablack body. Thevalue of£forbright metal
+surfaces isintherange 0.030 to0.047.
+Thevalue ofT„forourmicrocalorimeter isapproximately 300K
+while Tassumes thevalues 300.05 K(dcpower only) and300.055 K(dcplus
+mmwave power) .Wewill calculate therate oftotal radiative heat loss
+andshow that itisless than 0.01 percent ofconductive heat loss and
+thusnonlinearity ofradiative heat loss isnegligible.
+Therate ofmaximum radiative heat loss isgiven by
+'bE^=0.047 a5.67 x10^^(300.055)^ -(300)^
+=2.67 xlO"-*--^ X10^(81.059 -81.0)
+=1.58 X10"^W
+=1.58 yW
+Since thetotal heat loss rate is25mW(25,000 yW) ,thefraction of
+radiative heat loss is1.58/2.5x10 ,or0.0063 percent.
+11
+
+NBS-114A (REV. 2-8C)
+U.S.DEPT. OFCOMM.
+BIBLIOGRAPHIC DATA
+SHEET (See instructions)1.PUBLICATION OR
+REPORT NO.
+NBSTN-10442.Performing Organ. Report No 3.Publication Date
+June 1981
+4.TITLE ANDSUBTITLE
+WR10Millimeter Wave Microcalorimeter
+5.AUTHOR(S)
+Manly P.Weidman andPaul A.Hudson
+6.PERFORMING ORGANIZATION (Ifjoint orother thanNBS. seeinstructions)
+NATIONAL BUREAU OFSTANDARDS
+DEPARTMENT OFCOMMERCE
+WASHINGTON, D.C. 202347.Contract/Grant No.
+8.Type ofReport &Period Covered
+9.SPONSORING ORGANIZATION NAMEANDCOMPLETE ADDRESS (Street. City, Stote. ZIP)
+10.SUPPLEMENTARY NOTES
+\^^Document describes acomputer program; SF-185, FIPS Software Summary, isattached.
+11.ABSTRACT (A200-word orless factual summary ofmost significant information. Ifdocument includes asignificant
+bibliography orliterature survey, mention ithere)
+Amicrocalorimeter hasbeen built inWR10waveguide, 75-110 GHz,
+toserve asapower standard attheNational Bureau ofStandards (NBS).
+Included here isanevaluation oftheerrors inusing themicrocalori-
+meter forthemeasurement ofeffective efficiency ofbolometer mounts.
+Theerror analysis shows asystematic uncertainty of±.83percent
+andarandom uncertainty of.37percent.
+12.KEYWORDS (Six totwelve entries; alphabetical order; capitalize onlyproper names; andseparate keywords bysemicolons)
+Calorimeter; millimeter wave; power; standard
+13.AVAILABILITY
+[^Unlimited
+I IForOfficial Distribution. DoNotRelease toNTIS
+[^Order From Superintendent ofDocuments, U.S.Government Printing Office, Washington, D.C.
+20402.
+Q3]Order From National Technical Information Service (NTIS), Springfield, VA. 2216114.NO.OF
+PRINTED PAGES
+16
+15.Price
+$2.00
+^ U.S.GOVERNMENT PRINTING OFFICE: 1981—777-002/1258 Region No.8
+
+
+
+NBSTECHNICAL PUBLICATIONS
+PERIODICALS
+JOURNAL OFRESEARCH— TheJournal ofResearch ofthe
+National Bureau ofStandards reports NBS research anddevelop-
+ment inthose disciplines ofthephysical andengineering sciences in
+which theBureau isactive. These include physics, chemistry,
+engineering, mathematics, andcomputer sciences. Papers cover a
+broad range ofsubjects, withmajor emphasis onmeasurement
+methodology andthebasic technology underlying standardization.
+Also included from lime totime aresurvey articles ontopics
+closely related totheBureau's technical and scientific programs.
+Asaspecial service tosubscribers each issue contains complete
+citations toallrecent Bureau publications inbothNBSandnon-
+NBS media, issued sixtimes ayear.Annual subscription; domestic
+$I.V foreign $16.25. Single copy, $.^domestic; $3.75 foreign.
+NOTE; TheJournal wasformerly published intwosections; Sec-
+tionA"Physics andChemistry" andSection B"Mathematical
+Sciences."
+DIMENSIONS/NBS —Thismonthly magazine ispublished toin-
+form scientists, engineers, business andindustry leaders, teachers,
+students, andconsumers ofthe latest advances inscience and
+technology, withprimary emphasis onwork atNBS.Themagazine
+highlights andreviews such issues asenergy research, fireprotec-
+tion, building technology, metric conversion, pollution abatement,
+health and safety, andconsumer product performance, inaddi-
+tion, itreports theresults ofBureau programs inmeasurement
+standards and techniques, properties ofmatter and materials,
+engineering standards and services, instrumentation, and
+automatic data processing. Annual subscription; domestic $11;
+foreign $13.75.
+NONPERIODICALS
+Monographs —Major contributions tothetechnical literature on
+various subjects related totheBureau's scientific andtechnical ac-
+tivities.
+Handbooks—Recommended codes ofengineering and industrial
+practice (including safety codes) developed incooperation with in-
+terested industries, professional organizations, and regulatory
+bodies.
+Special Publications —Include proceedings ofconferences spon-
+sored byNBS,NBSannual reports, andother special publications
+appropriate tothisgrouping such aswall charts, pocket cards, and
+bibliographies.
+Applied Mathematics Series—Mathematical tables, manuals, and
+studies ofspecial interest tophysicists, engineers, chemists,
+biologists, mathematicians, computer programmers, andothers
+engaged inscientific andtechnical work.
+National Standard Reference Data Series—Provides quantitative
+dataonthephysical andchemical properties ofmaterials, com-
+piled from theworld's literature and critically evaluated.
+Developed under aworldwide program coordinated byNBSunder
+theauthority oftheNational Standard Data Act(Public Law
+90-396).NOTE; The principal publication outlet fortheforegoing data is
+theJournal ofPhysical andChemical Reference Data(JPCRD)
+published quarterly forNBS bytheAmerican Chemical Society
+(ACS) andtheAmerican Institute ofPhysics (AiP). Subscriptions,
+reprints, andsupplements available fromACS, 1155Sixteenth St.,
+NW, Wa.shington, DC20056.
+Building Science Series—Disseminates technical information
+developed attheBureau onbuilding materials, components,
+systems, andwhole structures. The series presents research results,
+testmethods, andperformance criteria related tothestructural and
+environmental functions and thedurability and safety charac-
+teristics ofbuilding elements andsystems.
+Technical Notes—Studies orreports which arecomplete inthem-
+selves butrestrictive intheir treatment ofasubject. Analogous to
+monographs butnotsocomprehensive inscope ordefinitive in
+treatment ofthesubject area. Often serve asavehicle forfinal
+reports ofwork performed atNBSunder thesponsorship ofother
+government agencies.
+Voluntary Product Standards—Developed under procedures
+published bytheDepartment ofCommerce inPart 10,Title 15,of
+theCode ofFederal Regulations. The standards establish
+nationally recognized requirements forproducts, andprovide all
+concerned interests with abasis forcommon understanding ofthe
+characteristics oftheproducts. NBS administers thisprogram asa
+supplement totheactivities oftheprivate sector standardizing
+organizations.
+Consumer Information Series—Practical information, based on
+NBS research andexperience, covering areas ofinterest tothecon-
+sumer. Easily understandable language and illustrations provide
+useful background knowledge forshopping intoday's tech-
+nological marketplace.
+Order theaboveNBS puhlicaiions from: Superintendent ofDocu-
+ments, Government Printing Office, Washington, DC20402.
+Order thefollowing NBS publications —FIPS andNBSlR's—from
+theNational Technical Information Services, Springfield, VA22161.
+Federal Information Processing Standards Publications (FIPS
+PUB)—Publications inthis series collectively constitute the
+Federal information Processing Standards Register. TheRegister
+serves astheofficial source ofinformation intheFederal Govern-
+ment regarding standards issued byNBS pursuant totheFederal
+Property andAdministrative Services Actof1949 asamended.
+Public Law 89-306 (79Stat. 1127), and asimplemented byEx-
+ecutive Order 11717(38 FR12315, datedMay 11,1973)andPart6
+ofTitle 15CFR (Code ofFederal Regulations).
+NBS Interagency Reports (NBSIR)—Aspecial series ofinterim or
+final reports onwork performed byNBS foroutside sponsors
+(both government andnon-government). Ingeneral, initial dis-
+tribution ishandled bythesponsor; public distribution isbythe
+National Technical information Services, Springfield, VA22161,
+inpaper copy ormicrofiche form.
+
+U.S.DEPARTMENT OFCOMMERCE
+National Buraau ofStandards
+Washington. DC.20234
+OFFICIAL BUSINESS
+Penalty forPrivate Use.S30QPOSTAGE ANDFEES PAID
+U.S.DEPARTMENT OFCOMMERCE
+COM-21 5
+SPECIAL FOURTH-CLASS RATE
+BOOK

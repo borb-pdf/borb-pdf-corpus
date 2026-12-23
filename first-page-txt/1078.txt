@@ -1,0 +1,104 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 10  Draft  Ok to Print
+AH XSL/XML Fileid: … orm-8991/202512/a/xml/cycle06/source (Init. & Date) _______
+Page 1 of 10  12:40 - 12-Jan-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Form 8991
+(Rev. December 2025)
+(Use with the December 2024 revision of Form 8991.)
+Tax on Base Erosion Payments of Taxpayers With Substantial Gross Receipts
+Section references are to the Internal Revenue Code 
+unless otherwise noted.
+Future Developments
+For the latest information about developments related to 
+Form 8991, its schedules, and its instructions, such as 
+legislation enacted or guidance published after the form 
+and instructions were issued, go to IRS.gov/Form8991 .
+Background
+The T ax Cuts and Jobs Act of 2017 (P .L. 115-97) added 
+new section 59A (T ax on Base Erosion Payments of 
+T axpayers with Substantial Gross Receipts), which 
+applies to large corporations that have the ability to reduce 
+U.S. tax liabilities by making deductible payments to 
+foreign related parties. The Base Erosion and Anti-Abuse 
+T ax (BEAT) of section 59A is generally levied on certain 
+large corporations whose aggregate group satisfies the 
+“base erosion test” under Regulations section 1.59A-2(e), 
+generally by having deductions with respect to amounts 
+paid or accrued to foreign related parties that are 3% or 
+higher of their total deductions (2% if any member of the 
+aggregate group is a member of an affiliated group that 
+includes a bank or registered security dealer). Large 
+corporations are those whose aggregate group satisfies 
+the “gross receipts test” of Regulations section 
+1.59A-2(d), generally by having gross receipts of $500 
+million or more. The BEAT operates as a minimum tax, so 
+a taxpayer is only subject to additional tax under the BEAT 
+if the BEAT tax rate multiplied by the taxpayer’s modified 
+taxable income exceeds the taxpayer’s regular tax liability 
+adjusted for certain credits.
+On December 6, 2019, the T reasury Department and 
+the IRS published final regulations (the “final regulations”) 
+under sections 59A, 383, 1502, and 6038A, and proposed 
+regulations that propose other regulations under sections 
+59A and 6031 (“the 2019 proposed regulations”).
+On October 9, 2020, the T reasury Department and the 
+IRS published final regulations (the “2020 final 
+regulations”) providing additional guidance under sections 
+59A, 1502, and 6031.
+On January 14, 2025, the T reasury Department and the 
+IRS published proposed regulations (the “2025 proposed 
+regulations”) providing additional guidance regarding the 
+BEAT rules for qualified derivative payments on securities 
+lending transactions under Regulations sections 
+1.59A-3(b)(2), 1.59A-6(b)(3), and 1.6038A-2(b)(7)(ix).
+On July 4, 2025, the One Big Beautiful Bill Act (P .L. 
+119-21) was enacted, which included amendments to 
+section 59A. Those amendments are effective for tax 
+years beginning after 2025.On December 18, 2025, the T reasury Department and 
+the IRS published final regulations (the “2025 final 
+regulations”) providing additional guidance regarding the 
+BEAT rules for qualified derivative payments on securities 
+lending transactions under Regulations sections 
+1.59A-3(b)(2), 1.59A-6(b)(3), and 1.6038A-2(b)(7)(ix).
+Reminders
+Schedule A, line 2. A new line 2 has been added to 
+include payments related to cost-sharing transactions 
+payments as defined in Regulations section 1.482-7(b)(1)
+(i). See Line 2  under Schedule A , for more information.
+Corrected Form 8991. If you file a Form 8991 that you 
+later determine is incomplete or incorrect, file a corrected 
+Form 8991 with an amended tax return, using the 
+amended return instructions for the return with which you 
+originally filed Form 8991. Write “Corrected” at the top of 
+the form and attach a statement identifying the changes.
+Reporting requirements and penalties. P .L. 115-97 
+also expanded the information reporting requirements 
+under section 6038A and increased the amount of the 
+penalty for failure to furnish information or maintain 
+records under section 6038A(d)(1) and (2) from $10,000 
+to $25,000. See Form 5472, Information Return of a 25% 
+Foreign-Owned U.S. Corporation or a Foreign Corporation 
+Engaged in a U.S. T rade or Business , and its instructions 
+for further details.
+Expenditures charged to capital account. Any 
+expenditure made by a taxpayer to a foreign related party 
+that is charged to a capital account under section 174 is a 
+base erosion payment. The base erosion tax benefit with 
+respect to that expenditure is the amount of allowed 
+amortization or deduction for the tax year.
+General Instructions
+Purpose of Form
+Use Form 8991 to determine a taxpayer’s base erosion 
+minimum tax amount for the year.
+Use Schedule A to determine the amount of base 
+erosion payments and base erosion tax benefits for 
+purposes of:
+•Determining the taxpayer’s base erosion percentage, 
+and
+•Determining the applicable taxpayer’s modified taxable 
+income.
+Use Schedule B to report the amount of deductions 
+being waived for the tax year.
+Instructions for Form 8991 (Rev. 12-2025)  Catalog Number 71330Z
+Jan 12, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

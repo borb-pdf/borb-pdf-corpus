@@ -1,0 +1,59 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0325598  June 5, 2025 1 / 17
+ 
+ OPEN ACCESS
+Citation: Trotzke A, Balla A, Grobauer H, 
+Wittenberg E (2025) Asking for help: An 
+empirical exploration into social grammar. 
+PLoS One 20(6): e0325598. https://doi.
+org/10.1371/journal.pone.0325598
+Editor: Laura Morett, University of Missouri 
+Columbia, UNITED STATES OF AMERICA
+Received:  January 27, 2025
+Accepted:  May 14, 2025
+Published: June 5, 2025
+Copyright:  © 2025 Trotzke et al . This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : All data files are 
+available from the Open Science Framework 
+database: ( https://osf.io/fvra9/ ).
+Funding: The author(s) received no specific 
+funding for this work.
+Competing interests: The authors have 
+declared that no competing interests exist.RESEARCH ARTICLE
+Asking for help: An empirical exploration into 
+social grammar
+Andreas Trotzke1*, Attila Balla2, Hannah Grobauer2, Eva Wittenberg2
+1 Department of Linguistics, University of Konstanz, Konstanz, Germany, 2 Department of Cognitive 
+Science, Central European University, Vienna, Austria 
+* andreas.trotzke@uni-konstanz.de
+Abstract 
+This paper explores the interface between linguistic form and social meaning by 
+focusing on correlations between sentence type and the social distance between 
+interlocutors—a central aspect of the social meaning component of politeness. We 
+present a forced-choice experiment with four different groups of speakers (L1 Brit -
+ish English speakers, L1 American English speakers, L2 English/German speakers, 
+and L1 German speakers). In this experiment, we manipulated the linguistic form of 
+asking for help along the syntactic dimension of sentence type (declaratives, inter -
+rogatives, or imperatives) and recorded the addressee our participants picked for 
+each form (brother, coworker, or stranger). We broaden the empirical picture by going 
+beyond highly conventionalized forms (e.g., Can you VP? ) and therefore also varying 
+the modal auxiliary verbs (e.g., Will you VP? ). Based on this comprehensive picture 
+of ways of asking for help, we identify clusters of linguistic forms depending on their 
+felicity in different social scenarios. Our descriptive cluster analysis as well as the 
+statistical comparisons between sentence types indicate that there are systematic 
+correspondences between linguistic form and social meaning across different groups 
+of speakers and languages, and we propose that our empirical data provide a poten -
+tial starting point for rethinking speech act grammar in terms of ‘social grammar’.
+1. Introduction
+Imagine you are at a train station, you are already late, and you are carrying a 
+heavy suitcase. You could use some help. But how do you ask for it? Many English 
+speakers would probably use the form (1a), a highly conventionalized, standard 
+formulation. Some might also say (1b). But how about the option in (1c)? Intuitively, 
+this option could only be used in a restricted set of social scenarios—for instance, 
+if you are close to the addressee (e.g., your partner or your brother), or if you have 
+institutional power over the person (e.g., your employee). There are of course many 
+more forms to ask for help in a language like English (see [ 1] for seminal work on the 

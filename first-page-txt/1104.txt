@@ -1,0 +1,106 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 9.5 Draft  Ok to Print
+AH XSL/XML Fileid: … m-1041-qft/2025/a/xml/cycle06/source (Init. & Date) _______
+Page 1 of 6  10:11 - 9-Jan-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+2025
+Instructions for Form 
+1041 -QFT
+U.S. Income Tax Return for Qualified  Funeral Trusts
+General Instructions
+Section references are to the Internal Revenue Code.
+Future Developments
+For the latest information about developments related to 
+Form 1041-QFT and its instructions, such as legislation 
+enacted after they were published, go to IRS.gov/
+Form1041QFT .
+What’s New
+Tax rate schedule for trusts and estates.  The tax rates 
+have changed for 2025. See Line 12 —T ax, later.
+Change in Form 1041-QFT accounting period designa-
+tion. This form now requires the filer to fill in the calendar 
+year for which it is filed. See Accounting Period , later.
+Electronic payments. The U.S. Government is transitioning 
+from paper-based payments (including checks and money 
+orders) to and from the federal government to electronic 
+payments to improve efficiency and prevent delays, risks of 
+fraud, lost payments, and theft.
+Making a payment. If there is a balance due on Part II, 
+line 19, go to IRS.gov/Payments  for more information on how 
+to make a payment. See Line 19 —T ax Due  under Part II, 
+later, for more details.
+Direct deposit. We have added direct deposit fields on lines 
+21b–21d. If there is an overpayment on Part II, line 20, enter 
+your direct deposit information on Part II, lines 21b, 21c, and 
+21d. See Line 20 —Overpayment  under Part II, later, for more 
+information.
+Reminders
+Global intangible low-taxed income (GILTI).  The T ax Cuts 
+and Jobs Act of 2017 (TCJA) (P .L. 115-97) requires a U.S. 
+shareholder of any controlled foreign corporation to include in 
+gross income its GILTI. For more information, see 
+Line 4 —Other Income , later.
+Miscellaneous itemized deductions subject to the 2% 
+floor. Expenses that qualify as miscellaneous itemized 
+deductions subject to the 2% floor are no longer deductible.
+Net investment income tax (NIIT). An estate or trust may 
+be subject to NIIT . NIIT is a 3.8% tax on the lesser of an 
+estate’s or trust’s undistributed net investment income or the 
+excess of the estate’s or trust’s adjusted gross income over a 
+specified threshold amount. NIIT may need to be included 
+when figuring estimated tax. In addition, there are special 
+rules when figuring NIIT for a composite return. See 
+Composite Return , later.
+Purpose of Form
+The trustee of a trust that has elected to be taxed as a 
+qualified funeral trust (QFT) files Form 1041-QFT to report the income, deductions, gains, losses, and tax liability of the 
+QFT . The trustee can use the form to report information for a 
+single QFT or for multiple QFT s having the same trustee. If 
+filing Form 1041-QFT for multiple QFT s, please see the rules 
+discussed under Composite Return , later.
+Pre-need funeral trusts that don’t qualify as QFT s should 
+see the Instructions for Form 1041, U.S. Income T ax Return 
+for Estates and T rusts, for their filing requirements.
+Qualified Funeral Trust (QFT)
+A QFT is a domestic trust that meets all of the following 
+requirements.
+•The trust arose as a result of a contract with a person 
+engaged in the trade or business of providing funeral or burial 
+services or property to provide such services.
+•The sole purpose of the trust is to hold, invest, and reinvest 
+funds in the trust and to use those funds solely to pay for 
+funeral or burial services or property to provide such services 
+for the benefit of the beneficiaries of the trust.
+•The only beneficiaries of the trust are individuals for whom 
+such services or property are to be provided at their death 
+under the contracts described above.
+•The only contributions to the trust are contributions by or 
+for such beneficiaries’ benefit.
+•The trustee makes or previously had made the election to 
+treat the trust as a QFT .
+•The trust would’ve been treated as owned by the 
+purchasers of the contracts under the grantor trust provisions 
+of the Code if the QFT election hadn’t been made.
+Note: A trust that isn’t treated as owned by the purchaser 
+solely because of the death of an individual will be treated as 
+meeting this requirement during the 60-day period beginning 
+on the date of that individual’s death.
+If a QFT has multiple beneficiaries, each beneficiary’s 
+separate interest under a contract is treated as a separate 
+QFT for the purpose of figuring the tax and filing this return. 
+Each beneficiary’s share of the trust’s income is determined 
+in accordance with the beneficiary’s interest in the trust. A 
+beneficiary’s interest in a trust may be determined under any 
+reasonable method.
+Whenever these instructions refer to a trust or QFT , it 
+includes such separate interests that are treated as separate 
+QFT s.
+Making the Election
+The trustee makes the election to treat a trust as a QFT by 
+filing Form 1041-QFT for the trust by the due date (including 
+extensions).
+Y ou may elect QFT status for a trust’s first eligible year or 
+for any subsequent year. Once made, the election can’t be 
+revoked without the consent of the IRS.
+Instructions for Form 1041-QFT (2025)  Catalog Number 94082U
+Dec 9, 2025 Department of the T reasury  Internal Revenue Service   www.irs.gov

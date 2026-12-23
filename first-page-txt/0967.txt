@@ -1,0 +1,62 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0361147  October 30, 2026 1 / 24
+ 
+ OPEN ACCESS
+Citation: Bonicelli A, Davies-Barrett AM, 
+Serrano Ruber M, Sandhu J, Jones DJL, 
+Inskip SA (2026) Using archaeometabolomics 
+to characterise tobacco-usage in human 
+cortical bone from 17th to 19th century Dutch 
+communities. PLoS One 21(10): e0361147. 
+https://doi.org/10.1371/journal.pone.0361147
+Editor: Dario Piombino-Mascali, Vilnius 
+University: Vilniaus Universitetas, LITHUANIA
+Received:  January 30, 2026
+Accepted:  October 6, 2026
+Published: October 30, 2026
+Copyright:  © 2026 Bonicelli et al . This is an 
+open access article distributed under the terms 
+of the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : All relevant data 
+are within the manuscript and its Supporting 
+Information  files.
+Funding: This research was made possible 
+due to a UK Research and Innovation Future 
+Leaders Fellowship (Arts and Humanities RESEARCH ARTICLE
+Using archaeometabolomics to characterise 
+tobacco-usage in human cortical bone from 17th 
+to 19th century Dutch communities
+Andrea Bonicelli1,2, Anna M. Davies-Barrett1, Maria Serrano Ruber1,3, 
+Jatinderpal Sandhu4,5, Donald J. L. Jones4,5, Sarah A. Inskip1*
+1 School of Heritage and Culture, University of Leicester, Leicester, United Kingdom, 2 Research Centre 
+for Field Archaeology and Forensic Taphonomy, School of Law and Policing, University of Lancashire, 
+Preston, United Kingdom, 3 School of Archaeology, University College Dublin, Belfield, Dublin 4, Ireland, 
+4 Leicester Cancer Research Centre, RKCSB, University of Leicester, Leicester, United Kingdom, 5 The 
+Leicester van Geest MultiOmics Facility, University of Leicester, Leicester, United Kingdom 
+* s.inskip@leicester.ac.uk
+Abstract 
+Detecting tobacco consumption in historical populations is a complex challenge often 
+encountered by archaeologists. Traditional methods typically involve the morpho -
+logical examination of teeth for pipe-notches and/or staining. However, when teeth 
+are absent, discerning tobacco-usage becomes impossible, highlighting the need 
+for alternative approaches. Recently, metabolomics has gained attention as a prom -
+ising tool in the analysis of archaeological artefacts and human remains, offering 
+new insights into ancient smoking habits. In this study, we applied a combination of 
+reversed-phase (RP) C18 and hydrophilic interaction liquid chromatography (HILIC), 
+both coupled with mass spectrometry, to analyse a Dutch population spanning pre- 
+and post-tobacco archaeological contexts. Our statistical approach focused on the 
+multivariate analysis of each assay, followed by the integration of the two datasets, 
+and Random Forest modelling to test the effect of covariables. The results demon -
+strated some separation between tobacco consuming and non-consuming groups, as 
+evidenced by distinct metabolomic profiles in the omic blocks. The single block model 
+exhibited a bias towards correctly classifying the tobacco-consumer group, with a 
+balanced estimation error of 0.375 for the C18 assay. Additionally, integrating the two 
+datasets produced a similar classification accuracy potentially driven by the RP clas -
+sification potential, particularly when distinguishing between pre- and post-tobacco 
+contexts. Overall, our findings confirm the potential of mass spectrometry-based 
+metabolomics as a powerful tool for studying tobacco consumption habits in past 
+populations, although further work is needed to disentangle wider affects from other 
+variables and tightly dated samples are needed. This method could be validated in 
+the future and complement current morphological methods.

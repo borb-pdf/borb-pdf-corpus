@@ -1,0 +1,743 @@
+ELH:EGL: ANK
+1-6DEPARTMENT 0^COMMERCE
+BUREAU OFSTANDARDS Circular
+LC-335Letter
+WASHINGTON
+July 11,1932(Replacing LC171
+2S0&314).
+USES OFTRANSMISSIONS 0?STANDARD RADIO FREQUENCIES
+This pamphlet gives methods offrequency measurement for
+utilizing thestandard frequencies transmitted byradio bythe
+National Bureau ofStandards. Itisinthree parts.
+Part 1gives methods ofusing the5000-kc transmissions for
+thecalibration ofstandard oscillators in'simple cases, where
+thefrequencies have such numerical values .astobereadily
+checked directly interms ofthetransmissions.
+Part 2gives specific information fortheuseofthetrans-
+missions tocheck with great accuracy thefrequency standard
+used inanybroadcasting station (e.g., themonitor required by
+F.R.C.Rule 145). Thediscussion isdivided into three sections,
+A,B,and C,progressing indifficulty ofmeasurement. Section
+Adeals with twofrequencies, 1000 and1250 kc,which could
+readily bemeasured asexplained inSection B.Very little
+apparatus isrequired formeasurements atthese frequencies.
+Section Aincludes information onthemeasurements required
+when astation standard isused which differs from theassigned
+frequency by500or1000 cycles persecond. Section Bgives the
+method ofmeasurement when anauxiliary generator isrequired.
+Themethod described inthis Section applies when thefrequency
+inkilocycles isamultiple of50•Section Cgives themethod
+ofmeasurement foranybroadcast frequency (multiples often).
+Part 3isabibliography, inwhich references toother
+methods offrequency measurement maybefound, anddevices
+foruseinfrequency measurements aredescribed. Theref-
+erences give other methods, which range from those using
+very simple apparatus giving results accurate toonepercent,
+tothose using complicated andexpensive apparatus giving
+results accurate tobetter than apart inamillion.
+TheStandard FrequencyTransmis sions. -TheBureau of
+Standards transmits standard frequencies from itsstation
+WWV, Washington, D.C., every Tuesday. Thetransmissions are
+on5000 kilocycles, andaregiven continuously from, 2:00 to
+4:00 P.M.,andfrom 10:00 P.U. to12:00 midnight, Eastern
+Standard Time. (From October, 1931 ,"toMarch, 1932, inclu-
+sive, theevening schedule wastwohours earlier). The
+transmissions canbeheard andutilized bystations equipped
+forcontinuous-wave reception throughout theUnited States,
+although notwith certainty insome places. Theaccuracy of
+thefrequency isatalltimes better than onecycle infive
+million.
+
+LC335—7/11/32- 2.
+Thetransmissions consist mainly ofcontinuous, unkeyed
+carrier frequency, giving acontinuous whistle inthephones
+when received, with anoscillatory receiving set. Forthe
+first fiveminutes thegeneral call (CQdeWWV)andannounce-
+ment ofthefrequency aretransmitted. Thefrequency and'the
+call letters ofthestation (WWV) aregiven every tenminutes
+thereafter.
+Part 1.Checking; Standard Oscillators
+A.Method ofMeasurement
+While thestandard frequency transmissions maybeused for
+many standardization purposes, themost common useistodeter-
+mine accurately thefrequency ofapiezo oscillator. Theap-
+paratus necessary is(l)thepiezo oscillator, (2)acontin-
+uously variable radio-frequency generator which isapproximately
+calibrated, (3)avariable audio-frequency generator, and (4)a
+radio receiving set. Afrequency meter ofresonance type is
+also useful but isnotessential.
+The .fundamental frequency of-apiezo oscillator isfixed
+bythedimensions ofthequarts plate used. Thevacuum-tube
+circuit arrangement inwhich thequartz pla.te isconnected
+gives numerous harmonics foreach fundamental frequency. The
+radio-frequency generator, which is.continuously variable,
+canbeadjusted toanyfrequency, andlikewise gives aseries
+ofharmonics foreach fundamental frequency towhich itis
+adjusted. Ifthefrequency oftheradio-frequency generator
+isvaried over awide range, beat notes areproduced ata
+number ofsettings ofthegenerator bytheinteraction of
+various harmonics ofthefundamental frequency ofthepiezo
+oscillator with aharmonic ofthefundamental frequency of
+thegenerator. Thebeat notes maybeheard inapair of
+telephones suitably connected tothegenerator ortothe
+piezo oscillator. Anyfrequency present inthepiezo oscil-
+lator canbeat with acorresponding frequency present inthe
+radio-frequency generator, which makes itpossible tosetthe
+generator atanumber offrequencies- which have asimple rela-
+tion tothefundamental frequency ofthepiezo oscillator.
+Providing theharmonic relationship isknown, measurements
+canbemade atagreat number offrequencies interms ofa
+single standard frequency. . ,
+Iffisthefundamental frequency ofthepiezo oscillator
+which isbeing used andFthefundamental frequency ofthe
+auxiliary generator which gives zero beat, then
+af=bF
+where aandbareintegers (l,2,3>4,etc.)
+
+U0335-—7/ii/32- 3*
+The
+'procedure issimplest when theratio .of...5Q0Okcto
+thenominal' frequency ofthe-piezo oscillator toybe standar-
+dized isafairly small integer,, less than. 100 ,.Forinstance,
+secondary standards whose fundamental frequencies are 50>100,
+200, 500, or1000 kccanhemeasured very simply interms of
+the transmissions, andthese secondary standards may
+headvantageously used inturn tocalibrate other apparatus.
+Itis,however, possible tousethe5000-kcsignals .toestablish
+accurately any-desired frequency.
+B.Examples ofMeasurement Method
+.Suppose' itisrequired tpmeasure thefrequency ofapiezo
+oscillator, theapproximate frequency ofwhich is kc,in
+terms of.the500°-kc standard frequency signals.
+Iftheradio-frequency generator issetat100kc,the
+50thharmonic (5000 kc)-will beatwith the5000-kc transmission,
+andthe7thharmonic (706 kc)will beat :with thefundamental of
+thepiezo oscillator.
+The5000-kcstandard frequency signal isreceived first
+andidentified with thereceiving set in-thegenerating 'con-
+dition. Theradio-frequency generator^ isthen turned onand
+adjusted tonear 100kc .This should give abeat notewith
+thefrequency generated bythereceiving’set ,Theregenera-
+tion ofthereceiving setisthen reduced until .the set.just
+stops generating. Abeat note should then beheard which will
+ingeneral beofless intensity than that previously heard.
+This isthebeat between the50thharmonic of'the radio-
+frequency generator andthefrequency oftheincoming wave.
+This beat note should bereduced tozero frequency, byadjust-
+ingtheradio-frequency generator. Fo.rmost precise work
+this adjustment should bemade byusing abeat frequency
+indicator orother means ofindicating exact zero. beat.' A
+simpler andequally accurate substitute istobring ina
+tuning. fork asdescribed below. However, forasimple dis-
+cussion ofthesteps involved inthemeasurement, itwill- be
+assumed that anaccurate zero-beat setting isobtained.
+Theradio-frequency generator is.therefore precisely ad-
+justed sothat it-hasafrequency of100kc .Without changing
+itsadjustment, couple thepiezo oscillator .toitloosely, A
+beat note should beheard inthetelephones intheoutput of
+thepiezo oscillator unless thefrequency given bythepiezo
+oscillator isanexact multiple, of.100kc. Suppose,fob
+example, itis7OO.52O kc .Inthis, case abeat of.520cycles
+persecond will beheard. Todetermine the'Value ofthis'
+note, theaudio-frequency generator must beused.’
+
+LC335 --7/H/32 4.
+Thefrequency ofthebeat note and 'thefrequency ofthe
+audio-frequency generator naybecompared byusing' single phone
+units from each source andrapidly interchanging then atthe n:;,
+ear. Ifsufficient intensity isavailable from thetwosources
+then thetwoaudio frequencies will combine andbeats naybe
+heard bytheearwhen theaudio-frequency generator isclosely
+adjusted. Forexact zero beat thefrequency oftheadjustable
+audio-frequency generator gives thedifference infrequency
+between theythharmonic (700 kc)ofthegenerator adjusted
+to100kcandthefundamental ofthepiezo oscillator.
+Fig. 1gives adiagrammatic representation ofthefre-
+quencies used. Itisnecessary todetermine Whether thepiezo
+oscillator ishigher orlower than 700kc. This canbedone
+byvarying thefrequency oftheradio-frequency generator.
+Ifincreasing thefrequency ofthis generator results in
+decreasing thebeat note, then thepiezo oscillator is
+higher than thereference frequency, that is,theaudio
+frequency istobeadded to700kc .Ifthereverse istrue,
+then theaudio frequency istobesubtracted.
+•0,UseofAudio-Frequency Note 'inMeasurement.
+Achange inthemethod described above which does not
+require abeat indicator, isto-adjust theradio-frequency
+generator tohave aknown frequency difference with-
+"thein-
+coming wave bymeans ofmatching with that ofatuning fork
+ofknown frequency such as1000 cycles persecond. This
+method ismore complicated incalculation because a'record
+must bemade offour factors, (l)astoWhether theradio-
+frequency generator wasadjusted higher orlower than zero
+beat,(2)thefrequency difference,(3)theharmonic rela-
+tionbetween thestandard signal andtheradio-frequency
+generator, and (4)theharmonic relation between theradio-
+frequency generator 'andthepiezo oscillator. Theharmonic
+relations, however, come intoanymethod' of'measurement of
+this- kind. Themeasurements involving theuseofthetuning
+fork foradjusting thegenerator togive abeat note 1000
+cycles persecond below the5000-kcsignal would bemade as
+follows, andareshown diagrammat ically inFig. 2.Set
+generator from approximate zero beat at100kcto99*93 kc.
+The50thharmonic is99-93 x50=4999-0 kc(beats with
+5000 kcinreceiver which isnotoscillating andgives a
+1000-cycle note). TheJthharmonic ofthegenerator (99-93
+x7=699-36 kc)maynowbeheard beating inthetelephones
+ofthepiezo oscillator which is'--known tobeapproximately
+700kc. Ifthisvalue were exactly 700kc,anote of
+700.000 -699-360 kcorl4ocycl-es would beheard. However,
+thebeat note produced ismatched with acorresponding note
+from theaudio-frequency generator. Ifthepiezo oscillator
+
+LC335'—7/H/32.
+had.thefrequency of700*520 kcasassumed previously ,theaudio-
+frequency note measured would havebeen 700.520 -699*^50 =0.660
+kcor660cycles persecond. -•
+Whether toadd-or-subtract theaudio-frequency note of660
+cycles totheknown frequency of699«&60 kcwould bedecided as
+follows when theradio-frequency generator wassetlower than
+thestandard frequency signal. Iflowering thefrequency of
+theradio-frequency generator increases thebeat note (660
+cycles inthis case), addthebeat note frequency, orifin-
+creasing thefrequency oftheradio-frequency generator de-
+creases thebeat note, addthebeat note frequency.
+
+LCJ35—7/H/32-
+Vi
+Ta"
+700kc)
+)ay
+,Na=
+/ib
+5000 kcstandard frequency signal
+atreceiving set &
+50thharmonic-
+Generator set
+at100kc\
+7thharnonici6.
+frequency
+difference
+measured
+with a.f.
+generator
+Piezo oscillator
+tobemeasured
+700 iakc
+Fig, 2 Ta~7\
+699.^60 kc)
+5000 kcstandard frequency signal
+atreceiving set)
+1000-cycle note)
+Determined bytuning fork}_
+50thharmonic
+Generator set
+lowfrom
+100kcjbte
+7thharmonica=frequency
+difference meas-
+ured with a.f.
+generator. Fre-
+quency ofpiezo
+oscillator is
+699*^6 +akc.
+Piezo oscillator
+tobemeasured
+700 iakc
+Fig. 3.
+1000-cycle note
+Determined bytuning fork
+5000-kcstandard fre-
+quency signal at
+receiving set
+50thharmonic N/N
+Generator set
+high from
+100kc700ol4Q kc)a"7^*
+71
+hharmonica=frequency
+difference meas-
+ured with a.fe
+generator. Fre-
+quency ofpiezo
+oscillator is
+700 .l4+akc.
+Piezo oscilla.tor
+tobemeasured
+700 iakc
+
+LC335 7/H/32. 7-
+Themeasurement could also be.made byadjusting the
+generator to100.020 kcusing thethous.and-cycle tuning fork,
+asinFig. 3*The50th harmonic is100 .020x50=5001 kc
+which beats with thestandard frequency signal of5000 kcand
+produces a1000-cycle note. Acertain audio-frequency note is
+produced inthetelephones ofthepiezo oscillator, which is
+matched with asimilar note f.rom. theaudio-frequency oscil-
+lator asbefore. Iflowering thefrequency ofthe.radio-
+frequency generator ..reduces theaudiq- frequency note heard,
+subtract itfrom theknown frequency of700 .l4okc,'pr if
+increasing thefrequency oftheradio-frequency generator
+increases theaudio note, subtract it. Theaudio-frequency h
+note heard with apiezo oscillator having' theassumed fre-.
+quency would be3^0cycles,' hence 700 .l4o+0.3^0=700.520kc.
+Themethods described above arecapable ofgiving very
+accurate values offrequency ifproperly carried out. A
+much simpler procedure bywhich less accurate values naybe
+obtained istocalibrate afrequency meter interms ofthe
+standard frequency signals andthen measure thepiezo oscil-
+lator bymeans ofthefrequency mete'T .
+Part 2.Checking Broadcast Frequency Standards .
+A.Integral Sub-multiples of5000 kc
+Thefrequencies .which areintegral sub-multiples of
+5000 kcaremost easily measured. There areonly twobroad-
+cast frequencies, 1000and1250 kc,which bear this relation.
+Thefifth harmonic of1000 kcis5000 kc.. Ifa1000-kc
+oscillator, whether atransmitting setorfrequency standard,
+iscoupled toaradio receiver? tuned to5000 kcatatime
+when thestandard signal isbeing received, aheterodyne
+note will beproduced which isequal tothefrequency dif-
+ference between the'5thharmonic ofthe1000-kc oscillator
+andthestandard signal. Assuming that thenominal value of
+the1000-kc oscillator isknown, allthat remains inorder
+tomeasure thefrequency .accurately,istodetermine the
+frequency ofthebeat note andwhether thefrequency is
+higher orlower than thestandard signal. This isdone
+when theradio receiver isnot.,inthegenerating condition.
+Themost convenient method, ifthebeat note isinthe
+audible range, istomatch it.’with aknown audio frequency
+produced byacalibrated audio-frequency oscillator. The
+direction ofthedeviation. ismost easily determined bymak-
+ingaslight change ofknown direction in,thbunknown fre-
+quency. Ifanincrease intheunknown' frequency increases
+theaudio-frequency beat note thefrequency. Ishigh. If.an
+increase intheunknown frequency decreases theaudio-frequency
+beat note, thefrequency islow. Conversely, ifadecrease in
+
+LC335—7/11/32 S.
+theunknown frequency, increases theaudio-frequency beat note the
+frequency islow, andifadecrease Intheunknown frequency de-
+creases theaudio-frequency beat, note, the.frequency Ishigh.
+Iftheaudio' frequency .to-bemeasured isbetween 5and200
+cycles persecond, theaudio-frequency arrangement described
+inaprevious Bureau publication^ byN.P.Case canbeused with
+avery high degree ofaccuracy. Iftheaudio frequency isstill
+lower andgoesbelow therange oftheaudio— frequency amplifier,
+itisnecessary toprovide a.carrier forthis audio-frequency
+note. Thi.s isdonebymaking theradio receiver generate, and
+adjusting theresulting beat note sothat itisapproximately
+1000 cycles persecond. Afluctuation intheamplitude of
+this 1000-cycle .note., which, hasafrequency equal tothe
+frequency difference between thetworadio frequencies,, will
+then beheard. Ifitisonly desired toreadjust theunknown
+frequency toagreement yr-ith the.standard signal,itisa
+simple matter toadjust tozero beat. Thesamemethod canbe
+used forafrequency of1250 kc .Precaution must betaken to
+make itpossible t.ocombine thesignals with approximately
+equal intensity. Some difficulty inthis respect maybe
+expected ifmeasurements aremade when thetransmitter is
+operating unless theharmonic's arevery completely suppressed.
+A'station frequency monitor which utilizes apiezo oscil-
+lator having afrequency of1000 or1250 kc.canbemeasured
+oradjusted tofrequency inasimilar manner. Iftheradio
+transmitter isoperating, themeasurement canbemade indirectly
+interms ofthetransmit ter.
+7inthe,following manner. Measure
+thefrequency oftheradio, transmitter interms of.the5000-kc
+signal andsimultaneously read thefrequency asindicated by
+thefrequency deviation meter onthemonitor. Thetwofrequen-
+cies should agree. Ifthey donot, adjust thefrequency moni-
+toruntil thedeviation meter indicates thecorrect frequency
+deviation. Itmaybedesirable tomeasure thefrequency moni-
+tordirectly against thestandard signal atatimewhen the
+radio transmitter isnotoperating. Ifthe,frequency monitor
+isofthetype which is,adjusted to.exactly 1000 or1250 kc,
+themeasurement canbemade thesame asinthecase ofthe
+radio transmitter. However, ifthe.monitor issethigh or
+1oy\tby500or1000 cycles,, itwill.be necessary tomake use
+ofanaudio-frequency oscillator todetermine thevalue of
+theaudio beat frequency. Inthecase ofamonitor which has
+afrequency of999*500 or1000. 500 kc.,thebeat note tobe
+measured would be25OOcycles persecond. Asfive cycles
+variation. inthebeat note isonly 1part in-10 -,anyaudio-
+frequency oscillator which would beconstant to5or10cycles
+persecond would beadequate. Inthecase ofaqacnitor which
+hasafrequency of999*000 or1001. 000kca-pOOO-cycle note
+would beproduced. Similarly for-1250 kc,-audio-frequency beat
+^Seereference(69)Part 3*
+
+LC335—7/1.1/32. 9.
+notes of2000 and4000 cycles persecohcT'would have tohe
+measured. Thegeneral relation isthat theaudio-frequency
+noteproduced byheterodyning themonitor freauency andthe
+5000-kcstandard signal isequal totheproduct ofthenumber
+ofcycles themonitor issethigh orlowandtheratio of5000
+tothenominal value ofthemonitor*
+B.Mepsurenents with Auxiliary Generator forFrequency
+Multiples of50-
+Measurements ofanyofthese frequencies require theuse
+ofanauxiliary generator inaddition tothehigh-frequency
+receiver. Theauxiliary generator maybeapiezo oscillator
+oritnaybe a.manually controlled oscillator. Ifapiezo
+oscillator ofthedesired frequency isavailable, itis
+desirable touseone. Inthis case adistorting amplifier is
+necessary inorder tobring outtheharmonics sothat thebeat
+against the5000-kc standard signal canbeeasily heard. This
+piezo oscillator should beprovided with avernier frequency
+adjustment sothat itcanbereadily adjusted toagreement
+with the500'->-kc standard inthemanner previously described.
+After this isdone themonitor orradio transmitter canbe
+measured in.terms ofharmonics oftheauxiliary generator.
+If.a
+manually controlled generator isused, theLratio must
+belowsothat thefrequency canbeeasily adjusted tozero
+beat with thestandard frequency,andreadily held onthat
+frequency.
+There are .twomain factors which determine thefrequency
+toYdiich theauxiliary generator should beadjusted. The
+first isthat itsfrequency must have anintegral relationship
+with thestandard frequency andthefrequency tobemeasured.
+Thesecond isthat theharmonic which isheterodyned with the
+standard frequency must beofsufficient intensity toproduce
+abeat note which iseasily recognized. Taking both factors
+into account thebest result isattained ifthefrequency of
+theauxiliary generator isthehighest common factor ofthe
+standard frequency andthefrequency tobemeasured. There
+isoneother consideration inthecase ofamanually controlled
+auxiliary generator ancLthat is,thelower itsfrequency, the
+less trouble isexperienced inholding itatzero beat against
+thestandard frequency. Thefollowing table indicates the
+broadcast frequencies which canbemeasured interms ofthe
+5000-kcstandard frequency .transmission bymeans ofahigh-
+frequency radio receiver andanauxiliary generator. Itwill
+beunderstood that thetable gives allbroadcast frequencies
+which aremultiples of50 ?butdoes notindicate more than one
+generator frequency forthese frequencies except for1000 and
+1500 kc.
+2—— -
+Seereference(63 )Part 3-x
+
+LC335--7/H/32 . 10 .
+Frequency ofAuxiliary Generator
+bOOkc 200kc 100 'kc...
+:^0
+1000 600 700 550
+1500 goo 900 650
+1000 1100 750
+1200 1300 gbO
+1400 1500 950
+1050
+1150
+1250
+1350
+1450
+.Asanexample ofthismethod ofmeasurement, assume the
+frequency oftheradio transmitter tobe1150 kc. Theradio
+receiver, inthegenerating condition, istuned until the
+5000-kc standard frequency signal isheard. Theauxiliary
+generator, setonapproximately 50kc,isthen turned onand
+thefrequency varied until a'second audio frequency isheard
+ontheoutput ofthehigh-frequency receiver;' Iftheradio
+receiver isthen adjusted §0-that itdoes." notgenerate, the
+auxiliary generator canbesettozero beat with thestandard
+frequency signal. Ifthe"radio. ••receiver isagain made to
+generate, theauxiliary generator: canbeeasily settoagree-
+ment with thestandard .frequency signal aspreviously explained.
+Therough adjustment, to.zero beat ..must bemade when theradio,
+receiver isinthenon-generating condition, otherwise there
+isdanger ofsetting. tozero 'beat •between thetwoaudio frequen-
+cies or-harmonies oftheaudio frequencies. Ifapiezo- oscilla-
+torisused, thisprecaution is-.unnecessary. Adetector-amplifier
+Issetupsoastoreceive .portions oftheoutputs oftheauxi-
+liary generator andthe1150-kc radio transmitter,' Fig,4.The
+output oftheamplifier will give theaudio beat' frequency be-
+tween the23dharmonic.oftheauxiliary generator andthe1150
+kcoftheradio transmitter .Ifthis audio-frequency isreduced
+tozero as'indicated onavisual beat indicator thetransmitter
+frequency will beinexact agreement with thestandard frequency
+signal,.- Oneperson canmake this adjustment, asanaural indi-
+cation maybeused for"theauxiliary generator andavisual one
+forthetransmitter adjustment,.'7"""''
+;\7-'f
+
+LC33'5—7/11/32. ll.
+Ifapiezo oscillator isused astheauxiliary generator,
+itneed only bechecked against thestandard frequency signal
+atintervals.
+C.Measurement ofAnyBroadcast Frequency
+Themethods ofmeasurement given inthepreceding para-
+graphs areapplicable totwenty ofthefrequencies inthebroad
+past band. Thehighest common factor of5000 kcandtheremain
+.ingbroadcast frequencies is10kc. Thefrequency oftheauxi-
+liary generator must therefore be10kciftheother broadcast
+frequencies aretobe..'checked readily interms ofthe5000-kc
+transmissions. Thebeat notebetween the500th harmonic of
+the10-kc generator andthe5000-kctransmission would notbe
+loud enough tobeheard distinctly. Thesimplest solution,
+therefore, istosettheauxiliary generator on100kcandlet
+itcontrol a.10-kc multivibrator. Thebeat against thestan-
+dard frequency signal could then beheard easily andthehar-
+monics ofthe10kcwould heterodyne equally well with frequen-
+cies inthebroadcast band. Itisevident that with this
+equipment allassigned frequencies inthebroadcast band can
+bechecked against the5000-kcstandard frequency signal,
+Figure 5«
+
+oOOOkcLC335~7/11/32. 12 .
+Figure 5•
+There aresome cases inwhich afrequency canbemeasured
+bymore than oneofthe-methods indicated. .Thequestion arises
+as,totheadvantages anddisadvantages of,thevarious possibili-
+ties orastohowexisting equipment might bebrought into use.
+Thefirst method isapplicable toonly twofrequencies. Itpro-
+vides themost accurate check, forfrequencies which arevery near
+theharmonic value. Formonitors, however.* which aresethigh
+orlowby500or1000 cycles per'second, the.audio frequency
+which' must bemeasured issohigh that itisvery difficult to
+determine itsvalue. Thismethod isfurther handicapped bythe
+fact that ifthemeasurements a
+;remade inthetransmitting sta-
+tion. when thepower amplifier isoperating, theharmonic which
+ispicked uponthereceiver may.besostrong that itwill
+block thereceiver. Ifthat isthecase itwould benecessary
+tolocate thereceiver atsome distance from thetransmitter
+andusealinebetween transmitter andreceiver.
+Thesecond method requires anauxiliary generator and
+detector-amplifier inaddition totheequipment used inthe
+
+LC335—7/11/32 13.
+first method.: Asmall mount oferror, maybe.introduced in-this
+method intheadjustment oftheauxiliary generator. Ifapiezo
+oscillator isused this error isnegligible. Theerror -ismuch
+greater ifa"manually-controlled oscillator i-sused.- Ineither
+case, however*, -itshould notbemore than afewparts inamillion
+Thismethod isapplicable to20ofthebroadcast frequencies, and
+ismuch more satisfactory forchecking monitors which aresetoff
+frequency because theaudio frequency tobemeasured equals the*
+amount themonitor issethigh orlow. Ifaharmonic amplifier
+iscoupled totheauxiliary generator sothat.sufficient voltage
+isprovided, the •measurement ofthemonitor canberead directly
+onthevisual indicator’ provided with that unit.
+Itis-necessary tousethethird method inchecking the
+remaining broadcast frequencies. This.method requires a
+high-frequency receiving set,auxiliary generator, 10-kcmulti-
+vibrator, detector-a.mpli.fier, andaudio-frequency measuring
+equipment. Theaccuracy ofthismethod isthesame asofthe
+second method.
+Part 3•Bibliography on-Frequency Measurements' and
+Associated Equipment.
+(Note.
+-These publications -arenotissued by,nor are*they avail-
+able from, theBureau ofStandards, exceot where noted. Astar
+(*)indicates aBureau publication, andifaprice isadded,
+acopy-maybeobtained from' theSuperintendent ofDocument's,
+Government Printing Office,’Washington, D.C. These publica-
+tions canbeconsulted inpublic libraries which maintain
+files ofperiodicals),. .../; ... • d''
+*""Piezo-electricity .*4'
+(1)Cady, W.G., Piezoelectric reso.na.tors, physical Review,’
+(Corning, N.Y.'),vol. 17, ’1921;.
+(2)Cady, W.G.,Thepiezoelectric resonator, Proceedings of
+theInstitute of-Radio* Engineers,(New York, N.Y.), vol. 10,
+p.S3,1922 .
+....
+_ (.;^-‘
+(3)Pierce-, G.W-.,Piezoelectric’ crystal resonators and
+crystal oscillators applied totheprecision calibration of
+wavemeters, Proc. American Academy Arts.& Sciences., (Wash-
+ington, D.C.),vol. 59 ,p,Sl, 1923 ..v. i
+.-"w
+;..'r
+(4)Cady, W.G., Piezoelectric standards ofhigh frequency,
+Journal -Optical Society ofAmerica, (ithaca, N.Y.), vol. 10,
+p.475, 1925.
+
+LC335—7/H/32. l4.
+(5)Hund, A.,Uses andpossibilities ofpiezoelectric oscil-
+lators, Proceedings oftheInstitute ofRadio Engineers, (Mew
+York, N.Y.), vol. 14,p.447, 1926 .
+(6)Dye,- D.W.', Piezoelectric quartz resonator andequivalent
+electric circuit, London Physical Society Proceedings, (London,
+England), vol. 3$,p.399 ,1926*-
+(7)Crossley, A.,Quartz crystal calibrators, QST, (Hartford,
+Conn.), vol. 11,p.23,1927 .-
+(S)Hitchcock, R.C., Radio-frequency standards, Electric
+Journal, (Menasha, Wis.), vol.24,p.430, 1927*
+(9)Hitchcock, R.C., Mounting quartz oscillator crystals,
+Proceedings oftheInstitute ofRadio •Engineers,(New York,
+N.Y.), vol. 15,p.902, 1927 .
+(10)Barron, J.H., Jr., Amethod, ofusing fractional harmonics
+ofquartz crystals, Radio Service Bullet in-y-(’Gove rnment Printing
+Office, Washington, D.C.), p.7,Dec. Jl,192J.
+(11) Cady, ;WiG., Bibliography onpiezo electricity, Proceedings
+oftheInstitute ofRadio. Engineers, vol. 16,p.521 ,192S.
+(12) Lack., F.R., Observations onmodes ofvibration andtempera-
+ture uoefficients ofquartz crystal plates, Proceedings ofthe
+Institute ofRadio Engineers, (NewYork, N.Y.), vol. 17,p.1123,
+1929; Bell System Technical Journal, (NewYork, N.Y.), vol. &,
+p.515, 1929.
+(13)Hitchcock, R.C., Thedimensions' of.lowfrequency quartz
+oscillators, Review ofScientific instruments, (Menasha, Wis.),
+vol. 1,p.13 ,1930 •- *
+:’'
+(14)
+*Heaton, V.E. andBrattain, W.H.,’Design ofaportable
+temperature-controlled piezo oscillator, B.S. Jour.Research,
+vol. 4,p.345 ,1930. (RP153,5/)* Proceedings ofthe'Institute
+ofRadio Engineers, (New York, N.Y.)
+,vol. IS,p,.1239» 193Q*(15)
+*Wright ,R.B. andStuart, D.M. Someexperimental •studies
+ofthevibrations ofquartz plates, B.S .Jour .Research,vol. 7>
+p.519, 1931. (HP356, 20/).
+(16)*Heaton,-V.E. andLapham, E.G'.,Qua’.rtz plate mountings and
+temperature contral forpiezo oscillators, B.S.Jour. Research,
+vol. 7,p.6S3» 1931. (RP3o6, 10/). Proceedings oftheInsti-
+tute ofRadio Engineers, (New York, N.Y.), vol. 20,p.26l, 1932.
+
+LCJ35—7/11/32- 15-
+(17)Hallman,L.B.Jr.,Notes onthefrequency stability of
+auartz'plates', Radio' Engineering, (New York, N.Y.)jvol. 12,
+p.15, 1932.
+(IS)Hovgaard, Q.M.,Application ofquartz plates to-radio
+transmitters, Proceedings oftheInstitute ofRadio Engineers,
+(New York, N.Y.),'vol. 20,p.76:7r1932 .'-:' •
+Frequency Measurements andApparatus
+(51)Dunmore ,F.W.andEngel, F.H'., Amethod ofmeasuring very s
+short radio wave lengths andtheir useinfrequency standardi-
+zation, Proceedings oftheInstitute ofRadio Engineers, (New
+York, N.Y.-), vol. 11,p.467, 1923°
+(52) *Jollif fe,C.3.,andHazen, Grace, Establishment- ofra/d-io-
+standards offrequency bytheuseofaharmonic amplifier, B.S.
+Sci. .Papers, vol. 21,p.179, 1926 .(S530, 10^).
+(53) Clapp, J.K.', Universal frequency- standardization from a
+single frequency standard, Journal Optical Society ofAmerica
+andReview ofScientific- Instruments, (Menasha,•W-id.j,vol .15,
+P°25/1927«:! *1‘ ’•'
+(54)Harris, S., .Amethod ofcalibrating alow-frequency’
+generator with aonefrequency source, Proceedings oftheInsti-
+tute ofRadio Engineers,(New York, N.Y.), vol. l4, pr.’2‘l3>'19‘26.
+(55)Royden, G.T., Frequency checking station atMare Island,
+Proceedings oftheInstitute ofRadio Engineers,' (New York, N.Y.),
+vol.' 15,P°313, 1927*!
+(56)Braillard, R.and.Divoire, E.,Theexact andprecise
+measurement ofwave length inradio transmitting ‘stations,
+Experimental Wireless andWireless Engineer, (London, England),
+vol. 4,p.322,p.39^,1927 .•
+(57)Horton, J.W.,
+andHarrison, W.A.,
+Precision determination
+o'ffrequency, Proceedings of.theInstitute ofRadio Engineers,
+(New York, N.Y.) ,vol'. 16,p.137 ,1928.'- • .
+(5$)Hull, L.M., andClapp, J.K., Aconvenient method for
+referring secondary frequency standards toastandard time
+interval, Proceedings Institute ofRadio Engineers-
+,(NewYork,
+N.Y.),vol. 17,p.252, 1929.-
+(59) Hall, E.L., Asystem forfrequency measurements based, on
+asingle frequency, Proceedings oftheInstitute ofRadio
+Engineers, (New York, N.Y.-), vol. 17,p.272,1929°
+
+LC335 --7/11/32. 16.
+(60)Bogardus, H.L., andManning, C.T., Theroutine measurement
+oftheoperating frequencies ofbroadcast -stations,Prooeedings
+Institute ofRadio Engineers, (New York, N.Y.), vol. 17sp.1225,
+1929«''
+(61)Braillard,. R.andDivoire, E.,Measurement ofwave lengths
+ofbroadcasting stations, Experimental Wireless andWireless
+Engineer, (London, England), vol. 6,p.4l2, 1929*
+(62) Pession, G.andGorio,T., Measurement ofthefrequencies
+ofdistant radio transmitting; stations, Proceedings Institute of
+Radio Engineers, (New York, N.Y.),.vol. 17>P*73^> 1929«
+(63 )Marrison, W.A., Ahigh precision standard offrequency,
+Proceedings Institute ofRadio Engineers, (New York, N.Y.),
+vol. 17)p.1103, 1929; Bell System Technical Journal, (New York,
+N.Y.),vole 8,p.493 ,1929 .'
+'\
+(64)Harries, J.HeOwen, Anelectromagnetic monochord forthe
+measurement ofaudio frequencies, Proceedings Institute ofRadio
+Engineers, (New York, N.Y.), vole 17,p.1316,1929.
+(65 )Jimbo,S.,Measurement offrequency, Proceedings Institute
+ofRadio Engineers, (New York, N.Y.),voi. 17)p.20li, 1*929.(66)
+*Hall, E.L., Method andapparatus used intesting piezo
+oscillators forbroadcasting stations, B.S,Jour, ofResearch,
+vol. 4,p.115,- 1930» (RP135, 10^). Proceeding’s Institute of
+Radio Engineers, (New York, N.Y.), vol. IS,p.490, 1930®
+(67 )Namba, Y.,Theestablishment oftheJapanese radio-
+frequency Standard, Proceedings Institute ofRadio Engineers,
+(New York, N.Y.), vol. 18,p.1017, 1930.
+(68)Clapp, J.K., Interpolation methods forusewith harmonic
+frequency standards, .Proceedings Institute ofRadio Engineers,
+(New York, N.Y.), vol. 18,p.1575 ,1930.(69)
+*Case, N.P., Aprecise andrapid method ofmeasuring fre-
+quencies from five totwohundred cycles persecond, B.S.Jour.
+Research, vol. 5?p.237? 193°. (RP195? 5^) »Proceedings
+Institute ofRadio Engineers, (New York, N.Y.), vol. 18,
+p.1586,1930. . .
+(70)Jimbo, S.,Aninternational comparison offrequency by
+means ofaluminous quartz resonator, Proceedings Institute of
+Radio Engineers, (NewYork, N.Y.), vol. 18,p.1930, 1930.
+(71) Koga, Issac, Characteristics ofpiezo-electric quartz
+oscillators, Proceedings Institute o.fRadio Engineers, (New
+York, N.Y. ),
+vol. 18,p.1935,' 1930.
+
+LC335,— 7/H/32. 17
+(72)Groszkowski *J.,Frequency division, Proceedings ofthe
+Institute ofRadio Engineers, (New York,- N.Y.), vol. lg,p.196'0,
+1930.‘
+(73) Clapp, J\K.,Temperature control .for.frequency standards.
+Proceedings Institute ofRadio Engineers,! (New York, N.Y-. ),
+vol. lg,p.2003,1930 .(71)
+*Hall ,E .L. ,Accurate method of-measuring transmitted wave
+•froquenoies. at5000 and20,000 kilocycles persecond, B.S.
+Jour. Research', vol. 5?p..647 ,1930* (RP220, 5/)* Proceedings-
+Institute ofRadio Engineers, (New York, N.Yh), vol. 19?p.35?
+1931.* -
+(75) Mttgel, H.,Somemethods ofmeasuring thefrequency of
+short waves, Proceedings Institute ofRadio Engineers, (New York,
+N.Y.),vol. 19,p.195, 1931.
+(76 )Mttgel, Hans, Monitoring theoperation ofshort-wave trans-
+mitters, Proceedings Institute ofRadio Engineers, (New York,
+N.Y.), vol. 19,p.2l4, 1931 .
+(77)Guarnaschelli,F.andVecchiacchi ,F. ,Direct-reading fre-
+quency meter, Proceedings Institute ofRadio Engineers, vol. 19?
+p.659? 1931.
+(72)Polkinghorn, F.A.,
+andRoetken, A.A. ,Adevice forthe
+precise measurement ofhigh frequencies, Proceedings Institute
+ofRadio Engineers, (New York, N.Y.), vol. 19?P»937> 1931*
+(79) Schaffer, W.andLubszynski ,G, ,Measuring frequency
+characteristics with thephoto-audio
+_generator, Proceedings
+Institute ofRadio Engineers, vol. 19?p.1242, 1931«
+(SO)McNamara, F.T., Athermionic .type frequency meter foruse
+upto15kc,Proceedings Institute ofRadio Engineers, (New York,
+N.Y.), vol. 19,p.1364, 1931.
+(gl)*Lapham,E.G.,Animproved audio-f reauency generator, B.S.
+Jour .Research,vol. 7?p.691?1931« (RP3d 7?10//. Proceedings
+Institute ofRadio Engineers, (New York, N.Y.), vol. 20,p.272,
+1932.
+(g2)Andrew, Victor J.,Theadjustment ofmultivibrator for
+frequency division, Proceedings Institute ofRadio Engineers,
+(NewYork, N.Y.), vol. 19?p.l9H> 1931.
+(S3) Clapp, James K.,Apiezo-electric oscillator ofimproved
+stability, General Radio Experimenter, (Cambridge, Mass.),
+vol. 6,p.l,1931 .
+
+LC335—7/H/32. 18,
+(84) Afrequency indicator fortransmitters, General Radio
+Experimenter, (Cambridge pMass vol. 6,p.5,' 19-32.
+(G5)Replogle, D.E., Recent developments inprecision frequency
+control, Radio Engineering, (NewYork City), vol.. 12,p.29, 1932.
+(86) Hale,. Don, Anaudio oscillator ofthedynatron type,.
+Review ofScientific Instrument s,(lienasha, Wis.)j vol. 3;
+p.230, 1932.
+(87 )Peterson, H.O. andBraateny A.M.,Theprecision frequency.
+measuring system of'R.C.A.Communications,Inc .Proceedings of
+theInstitute ofRadio Engineers, (New York', N.Y.), vol. 20, ,..
+j.941, 1932.
+Department -ofCommerce,
+Washington, D.C..
+
+

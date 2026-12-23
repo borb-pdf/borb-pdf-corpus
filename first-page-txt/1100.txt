@@ -1,0 +1,111 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 9.5 Draft  Ok to Print
+AH XSL/XML Fileid: … form-708/202512/a/xml/cycle06/source (Init. & Date) _______
+Page 1 of 16  10:30 - 16-Jan-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Form 708
+(December 2025)
+United States Return of Tax for Gifts and Bequests Received From Covered 
+Expatriates
+Section references are to the Internal Revenue Code unless 
+otherwise noted.
+Future Developments
+For the latest information about developments related to 
+Form 708 and its instructions, such as legislation enacted 
+after they were published, go to IRS.gov/Form708 .
+What’s New
+New guidance under section 2801. Final regulations (TD 
+10027), effective January 14, 2025, provide guidance on the 
+application of the section 2801 tax, including on the method 
+for U.S. citizens and residents and certain trusts to report and 
+pay the section 2801 tax on their receipt, either directly or 
+indirectly, of certain gifts and bequests from covered 
+expatriates (covered gifts and covered bequests).
+Photographs of Missing Children
+The IRS is a proud partner with the National Center for 
+Missing & Exploited Children® (NCMEC) . Photographs of 
+missing children selected by the Center may appear in 
+instructions on pages that would otherwise be blank. Y ou can 
+help bring these children home by looking at the photographs 
+and calling 1-800-THE-LOST (1-800-843-5678) if you 
+recognize a child.
+General Instructions
+Caution: The section 2801 tax is payable annually and must 
+be figured and filed on a calendar year basis. List all 
+reportable covered gifts and covered bequests you receive 
+from covered expatriates during a single calendar year on 
+one Form 708, including reportable distributions you receive 
+from foreign trusts. This means you must file a separate Form 
+708 for each calendar year in which you receive reportable 
+covered gifts or covered bequests, including reportable 
+distributions from a foreign trust. Do not file more than one 
+Form 708 for any one calendar year. The calendar year for 
+which the Form 708 is being filed, to be identified on the line 
+under the title of Form 708, is referred to in these instructions 
+as the “applicable calendar year.”
+Purpose of Form
+Individual U.S. citizens and residents (based on domi-
+cile). Use Form 708 to report covered gifts and covered 
+bequests received during the applicable calendar year for 
+which Form 708 is being filed and to figure the tax due, if any, 
+on those covered gifts and covered bequests. Covered gifts 
+and covered bequests are gifts and bequests received from a 
+covered expatriate and include distributions from certain 
+foreign trusts that received covered gifts or covered bequests 
+from a covered expatriate. See Covered gift , Covered 
+bequest , and Covered expatriate , later, for more details.Domestic trusts. Use Form 708 to report covered gifts and 
+covered bequests received during the applicable calendar 
+year and to figure the tax due, if any, on those covered gifts 
+and covered bequests. If you were a foreign trust that 
+became a domestic trust during the applicable calendar year 
+(a migrated foreign trust, see Migrated foreign trust , later), 
+use Form 708 to report covered gifts and covered bequests, 
+received during the applicable calendar year and any 
+previous year, and to figure the tax due, if any, on the trust. 
+See instructions for Part IV , Section 3 , later and Regulations 
+section 28.2801-4.
+Foreign trusts. Use Form 708 to make an election to be 
+treated as a domestic trust for section 2801 purposes (an 
+electing foreign trust, see Electing foreign trust , later). If in the 
+applicable calendar year you are making an election to be 
+treated as an electing foreign trust, use Form 708 also to 
+report covered gifts and covered bequests, if any, received 
+during the applicable calendar year and any previous year, 
+and to figure the tax due, if any, on the trust. If you are an 
+electing foreign trust (having an election already in place to 
+be treated as a domestic trust for section 2801 purposes), 
+use Form 708 to report covered gifts and covered bequests 
+received during the applicable calendar year and to figure the 
+tax due, if any, on those covered gifts and covered bequests.
+Who Must File
+File Form 708 if any of the following apply (subject to the 
+exceptions noted below).
+•Y ou are an individual who is a U.S. citizen or resident of 
+the United States (see U.S. citizen or resident , later) and 
+receive during the applicable calendar year one or more 
+covered gifts or covered bequests. This includes 
+distributions from foreign trusts that are attributable to 
+covered gifts or covered bequests.
+Note: For section 2801 tax purposes, the term “resident” 
+follows the gift and estate tax definition of the term, which 
+is based on domicile (unlike its definition for income tax 
+purposes). Therefore, a person may be a U.S. resident 
+for section 2801 tax purposes yet be considered a 
+nonresident for income tax purposes.
+•During the applicable calendar year, you are a domestic 
+trust that receives one or more covered gifts or covered 
+bequests. This includes distributions from foreign trusts 
+that are attributable to covered gifts or covered bequests.
+•During the applicable calendar year, you are a 
+non-electing foreign trust that becomes a domestic trust, 
+and you have, at any previous time or during the 
+applicable year, received one or more covered gifts or 
+covered bequests. This includes distributions from 
+foreign trusts that are attributable to covered gifts or 
+covered bequests. See Migrated foreign trust , later.
+•Y ou are a non-electing foreign trust (see Non -electing 
+foreign trust , later) and you are making an election to be 
+treated as a domestic trust for section 2801 tax 
+purposes.
+Instructions for Form 708 (12-2025)  Catalog Number 51678E
+Jan 16, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

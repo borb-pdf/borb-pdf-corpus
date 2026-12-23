@@ -1,0 +1,452 @@
+',M.W. Bldg
+jBoulder laboratoriesPB161622
+92c. 121
+PRECISION CALIBRATION OF
+RFVACUUM TUBEVOLTMETERS
+BY
+L.F.BEHRENT
+U.S.DEPARTMENT OFCOMMERCE
+NATIONAL BUREAU OFSTANDARDS
+
+THENATIONAL BUREAU OFSTANDARDS
+Functions andActivities
+Thefunctions oftheNational Bureau ofStandards aresetforth intheActofCongress, March 3,1901, as
+amended byCongress inPublic Law 619, 1950. These include thedevelopment andmaintenance ofthena-
+tional standards ofmeasurement andtheprovision ofmeans andmethods formaking measurements consistent
+withthese standards; thedetermination ofphysical constants andproperties ofmaterials; thedevelopment of
+methods andinstruments fortesting materials, devices, andstructures; advisory services togovernment agen-
+ciesonscientific andtechnical problems; invention anddevelopment ofdevices toserve special needs ofthe
+Government; andthedevelopment ofstandard practices, codes, andspecifications. Thework includes basic
+andapplied research, development, engineering, instrumentation, testing, evaluation, calibration services,
+andvarious consultation andinformation services. Research projects arealsoperformed forother government
+agencies when thework relates toandsupplements thebasic program oftheBureau orwhen theBureau's
+unique competence isrequired. Thescope ofactivities issuggested bythelisting ofdivisions andsections
+ontheinside oftheback cover.
+Publications
+The results oftheBureau's research arepublished either intheBureau's ownseries ofpublications or
+inthejournals ofprofessional andscientific societies. TheBureau itself publishes three periodicals avail-
+able from theGovernment Printing Office: The Journal ofResearch, published infourseparate sections,
+presents complete scientific andtechnical papers; theTechnical News Bulletin presents summary andpre-
+liminary reports onwork inprogress; andBasic Radio Propagation Predictions provides data fordetermining
+thebestfrequencies touseforradio communications throughout theworld. There arealso fiveseries ofnon-
+periodical publications: Monographs, Applied Mathematics Series, Handbooks, Miscellaneous Publications,
+andTechnical Notes.
+Acomplete listing oftheBureau's publications canbefound inNational Bureau ofStandards Circular
+460,Publications oftheNational Bureau ofStandards, 1901 toJune1947 ($1.25), andtheSupplement toNa-
+tional Bureau ofStandards Circular 460, July1947 toJune1957 ($1.50), andMiscellaneous Publication 240,
+July1957 toJune 1960 (Includes Titles ofPapers Published inOutside Journals 1950 to1959) ($2.25); avail-
+able from theSuperintendent ofDocuments, Government Printing Office, Washington 25,D.C.
+
+NATIONAL BUREAU OFSTANDARDS
+technical<^lote
+121
+DECEMBER 1961
+PRECISION CALIBRATION
+OF
+RFVACUUM TUBEVOLTMETERS
+by
+L.F.Behrent
+NBSTechnical Notes aredesigned tosupplement theBu-
+reau's regular publications program. They provide a
+means formaking available scientific data thatareof
+transient orlimited interest. Technical Notesmaybe
+listed orreferred tointheopen literature. They arefor
+salebytheOffice ofTechnical Services, U.S.Depart-
+ment ofCommerce, Washington 25,D.C.
+DISTRIBUTED BY
+UNITED STATES DEPARTMENT OFCOMMERCE
+OFFICE OFTECHNICAL SERVICES
+WASHINGTON 25,D.C.
+Price $ .50
+
+
+1
+CONTENTS
+Page
+ABSTRACT ii
+1. INTRODUCTION 1
+2. CALIBRATION 1
+2.1Accuracy 2
+2.2Working Standards 2
+2.3Procedure 2
+2.4Precautions 4
+3. CONCLUSIONS 6
+4. REFERENCES 8
+5. FIGURES 9
+laRFcalibration ofvacuum tubevoltmeter withanRF
+Micropotentiometer.
+lbD-Ccalibration oftheRFMicropotentiometer.
+2.Calibrating avacuum tubevoltmeter against athermal
+converter asworking standard.
+3.Placement ofanexternal shielding braid over therf
+probe ofaVTVM andthecable connecting theprobe
+output totheVTVM.
+4.Calibrating aVTVM atlowfrequencies against anRF
+Micropotentiometer atmillivolt levels. "A" isan
+adapter from typeNtoterminal posts.
+5. Calibrating aVTVM against anATvoltmeter using
+commercial typeNconnectors
+
+
+11
+PRECISION CALIBRATION OFRFVACUUM TUBEVOLTMETERS
+by
+L.F.Behrent
+ABSTRACT
+Before anyrfvacuum tubevoltmeter istobecalibrated, it
+should betested forseveral weeks todetermine howwell itmay retain
+itscalibration. Inthisway effort lost intrying tocalibrate ittoan
+accuracy beyond itsinherent capabilities canbeavoided. ATvolt-
+meters, Thermal Converters andRFMicropotentiometers asworking
+standards provide simple, accurate andyetrapid means'for calibra-
+tingvacuum tubevoltmeters.
+
+
+PRECISION CALIBRATION OFRFVACUUM TUBEVOLTMETERS
+by
+L.F.Behrent
+1.00Introduction
+Indescribing calibration procedures forrfvacuum tube volt-
+meters, thediscussion willbelimited tovoltmeters having anunbal-
+anced, two-terminal input withoneside atground potential. The rf
+voltages used inmaking thecalibrations willbeconfined tocw,essen-
+tially sinusoidal, voltages.
+Vacuum-tube voltmeters arenotinherently stable. From a
+survey conducted atNBSsome time agoinv/hich thecalibrations of
+several different types ofvacuum-tube voltmeters were checked against
+theprimary standards ofrfvoltage, changes incalibration insome
+cases ashighas10-20 percent were observed over aperiod ofonlya
+fewmonths. Therefore, before anyvacuum-tube voltmeter iscalibra-
+ted, itshould bechecked against areliable standard foraperiod of
+several weeks todetermine itsprobable stability. Thecalibration
+procedure used should giveanaccuracy commensurate with thecapa-
+bilities ofthevoltmeter under test.
+2.00 Calibration
+Calibration activities canappropriately bedivided intolevels
+orechelons according totherange ofaccuracies andthepurposes they
+serve inthecalibrations structure. Apractical breakdown hasbeen
+proposed!./ inwhich three echelons aresetup. InEchelon Iarein-
+cluded thePrimary andSecondary standards maintained bytheNBS.
+Echelon IIincludes theworking standards maintained bystandards
+laboratories inindustry, other branches ofgovernment anduniversities
+These standards aretraceable totheNBSandareused incalibrating
+theworking standards ofEchelon III.Thethird level, Echelon III,
+contains thestandards used incalibrating theinstruments usedbythe
+consumer -forexample, production linetestdepartments andthose
+engaged intherepair andcalibration ofinstruments. Vacuum-tube
+voltmeters generally should becalibrated atthethird echelon because
+theylack thestability towarrant theextra effort andexpense involved
+inhigher order accuracy calibrations.
+
+2.10Accuracy
+Theaccuracies whichmaybeexpected depend upon both rfvol-
+tage level andfrequency. Below 10Mc,accuracies of0.5 -2percent
+canbeobtained, while10-25 percent canbeexpected between 100and
+1000Mc. Soitisevident that atlower frequencies, even inEchelon III,
+accuracies better thanneeded forVTVM calibrations arepossible.
+2.20Working Standards
+Suitable working standards whichmaybeused tocalibrate
+VTVM's areATvoltmeters, Micropotentiometers, andthermal con-
+verters _2J_3i_4/--theMicropotentiometer forcalibrating millivolt rf
+voltage levels atallfrequencies, thermal converters forhigher vol-
+tages upto30or100Mc,andATvoltmeters tocomplete thecoverage
+to1000Mc.
+2.30Procedure
+Ingeneral, tocalibrate aVTVM, theworking standard andthe
+voltmeter tobetested areconnected inparallel, andwith rfvoltage
+applied toboth, thelevel isadjusted togive thedesired indication of
+thetestinstrument. Theactual magnitude oftherfvoltage applied is
+thendetermined from thecalibrated indication oftheworking standard.
+Thedetailed steps willdepend ontheworking standard being used.
+For rfvoltage levels of1-100mvtheRFMicropotentiometer is
+thebestworking standard touse atthepresent time. Table Ishows a
+typical selection ofsuch standards togivecomplete voltage coverage
+within thisrange. Thebasic circuit illustrating theuse ofRFMicro-
+potentiometers inVTVM calibration isshown inFigure 1a.
+Table I
+Typical Selection ofRFMicropotei ntiomete rsforMVLevels
+Thermoelement Resistance Element, Standardized mv
+rating, ma ohms output
+100 1.0 20-100
+25 1.0 5-25
+5 1.0 1- 5
+
+The rfportion ofthecalibration procedure isasfollows:
+1)With therfinput terminals oftheVTVM connected totheworking
+standard's output terminals, energize thevoltmeter according to
+themanufacturer's recommended procedure. Allow afifteen minute
+warm-up period before beginning thetests, unless themanufacturer
+oruser specifies alonger one.
+2)Make meter zero corrections and/or anyother adjustments specified
+bytheuser ormanufacturer. (Many VTVM's capable ofmeasuring
+millivolts have asuppressed zero, inwhich case thezero adjust-
+ment willbeomitted.)
+3)Apply asinusoidal, cw, rfvoltage togive thedesired testvoltmeter
+indication, andrecord theworking standard's millivoltmeter indica-
+tion.
+4)Remove therfsignal, and, ifthevoltmeter does nothave asuppres-
+sedzero, recheck thezero. Ifthezero requires resetting the
+validity oftherfcalibration isdoubtful. Thedata forthatmeasure-
+ment should bediscarded andthetestrepeated.
+Foreach point onthemeter oftheVTVM tobecalibrated at
+least fiveindependent rfmeasurements with theworking standard
+should bemade.
+There aretwoways inwhich thecorrection forrferror inthe
+RFMicropotentiometer mayhavebeenexpressed inthehigher echelon
+calibration data. Itmight havebeenexpressed asapercentage by
+which, foragiven current intheresistance element, therfvoltage
+output wasgreater orlessthan thed-ccalibration value ateach fre-
+quency. Or,foragiven current level intheresistance, theactual
+output atdcandeach radio frequency mayhavebeen given. Ineither
+case itisnecessary tousedctocalibrate thethermoelement monitor-
+ingthecurrent intotheresistance element asshown inFigure 1b.This
+d-ccalibration maybemade after eachmeasurement, forbestaccuracy,
+oronecomplete calibration canbeobtained andplotted ingraph form so
+thatd-cdata forindividual rfmeasurement points canbereadfrom the
+graph. Forsuch agraph, some 20-30points ofd-cthermocouple mil-
+livolt output versus d-cmicrovolt output across theresistance element
+asmeasured with aprecision d-cmeasuring potentiometer must be
+plotted.
+
+Where ad-ccalibration ismade immediately following anrf
+measurement, enough d-ccurrent isapplied totheRFMicropotentiom-
+eter toreproduce themillivoltmeter indication obtained during therf
+measurement, andthed-coutput inmillivolts ismeasured. Thecir-
+cuit ofFigure lbapplies tobothprocudures. Having completed thed-c
+calibration andhaving therftod-ccorrection, theactual rfvoltage
+output canbeaccurately calculated.
+For rfvoltage levels above 0.1volt atfrequencies of100Mc
+andless, thermal converters aresuitable working standards. Figure 2
+presents therather simple circuit arrangement. Thetestvoltmeter and
+theworking standard areconnected inparallel andtoanrfsource
+through appropriate filters.
+Thecalibration procedure contains veryfewsteps. After the
+preliminary steps ofallowing anadequate "warm-up" period tosta-
+bilize theVTVM,andthechecking andadjustment ofvoltmeter zeros,
+onlytwosteps remain. Apply sufficient rfvoltage toproduce thede-
+sired meter indication ontheVTVMandrecord theindication ofthe
+working standard.
+Upon completion ofthetest,remove therfvoltage andrecheck
+zero settings. Asbefore, anyzeroerror renders therftestinvalid
+andthemeasurement must berepeated.
+Above 100Mc, asatisfactory working standard istheATvolt-
+meter. Thecircuit arrangement ofFigure 2applies here, too,except
+thatwhere capacitive ATvoltmeters areused afrequency meter must
+beadded topermit checking andadjusting therfsource tothesame
+frequencies atwhich theworking standard wascalibrated. Except for
+several precautions which willbediscussed inthefollowing text, the
+procedure outlined forthermal converters applies here also.
+2.40Precautions
+WhileVTVM's arenotstable, aswaspointed outbefore, follow-
+ingtheprecautions outlined below willhelp torealize thebestperform-
+ance ofwhich they airecapable.
+1)Regulate thelinevoltage energizing thetestinstrument. Theuseof
+agood a-cregulator canhelpreduce voltmeter zero fluctuationsmayreduce calibration instability. Thelinevoltage applied during
+
+tests should berecorded andreported sothatsubsequent users can
+adjust thelinevoltage tothesame value atthesiteswhere the
+meters areused formeasurements. Failure todothiscanintro-
+duce additional error.
+2)Filter therfvoltage applied totheVTVM during calibration. Many-
+vacuum-tube voltmeters arepeak reading instruments. Thepres-
+ence ofharmonics intheapplied rfvoltage canaddseveral percent
+error tothemeasurements insuch cases. Therfsource should
+befiltered sufficiently toplace theharmonics 50-60 dbbelow the
+fundamental.
+3)Useonlythose rfsources whose rfoutput voltages havegoodampli-
+tude stability during theshort time ittakes tomake ameasurement.
+Forexample: ifanrfcalibration measurement accuracy of±5
+percent isrequired, theoutput amplitude oftherfsource should
+remain stable towithin ±0.5 percent during themeasurement.
+4)Check thezero setting ofthetestmeter bothbefore andafter each
+measurement. This pointwasdiscussed before but itcannot be
+overemphasized.
+5)Check theentire rfcircuit, including rfsource, connecting cables,
+theworking standard andthetestVTVM forrfleakage currents.
+Itsometimes becomes necessary toplace therfsource inside a
+double-screened boxandtoapply external shielding toconnecting
+rfcables _/ .Quite frequently vacuum-tube voltmeters with high-
+frequency probes arenotsufficiently shielded and itbecomes nec-
+essary toplace external shielding over thehousing oftheprobe and
+thecable connecting theprobe output tothevoltmeter proper. See
+Figure 3.
+6)Connect thetestvoltmeter's rfinput terminals totheworking stan-
+dard with theshortest connections possible. Above afewmega-
+cycles banana pinsandclipleads arenotusable because ofthe
+error these leadlengths introduce. Even coaxial connections can
+introduce errors atvery highfrequencies because ofthevoltage
+standing wave inthislength oftransmission linebetween theapplied
+rfvoltage andtheterminals ofthetestmeter. Toillustrate refer
+toFigure 4.Here anRFMicropotentiometer istheworking
+
+standard. Itsstandardized rfoutput voltage iscoupled totheinput
+terminals oftheVTVM through anadapter. Thisarrangement issat-
+isfactory toabout 5Mc.Above thisfrequency, error willbecaused by
+theleadlengths anddiscontinuities introduced byAdapter A.Theac-
+curately known rfvoltage exists atthevoltage reference plane b-b (at
+thefront face ofthetypeNoutput oftheRFMicropotentiometer).
+Another illustration isshown inFigure 5where avacuum-tube
+voltmeter probe isconnected inparallel withanATvoltmeter forhigh-
+frequency calibration. Toillustrate theimportance ofshort connec-
+tions, standard typeNconnectors andadapters areused. Theplane
+inwhich therfvoltage isknown attheworking standard isd-d. With
+atypeNconnection onthetestvoltmeter probe, known rfvoltage should
+beapplied totheprobe atthevoltage reference plane f-f .Athighradio
+frequencies, again because oftheapproximately 4.5cmlength oftrans-
+mission lineandthediscontinuities intheconnectors, thevoltage at
+plane f-fwill differ from thevoltage atd-d. At100Mcadifference of
+several percent mayoccur. This isaggravated, too,because both the
+VTVM andtheATvoltmeter arehighimpedances andthetransmission
+linebetween, them isnotterminated initscharacteristic impedance
+anywhere -consequently avery high standing wave ratio exists inthe
+linesection between them. Special Tconnections should beconstructed
+toreduce thedistance between thestandard andthetestmeter asmuch
+aspossible and stillallow therfvoltage tobefedtothem inparallel.
+Inorder thatsuch special Tconnectors maybeusable over thewidest
+possible frequency range, thelength oftheTbetween thevoltmeter
+under testandthestandard should beabout oneeighth ofaninch.
+3.00Conclusions
+Theimportance ofknowing thecapabilities ofaVTVM before
+attempting calibration cannot beemphasized toostrongly. There have
+beenmany instances where users, without prior investigation ofvolt-
+meter stability, have insisted upon 1orZpercent calibrations of
+VTVM's. Inamatter ofdays, thecalibration ofthetestvoltmeter
+hadalready changed byapercentage greater than thespecified accuracy
+andthecalibration hadtobeterminated.
+Because onecannot predict whenVTVM may lose itscalibration,
+itisrecommended thatanyfacility usingVTVM's asvoltage standards
+calibrate atleast three topermit intercomparison. When oneofthem
+
+disagrees with theother two itshould thenberemoved aridrecalibrated,
+aftermaking suitable stability tests todetermine whether ornot itis
+still sufficiently stable towarrant recalibration.
+Whatever means ofconnection isused forconnecting thetest
+meter totheworking standard, thesame rfconnection should beem-
+ployed inmaking measurements oradditional error duetoconnections
+willbeintroduced.
+Theworking standards recommended here arecapable ofmuch
+greater accuracy than isrequired forthese tests andmaybeused in
+bothEchelon IandEchelon II.
+
+4.REFERENCES
+1. IRErecommendation ofstandard practice fornational correla-
+tion ofmeasurement accuracy, Draft No. 5,subject toapproval
+oftheIREStandards Committee.
+2. Stable radiofrequency voltmeters, NBSTechnical News Bulletin,
+40 ,No. 2,29-30 (Feb. 1956).
+3. Selby, M.C,Accurate radio frequency microvoltages, AIEE
+Paper 53-22 (May 1953).
+4. Hermach, F.L.&E.S.Williams, Thermal voltage converters
+foraccurate voltage measurements to30megacycles persecond,
+AIEE Transactions, Pt. I(Communications andElectronics)
+(July I960).
+5. Behrent, L.F.,Application ofrfmicropotentiometers for
+calibration ofsignal generators to1000Mc,NBSTechnical
+NoteNo. 37,PB151396 (Jan. I960).
+
+5.FIGURES
+
+
+(TO
+h-
+crZ,UJH
+>h-
+UJ^^,OH°k1-Z>~o1-LUq:Zh- IxlUJ
+LU~i-_i
+1—0CLUQ-OLd^3
+Q_^
+1o
+(T=>ooy^>^
+RFM
+=VTVMILLITHER
+"Xii
+^>Q
+O)
+i_
+ZJ
+C7»«_3cr:3TLU
+ASURI I0MET
+LU 12EZLU^O
+C=>Q_
+=£/
+I
+ist:UJ
+a-:ceuj=^2
+CJ>°==3
+1—o
+C_5COLUena(1)
+=3
+Li_
+
+
+SOURCEVX=VTVM UNDER TEST
+Vs=WORKING STANDARD
+Figure 2
+iirfROBFA RF)'
+EXTERNAL ADDED
+SHIELDING BRAID
+Figure 3
+
+
+
+
+m
+3
+en
+
+
+V.S.DEPARTMENT OFCOMMERCE
+Luther H.Hodges, Secretary
+NATIONAL BUREAU OFSTANDARDS
+A.V.Astin, Director
+THENATIONAL BUREAU OFSTANDARDS
+Thescope ofactivities oftheNational Bureau ofStandards atitsmajor laboratories inWashington, D.C., and
+Boulder, Colorado, issuggested inthefollowing listing ofthedivisions andsections engaged intechnical work.
+Ingeneral, each section carries outspecialized research, development, andengineering inthefield indicated by
+itstitle.Abrief description oftheactivities, andoftheresultant publications, appears ontheinside ofthe
+front cover.
+WASHINGTON, D.C.
+Electricity. Resistance andReactance. Electrochemistry. Electrical Instruments. Magnetic Measurements.
+Dielectrics.
+Metrology. Photometry andColorimetry. Refractometry. Photographic Research. Length. Engineering Metrology.
+Mass andScale. Volumetry andDensimetry.
+Heat. Temperature Physics. HeatMeasurements. Cryogenic Physics. Equation ofState. Statistical Physics.
+Radiation Physics. X-ray. Radioactivity. Radiation Theory. HighEnergy Radiation. Radiological Equipment.
+Nucleonic Instrumentation. Neutron Physics.
+Analytical andInorganic Chemistry. Pure Substances. Spectrochemistry. Solution Chemistry. Standard Refer-
+ence Materials. Applied Analytical Research.
+Mechanics. Sound. Pressure andVacuum. Fluid Mechanics. Engineering Mechanics. Rheology. Combustion
+Controls.
+Organic andFibrous Materials. Rubber. Textiles. Paper. Leather. Testing andSpecifications. Polymer Struc-
+ture. Plastics. Dental Research.
+Metallurgy. Thermal Metallurgy. Chemical Metallurgy. Mechanical Metallurgy. Corrosion. Metal Physics. Elec-
+trolysis andMetal Deposition.
+Mineral Products. Engineering Ceramics. Class. Refractories. Enameled Metals. Crystal Growth. Physical
+Properties. Constitution andMicrostructure.
+Building Research. Structural Engineering. Fire Research. Mechanical Systems. Organic Building Materials.
+Codes andSafety Standards. Heat Transfer. Inorganic Building Materials.
+Applied Mathematics. Numerical Analysis. Computation. Statistical Engineering. Mathematical Physics. Op-
+erations Research.
+Data Processing Systems. Components andTechniques. Digital Circuitry. Digital Systems. Analog Systems.
+Applications Engineering.
+Atomic Physics. Spectroscopy. Infrared Spectroscopy. Solid State Physics. Electron Physics. Atomic Physics.
+Instrumentation. Engineering Electronics. Electron Devices. Electronic Instrumentation. Mechanical Instru-
+ments. Basic Instrumentation.
+Physical Chemistry. Thermochemistry. Surface Chemistry. Organic Chemistry. Molecular Spectroscopy, "viole-
+cular Kinetics. Mass Spectrometry.
+Office ofWeights andMeasures.
+BOULDER, COLO.
+Cryogenic Engineering. Cryogenic Equipment. Cryogenic Processes. Properties ofMaterials. Cryogenic Tech-
+nical Services.
+Ionosphere Research andPropagation. LowFrequency andVeryLowFrequency Research. Ionosphere Research.
+Prediction Services. Sun-Earth Relationships. Field Engineering. Radio Warning Services.
+Radio Propagation Engineering. Data Reduction Instrumentation. Radio Noise. Tropospheric Measurements.
+Tropospheric Analysis. Propagation- Terrain Effects. Radio-Meteorology. Lower Atmosphere Physics.
+Radio Standards. HighFrequency Electrical Standards. Radio Broadcast Service. Radio andMicrowave Materi-
+als.Atomic Frequency andTime Interval Standards. Electronic Calibration Center. Millimeter-Wave Research.
+Microwave Circuit Standards.
+Radio Systems. HighFrequency andVeryHighFrequency Research. Modulation Research. Antenna Research.
+Navigation Systems.
+Upper Atmosphere andSpace Physics. Upper Atmosphere andPlasma Physics. Ionosphere andExosphere
+Scatter. Airglow andAurora. Ionospheric Radio Astronomy.
+

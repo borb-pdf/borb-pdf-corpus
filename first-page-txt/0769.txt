@@ -1,0 +1,106 @@
+Userid: CPM Schema: instrx Leadpct: 100% Pt. size: 9 Draft  Ok to Print
+AH XSL/XML Fileid: … 1099-ltc/202504/a/xml/cycle04/source (Init. & Date) _______
+Page 1 of 2  15:55 - 19-Feb-2025
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Form 
+1099 -LTC
+(Rev. April 2025)
+Long -Term Care and Accelerated Death Benefits
+Future Developments
+For the latest information about developments related to Form 
+1099-LTC and its instructions, such as legislation enacted after 
+they were published, go to IRS.gov/Form1099LTC .
+Y ou can get the General Instructions for Certain Information 
+Returns at IRS.gov/Form1099GeneralInstructions .
+Reminders
+In addition to these specific instructions, you should also use the 
+current General Instructions for Certain Information Returns. 
+Those general instructions include information about the 
+following topics.
+•Who must file.
+•When and where to file.
+•Electronic reporting.
+•Corrected and void returns.
+•Statements to recipients.
+•T axpayer identification numbers (TINs).
+•Backup withholding.
+•Penalties.
+•Other general topics.
+Continuous use revision. Use these instructions for tax year 
+2025 and subsequent years until a superseding revision is 
+issued.
+Online fillable form. Due to the very low volume of paper 
+Forms 1099-LTC received and processed by the IRS each year, 
+this form is available in an online fillable format. Y ou may fill out 
+the form, found online at IRS.gov/Form1099LTC , and send Copy 
+B to the recipient. For filing with the IRS, follow the applicable 
+procedures for filing electronically, or, for this form only , if you 
+are qualified to file on paper, send in the black-and-white Copy A 
+with Form 1096 that you print from the IRS website.
+Specific Instructions
+File Form 1099-LTC, Long-T erm Care Accelerated Death 
+Benefits, if you paid any long-term care benefits.
+Long-Term Care Benefits
+“Long-term care benefits” means:
+1.Any payments made under a product that is advertised, 
+marketed, or offered as long-term care insurance (whether 
+qualified or not); and
+2.Accelerated death benefits (excludable in whole or in part 
+from gross income under section 101(g)) paid under a life 
+insurance contract or paid by a viatical settlement provider.
+Who Must File
+Payers of long-term care benefits who must file Form 1099-LTC 
+include insurance companies, governmental units, and viatical 
+settlement providers.
+Viatical Settlement Providers
+A viatical settlement provider is any person who:1.Is regularly engaged in the trade or business of 
+purchasing or taking assignments of life insurance contracts on 
+the lives of terminally or chronically ill individuals, and
+2.Is licensed in the state where the insured lives. If licensing 
+is not required in the state, the provider must meet other 
+requirements (including those below) depending on whether the 
+insured is terminally or chronically ill.
+a.If the insured is terminally ill, the provider must meet the 
+requirements of sections 8 and 9 of the Viatical Settlements 
+Model Act of the National Association of Insurance 
+Commissioners (NAIC), relating to disclosure and general rules. 
+The provider must also meet the requirements of the Model 
+Regulations of the NAIC for evaluating the reasonableness of 
+amounts paid in viatical settlement transactions with terminally ill 
+individuals.
+b.If the insured is chronically ill, the provider must meet 
+requirements similar to those of sections 8 and 9 of the Viatical 
+Settlements Model Act of the NAIC and must also meet any 
+standards of the NAIC for evaluating the reasonableness of 
+amounts paid in viatical settlement transactions with chronically 
+ill individuals.
+However, if a state enacts a licensing requirement but 
+does not permit viatical settlement providers to engage 
+in business until the licenses are granted, the provider 
+will not be considered as licensed under section 101(g)(2)(B)(i)
+(I). See Rev. Rul. 2002-82, which is on page 978 of Internal 
+Revenue Bulletin 2002-51 at IRS.gov/pub/irs-irbs/irb02-51.pdf .
+Qualified Long-Term Care Insurance Contract
+A contract issued after 1996 is a qualified long-term care 
+insurance contract if it meets the requirements of section 7702B, 
+including the requirement that the insured must be a chronically 
+ill individual (see Chronically Ill Individual , later). A contract 
+issued before 1997 is generally treated as a qualified long-term 
+care insurance contract if it met state law requirements for 
+long-term care insurance contracts and it has not been materially 
+changed.
+Accelerated Death Benefits
+An accelerated death benefit is any amount paid under a life 
+insurance contract for an insured individual who is terminally or 
+chronically ill. It also includes any amount paid by a viatical 
+settlement provider for the sale or assignment of a death benefit 
+under a life insurance contract for a chronically or terminally ill 
+individual.
+Chronically Ill Individual
+A chronically ill individual is someone who has been certified (at 
+least annually) by a licensed health care practitioner as:
+1.Being unable to perform, without substantial assistance 
+from another individual, at least two daily living activities (eating, 
+CAUTION!
+Instructions for Form 1099LTC (Rev. 4-2025)  Catalog Number 27981Y
+Dec 4, 2024 Department of the T reasury  Internal Revenue Service   www.irs.gov

@@ -1,0 +1,60 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0325807  June 10, 2025 1 / 31
+ 
+ OPEN ACCESS
+Citation: Brač I, Despot KŠ, Belaj B (2025) 
+Bleating, growling, barking, and spitting: 
+Metaphorical extensions and valency patterns 
+of verbs of speaking. PLoS One 20(6): 
+e0325807. https://doi.org/10.1371/journal.
+pone.0325807
+Editor: Palanichamy Naveen, Dr NGP Institute 
+of Technology, INDIA
+Received:  February 1, 2025
+Accepted:  May 19, 2025
+Published: June 10, 2025
+Copyright:  © 2025 Bra č et al . This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : All relevant data 
+are within the paper, its Supporting Information  
+files, and on Zenodo ( https://doi.org/10.5281/
+zenodo.15210494 ).
+Funding: This work has been supported by the 
+Croatian Science Foundation under the project 
+Semantic-Syntactic Classification of Croatian RESEARCH ARTICLE
+Bleating, growling, barking, and spitting: 
+Metaphorical extensions and valency patterns  
+of verbs of speaking
+Ivana Bra č1*☯, Kristina Š. Despot1☯, Branimir Belaj2☯
+1 Institute for the Croatian Language, Zagreb, Croatia, 2 Faculty of Humanities and Social Sciences, 
+Josip Juraj Strossmayer University of Osijek, Osijek, Croatia 
+☯ These authors contributed equally to this work.
+* ibrac@ihjj.hr
+Abstract 
+This corpus-based and qualitative study examines the valency patterns of Croatian 
+verbs that encode verbal activity and belong to the semantic field of verbs of speak -
+ing through metaphorical and metonymic extensions, using a cognitive linguistics 
+framework, specifically the usage-based model. The analysis focuses on examples 
+such as the metaphoric use of animal sounds (e.g., blejati  ‘to bleat’) and verbs 
+associated with bodily processes (e.g., srati ‘to shit’), which often convey negative 
+or stereotypical attitudes towards speakers or messages, or even extreme disdain. 
+This paper contributes to the understanding of cross-domain figurative extensions of 
+verb meanings and their valency adaptations. A dataset of 438 example sentences 
+containing 152 verbs with figurative extensions targeting the domain of speaking 
+was meticulously compiled from Croatian corpora. This dataset enabled a manual 
+annotation and analysis of the transfer and adaptation of valency patterns across 
+domains. The study addresses the following key questions: 1. What source domains 
+are used for verbs of speaking as targets? 2. Do verbs retain the valency patterns 
+of the source domain or adopt those of the target domain? 3. Is the passivization of 
+transitive verbs possible in metaphorical contexts? The findings indicate that with a 
+metaphorical shift in meaning, verbs often adopt new valency patterns from the target 
+domain. Our examples of valency pattern change as a result of a metaphorical mean -
+ing shift demonstrate that verbs can appear with arguments not explicitly subcatego -
+rized by the verb itself.
+1. Introduction
+Verbs of speaking (VoS) are among the most frequent yet highly expressive linguis -
+tic elements, often used to encode nuanced attitudes, evaluations, and interpersonal 
+dynamics. They play a distinctive role in describing cognitive processes, as interlocutors 

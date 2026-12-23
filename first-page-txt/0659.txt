@@ -1,0 +1,109 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 10  Draft  Ok to Print
+AH XSL/XML Fileid: … orm-8752/202512/a/xml/cycle05/source (Init. & Date) _______
+Page 1 of 3  15:59 - 5-Jan-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Form 8752
+(December 2025)
+Required Payment or Refund Under Section 7519
+Section references are to the Internal Revenue Code 
+unless otherwise noted.
+Future Developments
+For the latest information about developments related to 
+Form 8752 and its instructions, such as legislation 
+enacted after they were published, go to IRS.gov/
+Form8752 .
+What’s New
+Electronic payments. If you have access to U.S. 
+banking services or electronic payment systems, you 
+should use direct deposit for any refunds and pay 
+electronically for any payments whenever possible.
+Direct deposit. Direct deposit fields have been added 
+onto the form on lines 12b, 12c, and 12d. If there is an 
+overpayment on line 12a, enter your direct deposit 
+information on lines 12b, 12c, and 12d. See Line 12a , 
+later, for more information.
+Making a payment. If there’s a balance due on line 11, 
+go to IRS.gov/Payments  for information on how to make a 
+payment. See the instructions for Line 11 , later, for more 
+information.
+General Instructions
+Purpose of Form
+Partnerships and S corporations use Form 8752 to figure 
+and report the payment required under section 7519 or to 
+obtain a refund of net prior-year payments.
+Section 7519 payments are required of any partnership 
+or S corporation that has elected under section 444 to 
+have a tax year other than a required tax year.
+Who Must File
+A partnership or S corporation must file Form 8752 if it 
+made a section 444 election by filing Form 8716, Election 
+T o Have a T ax Y ear Other Than a Required T ax Y ear, and 
+its election is in effect for the tax year. A partnership or S 
+corporation that terminates its section 444 election or 
+liquidates must also file Form 8752 to claim a refund of its 
+net required payment balance. Form 8752 must be filed 
+for each year the section 444 election is in effect, even if 
+the required payment for the applicable election year is 
+zero. See section 7519(c) for details.
+Don’t file Form 8752 for a personal service corporation 
+(as defined in Regulations section 1.441-3). Instead, file 
+Schedule H (Form 1120), Section 280H Limitations for a 
+Personal Service Corporation (PSC), with the 
+corporation’s income tax return.When to File
+For applicable election years beginning in 2025, Form 
+8752 must be filed and the required payment made on or 
+before May 15, 2026.
+Caution: For your base year ending in 2025, you must 
+use the 2025 Form 8752. Y ou can’t use the 2025 Form 
+8752 for your base year ending in 2026.
+However, T emporary Regulations section 1.444-3T(b)
+(4)(iii) provides a special rule that extends the due date for 
+filing Form 8752 and making the required payment related 
+to certain back-up section 444 elections.
+Where To File
+File Form 8752 at the applicable IRS address listed below.
+If the entity’s principal place of 
+business or principal office or 
+agency is located in: Use the following address:
+Connecticut, Delaware, District of 
+Columbia, Georgia, Illinois, 
+Indiana, Kentucky, Maine, 
+Maryland, Massachusetts, 
+Michigan, New Hampshire, New 
+Jersey, New Y ork, North Carolina, 
+Ohio, Pennsylvania, Rhode 
+Island, South Carolina, 
+T ennessee, Vermont, Virginia, 
+West Virginia, WisconsinDepartment of the T reasury 
+Internal Revenue Service 
+Kansas City, MO 64999
+Alabama, Alaska, Arizona, 
+Arkansas, California, Colorado, 
+Florida, Hawaii, Idaho, Iowa, 
+Kansas, Louisiana, Minnesota, 
+Mississippi, Missouri, Montana, 
+Nebraska, Nevada, New Mexico, 
+North Dakota, Oklahoma, 
+Oregon, South Dakota, T exas, 
+Utah, Washington, WyomingDepartment of the T reasury 
+Internal Revenue Service 
+Ogden, UT 84201
+An entity without a principal office or agency or 
+principal place of business in the United States must file 
+Form 8752 with the Internal Revenue Service Center, P .O. 
+Box 409101, Ogden, UT 84409.
+Penalties
+If the required payment isn’t made by the due date, the 
+entity may have to pay a penalty equal to 10% of the 
+underpayment. For this purpose, “underpayment” means 
+the excess of the required payment over the amount (if 
+any) of such payment made on or before the due date for 
+the applicable election year. The penalty will not be 
+imposed if the entity can show that the failure to pay on 
+time was due to reasonable cause and not willful neglect. 
+If you include this penalty with the entity’s payment, 
+identify and enter the penalty amount in the bottom margin 
+of page 1. Don’t include the penalty in the Amount due 
+Instructions for Form 8752 (12-2025)  Catalog Number 95950D
+Jan 5, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

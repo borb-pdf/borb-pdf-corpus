@@ -1,0 +1,71 @@
+RESEA RCH ARTICL E
+Development offricative sound perception in
+Korean infants: Therole oflanguage
+experience and infants' initial sensitivity
+Minha Shin1,Youngon Choi1*,Reiko Mazuka2,3
+1Department ofPsychology, Chung-A ngUniversity ,Seoul, South Korea, 2Laboratory forLanguag e
+Developm ent,RIKEN Center forBrain Science, Tokyo ,Japan, 3Departme ntofPsychology and
+Neurosc ience, Duke University ,Durham, NC, United States ofAmerica
+*yochoi@ cau.ac.kr
+Abstract
+Inthispaper, wereport data onthedevelopment ofKorean infants' perception ofarare frica-
+tivephoneme distinction. Korean fricative consonants have received much interest inthelin-
+guistic community duetothelanguage's distinct categorization ofsounds. Unlike many
+fricative contrasts utilized inmost oftheworld's languages, Korean fricatives (/s*/-/s/) areall
+voiceless. Moreover, compared with other sound categories, fricatives have received very
+little attention inthespeech perception development field andnostudies thus farhave
+examined Korean infants' development ofnative phonology inthisdomain. Using avisual
+habituation paradigm, wetested 4±6-month-old and7±9-month-old Korean infants ontheir
+abilities todiscriminate theKorean fricative pairinthe[a]vowel context, /s*a/-/sa/, which
+canbedistinguished based onacoustic cues, such asthedurations ofaspiration andfrica-
+tionnoise. Korean infants older than 7months were able toreliably discriminate thefricative
+pairbutyounger infants didnotshow clear signs ofsuch discrimination. These results add
+tothegrowing evidence thatthere arenative sound contrasts infants cannot discriminate
+early onwithout acertain amount oflanguage exposure, providing further data tohelp delin-
+eate thespecific nature ofearly perceptual capacity.
+Introduction
+Past research onthedevelopment ofspeech perception suggests that infants' perception goes
+through areorganization during thefirst year oftheir lives. Inthemost dominant pattern,
+infants discriminate non-native aswell asnative phonetic contrasts early onbutbecome
+attuned tothesounds oftheir native language bytheend ofthefirst year. This pattern is
+referred toastheperceptual narrowing pattern [1±3]. The factthat thiswasthemost fre-
+quently documented pattern hasplayed akeyrole inshaping theories such asthePerceptual
+Assimilation Model [4±6], theNative Language Magnet Model [7],and theProcessing Rich
+Information from Multidimensional Interactive Representations framework [8]toexplain the
+mechanisms underlying thisdevelopmental change.
+However, agrowing number ofstudies have shown that thedevelopment ofinfants' sensi-
+tivity tosome phonetic contrasts follows different patterns [9±13]. Forexample, young Filipino
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01990 45 June 13,2018 1/12a1111111111
+a1111111111
+a1111111111
+a1111111111
+a1111111111
+OPEN ACCESS
+Citation: Shin M,Choi Y,Mazuka R(2018)
+Developmen toffricative sound perception in
+Korean infants: Theroleoflanguage experience
+andinfants' initial sensitivit y.PLoS ONE13(6):
+e0199045. https://d oi.org/10.1371/j ournal.
+pone.019904 5
+Editor: Johan J.Bolhuis, Utrecht University ,
+NETHERLA NDS
+Received: January 23,2018
+Accepted: May30,2018
+Published: June 13,2018
+Copyright: ©2018 Shin etal.Thisisanopen
+access article distributed under theterms ofthe
+Creative Commons Attribution License, which
+permits unrestricte duse,distribu tion,and
+reproduction inanymedium, provided theoriginal
+author andsource arecredited.
+Data Availabilit yStatement: Data areavailable at
+thisURL(https://figsha re.com/s/
+2bbe8d6e16 ad17c5d799) .
+Funding: Thisresearch wassupported bythe
+Chung-Ang University Graduate Research
+Scholarship in2018 toM.Shin, byaKorean
+National Research Foundation grant (NRF-
+2014R1A1A 2054072) toY.Choi, andbya
+Japanese Society forPromotion ofScience Grant-
+in-Aid forScientific Research S(16H0 6319),
+Japanese Ministry ofEducation, Culture, Sports,

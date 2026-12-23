@@ -1,0 +1,115 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 9.5
+ Draft 
+  Ok to Print
+AH XSL/XML Fileid: … m-1099-k/202612/a/xml/cycle04/source (Init. & Date) _______
+Page 1 of 4  13:31 - 19-May-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Form 1099 -K
+(Rev. December 2026)
+Payment Card and Third Party Network Transactions
+Section references are to the Internal Revenue Code unless 
+otherwise noted.
+Future Developments
+For the latest information about developments related to 
+Form 1099-K and its instructions, such as legislation enacted 
+after they were published, go to IRS.gov/Form1099K .
+Y ou can get Pub. 1099, General Instructions for Certain 
+Information Returns, at IRS.gov/1099GeneralInstructions .
+What’s New
+Exceptions for reporting of third party network trans ­
+actions. The reporting requirement for these transactions 
+has changed. A third party settlement organization (TPSO) 
+is required to report payments in settlement of third party 
+network transactions with any participating payee that exceed 
+$20,000, and the total number of such transactions exceeds 
+200. See Exception for de minimis payment , later, for more 
+information.
+Address fields. For the Filer’s and Payee’s information, we 
+separated the address fields into individual entry boxes.
+New box 1c. P .L. 119-21, section 70201, requires the 
+reporting of cash tips. This new box was added to facilitate 
+this reporting requirement for Form 1099-K. For more 
+information, see the specific instructions for box 1c , later.
+New box 1d. Use the T reasury Tipped Occupation Code(s) 
+to identify the tipped occupation(s) for Form 1099-K. For 
+more information, see the specific instructions for box 1d , 
+later.
+Reminders
+General instructions. In addition to these specific 
+instructions, you should also use Pub. 1099, General 
+Instructions for Certain Information Returns. Those general 
+instructions include information about the following topics.
+•Who must file.
+•When and where to file.
+•Electronic reporting.
+•Corrected and void returns.
+•Statements to recipients.
+•T axpayer identification numbers (TINs).
+•Backup withholding.
+•Penalties.
+•Other general topics.
+Online fillable Copies 1, B, and 2. T o ease statement 
+furnishing requirements, Copies 1, B, and 2 of Form 1099-K 
+are fillable online in a PDF format, available at IRS.gov/
+Form1099K . Y ou can complete these copies online for 
+furnishing statements to recipients and for retaining in your 
+own files.
+Third party reporting. For more information on third 
+party reporting, go to IRS.gov/T ax-Professionals/Third Party-
+Reporting-Information-Center-Information-Documents .Specific Instructions
+A payment settlement entity (PSE) must file Form 1099-K, 
+Payment Card and Third Party Network T ransactions, 
+for payments made in settlement of reportable payment 
+transactions for each calendar year. A PSE makes a payment 
+in settlement of a reportable payment transaction, that is, 
+any payment card or third party network transaction, if the 
+PSE submits the instruction to transfer funds to the account 
+of the participating payee to settle the reportable payment 
+transaction.
+A PSE is a domestic or foreign entity that is a merchant 
+acquiring entity, that is, a bank or other organization that has 
+the contractual obligation to make payment to participating 
+payees in settlement of payment card transactions; or 
+a TPSO, that is, the central organization that has the 
+contractual obligation to make payments to participating 
+payees of third party network transactions.
+Note: Healthcare networks, in-house accounts payable 
+departments, and automated clearing houses do not qualify 
+as TPSOs and do not report under section 6050W.
+A participating payee is any person, including any 
+governmental unit (and any agency or instrumentality of a 
+governmental unit) who accepts a payment card, or any 
+account number or other indicia associated with a payment 
+card, as payment or accepts payment from a TPSO in 
+settlement of a third party network transaction.
+A payment card is any card, including any stored-value 
+card (having prepaid value, including gift cards), issued 
+according to an agreement or arrangement that provides for 
+all of the following.
+•One or more issuers of the cards.
+•A network of persons unrelated to each other, and to the 
+issuer, who agree to accept the cards as payment.
+•Standards and mechanisms for settling the transactions 
+between the merchant acquiring entities and the persons 
+who agree to accept the cards as payment.
+A third party payment network is any agreement or 
+arrangement that provides for the following.
+•The establishment of accounts with a central organization 
+by a substantial number of providers of goods or services 
+who are unrelated to the organization and who have 
+agreed to settle transactions for the provision of the goods 
+or services to purchasers according to the terms of the 
+agreement or arrangement.
+•Standards and mechanisms for settling the transactions.
+•Guarantee of payment to the persons providing goods or 
+services (participating payees) in settlement of transactions 
+with purchasers pursuant to the agreement or arrangement.
+A third party payment network does not include any 
+agreement or arrangement that provides for the issuance of 
+payment cards.
+“Unrelated” means any person who is not related to 
+another person within the meaning of section 267(b) using 
+the rules of sections 267(c) and (e)(3), and 707(b)(1).
+Instructions for Form 1099-K (Rev. 12-2026)  Catalog Number 54721E
+Apr 29, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

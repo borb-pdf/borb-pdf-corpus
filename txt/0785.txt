@@ -1,0 +1,136 @@
+PUBLIC LAW 106±81ÐOCT. 26, 1999
+WIRELESS COMMUNICATIONS AND PUBLIC
+SAFETY ACT OF 1999
+VerDate 29-OCT-99 14:09 Nov 01, 1999 Jkt 079139 PO 00000 Frm 00001 Fmt 6579 Sfmt 6579 E:\PUBLAW\PUBL081.106 apps13 PsN: PUBL081
+113 STAT. 1286 PUBLIC LAW 106±81ÐOCT. 26, 1999
+Public Law 106±81
+106th Congress
+An Act
+To promote and enhance public safety through use of 9±1±1 as the universal
+emergency assistance number, further deployment of wireless 9±1±1 service, sup-port of States in upgrading 9±1±1 capabilities and related functions, encourage-ment of construction and operation of seamless, ubiquitous, and reliable networksfor personal wireless services, and for other purposes.
+Be it enacted by the Senate and House of Representatives of
+the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the ``Wireless Communications and
+Public Safety Act of 1999''.
+SEC. 2. FINDINGS AND PURPOSE.
+(a) F INDINGS .ÐThe Congress finds thatÐ
+(1) the establishment and maintenance of an end-to-end
+communications infrastructure among members of the public,emergency safety, fire service and law enforcement officials,emergency dispatch providers, transportation officials, and hos-pital emergency and trauma care facilities will reduce responsetimes for the delivery of emergency care, assist in deliveringappropriate care, and thereby prevent fatalities, substantiallyreduce the severity and extent of injuries, reduce time lostfrom work, and save thousands of lives and billions of dollarsin health care costs;
+(2) the rapid, efficient deployment of emergency tele-
+communications service requires statewide coordination of theefforts of local public safety, fire service and law enforcementofficials, emergency dispatch providers, and transportation offi-cials; the establishment of sources of adequate funding forcarrier and public safety, fire service and law enforcementagency technology development and deployment; the coordina-tion and integration of emergency communications with trafficcontrol and management systems and the designation of 9±1±1 as the number to call in emergencies throughout theNation;
+(3) emerging technologies can be a critical component of
+the end-to-end communications infrastructure connecting thepublic with emergency medical service providers and emer-gency dispatch providers, public safety, fire service and lawenforcement officials, and hospital emergency and trauma carefacilities, to reduce emergency response times and provideappropriate care;47 USC 615 note.47 USC 609 note.Wireless
+Communicationsand Public SafetyAct of 1999.Oct. 26, 1999
+[S. 800]
+VerDate 29-OCT-99 14:12 Nov 01, 1999 Jkt 079139 PO 00081 Frm 00002 Fmt 6580 Sfmt 6581 E:\PUBLAW\PUBL081.106 apps13 PsN: PUBL081
+113 STAT. 3 PUBLIC LAW 106±81ÐOCT. 26, 1999
+(4) improved public safety remains an important public
+health objective of Federal, State, and local governments andsubstantially facilitates interstate and foreign commerce;
+(5) emergency care systems, particularly in rural areas
+of the Nation, will improve with the enabling of prompt notifica-tion of emergency services when motor vehicle crashes occur;and
+(6) the construction and operation of seamless, ubiquitous,
+and reliable wireless telecommunications systems promotepublic safety and provide immediate and critical communica-tions links among members of the public; emergency medicalservice providers and emergency dispatch providers; publicsafety, fire service and law enforcement officials; transportationofficials, and hospital emergency and trauma care facilities.(b) P
+URPOSE .ÐThe purpose of this Act is to encourage and
+facilitate the prompt deployment throughout the United Statesof a seamless, ubiquitous, and reliable end-to-end infrastructurefor communications, including wireless communications, to meetthe Nation's public safety and other communications needs.
+SEC. 3. UNIVERSAL EMERGENCY TELEPHONE NUMBER.
+(a) E STABLISHMENT OF UNIVERSAL EMERGENCY TELEPHONE
+NUMBER .ÐSection 251(e) of the Communications Act of 1934 (47
+U.S.C. 251(e)) is amended by adding at the end the followingnew paragraph:
+``(3) U
+NIVERSAL EMERGENCY TELEPHONE NUMBER .ÐThe
+Commission and any agency or entity to which the Commissionhas delegated authority under this subsection shall designate9±1±1 as the universal emergency telephone number withinthe United States for reporting an emergency to appropriateauthorities and requesting assistance. The designation shallapply to both wireline and wireless telephone service. In makingthe designation, the Commission (and any such agency orentity) shall provide appropriate transition periods for areasin which 9±1±1 is not in use as an emergency telephone numberon the date of enactment of the Wireless Communications andPublic Safety Act of 1999.''.(b) S
+UPPORT .ÐThe Federal Communications Commission shall
+encourage and support efforts by States to deploy comprehensiveend-to-end emergency communications infrastructure and programs,based on coordinated statewide plans, including seamless, ubiq-uitous, reliable wireless telecommunications networks and enhancedwireless 9±1±1 service. In encouraging and supporting that deploy-ment, the Commission shall consult and cooperate with State andlocal officials responsible for emergency services and public safety,the telecommunications industry (specifically including the cellularand other wireless telecommunications service providers), the motorvehicle manufacturing industry, emergency medical service pro-viders and emergency dispatch providers, transportation officials,special 9±1±1 districts, public safety, fire service and law enforce-ment officials, consumer groups, and hospital emergency andtrauma care personnel (including emergency physicians, traumasurgeons, and nurses). The Commission shall encourage each Stateto develop and implement coordinated statewide deployment plans,through an entity designated by the governor, and to include rep-resentatives of the foregoing organizations and entities in develop-ment and implementation of such plans. Nothing in this subsection47 USC 615.
+VerDate 29-OCT-99 14:09 Nov 01, 1999 Jkt 079139 PO 00000 Frm 00003 Fmt 6580 Sfmt 6581 E:\PUBLAW\PUBL081.106 apps13 PsN: PUBL081
+113 STAT. 1288 PUBLIC LAW 106±81ÐOCT. 26, 1999
+shall be construed to authorize or require the Commission to impose
+obligations or costs on any person.
+SEC. 4. PARITY OF PROTECTION FOR PROVISION OR USE OF WIRE-
+LESS SERVICE.
+(a) P ROVIDER PARITY .ÐA wireless carrier, and its officers, direc-
+tors, employees, vendors, and agents, shall have immunity or otherprotection from liability in a State of a scope and extent thatis not less than the scope and extent of immunity or other protectionfrom liability that any local exchange company, and its officers,directors, employees, vendors, or agents, have under Federal andState law (whether through statute, judicial decision, tariffs filedby such local exchange company, or otherwise) applicable in suchState, including in connection with an act or omission involvingthe release to a PSAP, emergency medical service provider or emer-gency dispatch provider, public safety, fire service or law enforce-ment official, or hospital emergency or trauma care facility ofsubscriber information related to emergency calls or emergencyservices.
+(b) U
+SERPARITY .ÐA person using wireless 9±1±1 service shall
+have immunity or other protection from liability of a scope andextent that is not less than the scope and extent of immunityor other protection from liability under applicable law in similarcircumstances of a person using 9±1±1 service that is not wireless.
+(c) PSAP P
+ARITY .ÐIn matters related to wireless 9±1±1 commu-
+nications, a PSAP, and its employees, vendors, agents, and author-izing government entity (if any) shall have immunity or otherprotection from liability of a scope and extent that is not lessthan the scope and extent of immunity or other protection fromliability under applicable law accorded to such PSAP, employees,vendors, agents, and authorizing government entity, respectively,in matters related to 9±1±1 communications that are not wireless.
+(d) B
+ASIS FOR ENACTMENT .ÐThis section is enacted as an exer-
+cise of the enforcement power of the Congress under section 5of the Fourteenth Amendment to the Constitution and the powerof the Congress to regulate commerce with foreign nations, amongthe several States, and with Indian tribes.
+SEC. 5. AUTHORITY TO PROVIDE CUSTOMER INFORMATION.
+Section 222 of the Communications Act of 1934 (47 U.S.C.
+222) is amendedÐ
+(1) in subsection (d)Ð
+(A) by striking ``or'' at the end of paragraph (2);(B) by striking the period at the end of paragraph
+(3) and inserting a semicolon and ``and''; and
+(C) by adding at the end the following:
+``(4) to provide call location information concerning the
+user of a commercial mobile service (as such term is definedin section 332(d))Ð
+``(A) to a public safety answering point, emergency
+medical service provider or emergency dispatch provider,public safety, fire service, or law enforcement official, orhospital emergency or trauma care facility, in order torespond to the user's call for emergency services;
+``(B) to inform the user's legal guardian or members
+of the user's immediate family of the user's location inan emergency situation that involves the risk of deathor serious physical harm; or47 USC 615a.
+VerDate 12-OCT-99 13:25 Oct 28, 1999 Jkt 079139 PO 00081 Frm 00004 Fmt 6580 Sfmt 6581 E:\PUBLAW\PUBL081.106 apps13 PsN: PUBL081
+113 STAT. 1289 PUBLIC LAW 106±81ÐOCT. 26, 1999
+``(C) to providers of information or database manage-
+ment services solely for purposes of assisting in the deliveryof emergency services in response to an emergency.''.(2) by redesignating subsection (f) as subsection (h) and
+by inserting the following after subsection (e):``(f) A
+UTHORITY TOUSEWIRELESS LOCATION INFORMATION .Ð
+For purposes of subsection (c)(1), without the express priorauthorization of the customer, a customer shall not be consideredto have approved the use or disclosure of or access toÐ
+``(1) call location information concerning the user of a
+commercial mobile service (as such term is defined in section332(d)), other than in accordance with subsection (d)(4); or
+``(2) automatic crash notification information to any person
+other than for use in the operation of an automatic crashnotification system.``(g) S
+UBSCRIBER LISTED AND UNLISTED INFORMATION FOR EMER-
+GENCY SERVICES .ÐNotwithstanding subsections (b), (c), and (d),
+a telecommunications carrier that provides telephone exchangeservice shall provide information described in subsection (i)(3)(A)(including information pertaining to subscribers whose informationis unlisted or unpublished) that is in its possession or control(including information pertaining to subscribers of other carriers)on a timely and unbundled basis, under nondiscriminatory andreasonable rates, terms, and conditions to providers of emergencyservices, and providers of emergency support services, solely forpurposes of delivering or assisting in the delivery of emergencyservices.'';
+(3) by inserting ``location,'' after ``destination,'' in subsection
+(h)(1)(A) (as redesignated by paragraph (2)); and
+(4) by adding at the end of subsection (h) (as redesignated),
+the following:
+``(4) P
+UBLIC SAFETY ANSWERING POINT .ÐThe term `public
+safety answering point' means a facility that has been des-ignated to receive emergency calls and route them to emergencyservice personnel.
+``(5) E
+MERGENCY SERVICES .ÐThe term `emergency services'
+means 9±1±1 emergency services and emergency notificationservices.
+``(6) E
+MERGENCY NOTIFICATION SERVICES .ÐThe term `emer-
+gency notification services' means services that notify the publicof an emergency.
+``(7) E
+MERGENCY SUPPORT SERVICES .ÐThe term `emergency
+support services' means information or data base managementservices used in support of emergency services.''.
+SEC. 6. DEFINITIONS.
+As used in this Act:
+(1) S ECRETARY .ÐThe term ``Secretary'' means the Secretary
+of Transportation.
+(2) S TATE .ÐThe term ``State'' means any of the several
+States, the District of Columbia, or any territory or possessionof the United States.
+(3) P
+UBLIC SAFETY ANSWERING POINT ; PSAP .ÐThe term
+``public safety answering point'' or ``PSAP'' means a facilitythat has been designated to receive 9±1±1 calls and routethem to emergency service personnel.47 USC 615b.
+VerDate 12-OCT-99 13:25 Oct 28, 1999 Jkt 079139 PO 00081 Frm 00005 Fmt 6580 Sfmt 6581 E:\PUBLAW\PUBL081.106 apps13 PsN: PUBL081
+113 STAT. 1290 PUBLIC LAW 106±81ÐOCT. 26, 1999
+LEGISLATIVE HISTORYÐS. 800 (H.R. 438):
+HOUSE REPORTS: No. 106±25 accompanying H.R. 438 (Comm. on Commerce).
+SENATE REPORTS: No. 106±138 (Comm. on Commerce, Science, and Transpor-
+tation).
+CONGRESSIONAL RECORD, Vol. 145 (1999):
+Aug. 5, considered and passed Senate.Oct. 12, considered and passed House.
+WEEKLY COMPILATION OF PRESIDENTIAL DOCUMENTS, Vol. 35 (1999):
+Oct. 26, Presidential statement.
+ﬁ(4) W IRELESS CARRIER .ÐThe term ``wireless carrier'' means
+a provider of commercial mobile services or any other radiocommunications service that the Federal CommunicationsCommission requires to provide wireless 9±1±1 service.
+(5) E
+NHANCED WIRELESS 9 ±1±1 SERVICE .ÐThe term
+``enhanced wireless 9±1±1 service'' means any enhanced 9±1±1 service so designated by the Federal CommunicationsCommission in the proceeding entitled ``Revision of the Commis-sion's Rules to Ensure Compatibility with Enhanced 9±1±1Emergency Calling Systems'' (CC Docket No. 94±102; RM±8143), or any successor proceeding.
+(6) W
+IRELESS 9 ±1±1 SERVICE .ÐThe term ``wireless 9±1±1
+service'' means any 9±1±1 service provided by a wireless carrier,including enhanced wireless 9±1±1 service.
+(7) E
+MERGENCY DISPATCH PROVIDERS .ÐThe term ``emer-
+gency dispatch providers'' shall include governmental and non-governmental providers of emergency dispatch services.
+Approved October 26, 1999.
+VerDate 12-OCT-99 13:25 Oct 28, 1999 Jkt 079139 PO 00081 Frm 00006 Fmt 6580 Sfmt 6580 E:\PUBLAW\PUBL081.106 apps13 PsN: PUBL081

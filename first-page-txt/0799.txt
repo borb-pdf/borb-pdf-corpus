@@ -1,0 +1,60 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0352494  November 6, 2026 1 / 18
+ 
+ OPEN ACCESS
+Citation: Kalkan A (2026) The role of digital 
+and AI-based tools in music theory education. 
+PLoS One 21(11): e0352494. https://doi.
+org/10.1371/journal.pone.0352494
+Editor: Assoc. Prof. 
+Phakkharawat Sittiprapaporn, Mae Fah 
+Luang University School of Anti Aging and 
+Regenerative Medicine, THAILAND
+Received:  June 9, 2026
+Accepted:  October 21, 2026
+Published: November 6, 2026
+Copyright:  © 2026 Ali Kalkan . This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : All de-identified 
+data underlying the findings reported in this 
+study are provided as Supporting Information  
+(S1 Data).
+Funding: The author(s) received no specific 
+funding for this work.RESEARCH ARTICLE
+The role of digital and AI-based tools in music 
+theory education
+Ali Kalkan *
+Ankara Music and Fine Arts University, Ankara, Türkiye 
+* ali.kalkan@mgu.edu.tr
+Abstract 
+This study examined the role of digital platforms and artificial intelligence in music 
+theory instruction from the perspectives of both students and instructors. Using a 
+convergent mixed-methods design, data were collected through questionnaires 
+administered to 47 undergraduate students and 9 instructors. Quantitative responses 
+were analyzed descriptively, while open-ended responses were examined through 
+inductive thematic analysis. The findings indicated that students associated these 
+tools with increased engagement, perceived support for understanding complex 
+theoretical concepts, and individualized learning opportunities. Written responses 
+further suggested that flexible access and visual representations were particularly 
+valuable in facilitating comprehension. Instructors, however, emphasized the impor -
+tance of clear content, accurate information, and an awareness of practical limitations 
+in classroom implementation. Although both groups acknowledged the potential 
+of these technologies, their reasons for valuing them differed. Overall, the findings 
+suggest that digital and AI-based tools may be particularly valuable when they are 
+meaningfully integrated into everyday teaching practice, rather than being used as 
+stand-alone additions. Their perceived educational value appears to depend not only 
+on technical sophistication but also on alignment with instructional goals. Teacher 
+readiness also appeared to be an important consideration in the effective integration 
+of these tools. As automation assumes an increasingly prominent role in education, 
+adapting resources to diverse learning needs appears to be of growing importance.
+Introduction   
+Students follow different learning pathways when engaging with musical material, 
+whether through aural activities or instrumental practice; musical practice strategies 
+have been reported to vary considerably according to individual needs [ 1]. This is 
+a natural process, as in other areas of learning, and individuals may differ in how 
+they understand and process information. However, recognizing, interpreting, or 
+explaining on the musical score the notes that students hear or play can be one 
+of the challenging aspects of learning music theory. In this context, approaches to 

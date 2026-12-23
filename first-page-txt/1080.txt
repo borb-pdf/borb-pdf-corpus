@@ -1,0 +1,68 @@
+RESEA RCH ARTICL E
+Planning and production ofgrammatical and
+lexical verbs inmulti-word messages
+Violaine Michel Lange1,2*,Maria Messerschmidt1,Peter Harder3,Hartwig
+Roman Siebner2,4,Kasper Boye1
+1Department ofNordic Studie sandLinguisti cs,Copenhag enUnivers ity,Copenhag en,Denmark ,2Danish
+Researc hCentre forMagnetic Resonanc e,Copenhag enUniversity Hospit alHvidovre, Copenhag en,
+Denmark ,3Department ofEnglish ,Germanic andRomanc eStudies, Copenhag enUnivers ity,Copenhag en,
+Denmark ,4Department ofNeurolo gy,Copenhag enUniversity Hospital Bispebjerg, Copenhag en,Denm ark
+*msd879@ ku.dk
+Abstract
+Grammatical words represent thepart ofgrammar thatcanbemost directly contrasted with
+thelexicon. Aphasiological studies, linguistic theories andpsycholinguistic studies suggest
+thattheir processing isoperated atdifferent stages inspeech production. Models ofsen-
+tence production propose thatattheformulation stage, lexical words areprocessed atthe
+functional level while grammatical words areprocessed atalater positional level. Inthis
+study weconsider proposals made bylinguistic theories andpsycholinguistic models to
+derive twopredictions fortheprocessing ofgrammatical words compared tolexical words.
+First, based ontheassumption thatgrammatical words areless crucial forcommunication
+andtherefore paid less attention to,itispredicted thatthey show shorter articulation times
+and/or higher error rates than lexical words. Second, based ontheassumption thatgram-
+matical words differ from lexical words inbeing dependent onalexical host, itishypothe-
+sized thattheretrieval ofagrammatical word hastobeputonhold until itslexical host is
+available, anditispredicted thatthisisreflected inlonger reaction times (RTs) forgrammati-
+calcompared tolexical words. Weinvestigate dthese predictions bycomparing fully homon-
+ymous sentences with only adifference inverb status (grammatical vs.lexical) elicited bya
+specific context. Wemeasured RTs, duration andaccuracy rate. Nodifference induration
+was observed. Longer RTs andalower accuracy rate forgrammatical words were reported,
+successfully reflecting grammatical word properties asdefined bylinguistic theories and
+psycholinguistic models. Importantly, thisstudy provides insight intothespan ofencoding
+andgrammatic alencoding processes inspeech production.
+General introduction
+There islittle experimentally based knowledge onmulti-word production contrasting gram-
+matical words (e.g. articles and auxiliaries) and lexical words (e.g. adjectives and fullverbs).
+Existing models ofspeech production suggest that lexical elements areplanned prior togram-
+matical ones, butthese models areeither based onanalyses oferrors intextcorpora [1,2]or
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 1/19a1111111111
+a1111111111
+a1111111111
+a1111111111
+a1111111111
+OPEN ACCESS
+Citation: Michel Lange V,Messersc hmidt M,
+Harder P,Siebner HR,Boye K(2017) Planning and
+production ofgrammatic alandlexical verbs in
+multi-wor dmessages. PLoS ONE12(11):
+e0186685. https://d oi.org/10.1371/j ournal.
+pone.018668 5
+Editor: Etsuro Ito,Waseda University, JAPAN
+Received: June 13,2017
+Accepted: October 5,2017
+Published: November 1,2017
+Copyright: ©2017 Michel Lange etal.Thisisan
+open access article distributed under theterms of
+theCreative Commons Attributio nLicense, which
+permits unrestricte duse,distribu tion,and
+reproduction inanymedium, provided theoriginal
+author andsource arecredited.
+Data Availabilit yStatement: Allrelevant dataare
+within thepaper anditsSupport ingInformation
+files.
+Funding: Thisproject wassupporte dbythe
+University ofCopenhagen Excellenc eProgramm e
+forInterdiscipli naryResearc h(Project title:
+"PROGRAM" ±Information PROminenc eand
+GRAMmar inmind andbrain).
+Competing interests :Theauthors have declared
+thatnocompeting interests exist.

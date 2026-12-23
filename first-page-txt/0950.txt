@@ -1,0 +1,109 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 10  Draft  Ok to Print
+AH XSL/XML Fileid: … orm-1042-s/2026/a/xml/cycle05/source (Init. & Date) _______
+Page 1 of 45  12:56 - 10-Nov-2025
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+2026
+Instructions for Form 1042 -S
+Foreign Person’s U.S. Source Income Subject to Withholding
+Section references are to the Internal Revenue Code 
+unless otherwise noted.
+Future Developments
+For the latest information about developments related to 
+Form 1042-S and its instructions, such as legislation 
+enacted after they were published, go to IRS.gov/
+Form1042S .
+What’s New
+Credit forward framework. After December 31, 2024, 
+withholding agents (including a QSL) may no longer use 
+the credit forward framework set forth in Notice 2010-46, 
+2010-24 I.R.B. 757, for substitute dividends paid in a 
+series of security loans or stock repurchase agreements. 
+See FAQ 26 under the General compliance section of 
+FATCA - FAQs general, available at IRS.gov/
+FATCAFAQsGeneral .
+Address fields. We separated the address fields into 
+individual entry boxes.
+Chapter 3 exemption codes. A chapter 3 exemption 
+code is now required in all cases where the tax withheld is 
+less than 30%. For example, if you are reporting payments 
+of scholarship or fellowship grants that are subject to a 
+14% withholding tax under section 1441(a), you must 
+report chapter 3 exemption code 02 (exempt or reduced 
+withholding under IRC) in box 3a. See Boxes 3a and 4a 
+for more information.
+Filing Information Returns Electronically (FIRE) sys-
+tem being retired. FIRE is set to retire for tax year 2026 
+and will not be available for submissions for filing season 
+2027 (forms due in 2027). The Information Returns Intake 
+System (IRIS) will be the only intake system for 
+information returns currently received through FIRE. For 
+more information on e-filing or IRIS, go to IRS.gov/
+InfoReturns .
+Information Returns Intake System (IRIS). The IRS 
+has developed IRIS, an online portal that allows taxpayers 
+to e-file  information returns and will replace FIRE for 
+e-filing Forms 1042-S. IRIS will also let you file corrections 
+and request automatic extensions. IRIS will be available 
+beginning January 1, 2026, and must be used to e-file 
+2026 Forms 1042-S (due March 15, 2027). Either IRIS or 
+FIRE may be used to e-file  2025 Forms 1042-S (due 
+March 15, 2026). For more information, go to IRS.gov/
+IRIS .
+Reminders
+Income codes 59, 60, and 61. The income codes for 
+consent fees, loan syndication fees, and settlement 
+payments will remain optional for 2026.Reliance on proposed regulations reducing burden 
+under FATCA and chapter 3. On December 18, 2018, 
+the IRS and the Department of the T reasury issued 
+proposed regulations ( REG-132881-17 ) to reduce 
+taxpayer burden with respect to certain requirements 
+under chapters 3 and 4. The proposed regulations provide 
+that, under section 7805(b)(1)(C), taxpayers may 
+generally rely on the proposed regulations until final 
+regulations are issued. Specifically, for purposes of these 
+instructions, a withholding agent may rely on the following 
+provisions in connection with completing Form 1042-S.
+•Withholding and reporting in a subsequent year.  A 
+partnership or trust that is permitted to withhold in a 
+subsequent year with respect to a foreign partner’s or 
+beneficiary's share of income for the prior year may 
+designate the deposit of the withholding as attributable to 
+the preceding year and in some cases a partnership is 
+provided an extended due date for filing and furnishing 
+Form 1042-S. See the instructions for box 7c , later.
+•Adjustments to overwithholding under the 
+reimbursement and set-off procedures.  A withholding 
+agent may make adjustments to overwithholding using 
+either the reimbursement or set-off procedures until the 
+extended due date for filing Form 1042-S (unless the Form 
+1042-S has already been filed or furnished). Additionally, 
+a withholding agent may use the extended due date for 
+filing a Form 1042 to claim a credit for any adjustments 
+made to overwithholding. See the instructions for box 9 , 
+later.
+Withholding rates. The rate of withholding under section 
+1446(a) by a publicly traded partnership (PTP) on a 
+distribution of income effectively connected to a U.S. trade 
+or business is 21% for corporate partners and 37% for all 
+other partners.
+The rate of withholding by a qualified investment entity 
+(QIE) on a distribution to a nonresident alien or foreign 
+corporation that is treated as gain from the sale or 
+exchange of a U.S. real property interest by the 
+shareholder is 21%.
+Qualified derivatives dealers (QDDs). These 
+instructions provide guidance on how to report payments 
+on Form 1042-S that are made to and by QDDs. See 
+Payments by U.S. Withholding Agents  and Amounts Paid 
+by QIs , later. For more information on the withholding and 
+reporting requirements associated with payments made to 
+and by QDDs, see Rev. Proc. 2022-43, 2022-52 I.R.B. 
+570, available at IRS.gov/irb/2022-52_IRB#RP-2022-43 . 
+See also Notice 2024-44, 2024-25 I.R.B. 1737, available 
+at IRS.gov/irb/2024-25_IRB#NOT -2024-44 , which extends 
+the phase-in period provided in Notice 2022-37, 2022-37 
+I.R.B. 234, available at IRS.gov/irb/
+2022-37_IRB#NOT -2022-37 , for certain provisions of the 
+Instructions for Form 1042-S (2026)  Catalog Number 64278A
+Nov 10, 2025 Department of the T reasury  Internal Revenue Service   www.irs.gov

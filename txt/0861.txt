@@ -1,0 +1,1028 @@
+Q NBSTECHNICAL NOTE
+U.S.DEPARTMENT OFCOMMERCE/ National Bureau ofStandards
+Issues in
+FireVehicle Replacement:
+Users' Views andSynthesis
+
+NATIONAL BUREAU OFSTANDARDS
+TheNational Bureau ofStandards1wasestablished byanactofCongress March 3,1901.
+TheBureau's overall goal istostrengthen andadvance theNation's science andtechnology
+and facilitate their effective application forpublic benefit. Tothisend, theBureau conducts
+research andprovides: (1)abasis fortheNation's physical measurement system, (2)scientific
+andtechnological services forindustry andgovernment, (3)atechnical basis forequity intrade,
+and (4)technical services topromote public safety. TheBureau consists oftheInstitute for
+Basic Standards, theInstitute forMaterials Research, theInstitute forApplied Technology,
+theInstitute forComputer Sciences andTechnology, andtheOffice forInformation Programs.
+THEINSTITUTE FORBASIC STANDARDS provides thecentral basis within theUnited
+States ofacomplete andconsistent system ofphysical measurement; coordinates thatsystem
+withmeasurement systems ofother nations; andfurnishes essential services leading toaccurate
+anduniform physical measurements throughout theNation's scientific community, industry,
+andcommerce. The Institute consists oftheOffice ofMeasurement Services, theOffice of
+Radiation Measurement andthefollowing Center and divisions:
+Applied Mathematics —Electricity—Mechanics—Heat—Optical Physics—Center
+forRadiation Research: Nuclear Sciences; Applied Radiation—Laboratory Astrophysics"
+—Cryogenics2—Electromagnetics2—Time andFrequency".
+THEINSTITUTE FORMATERIALS RESEARCH conducts materials research leading to
+improved methods ofmeasurement, standards, anddataontheproperties ofwell-characterized
+materials needed byindustry, commerce, educational institutions, andGovernment; provides
+advisory and research services toother Government agencies; anddevelops, produces, and
+distributes standard reference materials. The Institute consists ofthe Office ofStandard
+Reference Materials, theOffice ofAirandWater Measurement, and thefollowing divisions:
+Analytical Chemistry—Polymers—Metallurgy —Inorganic Materials—Reactor
+Radiation—Physical Chemistry.
+THEINSTITUTE FORAPPLIED TECHNOLOGY provides technical services topromote
+theuseofavailable technology and tofacilitate technological innovation inindustry and
+Government; cooperates with public andprivate organizations leading tothedevelopment of
+technological standards (including mandatory safety standards), codes andmethods oftest;
+andprovides technical advice and services toGovernment agencies upon request. The Insti-
+tute consists ofthefollowing divisions andCenters:
+Standards Application andAnalysis—Electronic Technology —Center forConsumer
+Product Technology: Product Systems Analysis; Product Engineering —Center forBuilding
+Technology: Structures, Materials, andLife Safety; Building Environment; Technical Evalua-
+tionandApplication —Center forFireResearch: Fire Science; Fire Safety Engineering.
+THEINSTITUTE FORCOMPUTER SCIENCES ANDTECHNOLOGY conducts research
+andprovides technical services designed toaidGovernment agencies inimproving cost effec-
+tiveness intheconduct oftheir programs through the selection, acquisition, and effective
+utilization ofautomatic data processing equipment; and serves astheprincipal focus within
+theexecutive branch forthedevelopment ofFederal standards forautomatic data processing
+equipment, techniques, andcomputer languages. The Institute consists ofthefollowing
+divisions:
+Computer Services—Systems andSoftware—Computer Systems Engineering —Informa-
+tionTechnology.
+THEOFFICE FORINFORMATION PROGRAMS promotes optimum dissemination and
+accessibility ofscientific information generated withinNBSandother agencies oftheFederal
+Government; promotes thedevelopment oftheNational Standard Reference Data System and
+asystem ofinformation analysis centers dealing with thebroader aspects oftheNational
+Measurement System; provides appropriate services toensure that theNBS staffhasoptimum
+accessibility tothescientific information oftheworld. The Office consists ofthefollowing
+organizational units:
+Office ofStandard Reference Data— -Office ofInformation Activities—Office ofTechnical
+Publications —Library—Office ofInternational Relations—Office ofInternational
+Standards.
+1Headquarters and Laboratories atGaithersburg, Maryland, unless otherwise noted; mailing address
+Washington, D.C. 20234.
+2Located atBoulder. Colorado 80302.
+
+\\\»ATiO WAIlBXJmAO^STAKDABD8
+Issues inFireVehicle Replacement: hJ-8197B
+Users' Views andSynthesisa
+uVi%%
+P.B.Saunders, R.H.F.Jackson,
+P.R.Meyers, andM.H.Pearl C i9-
+Applied Mathematics Division
+Institute forBasic Standards
+National Bureau ofStandards
+Washington, D.C. 20234
+Atechnical report prepared forthe
+Center forFireResearch
+Institute forApplied Technology
+National Bureau ofStandards
+Washington, D.C. 20234
+•%*
+U.S.DEPARTMENT OFCOMMERCE, Rogers C.B.Morton, Secretary
+James A.Baker, III,Under Secretary
+Dr.Betsy Ancker-Johnson, Assistant Secretary forScience andTechnology
+NATIONAL BUREAU OFSTANDARDS, Ernest Ambler, Acting Director
+Issued January 1976
+
+National Bureau ofStandards Technical Note891
+Nat.Bur. Stand. (U.S.), Tech. Note 891, 19pages (Jan. 1976)
+CODEN: NBTNAE
+U.S.GOVERNMENT PRINTING OFFICE
+WASHINGTON: 1976
+ForsalebytheSuperintendent ofDocuments, U.S.Government Printing Office, Washington, D.C. 20402
+(Order bySDCatalog No.C13.46:891). Price$1.10 (Add 25percent additional forother than U.S. mailing).
+
+TABLE OFCONTENTS
+Page
+I.INTRODUCTION 1
+II. FIREVEHICLE REPLACEMENT: ANOVERVIEW 3
+III. THEREPLACEMENT DECISION 4
+A.Repowering andRebuilding 4
+B.Data andAnalysis 5
+C.Maintenance Facilities 7
+D.Availability ofParts 7
+IV.THEREPLACEMENT PROCESS 9
+A.Custom Versus Commercial 9
+B.Specifications 9
+C.Budget Considerations 11
+D.Acceptance Testing andEvaluation 11
+V.SUMMARY ANDRECOMMENDATIONS 13
+VI. REFERENCES 15
+
+
+ISSUES INFIRE VEHICLE REPLACEMENT:
+USERS' VIEWS ANDSYNTHESIS
+P.B.Saunders
+R.H.F.Jackson
+P.R.Meyers
+M.H.Pearl
+ABSTRACT
+This report documents thefindings andrecommendations from astudy offirevehicle
+replacement procedures. Exploration ofthat subject proved torequire consideration of
+related issues arising in: (1)writing apparatus specifications, (2)maintaining and
+repairing vehicles, and (3)obtaining spare parts. Thetopics andmost oftherecommenda-
+tions described herein aresynthesized directly from visits and/or telephone interviews
+with fire department officials across thecountry. Therecommendations ofthestudy call
+forgreatly increased communication among departments, thedevelopment ofstandards for
+vehicle performance, maintenance staff size, etc., andnational and/or regional centers
+fortraining personnel andestablishing standard vehicle testing procedures.
+Keywords: Engine pumper; fire vehicle; ladder truck; maintenance; replacement; specifi-
+cations; standards.
+I.INTRODUCTION
+This report documents anexploration ofthepolicies andprocedures used byfire
+departments intheir replacement ofpumpers andtrucks. Wide variations inthese policies
+andprocedures were found, reflecting both their relationships with other aspects ofover-
+allfiredepartment operation andthesubstantial differences, nationwide, among local
+government structures andregulations. Despite these variations, itproved possible to
+identify several broad areas perceived commonly as"problems"; such identification wasa
+major goal ofoureffort.
+Howvehicle replacement isorshould becarried outdepends onanumber ofother
+elements inadepartment's activities. Proposed innovations orimprovements inreplace-
+ment policies cannot beevaluated without considering both what options areavailable in
+these other aspects ofdepartmental operation, andhowmuch control over replacement the
+firedepartment isgiven bythejurisdiction itserves. This report isintended toillu-
+minate andemphasize theoptions forchange andtoindicate areas forpractical improve-
+ment. Itishoped that ourarticulation ofdifficulties andpotential remedies will
+stimulate further thought anddiscussion bymembers ofthefire services, bothwithin
+individual departments andonanationwide interdepartmental level, leading ultimately
+toresolution ofatleast some oftheapparatus-related problems associated with fire
+protection.
+Equipment replacement problems have alonghistory inindustrial engineering and
+operations research. Inanearlier paper [1}(2)5firevehicle replacement wasstudied
+onanidealized mathematical basis comparing thetrade-off between (a)avoidance, through
+early replacement, ofolder vehicles' increasing maintenance costs, and (b)thecost of
+purchasing newvehicles. Although interesting from atheoretical standpoint andasa
+framework foranalytical discussions, themodel developed inthat early study isnot
+directly applicable forusebymost firedepartments today. Nevertheless, itsannounce-
+ment generated inquiries andexpressions ofinterest fromnumerous officials offire
+Sponsored bytheNational Bureau ofStandards' Fire Service Technology Program
+(head: Dr.B.M. Levin), apart oftheBureau's Programmatic Center forFireResearch
+(head: Dr.J.W. Lyons). During thecourse oftheproject, sponsorship wastransferred
+totheNational FirePrevention andControl Administration.
+(2)Numbers inbrackets indicate references listed inSection VIofthis report.
+
+departments andcity administrations, thus indicating considerable andwidespread concern
+over fire vehicle replacement problems. These requests stimulated initiation ofthe
+current study, toexamine more closely thenature ofthefirevehicle replacement "scenario"
+with theaimofidentifying itsless satisfactory aspects andarriving atpractical
+recommendations fordealing with them.
+Ourapproach was tosystematically collect information about allfacets ofvehicle
+replacement through interviews with "numerous fire department officials. Inaddition to
+contacting most ofthefiredepartments that hadexpressed interest intheearlier study
+[1],members oftheproject team spoke byphone and/or inperson with officials from
+additional fire departments chosen tosecure awider geographical distribution across the
+country. Discussions were conducted with atotal of30departments, andabout half of
+these were visited; those contacted ranged insize from large city tosmall town, andin
+location represented both coasts, thefarNorthwest, theSouthwest, theSouth, theMidwest,
+theRocky Mountain Area, andNewEngland.''
+Wewant atthis point toacknowledge with appreciation thehospitality, cooperative-
+ness, andwarm interest accorded ourvisits byfire department staffs (both chiefs and
+subordinates) ,aswell asthesimilar responsiveness typical ofthose wecould "visit"
+only viatheimpersonal medium ofthetelephone. Theimportance ofsuch areaction,
+forastudy such asthis, will beobvious tothereader. Many fire chiefs took the
+opportunity offered byourinterview todiscuss theprincipal problems they sawconfronting
+them, often inacontext broader than the"vehicle replacement" theme governing this study.
+Alimitation ofthestudy's scope ismade evident inthetitle ofthis report. Wehave
+served mainly asreporters andsynthesizers offire departments' views astothenature and
+relative importance ofthe'various replacement-related problems which face them .Our
+information-gathering sessions were relatively brief; noindependent observations orverifi-
+cations were undertaken; the(possibly) distinctive views andinsights offirevehicle
+manufacturers andcitymanagements were notsolicited .(*)Wetherefore donotconsider
+ourselves entitled toadopt (andhope tohave avoided), inwhat follows, thedogmatic tone
+of"instant experts".
+Atthepresent time, guidelines range from a10year replacement policy inNewYork *
+City (where engine companies respond toasmany as25,000 alarms bythetime ofreplacement),
+topolicies ofkeeping vehicles ingood operating condition aslong aspossible, sometimes
+aslong as30to35years. However, thepolicy most frequently encountered isthat referred
+toinMunicipal FireAdministration [2]which states, "Pumpers will probably last anaverage
+of15to20years; ladder trucks, 20to25years, plus areserve service ofabout 5years."
+Even though thebook goes ontomake allowances forsituations inwhich other replacement
+policies areappropriate, itseems tobethesingle sentence quoted above which many fire
+departments feel isimposed toorigidly bycity budget officials. This study should clarify
+theneed for, andpossible directions of,more flexible guidelines.
+Thepredominant opinion ofthefire officials interviewed isthat theexpected vehicle
+life called forintheabove policy isfartoolong. Oneresponding department, however,
+isrequired toassume aneven longer expected vehicle life, andwould bedelighted to
+obtain replacements according totheabove policy. Ontheother hand, several other depart-
+ments felt "pressured" tocomply with this standard because ofitsinfluence onunder-
+writers' ratings, even though they feel capable ofmaintaining ingood condition vehicles
+older than therecommended age. Thedisparity ofthese twosituations becomes under-
+standable when traced todifferences inother aspects oftheoverall fire department
+operation.
+Section II,below, gives anoverview ofvehicle replacement. Sections III-IV present
+insome detail discussions ofvarious factors directly involved inthereplacement process
+aswell asother elements ofthetotal operation which affect replacement decisions.
+Suggestions, recapitulated inSection V,aremade forpossible improvements inseveral
+areas.
+Alaska andHawaii arenotrepresented.
+^Solicitation ofthese views would beanatural follow-up tothepresent study.
+2
+
+II.FIREVEHICLE REPLACEMENT: ANOVERVIEW(5)
+Inanideal vehicle replacement process, onewould rationally decide that avehicle
+needed tobereplaced, andthen proceed toreplace itdirectly thereafter. Unfortunately,
+formany reasons fire departments arenotfree tooperate inthis ideal manner.
+Inpractice, replacement isindicated ifavehicle isirreparably broken down, oris
+thought tobeundependable, ("'orifitscost ofrepairs becomes toohigh, orifit
+breaks down toooften. Except possibly inthefirst case, however, asubjective judgment is
+required todetermine howmuch is"too high" or"too often". Furthermore, avehicle may
+beregarded as"irreparably broken down" simply because parts needed forrepair arenot
+available, even though the"fix" itself would berelatively minor were theproper materials
+athand.
+Asecond complication concerns thepart ofthereplacement process which comes after
+thedecision toreplace hasbeen made.*''There istypically along delay between deciding
+onreplacement andbeing able actually toputanewvehicle into service (currently the
+manufacturer's delivery period alone is18to24months!), yetservice must bemaintained
+inthe interim. Here thedifficulties canbedivided into twogeneral categories:
+1.Funds forreplacement must becommitted. This required both theavailability
+offunds inthemunicipal government andtheability toconvince therelevant
+funding agents oftheneed forreplacement.
+2.Specifications must bewritten, bids must bemade andaccepted, orders must
+bewritten, andfinally thevehicle must bedelivered andtested prior to
+being placed inactive service.
+These twoareas ofcomplication, deciding toreplace andreplacing, areclosely
+related. Forexample, ifthepost-decision part ofthereplacement process itself can
+take three years, then itisobviously notfeasible towait fortotal breakdown tooccur
+before beginning areplacement action. Ontheother hand, thefurther avehicle is
+from total breakdown, themore difficult itistoconvince others that replacement is
+needed. This dilemma points uptheneed tosetupasystematic policy forreplacement .
+Development orrevision ofsuch avehicle replacement policy should consider allrelevant
+aspects ofthereplacement process, including alternatives toreplacement.
+Aformal replacement policy serves thefollowing important purposes.
+1.Itisaplan designed toavoid being underequipped while waiting forreplacements
+toarrive andenter service. Byordering anewvehicle sufficiently inadvance
+oftheneed forit,there will always beafull fleet offirst line vehicles.
+2.Itisawaytohelp avoid unexpected "clustering" ofreplacements intime by
+distributing purchases more evenly. This reduces thelikelihood ofalarge
+strain onthebudget being concentrated during ashort time period.
+Theentire discussion isphrased interms ofreplacement rather than increasing
+theworking fleet ofvehicles; however, much ofthetext isrelevant tothelatter objective
+aswell.
+Some departments will notrepair avehicle that hassuffered asevere collision,
+forfear that there might beinvisible damage which could cause afailure atatime of
+critical stress.
+This sharp division ofthereplacement process into twophases issomewhat over-
+simplified, butwill beretained forpurposes ofclearer discussion.
+
+3.Iteliminates repeated arguments over essentially thesame issues ateach new
+replacement incident, thereby lifting anunnecessary burden frompersonnel
+both inthefire department andinthemunicipal comptroller's office.
+4.Forcities inwhich replacements aresupported bybond issues, thedetails
+ofaformal replacement policy should influence theterms ofthebonds. Often
+replacements canoccur only atthetime ofabond issue, which canbeasinfre-
+quent asevery 3to5years. Under these conditions itisespecially important
+tohave anestimate ofhowmany ofeach type ofvehicle will need tobereplaced
+prior tothenext bond issue, sothat theamount ofthecurrent issue will be
+sufficient tocover therequired purchases. Furthermore, ifvehicles bought
+with bond money cannot bereplaced until thebonds arepaid off, then the
+expected vehicle life should beconsidered insetting theterms ofthebonds,
+i.e. prior tothebond issue.
+These advantages ofaformal replacement policy should make evident theneed for
+such apolicy, andemphasize that theconsiderable care andeffort required forits
+development arewarranted.
+III. THEREPLACEMENT DECISION
+Except fortheobvious casewhen thevehicle simply cannot bemade tooperate,
+deciding when toreplace itisnotasimple matter. Ifthedecision must bedefended and
+justified toothers, supporting evidence will beuseful andmayberequired. Such evidence,
+which should also play arole inmaking thedecision inthefirst place, mayconsist of
+thefollowing information:
+(i)data describing thepresent condition ofthevehicle inquestion, andits
+history ofrepair andreliability,
+(ii)data describing thefuture performance ofvehicles which were atonetime
+inthesame condition,
+(iii) alist ofalternatives tooutright replacement which have been considered
+plus thereasons fortheir rejection.
+This section will discuss some ofthepossible alternatives, anddescribe thetypes of
+data andanalysis which pertain tothereplacement decision.
+A.Repowering andRebuilding .Oneobvious alternative toimmediate replacement is
+that ofrebuilding vehicles. Insome cases itmaybecheaper torepower avehicle, even
+toinstall anewtransmission andperhaps anewpump forapumper, than tobuyanew
+vehicle. Infact, ifthebody andframe areintact onemight (asatleast onedepartment
+hasdone) build anotherwise "new" vehicle forafraction ofthecost ofreplacement.
+Toaccomplish this, however, oneneeds anextensive maintenance facility, available either
+in-house orunder contract, fully staffed andadequately equipped forlarge scale repair
+andmaintenance work. Naturally, theeconomic justification foranin-house facility
+ofthis type increases with thesize ofthedepartment. Insmaller departments where the
+need torebuild would occur rarely, such anextensive in-house facility isimpractical.
+More common than complete rebuilding isthepractice ofrepowering orreplacing a
+damaged motor. Atpresent many decisions torepower areinpartmotivated bytheresultant
+opportunity toconvert from gasoline todiesel engines. Itisgenerally accepted that
+diesel engines notonly require lessmaintenance andrepair butalso aremore economical
+tooperate (cheaper fuel andbetter mileage) ,afactor well worth considering inview of
+thecurrent energy crisis anditsimplications forthefuture.
+Intheprocess ofdeciding whether ornottorebuild orrepower, thefollowing
+factors should beconsidered.
+
+1.Thecurrent condition ofavehicle, together with itsanticipated future usage
+andtheavailability ofparts forfuture repairs, indicate howmuch longer itcanbe
+expected tofunction after anoverhaul. Ifthevehicle inquestion isnearing theend
+ofitsexpected life, itmaybepreferable nottorepair it,butinstead toutilize inits
+place avehicle from thereserve fleet until anewreplacement vehicle isobtained.
+2.Inmany cases, older inoperative vehicles aremore valuable assources ofcanni-
+balized parts than as"decrepit" pieces ofapparatus requiring extensive repairs. In
+fact, such avehicle mayprovide theonly source ofparts formaintaining other vehicles
+inthefleet.
+3.When adepartment's current equipment lacks certain newdesign improvements,
+e.g. enclosed cabs, heavier chassis forcarrying additional equipment, etc., theadvantages
+offered byanewreplacement vehicle with these features canoutweigh thedollar savings
+associated with rebuilding anolder vehicle.
+4.Theextent towhich theageofolder vehicles hasdetrimental effects ondepart-
+ment morale andinsurance ratings must beconsidered. Some departments, fearing insurance
+penalties, donotkeep older vehicles even though they feel capable ofmaintaining them
+infirst line condition. Inother departments, using only themost up-to-date apparatus
+available isconsidered ofparamount importance toboth thefiredepartment andthe
+community.
+B.Data andAnalysis .Some form ofinformation andanalysis isused inevery decision
+process. Often theanalysis isnotconscious andtheinformation simply consists of
+recollections 'ofpast events, e.g. trips tothemaintenance shop. Ifthenumber ofvehicles
+issmall andthereplacement decision does notrequire formal justification, then perhaps
+this informal type ofdecision process issufficient. Asthenumber ofvehicles increases,
+however, itbecomes more difficult tokeep mental records oneach individual vehicle.
+Furthermore, concrete data andformal analysis cancertainly beuseful when justifying to
+others thedevelopment orrevision ofareplacement policy.
+Before continuing, itisimportant todistinguish between "data" andeven themost
+carefully kept "records". theterm "records" isused here torefer toawritten history of
+events, usually organized forease inrecording. Sometimes records areorganized foreach
+vehicle orforeach company. Sometimes they aresimply achronological list ofjobs com-
+pleted atthemaintenance shop, with thevehicle orcompany noted, butnotorganized by
+vehicle orcompany. Theterm "data", however, will refer toinformation which canbe
+readily retrieved andisinaformorganized toaidinanswering theparticular questions
+posed. Asimple example: even ifthere isadetailed andaccessible logofallrepairs for
+each vehicle, including dates, down time, odometer readings, andcost ofparts andlabor,
+itisstill noeasy chore todetermine whether ornottherepair cost over time of,for
+example, clutches orthetransmission foraparticular vehicle, hasbeen excessive relative
+tothat forother similar vehicles. Itisnotthat such aquestion couldn't beanswered,
+butrather that theeffort required discourages raising ofthequestion. Yetthis ispre-
+cisely thetype ofquestion which should beraised indeciding whether andwhat toreplace.
+Itisinteresting that although almost every fire department hasrecords, some ofthem
+extremely well kept, thetype ofdata described above wasnotfound inanydepartment
+contacted. Perhaps justifications supported bydata arenotasyetsonecessary, orperhaps
+thetime andcost ofassembling data arefelt tooutweigh thelikely value. Certainly,
+solong asthemajority ofrecords arekept byhand, thelabor needed tomaintain and
+utilize comprehensive data will remain inhibiting.
+Without attempting acomplete treatment, wepresent next adescription ofthekinds of
+data andanalysis thatwould beneeded toestablish afull basis ofevidence forarational
+replacement decision foreven asingle vehicle. First, thepast history ofmaintenance
+andrepair costs would need tobeknown. These costs include parts, labor, andamorti-
+zation ofthemaintenance facility where applicable. (Ifmaintenance andrepairs are
+handled byanoutside facility then thecost issimply thecharges incurred. If,however,
+repairs andmaintenance areperformed bythefiredepartment itself, then thecost of
+operating themaintenance facility, staff, andequipment must beincluded.) Based onthe
+
+past records forthevehicle inquestion ascompared tothose forother similar vehicles,
+future maintenance andrepair costs aswell asdown timemust beprojected. Also needed
+isanestimate oftheanalogous future costs ifanewvehicle should bepurchased. A
+conscientious effort toarrive atanyofthese figures canbeacomplex matter involving
+judgments, approximations, and(sometimes gross) simplifications. Even these areonly
+part ofwhat isrequired, since thecurrent andfuture cost ofmoney, based oncurrent
+interest rates andestimates offuture interest andinflation rates, should also becon-
+sidered. Asindicated earlier, there areyetother factors toexamine, e.g. insurance
+ratings, andthepossibility ofrebuilding thevehicle. Finally, vehicles cannot beconsidere
+astotally independent entities, andtheir replacements maynotbeidentical. Rather,
+each vehicle isapart ofthefleet andwillingness toreplace itdepends somewhat onthe
+overall condition ofthat entire fleet. Asmentioned previously, theeconomic justification
+forreplacement maybeless critical ifareplacement vehicle would provide aneeded extra
+capability.
+Afurther factor that influences replacement policy isthepride andesprit decorps
+characteristic offiredepartments throughout thecountry, andtheconstant desire to
+maintain this high level ofmorale. Surprisingly, these factors manifest themselves in
+seemingly contradictory ways. whereas onefiredepartment maywish tokeep itsvehicles
+aslong aspossible, reflecting thestrength ofitsmaintenance capabilities, other depart-
+ments optforthenewest andmost sophisticated apparatus, showing howup-to-date they are.
+Both philosophies ofvehicle replacement seem tohave proven successful inkeeping morale
+high.
+Inpractice, analysis ofthefactors described above hasrarely been attempted, and
+probably justifiably sounder past circumstances. Collecting data andundertaking analysis
+aretime consuming andcostly tasks distant from theinterests andtalents thatmotivate
+acareer inthefire services. Lacking even that portion ofthedata that does notrequire
+prediction, ananalyst would beforced torely onassumptions andjudgments which could
+easily berejected bythose with different opinions.
+Even themost elaborate replacement policies inusetoday were notdeveloped through
+theanalysis offactors such asthose described above. Where analysis hasbeen attempted,
+historical records have been inadequate sothat estimates about thepast andfuture of
+vehicles arenotfirmly based ondata. Theresulting policies then aremerely rough guide-
+lines intheform ofupper limits ondollar amounts ofmaintenance costs, and/or time
+limits onage, before replacement. Such guidelines must, ofcourse, betempered by
+subjective judgments, e.g. anewly repowered vehicle with alarge repair cost recently
+added toitsledger would notbereplaced simply because thetotal maintenance cost had
+just exceeded itsprescribed upper limit.
+Inthisdiscussion onefinal point should bemade about comparing different replace-
+ment policies. Implicit inthecurrent practice ofdescribing areplacement policy in
+terms oftheages oftheoldest pumpers andtrucks, istheassumption that agereflects
+themost relevant characteristics ofthevehicle, i.e. itsgeneral condition andthe
+modernity ofitsfeatures. This assumption, however, isnotalways true. Indepartments
+capable ofrebuilding vehicles, theup-to-date features maybeincorporated inolder
+vehicles. Furthermore, "condition" itself isrelated toseveral other factors inaddition
+toage: thequality ofthevehicle when purchased originally, theamount andtype ofusage,
+thequality ofpreventive maintenance andrepair, etc. Ofthese factors, only theamount
+ofusage isreadily quantifiable andeasily identified. Inpractice, however, itisthe
+ageofavehicle, acharacteristic entirely predictable butonly imperfectly indicative
+ofusage, (°)whic iisused todescribe areplacement policy. Because thereplacement-
+demanding vehicle conditions andfeatures conveniently summarized by"maximum age" arenot
+generally stated explicitly, caution must beexercised bythose inclined tojustify their
+own"age based" replacement policy bypointing toasimilar policy inexistence elsewhere,
+where conditions maybequite different.
+(81Rotation ofvehicles isuseful toequalize usage sothat agedoes, tosome extent,
+imply usage within asingle department. Ifvehicles arerotated, itisessential tokeep
+both usage andmaintenance records byvehicle rather than, orinaddition to,records
+organized bycompany.
+6
+
+C.Maintenance .Thenature ofthemaintenance provided isafactor vitally affecting
+replacement decisions. With better maintenance, vehicles canbeexpected tolast longer.
+However, indetermining asound maintenance-replacement policy, adepartment should compare
+thecosts andbenefits ofproviding lessmaintenance andreplacing vehicles sooner with
+those having moremaintenance anddelaying replacement.
+Thetype ofmaintenance facility which isused impacts onreplacement policy through
+itseffects oncosts. There arethree major types ofsuch facilities: (i)those wholly
+operated bythefire department, (ii) those operated bythecity forthemaintenance of
+allcity vehicles, and(iii) commercial garages which handle firevehicle repair onsome
+type ofcontractual basis. Thesecond category canbefurther divided into facilities in
+which thefiredepartment maintains itsownstaff ofmechanics, andthose inwhich allcity
+vehicles arerepaired bythesame crews. Inthefirst category, some specialized types of
+repair work (e.g. radiators, body work, etc.) maybesent tocommercial establishments.
+Each category displays wide variation inthat somemaintenance facilities arecapable of
+virtually building anentire vehicle, while others have relatively meager capability. It
+should benoted that thetraditional practice offiredepartments performing their own
+maintenance andrepairs, with their ownstaff, takes advantage ofthedirect interest,
+motivation, andesprit decorps inahighly dedicated service. Employees inacitywide
+facility maynotbeaswell motivated, butsuch facilities often doallow economies of
+scale intheir operation. Furthermore, ascities grow larger andasvehicles become more
+complex, themaintenance-repair jobbecomes larger, more technical, andfarther removed
+from fire fighting. Thus thepersonal dedication ofthetraditional firedepartment
+maintenance facility becomes harder toretain.
+Anumber offire departments expressed concern over thecurrent andfuture state of
+firevehicle maintenance. Oneofthemost frequently mentioned causes ofconcern isthe
+number ofauthorized maintenance personnel. Fire departments aregrowing; more vehicles
+andother equipment areinuseandrequire maintenance andrepair. Inaddition, newer
+vehicles areoften more complex than older ones andrequire more time torepair. This
+increased work- load onafixed-size maintenance facility means that some ofthework done
+inthepast isnoweither notdone atallornotdone aswell. Forsome departments this
+implies that less time canbespent fabricating parts orrebuilding vehicles, thus creating
+greater dependence ontheability topurchase parts when needed andanincrease inthe
+tendency toreplace vehicles which formerly would have been repaired. Inother departments
+theincreased workload hasledtoless timebeing spent on'preventive maintenance.
+Obviously theoptions involved inthis problem include (i)increasing themaintenance
+facility staff, (ii)replacing vehicles andother equipment sooner because staff isnot
+available tomake certain repairs, and(iii) maintaining thestatus quo ,realizing that
+with less preventive maintenance, reliability islikely todecline. (This last alternative
+isgenerally regarded byfiredepartments asunacceptable.) Itwasrecommended byseveral
+departments thatnationwide guidelines onthesize ofmaintenance staff relative tofleet
+sizewould beuseful indetermining theadequacy ofmaintenance staffs forvarious levels
+ofrepair andmaintenance capability.
+Arelated problem inthearea ofmaintenance isthedifficulty some firedepartments
+experience inattracting andretaining highly qualified mechanics. This wasespecially
+true ofseveral ofthemaintenance facilities inwhich itiscommon practice tomachine parts
+nototherwise available, askill apparently rare among younger mechanics. Many departments
+currently offer specialized training tomechanics, andthepossibility ofexpanding this
+training should beexplored.
+D.Availability ofParts .Indiscussions with fire departments across thecountry,
+problems inobtaining parts were cited continually. Many incidents involving alack of
+parts were recounted. Onesuch incident involved newvehicles which hadbeen delivered
+butcould notbeplaced inservice because certain parts were notavailable from themanu-
+facturer's supplier. Thefiredepartment suffers inthat thevehicles areofnouseto
+them; themanufacturer suffers because vehicles will notbepaid foruntil they canbe
+putinto operation. More frequent than this extreme case were stories oftentotwenty
+year oldvehicles which hadtobekept outofservice forlong periods oftime awaiting
+thearrival ofordered parts. Because fire fighting vehicles areexpected tolast for
+
+along time (relative tocommercial trucks) ,itisimportant that spare parts beavailable
+throughout therelatively long time span. Yet, most firevehicle manufacturers arevery
+small relative totheauto-making firms, sothatmaintaining anextensive inventory of
+spare parts over somany years isanexpensive burden forthem. Furthermore, thepresent
+general shortage ofrawmaterials isaffecting theavailability ofmany items.
+There areatleast twopossibilities forimproving theparts situation. First, any
+standardization ofparts would beextremely helpful. Second, assuggested byseveral fire
+departments, anationwide information clearinghouse forspare parts could beestablished.
+(Asimilar facility reportedly operates totheadvantage oftruckers stranded onhighways.)
+Currently, when adepartment needs apart which isunavailable from themanufacturer or
+hissuppliers, thefireofficial charged with therepair will make telephone calls—
+usually onarandom basis—throughout thecountry trying tofind another department
+which hastheneeded part andiswilling tosell ortrade it. Thegeneral idea ofsuch
+aclearinghouse isthat firedepartments would submit andsubsequently update lists of
+spare parts which theywould bewilling tosell ortrade toother departments. Anold
+vehicle being sold forscrap, perhaps thelast ofitskind inaparticular fleet, mayhave
+parts which arebadly needed insome other department, yetatpresent these parts are
+seldom salvaged. Although thedetails ofsuch aplan would have tobeworked out, it
+certainly appears towarrant further consideration.
+
+IV. THEREPLACEMENT PROCESS
+This section ofthereport isconcerned with theprocess ofreplacing avehicle once
+thedecision toreplace hasbeen made. That process includes thefollowing steps:
+(i)deciding what type ofreplacement vehicle isdesired,
+(ii) obtaining acommitment offunds forthepurchase,
+(iii) writing specifications,
+(iv) awarding contracts, and
+(v)acceptance testing thedelivered vehicle.
+A.Custom Versus Commercial .Theterms "custom" and"commercial" arefrequently used
+asdescriptors offire vehicles. Because definitions forthese terms vary with the
+opinions andexperiences ofthevarious fire departments, itiseasier toexplain their
+usage bydescribing some ofthecharacteristics ascribed tovehicles ineach class. For
+example, "custom" sometimes refers tofirevehicles with chassis built exclusively for
+firevehicle use. "Commercial", ontheother hand, refers tochassis produced bythe
+large automotive manufacturers formultiple uses, ofwhich firevehicles arebutone.
+There issometimes theimplication that commercial vehicles areproduced "assembly-line
+style" with only superficial customizations available. Thecorresponding implication is
+that custom vehicles arebuilt "from scratch" tomeet thespecific requirements ofeach
+individual fire department. Anassociated inference isthat custom vehicles must be
+described through avery detailed setofspecifications, whereas commercial vehicles could
+just aswell beordered bymodel number. Although these characterizations maynotprovide
+anentirely accurate picture ofthedifferences between custom andcommercial firevehicles,
+they doconvey thegeneral attitudes withwhich many fire departments view thedistinction.
+Theopinion ofthemajority offiredepartments contacted inthis study isthat
+"custom" vehicles arefarsuperior to"commercial" vehicles. Many departments which have
+orhave hadcommercial vehicles have resolved tobuyonly custom vehicles from nowon.
+Thegeneral feeling isthat firevehicles with commercial chassis "just don't stand upas
+well." There are, however, departments which like andbuythecommercial vehicles. This
+ispartly (but notexclusively) because they arecheaper orbecause maintenance andrepair
+service isthen available through local automobile service centers. Opinions were divided
+astowhether parts weremore readily available forcommercial orforcustom makes.
+Theimportant issue inbuying firevehicles is,ofcourse, that thepurchased vehicle
+becapable ofperforming therequired jobs foranappropriate period oftime. Ifalower
+quality vehicle canbepurchased atconsiderable savings andcanperform well forsome
+reasonable period oftime, itmaybecost effective topurchase such avehicle andplan to
+replace itsooner thanwould benecessary forasuperior one. Furthermore, avehicle said
+nottolast long enough inonecitymayenjoy anentirely adequate life-span inanarea
+where there arefewer alarms orinanother citywhere there arefewer hills, milder climate,
+orashorter replacement period. However, inaheavy-duty environment where vehicles must,
+forsome reason, bekept foralong time, itiscertainly wise toinsist onpurchasing the
+most durable vehicles available. And, inthose cities where funds canbeobtained, itis
+notuncommon tobuyonly "the best there is", since theadditional reliability ofand
+departmental pride inthese vehicles compensates fortheadditional expense.
+B.Specifications .Toinsure that avehicle will becapable ofperforming asdesired,
+firedepartments write purchase specifications ("specs") .Butevenwith theaidofthe
+National Fire Protection Association Pamphlet Number 19,Automotive Fire Apparatus [3],many
+departments still feel they lack sufficient technical information andmechanical background
+todevelop good specs fortheir ownneeds. Some large departments which purchase vehicles
+atfrequent regular intervals have personnel specifically assigned tothejobofwriting
+specs, andmayhave anup-to-date setofspecs readily available atalltimes. Butfor
+smaller departments, though, thetask ofwriting specs canbeawesome, andfrequently they
+must call upon city engineers andthelocal sales representatives forassistance. In
+either case agreat deal oftime andeffort isinvolved inwriting specs, andthere isno
+real assurance that theresult actually does specify anappropriate vehicle orthat the
+written specs truly succeed indescribing thevehicle they areintended todescribe.
+
+There areactually twosteps involved inpreparing specs: deciding onanappropriate
+vehicle, anddescribing thatvehicle inthespecs. Determining that avehicle isappro-
+priate requires evaluation ofthevehicle interms ofhowwell itmeets theneeds ofthe
+department. Because specs arenowwritten infairly extensive detail, proper evaluation
+requires up-to-date knowledge ofindividual components andunderstanding ofhowthey
+function inrelation tothevehicle asawhole. Having conceptualized anappropriate
+vehicle, awritten description ofitmust then beprepared. Atpresent, many specifications
+explicitly require features which seemingly should gowithout saying, forexample, this
+extract from [3], "The engine oilfill pipe shall belarge enough andsolocated astoper-
+miteasy filling." Such astatement isprobably included asaresult ofprevious unpleasant
+experiences with vehicle designs which made adding oiladifficult chore. That lack of
+sufficient detail inthespecifications hashadserious implications isillustrated bythe
+following "horror story" recorded during ourinterviews. Onedepartment found that anew
+pumper could notachieve thespecified pumping capability. Themanufacturer pointed out
+inresponse tothedepartment's complaint that thepumper hadsuccessfully passed tests
+conducted atsealevel, andnoqualification astoaltitude hadbeen included inthespecs.
+Another factor complicating thetask ofspecwriting isthat itisnotsufficient to
+specify alevel ofperformance: tobecomplete, specs should also require alongduration
+forthat performance. Thus purchasers specify, forexample, aparticular grade orthickness
+ofmaterial because this isapparently theonlyway toattempt toguarantee inadvance the
+maintenance ofaparticular performance level overmany years. (Lack ofthis kind ofspeci-
+fication issometimes used asacharacterization ofthesocalled "commercial" vehicles.)
+Knowing what materials areavailable anddesirable requires either atime-consuming effort
+atkeeping abreast ofcurrent technology orelse further dependence onsales representatives
+tohelp write specs.
+Onepossibility forreducing some oftheburddn ofspecwriting istheadoption of
+standard industry-wide "basic" vehicles foreach ofseveral usage categories, forexample,
+light, average, andheavy. Specifications forthese basic vehicles might bedrawn upbya
+committee composed ofrepresentatives from fire departments andfirevehicle manufacturers.
+Approval ofthespecs bytheNFPA might besought. Once these basic specifications are
+properly documented, firedepartments could thenprepare most oftheir vehicle-descriptions
+simply byciting these documented specs, giving detailed specs only fordeviations from the
+standard. Theconcept here istheseemingly contradictory oneofproviding "customized
+standard" vehicles.
+Inaddition tofacilitating thejobofwriting specs, theformulation ofsuch standard
+basic vehicles mayprove beneficial inother ways. Totheextent thatvirtually identical
+vehicles would berequested bymany fire departments, manufacturers maybeable better to
+anticipate thedemand fortheir products andtotake advantage ofeconomies ofscale soas
+toproduce these standard vehicles atlower cost. Shorter delivery times maybepossible
+than arenowexperienced forthesamevehicles without thephilosophy ofstandardization.
+Furthermore, since thebasic vehicles would beexperiencing widespread use, features which
+areundesirable should bemore readily noticeable sothat thespecs could berevised to
+incorporate theindicated changes. This should result ingreater assurance oftherequested
+vehicle's being appropriate fortheanticipated duty. Still another advantage isthe
+possibility ofdeveloping acceptance tests specifically designed foreach standard vehicle.
+(This possibility will bediscussed inmore detail later.)
+There arealso benefits foranyfire department desiring non-standard specs orinnova-
+tions. Newideas could bepresented through adesignated committee ororganization for
+nationwide distribution andcomments. Even ifsuch ideas were notaccepted forincorpora-
+tion into thestandards, those departments supporting theidea could then approach the
+manufacturers andbargain asagroup inorder tospread theamortization costs more evenly
+among theinterested departments. With thecost ofrequesting nonstandard items thus
+reduced, newor"special" items could beputinto usemore easily andquickly.
+10
+
+C.Budget Considerations .Which type ofbudgeting isemployed isdetermined bythe
+city's governmental structure, andcangreatly influence howmuch leeway adepartment has
+indeciding howtousethemoney allotted toit.Generally funds forcapital equipment are
+provided either through bond issues, orinaseparate capital budget, oraspart ofan
+operating budget. When funds aredependent onbonds, there canbeextraordinary time con-
+straints onreplacement because thepre-order lead time isgreatly extended. Some
+localities restrict theuseofbond money, sothat expenditures must bemade assoon as
+thefunds areavailable. Other areas stipulate thatvehicles cannotbereplaced until
+thebonds financing their purchase have been paid off, andsothevehicles must bekept
+inservice until then.'"•'(Acommunity enforcing such restrictions onitsfire department
+should beaware that itisineffect removing alarge part ofthereplacement decision from
+thehands oftheofficials most knowledgeable onthesubject.)
+Justification forfunds mayberequired atdifferent levels ofdetail .Here again
+(cf. p.6)data, asopposed torecords, maybeimportant since people farther removed from
+avehicle maybeless inclined tomake subjective decisions about replacing it,andmay
+notshare (ornecessarily trust) theintuitive perceptions ofthose "onthefront line".
+Asthe'budgeting process becomes more formal itmaybehoove afire department tohave
+built into itsbudget afixed level ofreplacement, e.g. somany pumpers and/or trucks to
+bereplaced each year. With anestablished policy such asthis, adepartment will have
+lessdifficulty obtaining aminimum number ofvehicles. Thereasonability ofsuch apolicy
+depends onseveral factors. Ifacity ischanging inanysubstantial way (e.g. annexation,
+population explosion, urban renewal featuring highrise buildings, etc.), this should be
+considered informing thepolicy. Also tobeconsidered isthecurrent condition ofthe
+inventory. Clearly, ifthefleet isbasically newthen such apolicy isnotreasonable.
+Ontheother hand, ifthefleet iscurrently oldthere maynotbeenough time tospread
+outthereplacement ofvehicles over anumber ofyears. Ifafixed-level policy istobe
+instituted, then itisimportant tochoose itcarefully since byitsvery nature such a
+policy should notrequire annual reformulation. Many fire departments areusing orstart-
+ingtousesuch apolicy, andthetendency istoward shorter replacement cycles. Although
+there arecities inwhich shorter cycles arecalled for, itisnotclear that every
+department aiming forashorter replacement cycle isreally justified inthat objective,
+orhasseriously considered allofthealternatives inorder tobecertain that the
+shorter cycle really represents thebest possible decision.
+D.Acceptance Testing andEvaluation .Inmany areas itisstandard practice (and
+often alegal requirement) forallnewvehicles tobeacceptance tested prior tobeing
+placed inactive service. Theprimary aimofsuch tests istoinsure that thedelivered
+vehicle meets thespecs. Devising andexecuting good tests canbeacostly andtime
+consuming process, particularly ifsome newtechnology isinvolved forwhich adequate
+tests maynotyetbeestablished. Itislikely thatnumerous departments across the
+country areexecuting thesame tests onvirtually identical vehicles, with neither the
+testprocedures northeresults generally made available toother departments.
+There areseveral immediately obvious ideas worthy offurther exploration inthe
+area oftesting. First istheidea thatboth theprocedures andtheresults oflocal
+departmental tests bemade available toother departments. Knowledge oftestprocedures
+used elsewhere could help adepartment inestablishing ormodifying itsownprocedures.
+Knowledge oftheresults obtained elsewhere would help thedecision process indepartments
+which maybeconsidering purchase ofasimilar vehicle. Also, comparing theresults
+obtained byseveral different departments could reveal areas inwhich more definitive
+specs arenecessary, e.g. theneed tospecify thealtitude atwhich aspecific pumping
+capability must beachieved.
+(9)Ifthebond issue isforasumofmoney tobeused forreplacement asnecessary
+over thetimeframe oftheissue, without restriction astohowlong thevehicles must be
+utilized, then thebondmoney isvery similar toanannual capital budget.
+11
+
+Another idea isthat ofestablishing standard acceptance tests developed specifically
+fortheproposed basic vehicles described earlier inthis section. Asindicated inthe
+previous paragraph, theexistence ofstandard tests foraparticular vehicle typewould
+lessen theneed forlocally devised testing procedures andwould permit direct comparison
+oftest results obtained bynumerous departments. Ifaparticular vehicle typewere not
+performing well insome specific test, asignificant amount ofdatawould beavailable both
+toback uptheobservation andtoindicate tothemanufacturer theextent oftheproblem.
+Although some information onacceptance testing isincluded inPamphlet 19ofthe
+NFPA'^', Automotive FireApparatus,many fire departments have expressed aneed for
+further guidance inthis area. TheNFPA Committee onFire Department Equipment, which
+prepares Pamphlet 19,might actonthese needs. Alternatively, there maybeneed fora
+national center devoted totheestablishment ofsound test procedures. Such acenter
+would accept responsibility forpublicizing testprocedures andresults submitted byfire
+departments, aswell asestablishing detailed testprocedures fortheproposed basic
+vehicles andfornewtechnology. Although noexternal group cancompletely relieve afire
+department oftheresponsibility foracceptance testing itsownequipment, itishoped that
+follow-up efforts onthese suggestions might help tolighten thetesting burden under which
+many departments nowlabor.
+National Fire Protection Association.
+12
+
+V.SUMMARY ANDRECOMMENDATIONS
+Ouraiminthis report hasbeen topresent andbuild upon thethoughts offire
+departments regarding various issues andproblems relating tovehicle replacement.
+Although, asmentioned previously, comments were notsolicited from either citymanagement
+officials orvehicle manufacturers, itisclear from thedepartments alone that there is
+noone"vehicle replacement problem," noristhere asingle answer toanyoneofthemore
+specific problems that exist. There is,however, asingle logical approach toproblem
+solving, namely that ofconsidering avariety ofalternatives andmaking areasoned choice
+from among them. This approach requires athorough knowledge ofthelocal situation, in-
+cluding theability todistinguish those procedures which arerigid orhighly resistant to
+change from those inwhich there issome flexibility androom forimprovement. Data and
+analysis tosupport aparticular argument maybecome increasingly important inthefuture
+ifothers aretobeconvinced oftheneed forchanges.
+Considering allalternatives requires first knowing what alternatives exist. Tothis
+end, improved communications among departments areimperative. Inmany organizations new
+ideas, information, andchannels ofcommunication accompany personnel whotransfer between
+theparticular group andother similar ones, frequently toobtain higher salaries orposi-
+tions. Thetraditional fire department practice ofpromoting vertically fromwithin the
+ranks discourages lateral transfers ofpersonnel from other departments, thereby eliminating
+atleast onecommon medium forcommunication. Although thepractices ofonedepartment are
+notingeneral best forall, knowledge ofwhat other departments aredoing will atthevery
+least reveal additional alternatives, andmayactually provide useful newtechniques.
+Communications among departments should beexpanded atalllevels ofthefire service.
+Intheinterviews conducted during this study, fire officials stressed that thepamphlets
+andjournals oftheNFPA arevaluable, asarethenumerous meetings andconventions they
+attend inorder toexchange views onmany aspects offire department operation. However,
+this simply isnotenough. There should bejournals andreports aimed, forexample, at
+maintenance shop foremen, where problems, issues, andsolutions specific tothisparticular
+area offire service canbereadily presented anddiscussed. Inthecourse ofthestudy
+many incidents were related toourstaff inwhich aparticular department hadspent much
+time andeffort deliberating about aproblem such asthepurchase ofsome newequipment
+(e.g. anewfabric forturnout coats), ordeveloping anewtechnique (e.g. adifferent way
+todryhose), only tolearn much later that other departments, sometimes nearby ones, had
+earlier gone through thesame process. During ourvisit toonedepartment, thehead ofthe
+maintenance facility explained that hehadinstalled athermostat insome pumpers sothat
+thefanbelt andcooling system didnotoperate until acertain temperature wasreached, in
+order toprovide extra motor power onshort runs (especially desirable inhilly areas) .In
+alater interview with another department, amember oftheproject staff repeated this
+story. Thefire chief being interviewed immediately discussed theideawith hismaintenance
+chief andonthespot theyjointly decided itwasanideaworth trying intheir ownvehicles.
+Perhaps something assimple asperiodic newsletters, containing information, reports, and
+suggestions solicited from alldepartments anddistributed toalldepartments, forvarious
+aspects ofthefire service, could prove avaluable asset toeveryone concerned.
+Inthesame general vein ofimproving interdepartmental communications aretherecom-
+mendations, earlier inthis report, foranational clearinghouse forspare parts, nationally
+accepted performance standards forvehicles atvarious levels ofusage, andstandards for
+determining minimum staffing requirements atmaintenance shops forvarious levels offleet
+size, maintenance, andrepair. Again, inorder tobeuseful, these suggestions must be
+developed indetail andwidely supported bymembers ofthefire service.
+Oneoftheopportunities andresponsibilities oftheNational Fire Prevention and
+Control Administration might well betosupport such efforts, toassist fire departments
+nationwide todevelop aclearinghouse forallkinds ofuseful information (including reports
+ontesting andimplementation ofnewtechnology) ,andtoprovide aforum inwhich todiscuss
+anddefine standards inallareas ofthefire service. This agency could also find it
+natural tooffer help intheareas ofdata collection andanalysis, showing fire departments
+13
+
+what types ofdata canbeuseful andassisting intheimplementation ofadequate data col-
+lection andanalysis procedures. Decisions made onthebasis ofgreatly expanded data
+(both local andnational), together with some general guidelines, would inalllikelihood
+bedistinctly superior tothose currently being made.
+Ontheother hand, fire departments ofvarious sizes invarious parts ofthecountry
+havevastly different problems, sothatvery few, ifany, hard andfast rules canbefor-
+,
+mulated. Thedividing linebetween rules andguidelines orstandards canbevery fine.
+Nothing inthis report should beconstrued asimplying anyintention toprythepower of
+decision away from thelocal level. There isagreat deal ofpride andasense ofunique
+identity inlocal fire departments, andefforts to"help" would backfire should they cor-
+rode this feeling which issovital totheperformance oftheorganization.
+Toconclude, theprincipal recommendations arising from this study arerecapitulated
+inlist form.
+Onthelocal level:
+(1)Expand efforts todetermine what other fire departments aredoing, including
+problems encountered and"solutions" attempted.
+(2)Publicize operational procedures, including problems andtheapproaches tried for
+solving them. Disseminate information about what hasworked aswell aswhat
+hasn't sothat others canfollow recommendations andheed warnings.
+(3)Consider alternatives tocurrent ortraditional administrative procedures and
+organization. Thealternatives mayprove preferable tothepresent system, they
+maybetheonly solution when unprecedented situations arise, e.g. abudget
+squeeze coinciding with increased demand forfire protection, andeven ifre-
+jected, theevidence thatalternatives have been considered andthereasons given
+forrejection will strengthen thecase fornotadopting them.
+These local recommendations require national-level efforts tofacilitate theprocesses
+of(1)finding outwhat other departments aredoing, (2)publicizing procedures, and
+(3)determining what alternatives exist forconsideration. This report hasdiscussed
+several possibilities forimproving communications andhasgiven anumber ofideas indica-
+tive ofthebroad spectrum ofadministrative andorganizational policies currently inuse.
+Undoubtedly many other alternatives exist, andwill become apparent ifthechannels of
+communication among departments aremore firmly established. Allofthenational-level
+recommendations presented below forconsideration bytheNational Fire Prevention andCon-
+trolAdministration imply improved communications andwill establish channels through
+which departments canshare their experiences inmany aspects ofthefire service.
+Onthenational level:
+(1)Establish anorganization (orutilize onewhich already exists) devoted to
+improving communications among departments about allaspects ofthefire service.
+(2)Establish anational clearinghouse forspare parts.
+,
+(3)Establish nationally accepted performance standards forvehicles invarious usage
+categories.
+(4)Establish standards fordetermining minimum staffing requirements atmaintenance
+shops forvarious levels offleet size, maintenance, andrepair.
+(5)Explore thepossibility ofestablishing national orregional centers fortraining
+fire service personnel (e.g., courses forfirevehicle mechanics) andfor
+establishing tests onvehicles- andother equipment.
+14
+
+Although ourrecommendations have been summarized separately under thecategories of
+"local" and"national", thesuccess ofanyorallofthem requires participation bymany
+local departments. Obviously, noonefire department cansingle-handedly undertake anyof
+thetasks listed above. Butatthesame time, noonefiredepartment agreeing with these
+recommendations canafford tositback andassume that others will institute theprograms.
+Support forthese ideas should beverbalized atevery opportunity, tosecure thelevel of
+participation which isessential asthetasks areundertaken.
+ACKNOWLEDGEMENT S
+Theauthors wish tothank themany fire department officials across thecountry who
+generously contributed their time andinsights indiscussing thesubject ofthereport with
+members oftheproject staff. Their cooperation wasanessential ingredient inthis study.
+Theassistance, suggestions, andeditorial review provided byA.J.Goldman andW.A.Steele
+oftheApplied Mathematics Division aregreatly appreciated.
+VI .REFERENCES
+1. Saunders, P.B.andKu, R. ,"Sequencing thePurchase andRetirement ofFire Engines",
+Fire Safety Research ,NBSSpecial Publication 411, Nov. 1974, pp.201-214.
+2.Municipal Fire Admin istration ,International City Managers' Association, 1967, pp.
+128-157.
+3.Automotive FireApparatus ,National Fire Protection Association Pamphlet No.19,1973.
+4. "Fire Equipment Management", Urban Data Service Report ,Vol. 4No .12,International
+CityManagement Association, December 1972.
+5. Saunders, P.B.,AComputer Model forSimulating theResponse Activities ofaFire
+Department ,unpublished report, September 1971.
+15
+
+NBS-114A (rev. 7-73)
+U.S.DEPT. OFCOMM.
+BIBLIOGRAPHIC DATA
+SHEET1.PUBLICATION ORREPORT NO.
+NBSTN-8912.Gov't Accession
+No.3.Recipient's Accession No.
+4.TITLE ANDSUBTITLE
+Issues inFire Vehicle Replacement:
+Users' Views andSynthesis5.Publication Date
+January 1976
+6.Performing Organization Code
+7.AUTHOR(S)
+P.B.Saunders, R.H„F.Jackson, P.R.Meyers, M.H.Pearl8.Performing Organ. Report No.
+9.PERFORMING ORGANIZATION NAMEANDADDRESS
+NATIONAL BUREAU OFSTANDARDS
+DEPARTMENT OFCOMMERCE
+WASHINGTON, D.C.2023410.Project/Task/Work UnitNc
+11.Contract/Grant No.
+12.Sponsoring Organization Name andComplete Address (Street, City, State, ZIP) 13.Type ofReport &Period
+Covered
+14.Sponsoring Agency Code
+15.SUPPLEMENTARY NOTES
+16.ABSTRACT (A200-word orless (actual summary olmost significant information. Ifdocument includes asignificant
+bibliography orliterature survey, mention ithere.)
+This report documents thefindings andrecommendations from astudy offire
+vehicle replacement procedi-es. Exploration ofthatsubject proved torequire
+consideration ofrelated issues arising in: (1)writing apparatus specifications,
+(2)maintaining andrepairing vehicles, and (3)obtaining spare parts. Thetopics
+andmost oftherecommendations described herein aresynthesized directly from
+visits and/or telephone interviews with firedepartment officials across thecount]
+Therecommendations ofthestudy callforgreatly increased communication amonj
+departments, thedevelopment ofstandards forvehicle performance, maintenance
+staff size, etc.,andnational and/or regional centers fortraining personnel and
+establishing standard vehicle testing procedures.
+17.KEYWORDS (six totwelve entries; alphabetical order; capitalize only thefirst letter ofthefirstkeyword unless aproper
+name; separated bysemicolons)
+Engine pumper; firevehicle; ladder truck; maintenance; replacement;
+specifications; standards.
+18.AVAILABILITY [x'Unlimited
+ForOfficial Distribution. DoNotRelease toNTIS
+[x_pOrder From Sup. ofDoc, U.S.Government Printing Office
+Washington, D.C. 20402, SDCat.No.CI3-46:891
+Order From National Technical Information Service (NTIS)
+Springfield, Virginia 2215119.SECURITY CLASS
+(THISREPORT)
+UNCLASSIFIED
+20.SECURITY CLASS
+(THIS PAGE)
+UNCLASSIFIED21.NO.OFPAGESi
+19
+22.Price
+$1.10
+USCOMM.DC 29042-P
+
+NBSTECHNICAL PUBLICATIONS
+PERIODICALS
+JOURNAL OFRESEARCH reports National Bureau
+ofStandards research anddevelopment inphysics,
+mathematics, andchemistry. Itispublished intwo- sec-
+tions, available separately:
+•Physics andChemistry (Section A)
+Papers ofinterest primarily toscientists working in
+these fields. This section covers abroad range ofphysi-
+calandchemical research, with major emphasis on
+standards ofphysical measurement, fundamental con-
+stants, andproperties ofmatter. Issued sixtimes a
+year. Annual subscription: Domestic, $17.00; Foreign,
+$21.25.
+•Mathematical Sciences (Section B)
+Studies andcompilations designed mainly forthemath-
+ematician and theoretical physicist. Topics inmathe-
+matical statistics, theory ofexperiment design, numeri-
+calanalysis, theoretical physics andchemistry, logical
+design andprogramming ofcomputers andcomputer
+systems. Short numerical tables. Issued quarterly. An-
+nual subscription: Domestic, $9.00; Foreign, $11.25.
+DIMENSIONS/NBS (formerly Technical News Bul-
+letin)—Thismonthly magazine ispublished toinform
+scientists, engineers, businessmen, industry, teachers,
+students, andconsumers ofthe latest advances in
+science andtechnology, withprimary emphasis onthe
+work atNBS.Themagazine highlights andreviews such
+issues asenergy research, fireprotection, building tech-
+nology, metric conversion, pollution abatement, health
+andsafety, andconsumer product performance. Inaddi-
+tion, itreports theresults ofBureau programs in
+measurement standards andtechniques, properties of
+matter andmaterials, engineering standards andserv-
+ices, instrumentation, andautomatic data processing.
+Annual subscription: Domestic, $9.45; Foreign, $11.85.
+NONPERIODICALS
+Monographs —Major contributions tothetechnical liter-
+ature onvarious subjects related totheBureau's scien-
+tificandtechnical activities.
+Handbooks—Recommended codes ofengineering and
+industrial practice (including safety codes) developed
+incooperation with interested industries, professional
+organizations, andregulatory bodies.
+Special Publications —Include proceedings ofconfer-
+ences sponsored byNBS,NBSannual reports, andother
+special publications appropriate tothisgrouping such
+aswall charts, pocket cards, andbibliographies.
+Applied Mathematics Series—Mathematical tables,
+manuals, andstudies ofspecial interest tophysicists,
+engineers, chemists, biologists, mathematicians, com-
+puter programmers, andothers engaged inscientific
+andtechnical work.
+National Standard Reference Data Series—Provides
+quantitative dataonthephysical andchemical proper-
+tiesofmaterials, compiled from theworld's literature
+and critically evaluated. Developed under aworld-wideprogram coordinated byNBS.Program under authority
+ofNational Standard Data Act (Public Law 90-396).
+NOTE: Atpresent theprincipal publication outlet for
+these data istheJournal* ofPhysical andChemical
+Reference Data(JPCRD) published quarterly forNBS
+bytheAmerican Chemical Society (ACS) andtheAmer-
+ican Institute ofPhysics (AIP). Subscriptions, reprints,
+andsupplements available fromACS, 1155 Sixteenth
+St.N.W.,Wash. D.C.20056.
+Building Science Series—Disseminates technical infor-
+mation developed attheBureau onbuilding materials,
+components, systems, andwhole structures. The series
+presents research results, testmethods, andperform-
+ance criteria related tothestructural andenvironmen-
+talfunctions andthedurability andsafety character-
+istics ofbuilding elements andsystems.
+Technical Notes—Studies orreports which arecomplete
+inthemselves but restrictive intheir treatment ofa
+subject. Analogous tomonographs butnotsocompre-
+hensive inscope ordefinitive intreatment ofthesub-
+jectarea. Often serve asavehicle forfinal reports of
+work performed atNBSunder thesponsorship ofother
+government agencies.
+Voluntary Product Standards—Developed under pro-
+cedures published bytheDepartment ofCommerce in
+Part 10,Title 15,oftheCode ofFederal Regulations.
+Thepurpose ofthestandards istoestablish nationally
+recognized requirements forproducts, and toprovide
+allconcerned interests with abasis forcommon under-
+standing ofthecharacteristics oftheproducts. NBS
+administers thisprogram asasupplement totheactivi-
+tiesoftheprivate sector standardizing organizations.
+Federal Information Processing Standards Publications
+(FIPS PUBS)—Publications inthis series collectively
+constitute theFederal Information Processing Stand-
+ards Register. Register serves asthe official source of
+information intheFederal Government regarding stand-
+ards issued byNBS pursuant totheFederal Property
+andAdministrative Services Act of1949 asamended,
+Public Law 89-306 (79Stat. 1127), andasimplemented
+byExecutive Order 11717 (38FR12315, datedMay 11,
+1973) andPart 6ofTitle 15CFR (Code ofFederal
+Regulations).
+Consumer Information Series—Practical information,
+based onNBS research andexperience, covering areas
+ofinterest totheconsumer. Easily understandable
+language and illustrations provide useful background
+knowledge for shopping intoday's technological
+marketplace.
+NBS Interagency Reports (NBSIR)—Aspecial series of
+interim orfinal reports onwork performed byNBS for
+outside sponsors (both government andnon-govern-
+ment). Ingeneral, initial distribution ishandled bythe
+sponsor; public distribution isbytheNational Technical
+Information Service (Springfield, Va.22161) inpaper
+copy ormicrofiche form.
+OrderNBS publications (except NBSIR's and Biblio-
+graphic Subscription Services) from: Superintendent of
+Documents, Government Printing Office, Washington,
+D.C.20402.
+BIBLIOGRAPHIC SUBSCRIPTION SERVICES
+Thefollowing current-awareness andliterature-survey
+bibliographies areissued periodically bytheBureau:
+Cryogenic Data Center Current Awareness Service
+Aliterature survey issued biweekly. Annual sub-
+scription: Domestie, $20.00; foreign, $25.00.
+Liquefied Natural Gas.Aliterature survey issued quar-
+terly. Annual subscription: $20.00.
+Superconducting Devices and Materials. Aliteraturesurvey issued quarterly. Annual subscription: $20.00.
+Send subscription orders andremittances forthepre-
+ceding bibliographic services toNational Technical
+Information Service, Springfield, Va.22161.
+Electromagnetic Metrology Current Awareness Service
+Issued monthly. Annual subscription: $24.00. Send
+subscription order andremittance toElectromagnetics
+Division, National Bureau ofStandards, Boulder,
+Colo. 80302.
+
+U.S.DEPARTMENT OFCOMMERCE
+National Bureau ofStandards
+Washington. D.C.20234
+OFFICIAL BUSINESS
+Penalty forPrivate Use.S300POSTAGE ANDFEES PAID
+U.S.DEPARTMENT OFCOMMERCE
+COM-215
+SPECIAL FOURTH-CLASS RATE
+BOOK
+-?trLi;=-)
+yST*
+"l--'-

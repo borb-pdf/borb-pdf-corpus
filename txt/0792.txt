@@ -1,0 +1,916 @@
+Bureaua
+NBS TECHNICALl|| IIr Vmmmm
+mm\m#11
+"Life Cycling" Teston
+Several Strain Gage
+Pressure Transducers434
+z
+p.,*t*<*1OFcoA
+XM.<£<?%
+Q
+•o.*fAU O*U.S.DEPARTMENT OFCOMMERCE
+National Bureau ofStandards
+'^^^<^}I^4^MrMi-^Mi^^^^.
+
+THENATIONAL BUREAU OFSTANDARDS
+TheNational Bureau ofStandards1provides measurement and technical information services
+essential totheefficiency and effectiveness ofthework oftheNation's scientists andengineers. The
+Bureau serves also asafocal point intheFederal Government forassuring maximum application of
+thephysical andengineering sciences totheadvancement oftechnology inindustry andcommerce. To
+accomplish thismission, theBureau isorganized intothree institutes covering broad program areas of
+research andservices:
+THEINSTITUTE FORBASIC STANDARDS .. .provides thecentral basis within theUnited
+States foracomplete andconsistent system ofphysical measurements, coordinates thatsystem with the
+measurement systems ofother nations, andfurnishes essential services leading toaccurate anduniform
+physical measurements throughout theNation's scientific community, industry, andcommerce. This
+Institute comprises aseries ofdivisions, each serving aclassical subject matter area:—Applied Mathematics —Electricity—Metrology—Mechanics—Heat—Atomic Physics—Physical
+Chemistry—Radiation Physics—Laboratory Astrophysics2—Radio Standards Laboratory,2which
+includes Radio Standards Physics andRadio Standards Engineering—Office ofStandard Refer-
+ence Data.
+THEINSTITUTE FORMATERIALS RESEARCH . ..conducts materials research andprovides
+associated materials services including mainly reference materials anddataontheproperties ofma-
+terials. Beyond itsdirect interest totheNation's scientists andengineers, this Institute yields services
+which areessential totheadvancement oftechnology inindustry andcommerce. This Institute isor-
+ganized primarily bytechnical fields:—Analytical Chemistry—Metallurgy—Reactor Radiations—Polymers—Inorganic Materials—Cry-
+ogenics2—Office ofStandard Reference Materials.
+THEINSTITUTE FORAPPLIED TECHNOLOGY ...provides technical services topromote the
+useofavailable technology andtofacilitate technological innovation inindustry andgovernment. The
+principal elements ofthisInstitute are:
+—Building Research—Electronic Instrumentation —Technical Analysis—Center forComputer Sci-
+ences andTechnology—Textile andApparel Technology Center—Office ofWeights andMeasures—Office ofEngineering Standards Services—Office ofInvention andInnovation—Office ofVehicle
+Systems Research—Clearinghouse forFederal Scientific andTechnical Information3—Materials
+Evaluation Laboratory—NBS/GSA Testing Laboratory.
+1Headquarters andLaboratories atGaithersburg, Maryland, unless otherwise noted; mailing address Washington, D.C,
+20234. .
+2Located atBoulder, Colorado, 80302.
+3Located at5285 PortRoyal Road, Springfield, Virginia 22151.
+
+UNITED STATES DEPARTMENT OFCOMMERCE
+Alexander B.Trowbridge, Secretary
+NATIONAL BUREAU OFSTANDARDS •A.V.Astin, Director
+NBS TECHNICAL NOTE 434
+ISSUED OCTOBER 1967
+"Life Cycling" Teston
+Several Strain Gage Pressure Transducers
+Paul S.Lederer
+Electronic Instrumentation Division
+Institute forApplied Technology
+National Bureau ofStandards
+Washington, D.C. 20234
+NBS Technical Notes aredesigned tosupplement the
+Bureau's regular publications program. They provide a
+means formaking available scientific data thatareof
+transient orlimited interest. Technical Notes maybe
+listed orreferred tointheopen literature.
+ForsalebytheSuperintendent ofDocuments, U.S.Government Printing Office, Washington, D.C,20402
+Price 20cents.
+
+
+CONTENTS
+PAGE
+INTRODUCTION 1
+RELATED ANDPREVIOUS WORK 2
+TEST EQUIPMENT 5
+TEST PROCEDURE 6
+TEST RESULTS 6
+ZERO PRESSURE OUTPUT CHANGES 7
+SENSITIVITY CHANGES 8
+HYSTERESIS ANDLINEARITY CHANGES 8
+SUMMARY OFTEST RESULTS 9
+CONCLUSIONS 9
+ACKNOWLEDGEMENT 10
+REFERENCES 11
+lit
+
+
+"Life Cycling" Test on
+Several btxain Gage Pressure Transducers
+Paul S.Lederer
+This publication reports theeffects ofmany
+thousands ofpressure cycles ontheperformance
+characteristics ofseveral types ofstrain gage pres-
+sure transducers. Theresults obtained indicate
+permanent changes inzeropressure output andsensi-
+tivity. Most ofthese changes tend tooccur during
+thefirst fewthousands ofcycles. Theequipment
+andprocedures used toobtain thedata aredescribed.
+KeyWords: Life cycling, pressure cycling, life
+testing, pressure transducer, strain gage.
+Introduction
+Therapid increase ofcomputer controlled processes andoperations inin-
+dustry, aswell astheadvent ofspace missions oflong durations, places
+progressively more stringent requirements ontheperformance ofthetrans-
+ducers used.
+Inthese applications, deterioration ofthetransducer's performance
+characteristics with time, short ofcomplete failure ,mayhave acritical
+effect ontheprocess orthemission. Inindustry, incorrect data pro-
+vided byadeteriorating transducer maynotonly result inproduct waste,
+butmayrequire complete shutdown toreplace orrecalibrate thetrans-
+ducer. Onaspace mission, malfunction ofcritical transducers mayim-
+peril theentire mission itself.
+Sinusoidal pressure calibrators arenowbecoming available forthedynamic
+calibration ofpressure transducers atfrequencies uptoseveral thousand
+hertz. Allofthese devices aredesigned toproduce dynamic calibrations
+ofthetransducer under test with reference toabuilt-in "Standard"
+transducer which issubjected tothesamepressure variations. Itisap-
+parent that inthecourse ofdetermining onefrequency response character-
+istic, both transducers maybesubjected toseveral hundred thousand pres-
+sure cycles. Additional dynamic calibrations will impose many more pres-
+sure cycles onthereference transducer. Iftheperformance oftheref-
+erence transducer deteriorates with pressure cycling, thevalidity ofthe
+dynamic calibrations maybeindoubt.
+Relatively little effort hasbeen expended on"life testing" oftrans-
+ducers toestablish that timeperiod during which transducers will con-
+tinue tosense thephysical quantity under test within assigned limits
+ofprecision. Most ofthework done hasapparently dealt primarily with
+thedetermination of"cycling life" tocomplete failure ofpotentiometers,
+somepotentiometric transducers andstrain gages.
+Inview ofthescarcity ofexisting information onthesubject, an
+1
+
+experimental program wasstarted intheBasic Instrumentation Section of
+theInstitute forApplied Technology oftheNational Bureau ofStandards.
+This work isapart ofthe"Interagency Telemetering Transducer Program"
+attheNational Bureau ofStandards andiscurrently supported byagen-
+cies oftheDefense Department andNASA. Theobjective oftheinitial
+phase ofthisprogram wastoestablish test methods anddevelop test
+equipment for"life cycling" ofpressure transducers. Theobjective of
+thesecond phase oftheprogram wastheinvestigation oftheeffects of
+repeated application ofthephysical stimulus onsome oftheperformance
+characteristics. Several types ofstrain gagepressure transducers were
+tested inanormal laboratory environment.
+This report describes test methods andequipment aswell astheresults
+of"life cycling" tests onseveral, commercial electro-mechanical pres-
+sure transducers with strain gage sensing elements. Thesampling of
+transducers tested isinsufficient topredict with validity thepossible
+performance ofallstrain gagepressure transducers when subjected to
+pressure cycling. Thetest results are, however, indicative ofthe
+existence ofpossible deterioration ofperformance characteristics of
+some transducers andthereby serve aswarning oftheexistence ofpo-
+tential problem areas incertain transducer applications. Theresults
+also serve toindicate thecapabilities ofthetestprocedure andequip-
+ment.
+Related andPrevious Work
+Anexamination ofthemanufacturers' literature ontransducers, collected
+during thepast several years 'operation ofthe"Interagency Transducer
+Program" indicates that only arelatively small number ofdata sheets
+mention anything relating toatransducer's life. Theinformation maybe
+given invarious ways. Themanufacturer ofapotentiometric pressure
+transducer defines "life (operational)" as"minimum of50,000 full scale
+cycles." Asimilar transducer (ofdifferent manufacture) issaid tohave
+a"life" of25,000 cycles; life isdefined inthis manufacturer's catalog
+as"...nominal lifeexpectancy without malfunction andcanbeexpressed
+asmechanical and/or electrical life." Theliterature forasemiconduc-
+torstrain gagepressure transducer states: "Life expectancy: indefinite.
+Nowearing parts." Apotentiometric accelerometer issaid tohave a
+life "inexcess of2,000,000 cycles without affecting performance." This
+laststatement implies recognition ofthepossible effect ofrepeated
+application ofthestimulus ontheperformance ofthetransducer. Adata
+sheet forabonded strain gagepressure transducer (dated 1952) goes
+further. Among thespecifications forthis transducer, aparagraph on
+"fatigue life" states "typical cells uptoanincluding 20,000 psihave
+been tested to1,000,000 cycles ofpressure from 10%to100% ofrated
+pressure, with nochange inmeasuring performance orreduction inburst-
+ingstrength." More recent data sheets issued bythesame company give
+noinformation on"life."
+Additional examples canbefound toconfirm thefollowing impressions:
+1.Manufacturers' literature gives very little information about
+2
+
+theoperational life ofthese devices.
+2.Inthefewcases where information isgiven, there appears wide-
+spread disagreement astothemanner inwhich "life" istobedefined
+andreported.
+3.Inmany ofthecases where information on"life" isgiven, there
+isnoindication that this denotes quantitative deterioration ofper-
+formance ofthedevice.
+The"life" hasassumed considerable importance inrecent years. Papers
+have been written onlifetesting [1]andtransducer performance [2]and,
+indeed, avery extensive program ofreliability data exchange wascon-
+ducted under sponsorship oftheBureau ofNaval Weapons, the"Failure
+Rate Data (FARADA) Program" [3].Information from this program, aswell
+asintheother tworeferences concerns total failure andmaybegiven
+asa"failure ratepermillion operating hours" or"mean timebetween
+failures (MTBF)."
+Theproblem ofthedeterioration ofperformance during life ,before fi-
+nalfailure occurs, hasreceived much less attention. Asearch through
+files offederal specifications uncovered aspecification ondial pres-
+sure gages [4]which specifies a"pressure whip" test: "Thepressure
+gages shall becapable ofwithstanding without damage orchange inaccu-
+racy ofnotmore than 1/2percent offull scale value from initial accu-
+racy readings... atotal of28,800 cycles ofpressure...." Inthese tests
+"cycle excursion inpercent ofscale range" hasvalues of20%to80%for
+certain gages and40%to60%forothers. More recently, several tenta-
+tive recommended practices published bytheInstrument Society ofAmerica
+have considered theproblem. "Cycling Life" isdefined [5]as"The
+specified minimum number offull range excursions orspecified partial
+range excursions over which atransducer will operate asspecified with-
+outchanging itsperformance beyond specified tolerances." Atest pro-
+cedure isbriefly described inanother recommended practice dealing with
+strain gagepressure transducers. [6]
+Inquries were made tothe"Transducer Information Center" ofBattel le
+Memorial Institute, Columbus, Ohio, anddiscussions were held with NBS
+staff members engaged intheinvestigation ofstrain gage characteristics.
+While little information appears toexist ontheperformance deteriora-
+tion ofpressure transducers, thediscussions uncovered afewreferences
+describing pertinent work onstrain gages. Asurvey ofwire strain gage
+fatigue data [7]indicates widely varying results, with fatigue failures
+(atastrain level of±.001 inch/inch) occurring after asfewas3000
+cycles tonotoccurring after 3.4x106cycles. Some gages showed anin-
+crease instrain sensitivity after cycling. Adetailed examination of
+strain gageperformance during "life cycling" [-8]dealt with gages made
+fromAdvance (TM) foil intheasrolled (hard) ,heat-treated (half-hard)
+andannealed (soft) conditions. Asrolled issaid tobespecified for
+transducer work requiring minimum hysteresis, heat-treated fortempera-
+ture compensated strain gages, annealed for"post yield" gages. Thetests
+showed azero shift which increased with thenumber ofstrain cycles for
+gages prepared from thethree basic batches. "Asrolled" gages showed
+
+awide spread inzero shift, ranging from about 7%ofthemaximum strain
+after about 3x105cycles toless than 1%after 106cycles. Heat
+treated foil gages showed much smaller zero shifts, amaximum of2.5% of
+themaximum strain after 8x105cycles. Thegage factors ofthese
+twotypes appeared tochange less than 0.5% during theentire test.
+Onephenomenon observed wasarapid increase insensitivity, with or
+without waveform distortion, which occurred insome gages during the
+test. This "supersensitivity" insome cases resulted inanincrease in
+gage factor of30%. Another study [9]ofavariety ofbonded foil
+strain gages using different adhesives concluded that "...gage factor
+andthermal coefficient ofresistivity were negligibly affected bycy-
+clic strain regardless oftheadhesive orcure used. Zero shift was
+theonegage characteristic significantly affected." Inallcases, zero
+shift wasmost rapid initially, generally reaching avalue close tothe
+final onefor106cycles after about 2x105cycles. Maximum zero shift
+observed wasequivalent toabout 10%ofthemaximum strain applied.
+Some tests carried to107cycles showed little additional zero shift
+beyond that found after 106cycles. Data given inabove cases, (8) (9)
+were obtained atacycling rate of30times persecond.
+Published information onsemiconductor strain gages (10)indicates fati-
+guelife "inexcess of5x106cycles without failure at500, 1000, and
+1500microstrain levels." Noindication ofchanges inperformance char-
+acteristics isgiven.
+Amanufacturer ofload cells ransome tests todetermine theuseful dy-
+namic load capacity ofsome load cells (11) .The"useful fatigue life"
+or"endurance limit" wasdefined as"Themaximum cyclic strain atwhich
+thechanges inno-load output andsensitivity (gage factor) will not
+exceed 1%offull scale and0.25%, respectively, foratleast 107cy-
+cles." Large changes insensitivity (supersensitivity) were also found
+during some ofthese tests andzero shifts upto9%before failure oc-
+curred. These results were obtained atarate of11.1 hertz.
+Onemight expect theeffects of"life cycling" onpressure transducers
+tobesomewhat different from those ofthestrain gages alone, since
+such transducers arecomplex devices incorporating anumber ofelastic
+components andmaterials. Full scale design strain levels forstrain
+gagepressure transducers arebelieved tobeabout .0015 inch/inch.
+Based only onthereported results onstrain gages, however, "life cy-
+cling" might beexpected tohave thefollowing effects ontheperformance
+characteristics ofstrain gagepressure transducers.
+1.Amaximum zero shift ofuptoseveral percent ofthefull scale
+range, changing most rapidly during thefirst 2x105cycles andthen
+increasing much more slowly.
+2.Aslight change inthesensitivity during cycling. Theper-
+centage change insensitivity should generally beafraction oftheper-
+
+centage zero shift forthesame number ofcycles.
+3.Relatively unpredictable fatigue failures forsome ofthe
+transducers, particularly under conditions ofmoderate overloads.
+Test Equipment
+Theequipment required forthe"Life Cycling" tests wasassembled and
+mounted onstandard relay rack panels. Aphotograph oftheequipment is
+shown inFig. 1.Thepicture shows twoset-ups ontwoseparate panels.
+Theupper one, labeled "panel #1," istheprototype andwasbuilt and
+used first. Thebottom panel contains themodified (final) version of
+thetest equipment. Themodifications areslight, butthis set-up is
+smaller andmore versatile aswill bemade apparent later.
+Fig. 2isaschematic drawing ofthemodified (final) test equipment. A
+synchronous motor drives acamoperated switch which energizes athree-way
+solenoid valve. When energized, thevalve connects thetransducer under
+test toasource ofpressure. When thepower isinterrupted thevalve
+vents thetransducer totheatmosphere again. Anelectromechanical event
+counter totalizes thenumber oftimes that thevalve isenergized (the
+number oftimes pressure isapplied tothetransducer) .Thepressure
+isobtained either from thelaboratory compressed-air line (forpressures
+below about 100psi) orfrom atank ofcompressed airforthehigher
+pressures. Apressure regulator isused tosetthepressure tothede-
+sired value asindicated onthedial gagemounted inthepanel. The
+solenoid valve isacommercial ac-operated "quick dump" valve. Toavoid
+shock excitation ofthetransducer bytherapid pressure changes (the
+valve iscapable ofopening orclosing inless than 10milliseconds) ,a
+rise time control valve, between solenoid valve andtransducer, restricts
+theflow andhence therate ofpressure change seen bythetransducer.
+During testing, the transducer output ismonitored onanoscilloscope
+whose sweep issynchronized byasmall transformer also energized bythe
+motor driven switch. Foreach transducer tobetested, therise time
+control valve isadjusted until theoscilloscope indicates arise time of
+theorder of80to120milliseconds with noovershoot or"ringing."
+Fig. 3,theresponse ofatransducer during atypical test, shows the
+pressure rise taking about 100milliseconds followed byaplateau atfull
+pressure ofabout 560milliseconds andafall time ofabout 140milli-
+seconds .
+Additional features ofthemodified system include apulse damping valve
+forprotection ofthedial gage against thepressure fluctuations, pilot
+lights, twoadditional valves which permit connection ofanairpiston
+gage forstatic calibration ofthetransducer without removing itfrom
+itsfixture andanover-ride switch which permits continuous pressuriza-
+tion ofthetransducer.
+IITheprototype (initial) system operates inthesamemanner butrequires
+anexternal "rise time control valve," anexternal transducer fixture
+andhadnoprovisions fordial gageprotection orpiston gage connection.
+Itssynchronous motor operated at30rpm, thereby applying
+
+apressure pulse tothetransducer every twoseconds. While this ap-
+peared adequately fast initially, "life cycling" to106cycles became
+tootime consuming. Thefinal, improved, set-up uses a50-rpm synchro-
+nous motor, which permits application of72,000 cycles perday. Inorder
+topreserve adequately long rise andfall time (toprevent shock excited
+"ringing") aswell asareasonable amount oftime atpeak pressure, it
+does notseem desirable toreduce thetotal open time ofthevalve to
+lessthan about 250milliseconds.
+Therate used inthese tests wasselected onthebasis ofproviding the
+largest number ofcontrolled cycles inagiven time with readily avail-
+able components. Therate ofcycling orrate ofapplication ofstrain
+mayhave aneffect onthe"life cycling" characteristics oftransducers.
+Investigation ofthis will probably require equipment capable ofcycling
+rates several orders ofmagnitude greater than thetest apparatus des-
+cribed.
+Test Procedure
+During the early tests, thetransducer waspressure cycled during the
+night only. Inthemorning, cycling stopped andfour three-point cali-
+brations wereperformed attwohour intervals during theday; thefirst
+calibration onehour after cycling stopped. This procedure permitted the
+transducer torest between cycling periods. Thethree-point calibrations
+include azeropressure output reading, afull scale reading andsecond
+zeropressure reading. While thisprocedure produced some information on
+short term, recoverable changes inperformance characteristics, itin-
+creased thetotal testing time considerably. Theprocedure waschanged
+toshorten thetesting time required todetermine thepermanent changes
+inperformance characteristics. From thecomparison ofthedata obtained,
+thevariations inprocedure arenotbelieved tohave hadanysignificant
+effect onthetest results.
+Thetestprocedure finally adopted ismade upofaseries ofeleven-point
+static calibrations separated byincreasingly longer intervals during
+which thetransducer ispressure cycled. Thefirst twostatic calibra-
+tions areperformed about oneweek apart. Thetransducer rests during
+theintervening period. After thesecond calibration thetransducer is
+cycled about 20,000 times, andthen itisagain calibrated statically.
+This isfollowed bymorepressure cycling. Based ontheexperience in
+this laboratory, itappears desirable toperform thestatic calibrations
+atroughly 20,000 cycle intervals upto100,000 cycles; then at50,000
+cycle intervals to500,000 cycles; andfinally every 100,000 cycles until
+onemillion cycles arereached. Theactual intervals used mayvary de-
+pending ontime scheduling ofthework. Since themost significant
+changes inperformance characteristics seem tooccur during theinitial
+200,000 cycles, itisnecessary tosample this region with static cali-
+brations atcloser intervals than subsequent periods of"life cycling."
+Test Results
+Since themain purpose ofthetesting program wastheidentification of
+6
+
+potential problem areas, rather than theprediction ofperformance char-
+acteristics, arelatively small number oftransducers were tested. To
+keep thecoverage broad, however, several types ofstrain gagepressure
+transducers were investigated. They included twotransducers with un-
+bonded wire strain gage, (A, B)(representing twomanufacturers ofthese
+devices) ,atransducer with bonded wire strain gages (C),andonewith
+bonded foil strain gages (D) .Finally twopressure transducers with semi-
+conductor strain gages were tested; onewith thestrain elements diffused
+into asilicon diaphragm (E) ,theother with conventional bonded semi-
+conductor gages (F) .Thetransducers were gagepressure devices with a
+full scale range of to50psig with twoexceptions, onewith anabso-
+lutepressure range of to100psia (D) ,theother with agagepressure
+range of to100psig (E).
+Theresults ofthetests, shown inFigures 4through 9,aregiven accord-
+ingtoperformance characteristics inorder toshow therange ofeffects
+that were found inthese limited tests, andtoemphasize theproblems
+that maybeespecially significant intheuseofpressure transducers
+overmany pressure cycles. Allresults areplotted with reference tothe
+static calibration immediately preceding pressure cycling.
+Zero Pressure Output Changes
+Fig. 4shows theeffects ofcycling aswell astheeffects ofrest peri-
+odsfollowing periods ofcycling onthezeropressure output oftrans-
+ducer (F) .Itisevident that there wasacumulative effect onzero
+pressure output duetothepressure cycling. Thezero output shifted in
+anegative direction (with reference totheoutput forapositive going
+pressure applied totheinput cavity) with cycling time. Itisinterest-
+ingtonote that this shift wasnotpermanent, butthat there wasagrad-
+ualshift back towards theinitial zero output prior tocycling. This
+shift during therestperiod ofsome eight hours showed alinear average
+trend. This trend wasinterrupted each time full scale pressure wasap-
+plied forthethree point calibrations. Asingle application of-full
+scale pressure caused azero shift ofasmuch as0.5% FS. During the
+restperiod following this single application ofpressure, thezero out-
+putdrifted back inanexponential manner, rapidly atfirst then more
+slowly until theshift corresponded tothelinear average rate described
+above. This test (andsimilar ones onsome oftheother transducers) in-
+dicated that thepressure cycling wastheprimary factor responsible for
+changes inperformance characteristics. Accordingly, thetestprocedure
+wasmodified inlatter tests sothat cycling wascarried oncontinuously,
+interrupted only bystatic calibrations atprescribed intervals. Rest
+periods were eliminated, except insome cases attheendofthecycling
+tests. Continuous cycling isalso more likely tobearealistic simula-
+tion ofmuch actual industrial transducer usage.
+Fig. 5,acomposite oftest results onsixtypes ofpressure transducers,
+shows thecumulative effects onthezeropressure output resulting from
+pressure cycling atlessthan therated capacity ofthetransducer (typ-
+ically 80%to90%FS) .Inallcases, where thezero shift waslarge, the
+
+major part oftheshift occurred during thefirst 100,000 cycles. With
+oneexception, thezeropressure output shifted inanegative direction
+(with reference tothepositive output obtained bytheapplication ofa
+positive pressure tothesensing element ofthetransducer) ,with maxi-
+mumvalues ranging from -0.3% FSto-1.3% FS .Transducer (E)exhibited
+apositive zero shift during cycling upto700,000 cycles. Following
+asixdayrest atthat point, this transducer showed arapid negative
+zero shift during theremainder ofitstest.
+Thezero shifts oftwotransducers (additional samples oftypes Aand C)
+that were subjected tocyclic pressures greater than their rated ranges
+areshown inFig. 7and 8.These transducers were only subjected to
+about 60,000 cycles. Oneofthetransducers (type C)failed after 63,000
+cycles. Thezeropressure output, asshown inFig. 6,reached 89%FSat
+this time. During thesubsequent static calibration, thetransducer out-
+putjumped toabout 3.7volts atallapplied pressures above 60%FS,in-
+dicating anopen circuit inonegage andprobably large resistance changes
+inothers.
+Athird transducer oftype (C)wascycled at146% FSfor30,000 cycles,
+atthis time thetransducer wasfound tobeinoperative with anopen cir-
+cuit inonegage.
+Sensitivity Changes
+Fig. 6presents acomposite picture ofthecumulative sensitivity changes
+ofsixpressure transducers when cycled atless than their rated ranges.
+While theultimate effect ofpressure cycling observed during these tests
+(with oneexception) wasanincrease insensitivity, twoofthetrans-
+ducers tested (types Aand E)exhibited aninitial decrease insensitivity,
+Inmost cases, thelargest changes insensitivity occurred during the
+first 100,000 cycles asdidthechanges inzeropressure output. Final
+sensitivities attheendofcycling varied widely, ranging from -0.3% FS
+(transducer E) ,through +0.01% FS(transducers Aand B)to+0.45% FS
+(transducer D).
+Effects ofcycling atpressures above rated onthesensitivity areshown
+inFig. 7and 8.Fig. 7shows that thetransducer (sample oftype C)
+cycled at120% FS,andwhich subsequently failed after 63,000 cycles, did
+notshow anysensitivity change greater than -0.45% FSduring cycling.
+Ontheother hand, thesample oftype (A),when cycled at144% FS(as
+shown inFig. 8)showed achange insensitivity ofabout -3.0% after
+20,000 cycles.
+Hysteresis andLinearity Changes
+Fig. 9shows theeffects ofpressure cycling onlinearity andhysteresis
+fortransducer (F) .These were determined from eleven point static cali-
+brations immediately before cycling, after 360,000 cycles andafter
+714,000 cycles. Theresults areplotted asdeviations from thecomputed
+"least squares" straight line through allpoints ofeach calibration.
+8
+
+While there appeared tobenosignificant change inlinearity, themaxi-
+mumvalue ofhysteresis, 0.10% FSbefore cycling, increased to0.14% FS
+after 360,000 cycles andreached 0.34% FSafter 714,000 cycles. During
+thetests onthis instrument, itbecame apparent that static calibrations
+in30,000 cycle increments were notnecessary after thefirst 100,000 cy-
+cles, duetothefact that thecharacteristics changed ataslower rate
+after that point.
+Results obtained with theother transducers tested indicated that lineari-
+tyandhysteresis showed minor changes, frequently within limits ofex-
+perimental uncertainties, with atrend toward increasing hysteresis with
+cycling.
+Summary ofTest Results
+Tosumupbriefly, from theobserved performance ofthesmall sample of
+strain gagepressure transducers subjected tocyclical pressure variations
+attherate ofabout oncepersecond:
+1.Both zero output andsensitivity changed markedly during thefirst
+100,000 cycles andmore gradually after that.
+2.After about 106cycles, thezeropressure output hadshifted about 1%
+FS,thesensitivity differed byasmuch as0.5% from itsinitial value,
+3.Asingle application ofpressure caused thezero output tochange by
+more than 0.1% FS,withpractically full recovery after about 2or3
+hours.
+4.Linearity andhysteresis changes duetocycling areminor compared
+tochanges inzero output andsensitivity.
+Test results showed somewhat smaller changes inperformance characteris-
+tics thanhadbeen expected based onthereported performance character-
+istics ofstrain gages (8, 9and11). Thelatter data were obtained at
+cycling rates of30,30and11.1 Hz,while thetransducer data reported
+inthispaper were obtained atcycling rates of0.5and0.8Hz. Since
+pressure transducers insome applications maybesubjected topressure
+variations atrates ofupwards ofseveral hundreds ofhertz, additional
+work isdesirable ontheeffect ofhigh cycling rates ontheperformance
+characteristics ofpressure transducers.
+Very limited cycling tests atmoderate overpressures indicate drastic
+performance changes andradical changes inoperating lifeunder these
+conditions. Further tests involving "life cycling" atelevated tempera-
+tures appear desirable toassess theeffects ofsuch combined environ-
+ments onthese transducers.
+Conclusions
+Theequipment described iscapable ofsubjecting pressure transducers
+having ranges notexceeding 125psitocyclic pressures atarate of
+about 1Hz. Thetestprocedure outlined issuitable fordetermining the
+
+effects ofsuch cycling onthezeropressure output, sensitivity, linear-
+ityandhysteresis ofthepressure transducers.
+Theresults ofthis limited testprogram indicate that zeropressure out-
+putandsensitivity ofresistance strain gagepressure transducers may
+change significantly duetopressure cycling below therated capacity of
+thetransducer. Drastic changes maybeencountered ifthetransducer is
+subjected tocyclic pressures above itsrated capacity. Hysteresis and
+linearity donotseem tobeaffected toasgreat anextent.
+Acknowledgement
+John S.Hilten assembled thetest equipment andperformed some ofthe
+tests; Randolph Williams performed theremainder ofthetests.
+10
+
+REFERENCES
+[1]"Estimating Life Testing Program Requirements," J.E.Comer,
+Systems Design, August 1965.
+[2]"The Reliability ofSolid-State Transducers," R.P.Heile,
+Proceedings, 1965 National Telemetering Conference.
+[3]"Technical andReliability Data Exchange Programs," U.S.Naval
+Fleet Missile Systems Analysis andEvaluation Group, Corona, Calif.
+April 1,1965.
+[4] 'Federal Specification: Gages, Pressure andVacuum, Dial Indicat-
+ing, Bourdon Tube." GG-G-76C September 30,1964.
+[5]"Nomenclature andSpecification Terminology forAerospace Test
+Transducers with Electrical Output," ISARP37.1 April 1963.
+[6]"Guide forSpecifications andTests forStrain Gage Pressure Trans-
+ducers forAerospace Testing," ISARP37.3 April 1964.
+[7]"Summary ofStrain Gage Fatigue Data," N.D.Wolf,
+ASD-TDR-63-202 AirForce Systems Command, April 1963.
+[8]"Performance Characteristics ofBonded Strain Gages under Repeated
+Cyclic Strain," S.P.Wnuk, Jr.,presented atAnnual Meeting of
+S.E.S.A., Cleveland, Ohio, October 1964.
+[9]"Fatigue Characteristics ofFoil Strain Gages," H.R.Becker,
+2ndInternational Congress ofExperimental Mechanics, Sept. 1961.
+[10] "Semiconductor andConventional Strain Gages," Mills Dean III, Edi-
+tor,Academic Press, NewYork, P.321, 1962.
+[11] "Useful Fatigue Life ofType U3G2 Load Cell," E.Laimins, BLH
+Measurement Topics, Vol. 4,No. 1,March 1966.
+11
+
+GliKiTMi
+1
+.#
+^
+II1W1IJIJII
+Fig. 1VIEW OF"LIFE CYCLING" EQUIPMENT
+
+£?CD
+CD "J-l
+fOc,D»
+toiMGjo
+ffCDQ_ZCD—CDQCCO2<=>
+CDCD*toCD
+-HJUTcdceEZ Ll_l
+iii—CD
+'HZ-XCDce
+i iCD
+IDT
+U_lCD
+/.
+CD
+&3»
+CD
+I^
+!—<g)
+d:CD
+I—
+Q_CD
+°-ce
+errCDCOCDCDi iQ_
+tOQ-
+n_CD
+U_l
+CD<c=ECDZ.J.-IO
+H
+o
+u
+H
+O
+li-
+ftP
+i
+to
+<
+HH^O
+PSQHCO&55X<WKH
+<H
+55«wp
+|X(CO
+CO
+Otf
+ft
+CJ
+i-i55HO<
+5=COHHSCO
+CJW
+CO E-i
+o
+t—I
+
+FIG. 3RESPONSE OFUNBONDED STRAIN
+GAGE PRESSURE TRANSDUCER TO
+CYCLICAL PRESSURE OF45PSI
+
+to
+CD
+i—1
+UXu
+oMo
+CDoP*v
+4Ho
+cdtot/i
+0)
+^HoXu
+oohoo *
+4-1o
+<+H*
+cdCJ[/)
+CD
+i—l
+UXu
+oo
+uo
+CD">
+•Mo
+IHrf
+CdLO[/]
+CD
+i—<
+UXu
+oo
+fno
+CD•\
++->*tf
+<+HI—1
+rer~-
+CD
+•H
+i—i
+Ph
+Ch
+cd
+cd
+Shh
+2 CD
+I/)J
+t/I3OT3
+fn</-,
+PhC
+Cd
+CDU
+I—1
++->
+cduo
+en^J
+r—i
+1—1
+3
+<+HOS
+u
+Q
+LU
+os
+ro
+C/)
+C/3
+§
+On
+m
+CJ
+t/>
+f-l<
+CJ
+3o2
+^!<
+MCHc2
+i—1
+UPL,O
+uH
+CD
++J
+t+H
+reID
+PhH
+O
+CD
+£
+•H
+J-JO
+mN
+CD2o
+re
+CJ
+JU
+>-
+CJ
+U,O
+H
+CJ
+UJ
+(X,
+Cx,
+CJ
+I—I
+PL,
+LO
+rtoC3
+Sd%and^no ojcsz
+
+TRANSDUCER SYMBOL
+A •
+B o
+C A
+D
+E
+P
+03
+U
+6oU
+4-1
+CO
+•H
+4J
+03
+•H>
+T3
+03
+3
+4->
+o
+ou10-
+-i.o-7days
+rest
+200 400 600 800
+elapsed pressure cycles, thousands1000 10
+days ofrest
+after cycling
+FIG. 5,EFFECT OF"LIFE CYCLING" ONZERO PRESSURE OUTPUT
+OFSEVERAL STRAIN GAGE TRANSDUCERS
+
+TRANSDUCER SYMBOL
+600
+elapsed pressure cycles, thousands
+FIG. 6,EFFECT OF"LIFE CYCLING" ONSENSITIVITY
+OFSEVERAL STRAIN GAGETRANSDUCERSdays ofrest
+after cycling
+
+ni
+•HM
+•Hc
+•H
+BoHm
+>o\°
+(D
+T3 •
+£)
+>N•H
+4->i—I
+•H CO
+>O
+•HMO
+•H•H
+CO +->
+Co3
+<u +->
+CO in
+o\°
+ctjO
+o
+•H
+0}
++J
+V)
+•H
++->
+•H
+•H
+ECu
+>
++->
+Ph
++->
+O
+FIGliixHsMaaS
+-1.0jr^— -,
+elapsed pressure cycles, thousands
+7OVER PRESSURE "LIFE CYCLING" CHARACTERISTICS OFPRESSURE TRANSDUCER C
+
+40 60
+elapsed pressure cycling, thousands days ofrest
+after cycling
+FIG. 8OVER PRESSURE "LIFE CYCLIC" CHARACTERISTICS OFPRESSURE TRANSDUCER A
+
++JX
+H
+U
+4J
+to
+t/)
+CD
+O
+*H
+4-1
+wco
+•H
+•H>
+CD
+20 30
+pressure, psi
+FIG. 9EFFECT OFCYCLING ONLINEARITY ANDHYSTERESIS OFTRANSDUCER F
+isU.S.GOVERNMENT PRINTING OFFICE :1967—301-020/42
+
+NBSTECHNICAL PUBLICATIONS
+PERIODICALS
+JOURNAL OFRESEARCH reports Na-
+tional Bureau ofStandards research anddevelop-
+ment inphysics, mathematics, chemistry, and
+engineering. Comprehensive scientific papers give
+complete details ofthework, including laboratory
+data, experimental procedures, and theoretical and
+mathematical analyses. Illustrated withphotographs,
+drawings, andcharts.
+Published inthree sections, available separately:
+•Physics andChemistry
+Papers ofinterest primarily toscientists working in
+these fields. This section covers abroad range of
+physical andchemical research, withmajor emphasis
+onstandards ofphysical measurement, fundamental
+constants, andproperties ofmatter. Issued sixtimes
+ayear. Annual subscription: Domestic, 25.00;
+foreign, 26.00*.
+•Mathematics andMathematical Physics
+Studies andcompilations designed mainly forthe
+mathematician andtheoretical physicist. Topics in
+mathematical statistics, theory ofexperiment design,
+numerical analysis, theoretical physics andchem-
+istry, logical design andprogramming ofcomputers
+andcomputer systems. Short numerical tables.
+Issued quarterly. Annual subscription: Domestic,
+32.25; foreign, £2.75*.
+•Engineering andInstrumentation
+Reporting results ofinterest chiefly totheengineer
+andtheapplied scientist. This section includes many
+ofthenewdevelopments ininstrumentation resulting
+from theBureau's work inphysical measurement,
+data processing, anddevelopment oftestmethods.
+Itwill alsocover some ofthework inacoustics,
+applied mechanics, building research, andcryogenic
+engineering. Issued quarterly. Annual subscription:
+Domestic, £2.75; foreign, 23.50*.
+TECHNICAL NEWS BULLETIN
+The best single source ofinformation concerning
+theBureau's research, developmental, cooperative
+andpublication activities, thismonthly publication
+isdesigned fortheindustry-oriented individual
+whose daily work involves intimate contact with
+science and technology—
+for engineers, chemists,
+physicists, research managers, product-development
+managers, andcompany executives. Annual subscrip-
+tion: Domestic, 21.50; foreign, 22.25*.
+*Difference inprice isduetcextra costofforeign mailing.N0NPERI0DICALS
+Applied Mathematics Series.
+tables, manuals, andstudies.Mathematical
+Building Science Series. Research results, test
+methods, and performance criteria ofbuilding
+materials, components, systems, andstructures.
+Handbooks. Recommended codes ofengineering
+and industrial practice (including safety codes)
+developed incooperation with interested industries,
+professional organizations, andregulatory bodies.
+Miscellaneous Publications. Charts, adminis-
+trative pamphlets, Annual reports oftheBureau,
+conference reports, bibliographies, etc.
+Monographs. Major contributions tothetechni-
+calliterature onvarious subjects related tothe
+Bureau's scientific andtechnical activities.
+National Standard Reference Data Series.
+NSRDS provides quantitative dataonthephysical
+andchemical properties ofmaterials, compiled from
+theworld's literature and critically evaluated.
+Product Standards. Provide requirements for
+sizes, types, quality andmethods fortesting various
+industrial products. These standards aredeveloped
+cooperatively with interested Government and in-
+dustry groups andprovide thebasis forcommon
+understanding ofproduct characteristics forboth
+buyers and sellers. Their use isvoluntary.
+Technical Notes. This series consists ofcom-
+munications andreports (covering both other agency
+andNBS-sponsored work) oflimited ortransitory
+interest.
+CLEARINGHOUSE
+The Clearinghouse forFederal Scientific and
+Technical Information, operated byNBS, supplies
+unclassified information related toGovernment-
+generated science andtechnology indefense, space,
+atomic energy, andother national programs. For
+further information onClearinghouse services, write:
+Clearinghouse
+U.S.Department ofCommerce
+Springfield, Virginia 22151
+OrderNBS publications from:
+Superintendent ofDocuments
+Government Printing Office
+Washington, D.C. 20402
+
+U.S.DEPARTMENT OFCOMMERCE
+WASHINGTON, D.C. 20230POSTAGE ANDFEES PAID
+U.S.DEPARTMENT OPCOMMERCE
+OFFICIAL BUSINESS

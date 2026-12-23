@@ -1,0 +1,62 @@
+PLOS ONE | https://doi.org/10.1371/journal.pone.0317239  March 13, 2025 1 / 18
+ 
+ OPEN ACCESS
+Citation: Ding S, Yao S, Sun L, Feng F, Chen D 
+(2025) Research on the Polishing Process of 
+Wolter-I Type Grazing Incidence Mirrors. PLoS 
+ONE 20(3): e0317239. https://doi.org/10.1371/
+journal.pone.0317239
+Editor: Din Bandhu, Manipal Academy of 
+Higher Education, INDIA
+Received:  September 26, 2024
+Accepted:  December 25, 2024
+Published: March 13, 2025
+Copyright:  © 2025 Ding et al. This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : I have uploaded 
+my minimal data to Figshare, https://doi.
+org/10.6084/m9.figshare.27794280.v1
+Funding: This article received financial 
+support from the Jilin Provincial Department 
+of Education, and the project has been 
+established, and the project number is 
+JJKH20241008KKJ.RESEARCH ARTICLE
+Research on the Polishing Process of Wolter-I 
+Type Grazing Incidence Mirrors
+Song Ding1, Shuhai Yao1, Liwei Sun1*, Fangpu Feng1, Dongling Chen2
+1 Faculty of Engineering, Changchun Normal University, Changchun Jilin, People’s Republic of China 
+2 Jilin Diesel Engine Co., Ltd, Changchun Jilin, People’s Republic of China 
+* sunliwei@ccsfu.edu.cn
+Abstract 
+As the demand for solar X-ray observation devices continues to rise, the Wolter-I type 
+grazing incidence mirror has emerged as a critical component in these instruments, 
+particularly for high-precision imaging. This mirror efficiently focuses X-rays, enabling 
+astronomers to detect fainter celestial signals. It plays a key role in providing essential 
+data for understanding the origin and evolution of the universe. The operating principle of 
+the Wolter-I type grazing incidence mirror is based on grazing incidence reflection. This 
+reflection guides X-rays to a focal point through a specific surface structure, enabling high-  
+resolution imaging. This paper presents the design of a super-precision optical process -
+ing system for the Wolter-I type mirror. The system features a coaxial Confocal structure, 
+consisting of a rotating parabolic surface and a rotating hyperbolic surface. It also includes 
+a radial adjustment fixture and an automatic polishing fluid supply device. The paper 
+outlines the imaging principles of the Wolter-I mirror, analyzes the impact of surface shape 
+accuracy on imaging performance, and selects microcrystalline glass as the mirror sub -
+strate. Using the custom-designed processing system, the rough-turned workpiece under -
+goes several steps. After diamond wheel grinding, the workpiece is subjected to 160 hours 
+of rough polishing. It then undergoes 720 hours of fine and super-fine polishing, using 
+cerium oxide polishing fluids with particle sizes of W2, W1, and W0.8, respectively. The 
+final surface shape accuracy of the mirror is characterized by a peak-to-valley (PV) value 
+of 253 nm, a root mean square (RMS) value of 3.5 nm, and a root mean square roughness 
+(Rq) of 4.6 nm. These values meet the requirements for composite extreme ultraviolet-  
+soft X-ray telescopes. Experimental results show that the designed super-precision opti -
+cal processing system effectively improves surface shape accuracy. It is well-suited for 
+processing the unique internal surfaces of Wolter-I type grazing incidence mirrors. This 
+system enhances the mirror's imaging performance and lays a solid foundation for future 
+high-resolution X-ray astronomical observations. Future research will focus on optimizing 
+the processing techniques further, exploring the impact of different materials on imaging 
+quality, and developing more advanced optical systems to meet emerging observational 
+needs.

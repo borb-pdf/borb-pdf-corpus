@@ -1,0 +1,60 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0324611  May 27, 2025 1 / 19
+ 
+ OPEN ACCESS
+Citation: Casal JE, Stewart CM, Windsor AJ 
+(2025) “It is important to consult” a linguist: 
+Verb-Argument constructions in ChatGPT and 
+human experts’ medical and financial advice. 
+PLoS One 20(5): e0324611. https://doi.
+org/10.1371/journal.pone.0324611
+Editor: Andreas Trotzke, University of Konstanz: 
+Universitat Konstanz, GERMANY
+Received:  February 10, 2025
+Accepted:  April 28, 2025
+Published: May 27, 2025
+Copyright:  © 2025 Casal et al . This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : The data is now 
+hosted on the Harvard Dataverse through this 
+DOI ( https://doi.org/10.7910/DVN/RINBPR ).
+Funding: This project is supported generously 
+from the University of Memphis Division of 
+Research and Innovation Fine Arts, Humanities, RESEARCH ARTICLE
+“It is important to consult” a linguist:  
+Verb-Argument Constructions in ChatGPT and 
+human experts’ medical and financial advice
+J. Elliott Casal1,2☯*, Christopher M. Stewart2☯, Alistair J. Windsor2,3☯
+1 Department of English, University of Memphis, Memphis, Tennessee, United States of America, 
+2 Institute for Intelligent Systems, University of Memphis, Memphis, Tennessee, United States of America, 
+3 Department of Mathematical Sciences, University of Memphis, Memphis, Tennessee, United States of 
+America 
+☯ These authors contributed equally to this work.
+* jecasal@memphis.edu
+Abstract 
+This paper adopts a Usage-Based Construction Grammar perspective to compare 
+human- and AI-generated language, focusing on Verb-Argument Constructions 
+(VACs) as a lens for analysis. Specifically, we examine solicited advice texts in two 
+domains—Finance and Medicine—produced by humans and ChatGPT across differ -
+ent GPT models (3.5, 4, and 4o) and interfaces (3.5 Web vs. 3.5 API). Our findings 
+reveal broad consistency in the frequency and distribution of the most common VACs 
+across human- and AI-generated texts, though ChatGPT exhibits a slightly higher 
+reliance on the most frequent constructions. A closer examination of the verbs occu -
+pying these constructions uncovers significant differences in the meanings conveyed, 
+with a notable growth away from human-like language production in macro level per -
+spectives (e.g., length) and towards humanlike verb-VAC patterns with newer mod -
+els. These results underscore the potential of VACs as a powerful tool for analyzing 
+AI-generated language and tracking its evolution over time.
+Introduction
+In this paper, we compare language patterns in text from LLM-powered chatbot 
+products (henceforth “AI-generated text”) to those found in human writing (henceforth 
+“human-written text”). Much of the research comparing these two concerns research 
+ethics and academic integrity (e.g., [ 1–4]) or broader issues of societal change or 
+misuse (e.g., [ 5–9]). There is some ambiguity in this literature over the degree to 
+which AI-generated text and human writing can be differentiated. Obviously, the com -
+mercial success of tools like ChatGPT, Gemini, and Claude is premised on a close 
+resemblance, and some published research suggests this is true in certain ways. For 
+example, Casal and Kessler [ 1], found that AI-generated research article abstracts in 

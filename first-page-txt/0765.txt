@@ -1,0 +1,46 @@
+RESEARCH ARTICLE
+Psychometric Properties of the Pain Numeric
+Rating Scale When Applied to Multiple BodyRegions among Professional Musicians
+Mikhail Saltychev1☯¤*, Heidi Vastamäki2☯, Ryan Mattie3☯, Zachary McCormick4☯,
+Martti Vastamäki2☯, Katri Laimi1☯
+1Department of Physical and Rehabilitation Medicine, Turku University Hospital, Turku, Finland, and
+University of Turku, Turku, Finland, 2Orton Research Institute, Orton Foundation, Helsinki, Finland,
+3Department of Orthopedic Surgery, Physical Medicine and Rehabilitation, Stanford University Hospital &
+Clinics, Stanford, California, United States of America, 4The Rehabilitation Institute of Chicago/
+Northwestern McGaw Medical Center, Department of Physical Medicine and Rehabilitation, Chicago, Illinois,
+United States of America
+☯These authors contributed equally to this work.
+¤Current address: Department of Physical and Rehabilitation Medicine, Turku University Hospital, Turku,
+Finland
+*mikhail.saltychev@gmail.com
+Abstract
+Background
+Despite the broad popularity of a numeric rating scale (NRS) its psychometric properties are
+not well known. The objective was to determine if there is any difference in the discriminationability of the NRS when used for measuring pain severity separately in different body regions.
+Methods
+Cross-sectional survey study of 630 professional musicians. Item Response Theory (IRT)was used to define the psychometric properties of the NRS.
+Results
+The discrimination ability of the pain NRS was dependent on the body area to which it was
+applied. The discrimination was low 0.5 (95% CI 0.4. to 0.7) for the hand region and perfect
+for the shoulder and upper part of the neck –3.2 (95% CI 1.2 to 5.2) and 10.5 (95% CI 10.0 to
+10.9), respectively. Both shoulder and neck NRSs showed a great shift towards higher levelsof pain severity meaning that the ability of the NRS to discriminate low levels of pain is poor.NRS scores obtained from all other regions did not demonstrate any discrimination ability.
+Conclusions
+The pain NRS might have different psychometric properties depending on the body area towhich it is applied. Overall, the modest discrimination ability of the pain NRS implies that itshould be used in screening questionnaires with some reservations.
+PLOS ONE | DOI:10.1371/journal.pone.0161874 September 7, 2016 1/9a11111
+OPEN ACCESS
+Citation: Saltychev M, Vastamäki H, Mattie R,
+McCormick Z, Vastamäki M, Laimi K (2016)Psychometric Properties of the Pain Numeric RatingScale When Applied to Multiple Body Regions amongProfessional Musicians. PLoS ONE 11(9): e0161874.doi:10.1371/journal.pone.0161874
+Editor: Pietro Cipresso, IRCCS Istituto Auxologico
+Italiano, ITALY
+Received: April 12, 2016
+Accepted: August 12, 2016
+Published: September 7, 2016
+Copyright: © 2016 Saltychev et al. This is an open
+access article distributed under the terms of theCreative Commons Attribution License , which permits
+unrestricted use, distribution, and reproduction in anymedium, provided the original author and source arecredited.
+Data Availability Statement: All relevant data are
+within the paper and its Supporting Information files.
+Funding: This work was supported by Finnish Social
+Insurance Institution, grant 9752.
+Competing Interests: The authors have declared
+that no competing interests exist.

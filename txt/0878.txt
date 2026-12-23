@@ -1,0 +1,761 @@
+Insurance Act 2015
+CHAPTER 4
+Explanatory Notes have been produced to assist in the
+understanding of this Act and are available separately
+£. 600
+
+Insurance Act 2015
+CHAPTER 4
+CONTENTS
+PART 1
+INSURANCE  CONTRACTS : MAIN  DEFINITIONS
+1 Insurance contracts: main definitions
+PART 2
+THE DUTY  OF FAIR PRESENTATION
+2 Application and interpretation
+3 The duty of fair presentation
+4 Knowledge of insured
+5 Knowledge of insurer
+6 Knowledge: general
+7 Supplementary
+8 Remedies for breach
+PART 3
+WARRANTIES  AND  OTHER  TERMS
+9 Warranties and representations
+10 Breach of warranty
+11 Terms not relevant to the actual loss
+PART 4
+FRAUDULENT  CLAIMS
+12 Remedies for fraudulent claims
+13 Remedies for fraudulent claims: group insurance
+Insurance Act 2015 (c. 4) ii
+PART 5
+GOOD FAITH  AND  CONTRACTING  OUT
+Good faith
+14 Good faith
+Contracting out
+15 Contracting out: consum er insurance contracts
+16 Contracting out: non-cons umer insurance contracts
+17 The transparency requirements18 Contracting out: group insurance contracts
+P
+ART 6
+AMENDMENT  OF THE THIRD  PARTIES  (RIGHTS  AGAINST  INSURERS ) ACT 2010
+19 Power to change meaning of “relevan t person” for purposes of 2010 Act
+20 Other amendments
+PART 7
+GENERAL
+21 Provision consequential on Part 2
+22 Application etc of Parts 2 to 523 Extent, commencement and short title
+Schedule 1 — Insurers’ remedi es for qualifying breaches
+Part 1 — ContractsPart 2 — VariationsPart 3 — Supplementary
+Schedule 2 — Rights of third parties against insurers: relevant insured
+persons
+ELIZABETH II c. 4
+Insurance Act 2015
+2015 CHAPTER 4
+An Act to make new prov ision about insurance cont racts; to amend the Third
+Parties (Rights against Insu rers) Act 2010 in relation to the insured persons to
+whom that Act applies;  and for connected purp oses. [12th February 2015]
+E IT ENACTED  by the Queen’s most Excellent Majesty, by and with the advice and
+consent of the Lords Spiritual and Te mporal, and Commons, in this present
+Parliament assembled, and by the authority of the same, as follows:— 
+PART 1
+INSURANCE  CONTRACTS : MAIN  DEFINITIONS
+1 Insurance contracts: main definitions
+In this Act (apart from Part 6)—
+“consumer insurance contract” has the same meaning as in the Consumer
+Insurance (Disclosure and Re presentations) Act 2012;
+“non-consumer insurance co ntract” means a contract  of insurance that is
+not a consumer insurance contract;
+“insured” means the party to a contra ct of insurance who is the insured
+under the contract, or would be if  the contract were entered into;
+“insurer” means the party to a contract of insurance who is the insurer
+under the contract, or would be if  the contract were entered into;
+“the duty of fair presentation” means  the duty imposed by section 3(1).
+PART 2
+THE DUTY  OF FAIR PRESENTATION
+2 Application and interpretation
+(1) This Part applies to non-consumer insurance contracts only.B
+Insurance Act 2015 (c. 4)
+Part 2 — The duty of fair presentation2
+(2) This Part applies in relation to variat ions of non-consumer insurance contracts
+as it applies to contracts, but—
+(a) references to the risk are to be read  as references to changes in the risk
+relevant to the proposed variation, and
+(b) references to the contract of  insurance are to the variation.
+3 The duty of fair presentation
+(1) Before a contract of insurance is entered into, the insured must make to the
+insurer a fair presentation of the risk.
+(2) The duty imposed by subsection (1) is referred to in this Act as “the duty of fair
+presentation”.
+(3) A fair presentation of the risk is one—
+(a) which makes the disclosure required by subsection (4),
+(b) which makes that disclosure in a manner which would be reasonably
+clear and accessible to a prudent insurer, and
+(c) in which every material  r e p r e s e n t a t i o n  a s  t o  a  m a t t e r  o f  f a c t  i s
+substantially correct, and every materi al representation as to a matter
+of expectation or belief is made in good faith.
+(4) The disclosure required is as follows,  except as provided in subsection (5)—
+(a) disclosure of every material ci rcumstance which the insured knows or
+ought to know, or
+(b) failing that, disclosure which give s the insurer sufficient information to
+put a prudent insurer on notice that it needs to make further enquiries
+for the purpose of revealing those material circumstances.
+(5) In the absence of enquiry, subsection (4) does not require the insured to
+disclose a circumstance if—
+(a) it diminishes the risk,
+(b) the insurer knows it,
+(c) the insurer ought to know it,
+(d) the insurer is presumed to know it, or
+(e) it is something as to which the insurer waives information.
+(6) Sections 4 to 6 make further provision about the knowledge of the insured and
+of the insurer, and section 7 contains supplementary provision.
+4 Knowledge of insured
+(1) This section provides for what an in sured knows or ought to know for the
+purposes of section 3(4)(a).
+(2) An insured who is an individual knows only—
+(a) what is known to the individual, and
+(b) what is known to one or more of  the individuals who are responsible
+for the insured’s insurance.
+(3) An insured who is not an individual kn ows only what is kn own to one or more
+of the individuals who are—
+(a) part of the insured’s senior management, or
+(b) responsible for the insured’s insurance.
+Insurance Act 2015 (c. 4)
+Part 2 — The duty of fair presentation3
+(4) An insured is not by virtue of su bsection (2)(b) or (3)(b) taken to know
+confidential information known to an individual if—
+(a) the individual is, or is an em ployee of, the insured’s agent; and
+(b) the information was acquired by the insured’s agent (or by an
+employee of that agent) through a business relationship with a personwho is not connected with the contract of insurance.
+(5) For the purposes of subsection (4) the persons connected with a contract of
+insurance are—
+(a) the insured and any other persons for whom cover is provided by the
+contract, and
+(b) if the contract re-insures risks covered by another contract, the persons
+who are (by virtue of this subsection) connected with that othercontract.
+(6) Whether an individual or not, an insured ought to know what should
+reasonably have been revealed by a reasonable search of information availableto the insured (whether the search is co nducted by making enquiries or by any
+other means).
+(7) In subsection (6) “informa tion” includes information held within the insured’s
+organisation or by any othe r person (such as the insured’s agent or a person for
+whom cover is provided by the contract of insurance).
+(8) For the purposes of this section—
+(a) “employee”, in relation  to the insured’s agent,  includes any individual
+working for the agent, whatever th e capacity in which the individual
+acts,
+(b) an individual is respon sible for the insured’s in surance if the individual
+participates on behalf of the insu red in the process of procuring the
+insured’s insurance (whether the indi vidual does so as the insured’s
+employee or agent, as an employee of the insured’s agent or in any
+other capacity), and
+(c) “senior management” means those individuals who play significant
+roles in the making of decisions ab out how the insured’s activities are
+to be managed or organised.
+5 Knowledge of insurer
+(1) For the purposes of sect ion 3(5)(b), an insurer know s something only if it is
+known to one or more of the individu als who participate on behalf of the
+i n s u r e r  i n  t h e  d e c i s i o n  w h e t h e r  t o  t a k e  t h e  r i s k ,  a n d  i f  s o  o n  w h a t  t e r m s(whether the individual does so as the insurer’s employee or agent, as an
+employee of the insurer’s agent or in any other capacity).
+(2) For the purposes of section 3(5)(c),  an insurer ought to know something only
+if—
+(a) an employee or agent of the insu rer knows it, and ou ght reasonably to
+have passed on the relevant inform ation to an individual mentioned in
+subsection (1), or
+(b) the relevant information is held by  the insurer and is readily available
+to an individual mentioned in subsection (1).
+(3) For the purposes of section 3(5)(d ), an insurer is presumed to know—
+(a) things which are common knowledge, and
+Insurance Act 2015 (c. 4)
+Part 2 — The duty of fair presentation4
+(b) things which an insurer offering in surance of the class in question to
+insureds in the field of activity  in question would reasonably be
+expected to know in the or dinary course of business.
+6 Knowledge: general
+(1) For the purposes of sections 3 to 5, references to an individual’s knowledge
+include not only actual knowledge, bu t also matters which the individual
+suspected, and of which the individu al would have had knowledge but for
+deliberately refraining from confir ming them or enquiring about them.
+(2) Nothing in this Part affe cts the operation of any rule of law according to which
+knowledge of a fraud perpet rated by an individual (“ F”) either on the insured
+o r  o n  t h e  i n s u r e r  i s  n o t  t o  b e  a t t r i b u t e d  t o  t h e  i n s u r e d  o r  t o  t h e  i n s u r e r(respectively), where—
+(a) if the fraud is on the insured, F is any of the individuals mentioned in
+section 4(2)(b) or (3), or
+(b) if the fraud is on the insurer, F is any of th e individuals mentioned in
+section 5(1).
+7 Supplementary
+(1) A fair presentation need not be contained in only one document or oral
+presentation.
+(2) The term “circumstance” includes an y communication made to, or information
+received by, the insured.
+(3) A circumstance or representation is  material if it would influence the
+judgement of a prudent insurer in determ ining whether to take the risk and, if
+so, on what terms.
+(4) Examples of things which may be material circumstances are—
+(a) special or unusual facts relating to the risk,
+(b) any particular concerns which led the insured to seek insurance cover
+for the risk,
+(c) anything which those concerned with  the class of insurance and field of
+activity in question would genera lly understand as being something
+that should be dealt with in a fair presentation of risks of the type in
+question.
+(5) A material representation  is substantially correct if a prudent insurer would
+not consider the difference between what  is represented and what is actually
+correct to be material.
+(6) A representation may be withdrawn or corrected before the contract of
+insurance is entered into.
+8 Remedies for breach
+(1) The insurer has a remedy against the insured for a breach of the duty of fair
+presentation only if the insurer show s that, but for the breach, the insurer—
+(a) would not have entered into the contract of insurance at all, or
+(b) would have done so only on different terms.
+(2) The remedies are set out in Schedule 1.
+Insurance Act 2015 (c. 4)
+Part 2 — The duty of fair presentation5
+(3) A breach for which the insurer has a remedy against the insured is referred to
+in this Act as a “qualifying breach”.
+(4) A qualifying breach is either—
+(a) deliberate or reckless, or
+(b) neither deliberate nor reckless.
+(5) A qualifying breach is delibera te or reckless if the insured —
+(a) knew that it was in breach of the duty of fair presentation, or
+(b) did not care whether or not it was in breach of that duty.
+(6) It is for the insurer to show that a qua lifying breach was deliberate or reckless.
+PART 3
+WARRANTIES  AND  OTHER  TERMS
+9 Warranties and representations
+(1) This section applies to representations made by the insured in connection
+with—
+(a) a proposed non-consumer insurance contract, or
+(b) a proposed variation to a non-consumer insurance contract.
+(2) Such a representation is not capable of being converted into a warranty by
+means of any provision of the non-consumer insurance contract (or of theterms of the variation), or of any other contract (and whether by declaring therepresentation to form the basis of the contract or otherwise).
+10 Breach of warranty
+(1) Any rule of law that breach of a warranty (express or implied) in a contract of
+insurance results in the discharge of the insurer’s liability un der the contract is
+abolished.
+(2) An insurer has no liability under a cont ract of insurance in respect of any loss
+occurring, or attributable to something happening, after a warranty (express or
+implied) in the contract has been br eached but before the breach has been
+remedied.
+(3) But subsection (2 ) does not apply if—
+(a) because of a change of circu mstances, the warran ty ceases to be
+applicable to the circumstances of the contract,
+(b) compliance with the warranty is rendered unlawful by any subsequent
+law, or
+(c) the insurer waives the breach of warranty.
+(4) Subsection (2) does not a ffect the liability of the insurer in respect of losses
+occurring, or attributable  to something happening—
+(a) before the breach of warranty, or
+(b) if the breach can be remedied , after it has been remedied.
+( 5 ) F o r  t h e  p u r p o s e s  o f  t h i s  s e c t i o n ,  a  b r e a c h  o f  w a r r a n t y  i s  t o  b e  t a k e n  a s
+remedied—
+Insurance Act 2015 (c. 4)
+Part 3 — Warranties and other terms6
+(a) in a case falling within subsection (6), if the risk to which the warranty
+relates later becomes essentiall y the same as that originally
+contemplated by the parties,
+(b) in any other case, if the insured ceas es to be in breach of the warranty.
+(6) A case falls within  this subsection if—
+(a) the warranty in question requir es that by an ascertainable time
+something is to be done (or not done),  or a condition is to be fulfilled,
+or something is (or is not) to be the case, and
+(b) that requirement is not complied with.
+(7) In the Marine Insurance Act 1906—
+(a) in section 33 (nature of warranty), in subsection (3), the second sentence
+is omitted,
+(b) section 34 (when breach of  warranty excused) is omitted.
+11 Terms not relevant to the actual loss
+(1) This section applies to a term (express or implied) of a co ntract of insurance,
+other than a term defining the risk as a whole, if compliance with it would tendto reduce the risk of one or more of the following—
+(a) loss of a particular kind,
+(b) loss at a particular location,
+(c) loss at a particular time.
+(2) If a loss occurs, and the term has not been complied with, the insurer may not
+rely on the non-compliance to exclude, limit or discharge its liability under the
+contract for the loss if the insured satisfies subsection (3).
+(3) The insured satisfies this subsection if it shows that the non-compliance with
+the term could not have increased the ri sk of the loss which actually occurred
+in the circumstances in which it occurred.
+(4) This section may apply in addition to section 10.
+P
+ART 4
+FRAUDULENT  CLAIMS
+12 Remedies for fraudulent claims
+(1) If the insured makes a fraudulent claim under a contract of insurance—
+(a) the insurer is not liable to pay the claim,
+(b) the insurer may recove r from the insured any su ms paid by the insurer
+to the insured in respect of the claim, and
+(c) in addition, the insure r may by notice to the insured treat the contract
+as having been terminated with effe ct from the time of the fraudulent
+act.
+(2) If the insurer does treat the cont ract as having been terminated—
+(a) it may refuse all liability to the in sured under the contract in respect of
+a relevant event occurring after th e time of the fraudulent act, and
+(b) it need not return any of the premiums paid under the contract.
+Insurance Act 2015 (c. 4)
+Part 4 — Frau dulent claims7
+(3) Treating a contract as having been terminated under this section does not affect
+the rights and obligations of the partie s to the contract with respect to a
+relevant event occurring before the time of the fraudulent act.
+(4) In subsections (2)(a ) and (3), “relevant event” refers to whatever gives rise to
+the insurer’s liability under the contra ct (and includes, for example, the
+occurrence of a loss, the making of a clai m, or the notification of a potential
+claim, depending on how the contract is written).
+13 Remedies for fraudulent claims: group insurance
+(1) This section applies where—
+(a) a contract of insurance is entered in to with an insurer by a person (“A”),
+(b) the contract provides cover for on e or more other persons who are not
+parties to the contract (“the Cs”), wh ether or not it also provides cover
+of any kind for A or another insured party, and
+(c) a fraudulent claim is made under th e contract by or on behalf of one of
+the Cs (“CF”).
+(2) Section 12 applies in relation to the claim as if the cover provided for CF were
+provided under an individual insuranc e contract between the insurer and CF
+as the insured; and, accordingly—
+(a) the insurer’s rights under section 12  are exercisable only in relation to
+the cover provided for CF, and
+(b) the exercise of any of those righ ts does not affect the cover provided
+under the contract for anyone else.
+(3) In its application by virtue of subsec tion (2), section 12 is subject to the
+following particular modifications—
+(a) the first reference to “the insured” in subsection (1)(b) of that section, in
+respect of any particular sum paid by the insurer, is to whichever of Aand CF the insurer paid the sum to ; but if a sum was paid to A and
+passed on by A to CF, the reference is to CF,
+(b) the second reference to “the insured”  in subsection (1)(b) is to A or CF,
+(c) the reference to “the insured” in subsection (1)(c) is to both CF and A,
+(d) the reference in subs ection (2)(b) to the pr emiums paid under the
+contract is to premiums paid in respect of the cover for CF.
+P
+ART 5
+GOOD FAITH  AND  CONTRACTING  OUT
+Good faith
+14 Good faith
+(1) Any rule of law permitting a party to  a contract of insurance to avoid the
+contract on the ground that the utmost good faith has not been observed by theother party is abolished.
+(2) Any rule of law to the effect that a contract of insurance is a contract based on
+the utmost good faith is modified to the extent required by the provisions of
+this Act and the Consumer Insurance (Disclosure and Representations) Act
+2012.
+Insurance Act 2015 (c. 4)
+Part 5 — Good faith and contracting out8
+(3) Accordingly—
+(a) in section 17 of the Marine Insurance Act 1906 (marine insurance
+contracts are contracts of the utmost good faith), the words from “, and”
+to the end are omitted, and
+(b) the application of that section (as so amended) is subject to the
+provisions of this Act and the Co nsumer Insurance (Disclosure and
+Representations) Act 2012.
+(4) In section 2 of the Consumer Insurance (Disclosure and Representations) Act
+2012 (disclosure and repres entations before contract or variation), subsection
+(5) is omitted.
+Contracting out
+15 Contracting out: consumer insurance contracts
+(1) A term of a consumer insurance contract, or of any other contract, which would
+put the consumer in a worse position as  respects any of the matters provided
+for in Part 3 or 4 of this Act than the consumer would be in by virtue of theprovisions of those Parts (s o far as relating to consumer insurance contracts) is
+to that extent of no effect.
+(2) In subsection (1) references to a contract include a variation.(3) This section does not apply in relation to a contract for the settlement of a claim
+arising under a consumer insurance contract.
+16 Contracting out: non-consumer insurance contracts
+(1) A term of a non-consumer insurance contract, or of any other contract, which
+would put the insured in a worse position  as respects representations to which
+section 9 applies than the insured would be in by virtue of that section is to thatextent of no effect.
+(2) A term of a non-consumer insurance contract, or of any other contract, which
+would put the insured in a worse position  as respects any of the other matters
+provided for in Part 2, 3 or 4 of this Act than the insured would be in by virtue
+of the provisions of those Parts (so far as relating to non-consumer insurance
+contracts) is to that extent of no effe ct, unless the requirements of section 17
+have been satisfied in relation to the term.
+(3) In this section references to  a contract include a variation.
+(4) This section does not apply in relation to a contract for the settlement of a claim
+arising under a non-consumer insurance contract.
+17 The transparency requirements
+(1) In this section, “the disadvantageous term” means such a term as is mentioned
+in section 16(2).
+(2) The insurer must take sufficient steps to draw the disadvantageous term to the
+insured’s attention before the contract is  entered into or the variation agreed.
+(3) The disadvantageous term must be cl ear and unambiguous as to its effect.
+Insurance Act 2015 (c. 4)
+Part 5 — Good faith and contracting out9
+(4) In determining whether the requirements  of subsections (2) and (3) have been
+met, the characteristics of insured pers ons of the kind in question, and the
+circumstances of the transaction, are to be taken into account.
+(5) The insured may not rely on any failure on the part of the insurer to meet the
+requirements of subsection (2) if the insured (or its agent) had actual
+knowledge of the disadvantageous term when the contract was entered into or
+the variation agreed.
+18 Contracting out: group insurance contracts
+(1) This section applies to a contract of insurance referred to in section 13(1)(a);
+and in this section—
+“A” and “the Cs” have the same meaning as in section 13,
+“consumer C” means an individual wh o is one of the Cs, where the cover
+provided by the contract for that  individual would have been a
+consumer insurance contract if entere d into by that person rather than
+by A, and
+“non-consumer C” means any of th e Cs who is not a consumer C. 
+(2) A term of the contract of insurance, or any other contract, which puts a
+consumer C in a worse position as respects any matter dealt with in section 13than that individual would be in by virtue of that section is to that extent of noeffect.
+(3) A term of the contract of insurance,  or any other contract, which puts a non-
+consumer C in a worse position as respects any matter dealt with in section 13than that person would be in by virtue of that section is to that extent of no
+effect, unless the requirements of sectio n 17 have been met in relation to the
+term.
+(4) Section 17 applies in relation to such a term as it applies to a term mentioned
+in section 16(2), with refe rences to the insured being read as references to A
+rather than the non-consumer C.
+(5) In this section references to  a contract include a variation.
+(6) This section does not apply in relation to a contract for the settlement of a claim
+arising under a contract of insura nce to which this section applies.
+P
+ART 6
+AMENDMENT  OF THE THIRD  PARTIES  (RIGHTS  AGAINST  INSURERS ) ACT 2010
+19 Power to change meaning of “relev ant person” for purposes of 2010 Act
+For section 19 of the Third Parties (Rights against Insurers) Act 2010 (power to
+amend sections 4 to 6 of  the Act) substitute—
+“19 Power to change the meaning of “relevant person”
+(1) The Secretary of State may by re gulations make provision adding or
+removing circumstances in which a person is a “relevant person” for
+the purposes of this Act, subject to subsection (2).
+(2) Regulations under this section ma y add circumstances only if, in the
+Secretary of State’s opinion, the additional circumstances— 
+Insurance Act 2015 (c. 4)
+Part 6 — Amendment of the Third Parties (Rights against Insurers) Act 201010
+(a) involve actual or anticipated dissolution of a body corporate or
+an unincorporated body,
+(b) involve actual or anticipate d insolvency or other financial
+difficulties for an individu al, a body corporate or an
+unincorporated body, or
+(c) are similar to circumstances for the time being described in
+sections 4 to 7.
+(3) Regulations under this sect ion may make provision about—
+(a) the persons to whom, and the extent to which, rights are
+transferred under section 1 in  the circumstances added or
+removed by the regulations (t he “affected ci rcumstances”),
+(b) the re-transfer of rights transferred under section 1 where the
+affected circumstances change, and
+(c) the effect of a transfer of rights under section 1 on the liability of
+the insured in the a ffected circumstances.
+(4) Regulations under this section which add or remove circumstances
+involving actual or anticipated dissolution of a body corporate or
+unincorporated body may change th e cases in which the following
+provisions apply so that they incl ude or exclude cases involving that
+type of dissolution or any othe r type of dissolution of a body—
+(a) section 9(3) (cases in which transferred rights are not subject to
+a condition requiring the insu red to provide information or
+assistance to the insurer), and
+(b) paragraph 3 of Schedule 1 (notices requiring disclosure).
+(5) Regulations under this section which add circumstances may provide
+that section 1 of this Act applies in  cases involving those circumstances
+in which either or both of the foll owing occurred in relation to a person
+before the day on which the regulations come into force—
+(a) the circumstances arose in relation to the person;
+(b) a liability against which th e person was insured under an
+insurance contract was incurred.
+(6) Regulations under this section which—
+(a) add circumstances, and
+(b) provide that section 1 of this Act applies in a case involving
+those circumstances in which bo th of the events mentioned in
+subsection (5)(a) and (b) occurred in relation to a person before
+the day on which the regu lations come into force,
+must provide that, in such a case, th e person is to be treated for the
+purposes of this Act as not having become a relevant person until thatday or a later day specif ied in the regulations.
+(7) Regulations under this section which remove circumstances may
+provide that section 1 of this Act does not apply in cases involvingthose circumstances in which one of the events mentioned in subsection
+(5)(a) and (b) (but not both) occurred in relation to a person before the
+day on which the regulations come into force.
+(8) Regulations under this section may—
+(a) include consequential, incide ntal, supplementary , transitional,
+transitory or saving provision,
+(b) make different provision for different purposes, and
+Insurance Act 2015 (c. 4)
+Part 6 — Amendment of the Third Parties (Rights against Insurers) Act 201011
+(c) make provision by reference to an enactment as amended,
+extended or applied from time to time,
+(and subsections (3) to (7) are withou t prejudice to the generality of this
+subsection).
+(9) Regulations under this sectio n may amend an enactment, whenever
+passed or made, including this Act.
+(10) Regulations under this section are to be made by st atutory instrument.
+(11) Regulations under this section may not be made unless a draft of the
+statutory instrument containing the regulations has been laid before,
+and approved by a resolution of, each House of Parliament.”
+20 Other amendments
+Schedule 2 amends the Third Parties (Rights against Insurers) Act 2010 in
+relation to the insured pers ons to whom the Act applies.
+PART 7
+GENERAL
+21 Provision consequential on Part 2
+(1) The provision made by this section is  consequential on Part 2 of this Act.
+(2) In the Marine Insurance Act 1906, sections 18 (disclosure by assured), 19
+(disclosure by agent effecting insurance) and 20 (representations pendingnegotiation of contract) are omitted.
+(3) Any rule of law to the same effect as any of those prov isions is abolished.
+(4) In section 152 of the Road Traffic Act 1988 (exceptions to duty of insurers to
+satisfy judgment against persons in sured against third-party risks)—
+(a) in subsection (2)—
+(i) in paragraph (a), for “it eith er under the Consumer Insurance
+(Disclosure and Representations) Act 2012 or, if that Act doesnot apply,” substitute “the polic y under either of the relevant
+insurance enactments, or the security”,
+(ii) in paragraph (b), for “or secu rity under that Act or” substitute
+“under either of the relevant  insurance enac tments, or the
+security”;
+(b) in subsection (3), after “specifyin g” insert “the re levant insurance
+enactment or, in the case of a security,”;
+(c) after subsection (4) add—
+“(5) In this section, “relevant insurance enactment” means the
+Consumer Insurance (Disclosure and Representations) Act 2012
+or Part 2 of the Insurance Act 2015.”
+(5) In Article 98A of the Road Traffic (Nor thern Ireland) Order 1981 (S.I. 1981/154
+(N.I.)) (exceptions to duty of insurers  to satisfy judgement against persons
+insured against third party risks)—
+(a) in paragraph (2)—
+(i) in paragraph (a), for “it eith er under the Consumer Insurance
+Act (Disclosure and Representati ons) Act 2012 or, if that Act
+Insurance Act 2015 (c. 4)
+Part 7 — General12
+does not apply,” substitute “the policy under either of the
+relevant insurance enactm ents, or the security”;
+(ii) in paragraph (b), for “or secu rity under that Act or” substitute
+“under either of the relevant  insurance enac tments, or the
+security”;
+(b) in paragraph (3), after “specifyin g” insert “the re levant insurance
+enactment or, in the case of a security,”;
+(c) after paragraph (4) add—
+“(5) In this Article, “relevant insurance enactment” means the
+Consumer Insurance (Disclosure and Representations) Act 2012
+or Part 2 of the Insurance Act 2015.”
+(6) In section 11 of the Consumer Insura nce (Disclosure and Re presentations) Act
+2012 (consequential provision), su bsections (1) and (2) are omitted.
+22 Application etc of Parts 2 to 5
+(1) Part 2 (and section 21) and section 14 apply only in relation to—
+(a) contracts of insurance entered into after the end of the relevant period,
+and
+(b) variations, agreed after the end of the relevant period, to contracts of
+insurance entered into at any time.
+(2) Parts 3 and 4 of this Act apply only in relation to contracts of insurance entered
+into after the end of the relevant period, and variations to such contracts.
+(3) In subsections (1) and (2) “the relev ant period” means the period of 18 months
+beginning with the day on which this Act is passed.
+(4) Unless the contrary intention appears, references in Parts 2 to 5 to something
+being done by or in relation to the in surer or the insured include its being done
+by or in relation to that person’s agent.
+23 Extent, commencement and short title
+(1) This Act extends to England and Wales, Scotland and Northern Ireland, except
+for—
+(a) section 21(4), which does not extend to Northern Ireland; and
+(b) section 21(5), which extend s to Northern Ireland only.
+(2) This Act (apart from Part 6 and this section) comes into force at the end of the
+period of 18 months beginning with the day on which it is passed.
+(3) In Part 6—
+(a) section 19 comes into force at the end of the period of two months
+beginning with the day on wh ich this Act is passed; and
+(b) section 20 and Schedule 2 come in to force on the day appointed under
+section 21(2) of the Third Parties (R ights against Insurers) Act 2010 for
+the coming into force of that Act.
+(4) This section comes into force on th e day on which this Act is passed.
+(5) This Act may be cited as the Insurance Act 2015.
+Insurance Act 2015 (c. 4)
+Schedule 1 — Insurers’ remedies for qualifying breaches13
+SCHEDULES
+SCHEDULE 1 Section 8(2).
+INSURERS ’ REMEDIES  FOR QUALIFYING  BREACHES
+PART 1
+CONTRACTS
+General
+1 This Part of this Schedule applies to qualifying breaches of the duty of fair
+presentation in relation to non-consumer insurance contracts (for variationsto them, see Part 2).
+Deliberate or reckless breaches
+2 If a qualifying breach was delib erate or reckless, the insurer—
+(a) may avoid the contract and refuse all claims, and
+(b) need not return any of the premiums paid.
+Other breaches
+3 Paragraphs 4 to 6 apply if a qualifying breach was neither deliberate nor
+reckless.
+4 If, in the absence of the qualifyi ng breach, the insurer would not have
+entered into the contract on any ter ms, the insurer may avoid the contract
+and refuse all claims, but must in th at event return the premiums paid.
+5 If the insurer would have entered into  the contract, but on different terms
+(other than terms relating to the premium) , the contract is to be treated as if
+it had been entered into on those diffe rent terms if the insurer so requires.
+6 (1) In addition, if the insurer would have  entered into the contract (whether the
+terms relating to matters other than the premium would have been the same
+or different), but would have charge d a higher premium, the insurer may
+reduce proportionately the amou nt to be paid on a claim.
+(2) In sub-paragraph (1), “r educe proportionately” means that the insurer need
+pay on the claim only X% of what it would otherwise have been under anobligation to pay under the terms of the contract (or, if applicable, under the
+different terms provided for by virtue of paragraph 5), where—
+XPremium actually charged
+Higher premium--------------- ------------------ ----------------- -------------100 =
+Insurance Act 2015 (c. 4)
+Schedule 1 — Insurers’ remedi es for qualifying breaches
+Part 2 — Variations14
+PART 2
+VARIATIONS
+General
+7 This Part of this Schedule applies to qualifying breaches of the duty of fair
+presentation in relation to variations  to non-consumer insurance contracts.
+Deliberate or reckless breaches
+8 If a qualifying breach was delib erate or reckless, the insurer—
+(a) may by notice to the insured treat the contract as having been
+terminated with effect from the time when the variation was made,
+and
+(b) need not return any of the premiums paid.
+Other breaches
+9 (1) This paragraph applies if—
+(a) a qualifying breach was neit her deliberate nor reckless, and
+(b) the total premium was increased or  not changed as a result of the
+variation.
+(2) If, in the absence of the qualifying breach, the insurer would not have agreed
+to the variation on any terms, the insu rer may treat the contract as if the
+variation was never made, but must in that event return any extra premiumpaid.
+(3) If sub-paragraph (2) does not apply—
+(a) if the insurer would have agreed to the variation on different terms
+(other than terms rela ting to the premium), the variation is to be
+treated as if it had been entered in to on those different terms if the
+insurer so requires, and
+(b) paragraph 11 also applies if (in the case of an increased premium) the
+insurer would have increased the pr emium by more than it did, or
+(in the case of an unchanged premium) the insurer would have
+increased the premium.
+10 (1) This paragraph applies if—
+(a) a qualifying breach was neit her deliberate nor reckless, and
+(b) the total premium was reduced as a result of the variation.
+(2) If, in the absence of the qualifying breach, the insurer would not have agreed
+to the variation on any terms, the insu rer may treat the contract as if the
+variation was never made, and paragraph 11 also applies.
+(3) If sub-paragraph (2) does not apply—
+(a) if the insurer would have agreed to the variation on different terms
+(other than terms rela ting to the premium), the variation is to be
+treated as if it had been entered in to on those different terms if the
+insurer so requires, and
+(b) paragraph 11 also applies if th e insurer would have increased the
+premium, would not have reduced the premium, or would havereduced it by less than it did.
+Insurance Act 2015 (c. 4)
+Schedule 1 — Insurers’ remedies for qualifying breaches
+Part 2 — Variations15
+Proportionate reduction
+11 (1) If this paragraph applies, the in surer may reduce proportionately the
+amount to be paid on a claim arising out of events after the variation.
+(2) In sub-paragraph (1), “r educe proportionately” means that the insurer need
+pay on the claim only Y% of what it would otherwise have been under anobligation to pay under the terms of the contract (wheth er on the original
+terms, or as varied, or under the diffe rent terms provided for by virtue of
+paragraph 9(3)(a) or 10(3)(a), as the case may be), where—
+(3) In the formula in su b-paragraph (2), “P”—
+(a) in a paragraph 9(3)(b) case, is the total premium the insurer would
+have charged,
+(b) in a paragraph 10(2) case , is the original premium,
+(c) in a paragraph 10(3)(b) case, is the original premium if the insurer
+would not have changed it, and othe rwise the increased or (as the
+case may be) reduced total premium the insurer would havecharged.
+P
+ART 3
+SUPPLEMENTARY
+Relationship with section 84 of  the Marine Insurance Act 1906
+12 Section 84 of the Marine Insurance Ac t 1906 (return of premium for failure
+of consideration) is to be read subjec t to the provisions of this Schedule in
+relation to contracts of marine insu rance which are non-consumer insurance
+contracts.
+SCHEDULE 2 Section 20
+RIGHTS  OF THIRD  PARTIES  AGAINST  INSURERS : RELEVANT  INSURED  PERSONS
+1 The Third Parties (Rights against Insurers) Act 2010 is amended as follows.
+Individuals subject to debt relief orders in Northern Ireland
+2 (1) Section 4 (relevant persons: in dividuals) is am ended as follows.
+(2) In subsection (3), af ter paragraph (b) (deed of  arrangements registered
+under the Insolvency (Northern Ireland) Order 1989) insert—
+“(ba) subject to subsection (4), a debt relief order made under Part
+7A of that Order,”.
+(3) In subsection (4) (indiv iduals who are relevant pe rsons for the purposes of
+section 1(1)(b) only), after “(1)(d)” insert “or (3)(ba)”.YTotal premium actually charged
+P------------------- --------------------- --------------------- --------------- 100 =
+Insurance Act 2015 (c. 4)
+Schedule 2 — Rights of thir d parties against insurers: relevant insured persons16
+Corporate bodies etc in administration
+3 (1) Section 6 (corporate bodies etc) is amended as follows.
+(2) In subsection (2) (events under the Insolvency Act 1986), for paragraph (b)
+substitute—
+“(b) the body is in administration under Schedule B1 to that Act,”.
+(3) In subsection (4) (events under the Insolvency (Northern Ireland) Order
+1989), for paragrap h (b) substitute—
+“(b) the body is in administrati on under Schedule B1 to that
+Order,”.
+Transitional cases
+4 In section 1(5)(b) (definition of “relevant person”), at the end insert “(and see
+also paragraph 1A of Schedule 3)”.
+5 (1) Schedule 3 (transitory, transitional and saving provision) is amended as
+follows.
+(2) At the beginning insert—
+“Application of this Act”.
+(3) After paragraph 1 insert—
+“Relevant persons
+1A (1) An individual, company or limit ed liability partnership not within
+sections 4 to 7 is to be treated as a relevant person for the purposesof this Act in the following cases.
+(2) The first case is where an individual—
+(a) became bankrupt before commencement day, and
+(b) has not been discharged from that bankruptcy.
+(3) The second case is where—
+(a) an individual made a compos ition or arrangement with his
+or her creditors before commencement day, and
+(b) the composition or arrangement remains in force.
+(4) The third case is where—
+(a) a winding-up order was ma de, or a resolution for a
+voluntary winding-up was passed, with respect to acompany or limited liability partnership beforecommencement day, and
+(b) the company or partnership is still wound up.
+(5) The fourth case is where a company or limited liability
+partnership—
+(a) entered administration be fore commencement day, and
+(b) is still in administration.
+(6) The fifth case is where—
+Insurance Act 2015 (c. 4)
+Schedule 2 — Rights of third parties agai nst insurers: relevant insured persons17
+(a) a receiver or manager of th e business or undertaking of a
+company or limited liability  partnership was appointed
+before commencement day, and
+(b) the appointment remains in force.
+(7) In those cases, the person is a re levant person only in relation to
+liabilities under a contract of insurance under which the person
+was insured at the time of the event mentioned in sub-paragraph
+(2)(a), (3)(a), (4)(a), (5)(a) or (6)(a) (as appropriate).”
+(4) Before paragraph 2 insert—
+“Bankruptcy and Diligence etc (Scotland) Act 2007”.
+(5) Before paragraph 3 insert—
+“Application of 1930 Acts”.
+(6) Before paragraph 5 insert—
+“Interpretation”.
+Interpretation
+6 After section 19 insert—
+“19A Interpretation
+(1) The references to enactments in sections 4 to 7, 9(7) and 14(4) and
+paragraph 3(2)(b), (4) and (5) of Schedule 1 are to be treated as
+including references to those enac tments as amended, extended or
+applied by another enactment, when ever passed or made, unless the
+contrary intention appears.
+(2) In this Act, “enactment” means an enactment contained in, or in an
+instrument made under, any of the following—
+(a) an Act;
+(b) an Act or Measure of the National Assembly for Wales;
+(c) an Act of the Scottish Parliament;
+(d) Northern Ireland legislation.”
+Printed in the UK by The Stationery O Yce Limited under the authority and superintendence of Carol Tullo, Controller
+of Her Majesty’s Stationery O Yce and Queen’s Printer of Acts of Parliament
+19585 02/201  ?Crowncopyright201
+45
+5 7371
+
+
+Published by TSO (The Stationery Office) and available from:
+Online
+www.tsoshop.co.uk
+Mail, Telephone, Fax & E-mail
+TSO
+PO Box 29, Norwich, NR3 1GN
+Telephone orders/General enquiries: 0870 600 5522
+Fax orders: 0870 600 5533
+E-mail: customer.services@tso.co.uk
+Textphone: 0870 240 3701
+The Houses of Parliament Shop
+12 Bridge Street, Parliament Square
+London SW1A 2JX
+Telephone orders/General enquiries: 020 7219 3890
+Fax orders: 020 7219 3866
+Email: shop@parliament.uk
+Internet: http://www.shop.parliament.uk
+TSO@Blackwell and other Accredited Agents

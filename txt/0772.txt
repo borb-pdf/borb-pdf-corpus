@@ -1,0 +1,277 @@
+116 STAT. 1929 PUBLIC LAW 107–276—NOV. 2, 2002
+Public Law 107–276
+107th Congress
+An Act
+To amend section 527 of the Internal Revenue Code of 1986 to eliminate notification
+and return requirements for State and local party committees and candidatecommittees and avoid duplicate reporting by certain State and local politicalcommittees of information required to be reported and made publicly availableunder State law, and for other purposes.
+Be it enacted by the Senate and House of Representatives of
+the United States of America in Congress assembled ,
+SECTION 1. EXEMPTION FOR CERTAIN STATE AND LOCAL POLITICAL
+COMMITTEES FROM NOTIFICATION REQUIREMENTS.
+(a) E XEMPTION FROM NOTIFICATION REQUIREMENTS .—Para-
+graph (5) of section 527(i) of the Internal Revenue Code of 1986(relating to organizations must notify Secretary that they are sec-tion 527 organizations) is amended by striking ‘‘or’’ at the endof subparagraph (A), by striking the period at the end of subpara-graph (B) and inserting ‘‘, or’’, and by adding at the end thefollowing:
+‘‘(C) which is a political committee of a State or local
+candidate or which is a State or local committee of apolitical party.’’.
+(b) E
+FFECTIVE DATE.—The amendments made by subsection
+(a) shall take effect as if included in the amendments made by
+Public Law 106–230.
+SEC. 2. EXEMPTION FOR CERTAIN STATE AND LOCAL POLITICAL
+COMMITTEES FROM REPORTING REQUIREMENTS.
+(a) I NGENERAL .—Section 527(j)(5) of the Internal Revenue
+Code of 1986 (relating to coordination with other requirements)is amended by redesignating subparagraphs (C), (D), and (E) assubparagraphs (D), (E), and (F), respectively, and by inserting aftersubparagraph (B) the following new subparagraph:
+‘‘(C) to any organization which is a qualified State
+or local political organization,’’.
+(b) Q
+UALIFIED STATE OR LOCAL POLITICAL ORGANIZATION .—
+Subsection (e) of section 527 of the Internal Revenue Code of 1986(relating to other definitions) is amended by adding at the endthe following new paragraph:
+‘‘(5) Q
+UALIFIED STATE OR LOCAL POLITICAL ORGANIZATION .—
+‘‘(A) I N GENERAL .—The term ‘qualified State or local
+political organization’ means a political organization—
+‘‘(i) all the exempt functions of which are solely
+for the purposes of influencing or attempting to influ-ence the selection, nomination, election, or appointment26 USC 527 note.26 USC 527.Nov. 2, 2002
+[H.R. 5596]
+VerDate 11-MAY-2000 04:40 Nov 07, 2002 Jkt 019139 PO 00276 Frm 00001 Fmt 6580 Sfmt 6581 E:\PUBLAW\PUBL276.107 apps12 PsN: PUBL276
+116 STAT. 1930 PUBLIC LAW 107 –276—NOV. 2, 2002
+of any individual to any State or local public office
+or office in a State or local political organization,
+‘‘(ii) which is subject to State law that requires
+the organization to report (and it so reports) —
+‘‘(I) information regarding each separate
+expenditure from and contribution to suchorganization, and
+‘‘(II) information regarding the person who
+makes such contribution or receives such expendi-ture,
+which would otherwise be required to be reportedunder this section, and
+‘‘(iii) with respect to which the reports referred
+to in clause (ii) are (I) made public by the agencywith which such reports are filed, and (II) made pub-licly available for inspection by the organization inthe manner described in section 6104(d).‘‘(B) C
+ERTAIN STATE LAW DIFFERENCES DISREGARDED .—
+An organization shall not be treated as failing to meetthe requirements of subparagraph (A)(ii) solely by reasonof 1 or more of the following:
+‘‘(i) The minimum amount of any expenditure or
+contribution required to be reported under State lawis not more than $300 greater than the minimumamount required to be reported under subsection (j).
+‘‘(ii) The State law does not require the organiza-
+tion to identify 1 or more of the following:
+‘‘(I) The employer of any person who makes
+contributions to the organization.
+‘‘(II) The occupation of any person who makes
+contributions to the organization.
+‘‘(III) The employer of any person who receives
+expenditures from the organization.
+‘‘(IV) The occupation of any person who
+receives expenditures from the organization.
+‘‘(V) The purpose of any expenditure of the
+organization.
+‘‘(VI) The date any contribution was made to
+the organization.
+‘‘(VII) The date of any expenditure of the
+organization.
+‘‘(C) D
+E MINIMIS ERRORS .—An organization shall not
+fail to be treated as a qualified State or local politicalorganization solely because such organization makes deminimis errors in complying with the State reportingrequirements and the public inspection requirementsdescribed in subparagraph (A) as long as the organizationcorrects such errors within a reasonable period after theorganization becomes aware of such errors.
+‘‘(D) P
+ARTICIPATION OF FEDERAL CANDIDATE OR OFFICE
+HOLDER .—The term ‘qualified State or local political
+organization ’ shall not include any organization otherwise
+described in subparagraph (A) if a candidate for nominationor election to Federal elective public office or an individualwho holds such office —
+‘‘(i) controls or materially participates in the direc-
+tion of the organization,
+VerDate 11-MAY-2000 15:41 Nov 06, 2002 Jkt 019139 PO 00276 Frm 00002 Fmt 6580 Sfmt 6581 E:\PUBLAW\PUBL276.107 APPS24 PsN: PUBL276
+116 STAT. 1931 PUBLIC LAW 107 –276—NOV. 2, 2002
+‘‘(ii) solicits contributions to the organization
+(unless the Secretary determines that such solicitationsresulted in de minimis contributions and were madewithout the prior knowledge and consent, whetherexplicit or implicit, of the organization or its officers,directors, agents, or employees), or
+‘‘(iii) directs, in whole or in part, disbursements
+by the organization. ’’.
+(c) E
+FFECTIVE DATE.—The amendments made by this section
+shall take effect as if included in the amendments made by PublicLaw 106 –230.
+SEC. 3. EXEMPTION FROM ANNUAL RETURN REQUIREMENTS.
+(a) I NCOME TAXRETURNS REQUIRED ONLY FOR POLITICAL
+ORGANIZATION TAXABLE INCOME .—Paragraph (6) of section 6012(a)
+of the Internal Revenue Code of 1986 (relating to persons requiredto make returns of income) is amended by striking ‘‘or which has ’’
+and all that follows through ‘‘section) ’’.
+(b) I
+NCOME TAXRETURNS NOTSUBJECT TO DISCLOSURE .—
+(1) D ISCLOSURE BY THE SECRETARY .—Subsection (b) of sec-
+tion 6104 of such Code (relating to disclosure by the Secretaryof annual information returns) is amended by striking‘‘6012(a)(6), ’’.
+(2) P
+UBLIC INSPECTION .—Subsection (d) of section 6104 of
+such Code (relating to public inspection of certain annualreturns) is amended —
+(A) in paragraph (1)(A)(i) by striking ‘‘or section
+6012(a)(6) (relating to returns by political organizations) ’’,
+and
+(B) in subparagraph (2) by striking ‘‘or section
+6012(a)(6) ’’.
+(c) I
+NFORMATION RETURNS .—Subsection (g) of section 6033 of
+such Code (relating to returns required by political organizations)is amended to read as follows:
+‘‘(g) R
+ETURNS REQUIRED BY POLITICAL ORGANIZATIONS .—
+‘‘(1) I N GENERAL .—This section shall apply to a political
+organization (as defined by section 527(e)(1)) which has grossreceipts of $25,000 or more for the taxable year. In the caseof a political organization which is a qualified State or localpolitical organization (as defined in section 527(e)(5)), the pre-ceding sentence shall be applied by substituting ‘$100,000 ’ for
+‘$25,000 ’.
+‘‘(2) A
+NNUAL RETURNS .—Political organizations described
+in paragraph (1) shall file an annual return —
+‘‘(A) containing the information required, and com-
+plying with the other requirements, under subsection (a)(1)for organizations exempt from taxation under section501(a), with such modifications as the Secretary considersappropriate to require only information which is necessaryfor the purposes of carrying out section 527, and
+‘‘(B) containing such other information as the Secretary
+deems necessary to carry out the provisions of this sub-section.‘‘(3) M
+ANDATORY EXCEPTIONS FROM FILING .—Paragraph (2)
+shall not apply to an organization —
+‘‘(A) which is a State or local committee of a political
+party, or political committee of a State or local candidate,Applicability.26 USC 6033.26 USC 6104.26 USC 6012.26 USC 527 note.
+VerDate 11-MAY-2000 15:41 Nov 06, 2002 Jkt 019139 PO 00276 Frm 00003 Fmt 6580 Sfmt 6581 E:\PUBLAW\PUBL276.107 APPS24 PsN: PUBL276
+116 STAT. 1932 PUBLIC LAW 107 –276—NOV. 2, 2002
+‘‘(B) which is a caucus or association of State or local
+officials,
+‘‘(C) which is an authorized committee (as defined in
+section 301(6) of the Federal Election Campaign Act of1971) of a candidate for Federal office,
+‘‘(D) which is a national committee (as defined in sec-
+tion 301(14) of the Federal Election Campaign Act of 1971)of a political party,
+‘‘(E) which is a United States House of Representatives
+or United States Senate campaign committee of a politicalparty committee,
+‘‘(F) which is required to report under the Federal
+Election Campaign Act of 1971 as a political committee(as defined in section 301(4) of such Act), or
+‘‘(G) to which section 527 applies for the taxable year
+solely by reason of subsection (f)(1) of such section.‘‘(4) D
+ISCRETIONARY EXCEPTION .—The Secretary may relieve
+any organization required under paragraph (2) to file aninformation return from filing such a return if the Secretarydetermines that such filing is not necessary to the efficientadministration of the internal revenue laws. ’’.
+(d) E
+FFECTIVE DATE.—The amendments made by this section
+shall take effect as if included in the amendments made by PublicLaw 106 –230.
+SEC. 4. NOTIFICATION OF INTERACTION OF REPORTING REQUIRE-
+MENTS.
+(a) I NGENERAL .—The Secretary of the Treasury, in consultation
+with the Federal Election Commission, shall publicize —
+(1) the effect of the amendments made by this Act, and(2) the interaction of requirements to file a notification
+or report under section 527 of the Internal Revenue Codeof 1986 and reports under the Federal Election Campaign Actof 1971.(b) I
+NFORMATION .—Information provided under subsection (a)
+shall be included in any appropriate form, instruction, notice, orother guidance issued to the public by the Secretary of the Treasuryor the Federal Election Commission regarding reporting require-ments of political organizations (as defined in section 527 of theInternal Revenue Code of 1986) or reporting requirements underthe Federal Election Campaign Act of 1971.
+SEC. 5. WAIVER OF FILING AMOUNTS.
+(a) W AIVER OF FILING AMOUNTS .—Section 527 of the Internal
+Revenue Code of 1986 is amended by adding at the end the fol-lowing:
+‘‘(k) A
+UTHORITY TOWAIVE.—The Secretary may waive all or
+any portion of the —
+‘‘(1) tax assessed on an organization by reason of the failure
+of the organization to comply with the requirements of sub-section (i), or
+‘‘(2) amount imposed under subsection (j) for a failure to
+comply with the requirements thereof,
+on a showing that such failure was due to reasonable cause andnot due to willful neglect. ’’.
+(b) E
+FFECTIVE DATE.—The amendment made by subsection (a)
+shall apply to any tax assessed or amount imposed after June30, 2000.26 USC 527 note.26 USC 527.Public
+information.26 USC 527 note.26 USC 6012
+note.
+VerDate 11-MAY-2000 15:41 Nov 06, 2002 Jkt 019139 PO 00276 Frm 00004 Fmt 6580 Sfmt 6581 E:\PUBLAW\PUBL276.107 APPS24 PsN: PUBL276
+116 STAT. 1933 PUBLIC LAW 107 –276—NOV. 2, 2002
+SEC. 6. MODIFICATIONS TO SECTION 527 ORGANIZATION DISCLOSURE
+PROVISIONS.
+(a) U NSEGREGATED FUNDS NOTTOAVOID TAX.—Paragraph (4)
+of section 527(i) of the Internal Revenue Code of 1986 (relatingto failure to notify) is amended by adding at the end the followingnew sentence: ‘‘For purposes of the preceding sentence, the term
+‘exempt function income ’ means any amount described in a subpara-
+graph of subsection (c)(3), whether or not segregated for use foran exempt function. ’’.
+(b) P
+ROCEDURES FOR ASSESSMENT AND COLLECTION OF
+AMOUNTS .—Paragraph (1) of section 527(j) of the Internal Revenue
+Code of 1986 (relating to required disclosure of expenditures andcontributions) is amended by adding at the end the following newsentence: ‘‘For purposes of subtitle F, the amount imposed by this
+paragraph shall be assessed and collected in the same manneras penalties imposed by section 6652(c). ’’.
+(c) D
+UPLICATE WRITTEN FILINGS NOTREQUIRED .—Subpara-
+graph (A) of section 527(i)(1) of the Internal Revenue Code of1986 is amended by striking ‘‘, electronically and in writing, ’’ and
+inserting ‘‘electronically ’’.
+(d) A
+PPLICATION OF FRAUD PENALTY .—Section 7207 of the
+Internal Revenue Code of 1986 (relating to fraudulent returns,statements, and other documents) is amended by striking ‘‘pursuant
+to subsection (b) of section 6047 or pursuant to subsection (d)of section 6104 ’’ and inserting ‘‘pursuant to section 6047(b), section
+6104(d), or subsection (i) or (j) of section 527 ’’.
+(e) C
+ONTENTS AND FILING OF REPORT .—
+(1) C ONTENTS .—Section 527(j)(3) of the Internal Revenue
+Code of 1986 (relating to contents of report) is amended —
+(A) by inserting ‘‘, date, and purpose ’’ after ‘‘The
+amount ’’ in subparagraph (A), and
+(B) by inserting ‘‘and date ’’ after ‘‘the amount ’’ in
+subparagraph (B).(2) E
+LECTRONIC FILING .—Section 527(j) of such Code is
+amended by adding at the end the following new paragraph:
+‘‘(7) E LECTRONIC FILING .—Any report required under para-
+graph (2) with respect to any calendar year shall be filedin electronic form if the organization has, or has reason toexpect to have, contributions exceeding $50,000 or expendituresexceeding $50,000 in such calendar year. ’’.
+(3) E
+LECTRONIC FILING AND ACCESS OF REQUIRED DISCLO -
+SURES .—Section 527 of such Code, as amended by section 5(a),
+is amended by redesignating subsection (k) as subsection (l)and by inserting after subsection (j) the following new sub-section:‘‘(k) P
+UBLIC AVAILABILITY OF NOTICES AND REPORTS .—
+‘‘(1) I N GENERAL .—The Secretary shall make any notice
+described in subsection (i)(1) or report described in subsection(j)(7) available for public inspection on the Internet not laterthan 48 hours after such notice or report has been filed (inaddition to such public availability as may be made undersection 6104(d)(7)).
+‘‘(2) A
+CCESS .—The Secretary shall make the entire database
+of notices and reports which are made available to the publicunder paragraph (1) searchable by the following items (to theextent the items are required to be included in the noticesand reports):Deadline.26 USC 7207.26 USC 527.
+VerDate 11-MAY-2000 15:41 Nov 06, 2002 Jkt 019139 PO 00276 Frm 00005 Fmt 6580 Sfmt 6581 E:\PUBLAW\PUBL276.107 APPS24 PsN: PUBL276
+116 STAT. 1934 PUBLIC LAW 107 –276—NOV. 2, 2002
+‘‘(A) Names, States, zip codes, custodians of records,
+directors, and general purposes of the organizations.
+‘‘(B) Entities related to the organizations.
+‘‘(C) Contributors to the organizations.
+‘‘(D) Employers of such contributors.
+‘‘(E) Recipients of expenditures by the organizations.
+‘‘(F) Ranges of contributions and expenditures.
+‘‘(G) Time periods of the notices and reports.
+Such database shall be downloadable. ’’.
+(f) C ONTENTS OF NOTICE .—Section 527(i)(3) of the Internal Rev-
+enue Code of 1986 (relating to contents of notice) is amendedby striking ‘‘and’’ at the end of subparagraph (D), by redesignating
+subparagraph (E) as subparagraph (F), and by inserting aftersubparagraph (D) the following new subparagraph:
+‘‘(E) whether the organization intends to claim an
+exemption from the requirements of subsection (j) or section6033, and ’’.
+(g) T
+IMING OF NOTICE IN CASE OF MATERIAL CHANGE .—
+(1) I N GENERAL .—Subparagraph (B) of section 527(i)(1) of
+the Internal Revenue Code of 1986 (relating to general notifica-tion requirement) is amended by inserting ‘‘or, in the case
+of any material change in the information required under para-graph (3), for the period beginning on the date on which thematerial change occurs and ending on the date on which suchnotice is given ’’ after ‘‘given ’’.
+(2) T
+IME TO GIVE NOTICE .—Section 527(i)(2) of the Internal
+Revenue Code of 1986 (relating to time to give notice) isamended by inserting ‘‘or, in the case of any material change
+in the information required under paragraph (3), not laterthan 30 days after such material change ’’ after ‘‘established ’’.
+(3) E
+FFECT OF FAILURE .—Paragraph (4) of section 527(i)
+of the Internal Revenue Code of 1986 (relating to effect offailure) is amended by inserting before the period at the endthe following: ‘‘or, in the case of a failure relating to a material
+change, by taking into account such income and deductionsonly during the period beginning on the date on which thematerial change occurs and ending on the date on which noticeis given under this subsection ’’.
+(h) E
+FFECTIVE DATES .—
+(1) S UBSECTIONS (a) AND (b).—The amendments made by
+subsections (a) and (b) shall apply to failures occurring onor after the date of the enactment of this Act.
+(2) S
+UBSECTION (c).—The amendments made by subsection
+(c) shall take effect as if included in the amendments madeby Public Law 106 –230.
+(3) S
+UBSECTION (d).—The amendment made by subsection
+(d) shall apply to reports and notices required to be filed onor after the date of the enactment of this Act.
+(4) S
+UBSECTIONS (e)(1) AND (f).—The amendments made
+by subsections (e)(1) and (f) shall apply to reports and noticesrequired to be filed more than 30 days after the date of theenactment of this Act.
+(5) S
+UBSECTIONS (e)(2) AND (e)(3).—The amendments made
+by subsections (e)(2) and (e)(3) shall apply to reports requiredto be filed on or after June 30, 2003.
+(6) S
+UBSECTION (g).—26 USC 527 note.26 USC 527 note.26 USC 7207
+note.26 USC 527 note.26 USC 527 note.Applicability.Deadline.26 USC 527.
+VerDate 11-MAY-2000 15:41 Nov 06, 2002 Jkt 019139 PO 00276 Frm 00006 Fmt 6580 Sfmt 6581 E:\PUBLAW\PUBL276.107 APPS24 PsN: PUBL276
+116 STAT. 1935 PUBLIC LAW 107 –276—NOV. 2, 2002
+LEGISLATIVE HISTORY —H.R. 5596:
+CONGRESSIONAL RECORD, Vol. 148 (2002):
+Oct. 16, considered and passed House.Oct. 17, considered and passed Senate.
+Æ(A) I N GENERAL .—The amendments made by subsection
+(g) shall apply to material changes on or after the dateof the enactment of this Act.
+(B) T
+RANSITION RULE .—In the case of a material change
+occurring during the 30-day period beginning on the dateof the enactment of this Act, a notice under section 527(i)of the Internal Revenue Code of 1986 (as amended bythis Act) shall not be required to be filed under suchsection before the later of —
+(i) 30 days after the date of such material change,
+or
+(ii) 45 days after the date of the enactment of
+this Act.
+SEC. 7. EFFECT OF AMENDMENTS ON EXISTING DISCLOSURES.
+Notices, reports, or returns that were required to be filed with
+the Secretary of the Treasury before the date of the enactmentof the amendments made by this Act and that were disclosedby the Secretary of the Treasury consistent with the law in effectat the time of disclosure shall remain subject on and after suchdate to the disclosure provisions of section 6104 of the InternalRevenue Code of 1986.
+Approved November 2, 2002.26 USC 6104
+note.
+VerDate 11-MAY-2000 15:41 Nov 06, 2002 Jkt 019139 PO 00276 Frm 00007 Fmt 6580 Sfmt 6580 E:\PUBLAW\PUBL276.107 APPS24 PsN: PUBL276

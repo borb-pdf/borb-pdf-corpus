@@ -1,0 +1,61 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0336981  November 17, 2025 1 / 18
+ 
+ OPEN ACCESS
+Citation: Ciaccio LA, Grisoni L, Nieswand S, 
+Pulvermüller F (2025) A database of words 
+and pictures for investigating phonological-
+semantic processing and interaction 
+in language processing: Validation and 
+application. PLoS One 20(11): e0336981. 
+https://doi.org/10.1371/journal.pone.0336981
+Editor: Jie Wang, Education University of Hong 
+Kong, HONG KONG
+Received:  June 12, 2025
+Accepted:  November 2, 2025
+Published: November 17, 2025
+Copyright:  © 2025 Ciaccio et al . This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : All materials, data, 
+and scripts for the analyses are freely available 
+at the link: https://osf.io/k64nh/ .
+Funding: This work was supported by the 
+European Union’s Horizon 2020 program 
+through the European Research Council’s RESEARCH ARTICLE
+A database of words and pictures for 
+investigating phonological-semantic processing 
+and interaction in language processing: 
+Validation and application
+Laura Anna Ciaccio1,2*, Luigi Grisoni1,3, Sabrina Nieswand1, 
+Friedemann Pulvermüller1,4,5,6
+1 Brain Language Laboratory, Department of Philosophy and Humanities, Freie Universität Berlin, 
+Germany, 2 Department of Brain and Behavioral Sciences, Università di Pavia, Italy, 3 Center for 
+Translational Neurophysiology of Speech and Communication, Istituto Italiano di Tecnologia, Ferrara, 
+Italy, 4 Cluster of Excellence “Matters of Activity. Image Space Material”, Humboldt Universität zu Berlin, 
+Germany, 5 Berlin School of Mind and Brain, Humboldt Universität zu Berlin, Berlin, Germany, 6 Einstein 
+Center for Neurosciences, Berlin, Germany 
+* laura.ciaccio@unipv.it
+Abstract 
+An increasing number of studies aim to directly compare aspects of linguistic pro -
+cessing in word production and comprehension using controlled experiments with 
+shared stimuli across modalities. However, the available resources allowing for such 
+investigations are scarce, particularly for languages other than English. To address 
+this gap, we present an open-source database of 151 German words and related 
+picture stimuli. The items are drawn from two well-investigated semantic categories 
+– animals and tools – and differ phonologically by either starting with a labial or a 
+coronal speech sound. The database includes human ratings for depictive accuracy, 
+familiarity, action relatedness, valence, arousal of the pictures, and familiarity, action 
+relatedness, valence, arousal, and imageability of the words. In a set of analyses, we 
+show that the ratings we collected have good reliability and external validity, and align 
+well with previously obtained data from lexical and pictorial databases. The database 
+is complemented with comprehensive information about phonetic/phonological, lexi -
+cal, morphological, and semantic properties of the words, as well as about luminosity 
+and visual complexity of the corresponding pictures. We finally present a matched 
+stimulus set obtained from the database, as a ready-to-use resource for psycho- 
+and neurolinguistic studies examining semantic and phonological processing along 
+with their interaction in language production and comprehension. The word-picture 
+database, together with the matched stimulus set, are freely available at https://osf.io/
+k64nh/ .

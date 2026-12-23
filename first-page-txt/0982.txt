@@ -1,0 +1,105 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 10 □ Draft □ Ok to Print
+AH XSL/XML Fileid: … 1099-lps/202612/a/xml/cycle05/source (Init. & Date) _______
+Page 1 of 2  12:36 - 19-Oct-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Form 
+1099 -LPS
+(December 2026)
+Long -Term Care Premiums Paid Statement
+Section references are to the Internal Revenue Code 
+unless otherwise noted.
+Future Developments
+For the latest information about developments related to 
+Form 1099-LPS and its instructions, such as legislation 
+enacted after they were published, go to IRS.gov/
+Form1099LPS .
+Y ou can get Pub. 1099, General Instructions for Certain 
+Information Returns, at IRS.gov/Pub1099 .
+Reminders
+In addition to these specific instructions, you should use 
+the current Pub. 1099. Those general instructions include 
+information about the following topics.
+•Who must file.
+•When and where to file.
+•Electronic reporting.
+•Corrected and void returns.
+•Statements to recipients.
+•T axpayer identification numbers (TINs).
+•Backup withholding.
+•Penalties.
+•Other general topics.
+Continuous-use revision. Use these instructions for tax 
+year 2026 and subsequent years until a superseding 
+revision is issued.
+E-filing returns. The T axpayer First Act of 2019 
+authorized the Department of the T reasury and the 
+IRS to issue regulations that reduce the 250-return 
+e-file threshold. T .D. 9972, published February 23, 
+2023, lowered the e-file threshold to 10 (calculated 
+by aggregating all information returns), effective for 
+information returns required to be filed on or after January 
+1, 2024. Go to IRS.gov/InfoReturn  for e-file options.
+Information Returns Intake System (IRIS). The IRS 
+has developed IRIS, an online portal for e-filing 
+information returns. Go to IRS.gov/IRIS  for more 
+information.
+Specific Instructions
+File Form 1099-LPS, Long-T erm Care Premiums Paid 
+Statement, to report premiums and charges paid for 
+certified long-term care insurance if you filed a long-term 
+care premium statement with a defined contribution plan 
+with respect to a policyholder’s request for qualified 
+long-term care distributions.
+Who Must File
+Issuers of certified long-term care insurance must file this 
+form to report the payments of premiums and charges of certified long-term care insurance if the issuer filed 
+a long-term care premium statement with a defined 
+contribution plan with respect to a policyholder's request 
+for qualified long-term care distributions.
+Qualified Long-Term Care Distributions
+Qualified long-term care distribution generally means 
+a distribution from a defined contribution plan to an 
+employee that is made during the tax year and does not 
+exceed, in the aggregate, the smallest of:
+•The amount paid by or assessed to the employee 
+during the tax year for or with respect to certified long-term 
+care insurance for the employee or the employee’s 
+spouse,
+•An amount equal to 10% of the present value of the 
+vested accrued benefit of the employee under the plan, or
+•The applicable reporting threshold amount (as adjusted 
+for inflation). For tax year 2026, the applicable reporting 
+threshold amount is $2,600. This amount is subject to 
+inflation adjustment in future years. For information on 
+any inflation adjustment for years after 2026, see IRS.gov/
+Form1099LPS .
+No distribution will be treated as a qualified long-term 
+care distribution unless a long-term care premium 
+statement with respect to the policyholder or insured has 
+been filed with the plan.
+Defined Contribution Plan
+For purposes of these instructions, defined contribution 
+plan means a:
+•Section 401(k) plan,
+•Section 403(a) annuity contract,
+•Section 403(b)(7) custodial account,
+•Section 403(b)(11) plan, or
+•Section 457(b) governmental plan.
+Certified Long-Term Care Insurance
+Certified long-term care insurance means:
+•A qualified long-term care insurance contract (as 
+defined in section 7702B(b)) covering qualified long-term 
+care services,
+•Coverage of the risk that an insured individual would 
+become a chronically ill individual (within the meaning of 
+section 101(g)(4)(B)) under a rider or other provision of 
+a life insurance contract that satisfies the requirements of 
+section 101(g)(3), or
+•Coverage of qualified long-term care services under 
+a rider or other provision of an insurance or annuity 
+contract that is treated as a separate contract under 
+section 7702B(e) and satisfies the requirements of section 
+7702B(g).
+Instructions for Form 1099-LPS (12-2026)  Catalog Number 96022M
+Jun 17, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

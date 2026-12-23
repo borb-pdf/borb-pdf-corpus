@@ -1,195 +1,118 @@
-import json
+import argparse
 import pathlib
 import shutil
 import typing
 
-SRC_DIR: pathlib.Path = pathlib.Path("/home/joris-schellekens/Code/borb-pdf-corpus/pdf")
+from process_existing_pdfs import (
+    DIGEST_DIR,
+    FIRST_PAGE_OPS_DIR,
+    FIRST_PAGE_PDF_DIR,
+    FIRST_PAGE_TXT_DIR,
+    PDF_DIR,
+    TXT_DIR,
+    get_digest,
+    process_file,
+)
 
-DIGEST_DIR: pathlib.Path = pathlib.Path(__file__).parent / "digest"
-FIRST_PAGE_PDF_DIR: pathlib.Path = pathlib.Path(__file__).parent / "first-page-pdf"
-FIRST_PAGE_TXT_DIR: pathlib.Path = pathlib.Path(__file__).parent / "first-page-txt"
-FIRST_PAGE_OPS_DIR: pathlib.Path = pathlib.Path(__file__).parent / "first-page-ops"
-PDF_DIR: pathlib.Path = pathlib.Path(__file__).parent / "pdf"
-TXT_DIR: pathlib.Path = pathlib.Path(__file__).parent / "txt"
-
-#
-# PRIVATE
-#
-
-
-def __get_digest(file: pathlib.Path) -> str:
-    import hashlib
-
-    hasher = hashlib.sha256()
-    with open(file, "rb") as f:
-        for chunk in iter(lambda: f.read(8192), b""):
-            hasher.update(chunk)
-    return hasher.hexdigest()
-
-
-def __store_text(src_file: pathlib.Path, dst_name: str) -> None:
-    from PyPDF2 import PdfReader
-
-    txt_in_pdf: str = ""
-    try:
-        reader = PdfReader(src_file)
-        txt_in_pdf = "\n".join(page.extract_text() or "" for page in reader.pages)
-    except:
-        pass
-    with open(TXT_DIR / dst_name, "w") as fh:
-        fh.write(txt_in_pdf)
-
-
-def __store_first_page_pdf(src_file: pathlib.Path, dst_name: str) -> None:
-    from PyPDF2 import PdfReader, PdfWriter
-
-    try:
-        reader = PdfReader(src_file)
-        writer = PdfWriter()
-        writer.add_page(reader.pages[0])
-        with open(FIRST_PAGE_PDF_DIR / dst_name, "wb") as f:
-            writer.write(f)
-    except:
-        pass
-
-
-def __store_first_page_txt(src_file: pathlib.Path, dst_name: str) -> None:
-    from PyPDF2 import PdfReader
-
-    txt_in_pdf: str = ""
-    try:
-        reader = PdfReader(src_file)
-        txt_in_pdf = reader.pages[0].extract_text()
-    except:
-        pass
-    with open(FIRST_PAGE_TXT_DIR / dst_name, "w") as fh:
-        fh.write(txt_in_pdf)
-
-
-def __store_first_page_ops(src_file: pathlib.Path, dst_name: str):
-
-    # define the output variable
-    out: typing.List[typing.Dict[str, typing.Any]] = []
-
-    # define inner function to pass to visitor
-    def visitor(
-        operator: bytes,
-        operands: list,
-        cm: list[float],
-        tm: list[float],
-    ) -> None:
-        if operator not in (b"Tj", b"TJ"):
-            return
-
-        text = (
-            operands[0]
-            if operator == b"Tj"
-            else b"".join(item for item in operands[0] if isinstance(item, bytes))
-        )
-
-        # tm = [a, b, c, d, e, f]
-        # e, f are the current text position.
-        x = tm[4]
-        y = tm[5]
-
-        out.append(
-            {
-                "operator": operator.decode(),
-                "text": text.decode(),
-                "x": x,
-                "y": y,
-                "cm": cm,
-                "tm": tm,
-            }
-        )
-
-    # read the file
-    from PyPDF2 import PdfReader
-
-    reader = PdfReader(src_file)
-
-    # process first page with the visitor
-    reader.pages[0].extract_text(
-        visitor_operand_before=visitor,
-    )
-
-    # IF the FIRST_PAGE_OPS_DIR does not exist yet
-    # THEN create it
-    if not FIRST_PAGE_OPS_DIR.exists():
-        FIRST_PAGE_OPS_DIR.mkdir()
-
-    # store
-    with open(FIRST_PAGE_OPS_DIR / dst_name, "w") as fh:
-        fh.write(json.dumps(out, indent=3, sort_keys=True))
-
+SRC_DIR: pathlib.Path = pathlib.Path.home() / "Downloads" / "new-pdfs"
 
 #
 # PUBLIC
 #
 
 
-def main():
+def main(src_dir: pathlib.Path = SRC_DIR) -> None:
 
-    # find all PDF file(s)
-    pdfs_to_do: typing.List[pathlib.Path] = []
-    if SRC_DIR.is_file():
-        pdfs_to_do += [SRC_DIR]
-    if SRC_DIR.is_dir():
-        pdfs_to_do += [x for x in SRC_DIR.iterdir()]
-    pdfs_to_do = [x for x in pdfs_to_do if x.suffix == ".pdf"]
-
-    # easy out
-    if len(pdfs_to_do) == 0:
+    # find all input PDFs, including PDFs in extracted ZIP subdirectories
+    src_dir = src_dir.expanduser().resolve()
+    if not src_dir.exists():
+        raise FileNotFoundError(f"Source does not exist: {src_dir}")
+    if src_dir == PDF_DIR.resolve() or PDF_DIR.resolve() in src_dir.parents:
+        raise ValueError("The source must be outside the corpus pdf directory.")
+    pdfs_to_do = sorted(
+        (
+            p
+            for p in ([src_dir] if src_dir.is_file() else src_dir.rglob("*"))
+            if p.is_file()
+            and p.suffix.lower() == ".pdf"
+            and PDF_DIR.resolve() not in p.resolve().parents
+        ),
+        key=lambda p: (p.name, str(p)),
+    )
+    if not pdfs_to_do:
+        print(f"No PDFs found in {src_dir}")
         return
 
-    # get all digests
-    pdf_digests: typing.List[str] = []
-    for digest_file in DIGEST_DIR.iterdir():
-        try:
-            with open(digest_file, "r") as fh:
-                pdf_digests += [fh.read()]
-        except:
-            pass
+    # create the destination directories if needed
+    PDF_DIR.mkdir(parents=True, exist_ok=True)
+    DIGEST_DIR.mkdir(parents=True, exist_ok=True)
+
+    # get the digests of the existing PDFs (including any missing digests)
+    pdf_digests: typing.Set[str] = set()
+    for pdf_file in PDF_DIR.glob("*.pdf"):
+        digest_file = DIGEST_DIR / f"{pdf_file.stem}.sha256"
+        digest = digest_file.read_text().strip() if digest_file.exists() else ""
+        pdf_digests.add(digest or get_digest(pdf_file))
+
+    # preserve the IDs of pre-numbered files, including those later in the batch
+    reserved_names: typing.Set[str] = {
+        p.name.lower()
+        for p in pdfs_to_do
+        if p.stem.isascii() and p.stem.isdecimal() and p.stem == f"{int(p.stem):04d}"
+    }
+
+    # do not reuse IDs with leftover fixtures, even if the PDF is missing
+    occupied_names: typing.Set[str] = {
+        f"{p.stem}.pdf"
+        for directory in (
+            PDF_DIR,
+            DIGEST_DIR,
+            TXT_DIR,
+            FIRST_PAGE_PDF_DIR,
+            FIRST_PAGE_TXT_DIR,
+            FIRST_PAGE_OPS_DIR,
+        )
+        if directory.exists()
+        for p in directory.iterdir()
+        if p.is_file()
+    }
 
     # process
     for pdf_file in pdfs_to_do:
-
-        # calculate digest
-        new_digest: str = __get_digest(pdf_file)
-
-        # IF the digest already exists
-        # THEN display warning AND continue
+        new_digest = get_digest(pdf_file)
         if new_digest in pdf_digests:
-            print(f"DUPLICATE {pdf_file.name}")
+            print(f"DUPLICATE {pdf_file}")
             continue
 
-        # determine the new filename
-        n: int = 0
-        while (PDF_DIR / f"{n:04d}.pdf").exists():
-            n += 1
+        # preserve pre-numbered filenames to keep provenance manifests valid
+        if pdf_file.name.lower() in reserved_names:
+            n: int = int(pdf_file.stem)
+            if f"{n:04d}.pdf" in occupied_names:
+                print(f"COLLISION {pdf_file}: ID {n:04d} already exists in the corpus")
+                continue
+        else:
+            n = 0
+            while f"{n:04d}.pdf" in occupied_names or f"{n:04d}.pdf" in reserved_names:
+                n += 1
 
-        # store digest
-        print(f"Processing {pdf_file}:")
-        print(f"\tdigest          : {n:04d}.sha256")
-        with open(DIGEST_DIR / f"{n:04d}.sha256", "w") as fh:
-            fh.write(new_digest)
+        # copy the PDF without modifying the source
+        destination = PDF_DIR / f"{n:04d}.pdf"
+        print(f"Importing {pdf_file} as {destination.name}")
+        shutil.copyfile(pdf_file, destination)
+        pdf_digests.add(new_digest)
+        occupied_names.add(destination.name)
 
-        # store PDF
-        print(f"\tcopy            : {n:04d}.pdf")
-        shutil.copy(pdf_file, PDF_DIR / f"{n:04d}.pdf")
-
-        # store txt
-        print(f"\ttext            : {n:04d}.txt")
-        __store_text(src_file=pdf_file, dst_name=f"{n:04d}.txt")
-
-        # store first-page-pdf
-        print(f"\tfirst-page-pdf  : {n:04d}.pdf")
-        __store_first_page_pdf(src_file=pdf_file, dst_name=f"{n:04d}.pdf")
-
-        # store first-page-txt
-        print(f"\tfirst-page-ops  : {n:04d}.pdf")
-        __store_first_page_ops(src_file=pdf_file, dst_name=f"{n:04d}.txt")
+        # generate the same fixtures as the corpus repair script
+        process_file(pdf_file=destination)
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description="Import PDFs into the corpus.")
+    parser.add_argument(
+        "source",
+        nargs="?",
+        type=pathlib.Path,
+        default=SRC_DIR,
+        help="PDF file or directory of PDFs (default: ~/Downloads/new-pdfs)",
+    )
+    main(src_dir=parser.parse_args().source)

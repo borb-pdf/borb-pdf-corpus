@@ -1,0 +1,118 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 9.5 Draft  Ok to Print
+AH XSL/XML Fileid: … ns/I8937/201712/A/XML/Cycle03/source (Init. & Date) _______
+Page 1 of 2  6:57 - 31-Aug-2017
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Form 8937
+(Rev. December 2017)
+Report of Organizational Actions Affecting Basis of Securities
+Department of the Treasury
+Internal Revenue Service
+Section references are to the Internal Revenue Code unless 
+otherwise noted.
+Future Developments
+For the latest information about developments related to 
+Form 8937 and its instructions, such as legislation enacted 
+after they were published, go to IRS.gov/Form8937 .
+General Instructions
+Who Must File
+File Form 8937 if you are an issuer of a specified security that 
+takes an organizational action that affects the basis of that 
+security. A specified security is:
+Any share of stock in an entity organized as, or treated for 
+federal tax purposes as, a corporation;
+Any interest treated as stock, including, for example, an 
+American Depositary Receipt;
+An option, warrant, or stock right described in Regulations 
+section 1.6045-1(m)(2);
+A securities futures contract; or
+A debt instrument (other than a debt instrument subject to 
+section 1272(a)(6) or a short-term obligation).
+File Form 8937 when an organizational action affects the 
+basis of holders of a security or holders of a class of the 
+security. For example, you must file Form 8937 if you make a 
+nontaxable cash distribution to shareholders or if you make a 
+nontaxable stock distribution to shareholders, including a 
+stock split. In addition, if a conversion rate adjustment on a 
+convertible debt instrument results in a distribution under 
+section 305(c) (for example, because of a cash distribution to 
+shareholders), you must file Form 8937 if the adjustment 
+occurs after December 31, 2015. Do not file Form 8937 if you 
+distribute stock to someone exercising a previously granted 
+right to purchase stock. While this action bears on the basis 
+of the stock being distributed, it does not affect the basis of 
+stock held by others. You must instead report the basis of the 
+stock being distributed when you purchase back or transfer 
+custody of the stock. You do not need to file Form 8937 for 
+an initial public offering or an issuance of a debt instrument. 
+However, you may need to file Form 8937 for an issuance of 
+a debt instrument in a recapitalization, including a 
+recapitalization resulting from a significant modification or a 
+bankruptcy reorganization.
+Do not report a distribution on Form 8937 if the distribution 
+is reportable as a dividend on Form 1099-DIV.
+The requirement to file Form 8937 applies to both 
+domestic and foreign issuers of securities if the security is 
+owned by U.S. taxpayers, either directly or as a depositary 
+receipt.
+This filing requirement applies to organizational actions 
+occurring after 2010 for a specified security as follows.
+Organizational actions occurring after 2010 affecting stock 
+other than regulated investment company stock.
+Organizational actions occurring after 2011 affecting 
+regulated investment company stock.
+Organizational actions occurring after 2013 affecting 
+options, warrants, or stock rights.Organizational actions occurring after 2013 affecting 
+securities futures contracts.
+Organizational actions occurring after 2013 affecting fixed 
+yield, fixed term debt instruments described in Regulations 
+section 1.6045-1(n)(2)(i) (other than debt instruments 
+described in Regulations section 1.6045-1(n)(2)(ii)).
+Organizational actions occurring after 2015 affecting debt 
+instruments described in Regulations section 1.6045-1(n)(3) 
+(for example, a variable rate debt instrument, a contingent 
+payment debt instrument, a convertible debt instrument, a 
+payment-in-kind debt instrument, or an inflation-indexed debt 
+instrument).
+Exceptions
+Public reporting.  You are not required to file Form 8937 
+with the IRS if, by the due date, you post a completed and 
+signed Form 8937 in a readily accessible format in an area of 
+your primary public website dedicated to this purpose and 
+you keep it accessible to the public on this website or the 
+primary website of any successor organization for 10 years. 
+You may electronically sign the Form 8937 that is posted to 
+your website as long as you identify the individual who is 
+signing the penalties of perjury declaration.
+Exempt recipients.  No reporting is required if you 
+determine that all the holders of the security are exempt 
+recipients, including C corporations, charitable organizations, 
+foreign holders, IRAs, Archer MSAs, health savings accounts 
+(HSAs), the United States, a state, or political subdivisions, 
+as defined in Regulations section 1.6045B-1(b)(5).
+Certain money market funds.  No reporting is required by 
+a regulated investment company (RIC) that can hold itself out 
+as a money market fund under Rule 2a-7 under the 
+Investment Company Act of 1940.
+Special Rules
+S corporations. If an S corporation reports the effect of any 
+organizational action affecting the basis of its stock on a 
+Schedule K-1 (Form 1120S) timely filed for each shareholder 
+and timely gives a copy to all proper parties, no Form 8937 is 
+required to be filed with regard to that organizational action.
+Certain RICs and REITs. A regulated investment company 
+(RIC) or a real estate investment trust (REIT) that reports 
+undistributed capital gains to shareholders on Form 2439 can 
+satisfy the organizational action reporting requirements for 
+those undistributed gains if the RIC or REIT timely files and 
+gives Form 2439 to all proper parties for the organizational 
+action. RICs, REITs, and brokers holding custody of RIC and 
+REIT stock must then adjust basis in accordance with the 
+information reported on Form 2439.
+When To File
+Form 8937 must be filed with the IRS on or before the 45th 
+day following the organizational action or, if earlier, January 
+15 of the year following the calendar year of the 
+organizational action. You may file the return before the 
+organizational action if the quantitative effect on basis is 
+Aug 31, 2017 Cat. No. 57457H

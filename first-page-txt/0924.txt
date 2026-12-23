@@ -1,0 +1,64 @@
+PLOS ONE | https://doi.org/10.1371/journal.pone.0318804  February 13, 2025 1 / 16
+ 
+ OPEN ACCESS
+Citation: He B, Wang J, Wang Y  (2025) 
+Research on quantitative assessment of 
+translation quality from the perspective of 
+phraseology. PLoS ONE 20(2): e0318804. 
+https://doi.org/10.1371/journal.pone.0318804
+Editor: Dragana Bozic Lenard, Faculty of 
+Electrical Engineering, Computer Science and 
+Information Technology Osijek, CROATIA
+Received:  September 23, 2024
+Accepted:  January 21, 2025
+Published: February 13, 2025
+Copyright:  © 2025 He et al. This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : All relevant 
+data are within the article and its Supporting 
+information  files.
+Funding: This work was supported by the 
+Postgraduate Research & Practice Innovation 
+Program of Jiangsu Province (KYCX24_3704) 
+to Bojia He and The National Social Science 
+Fund of China (24AYY019) to Jinquan Wang.RESEARCH ARTICLE
+Research on quantitative assessment of 
+translation quality from the perspective of 
+phraseology
+Bojia He1, Jinquan Wang1*, Yizhe Wang2
+1 College of International Studies, Y angzhou University, Y angzhou, Jiangsu, China, 2 Department of 
+Computer Science, Rice University, Houston, Texas, United States of America 
+* bfsuwjq@163.com
+Abstract 
+Supported by the relevant theories of phraseology, this study examined the translation 
+quality of three genres of explanatory, argumentative, and narrative essays at the phrase 
+level and aimed to construct a translation quality assessment model. In this study, a total 
+of six variables were extracted from both linguistic form and linguistic meaning in strict 
+accordance with the phrase screening criteria, among which the linguistic form features 
+contained a 2-4 gram match degree and the linguistic meaning features contained a part-
+of-speech tagged 2-4 gram match degree. The results showed that, first, bigram-related 
+variables were the strongest predictors of translation scores for the three genres. The 
+trigram-related variables were slightly weaker, and the fourgram-related variables were 
+the lowest. The bigram match degree had the highest correlation coefficient of .752** with 
+explanatory text translation scores. Second, all translation quality assessment models of 
+the three genres fit well, with the highest correlation coefficient for the explanatory text 
+model, R = 0.820, R2 = 0.673, followed by argumentative text, and the lowest for narrative 
+text. This study realized the automatic assessment of the meaning and form of translations 
+of different genres, which had certain theoretical and practical significance.
+Introduction
+Psycholinguistics research has found that phrases are the principal units of language storage 
+and extraction. When people reflect and express themselves, they always use phrases as the 
+carriers of meaning construction to form their ideas and export their words. Sinclair believed 
+that meaning units were the embodiment of the co-option of grammar and lexical relations. 
+Phraseological research based on corpus has found that “meaning units mostly appear in the 
+form of phrases, and meaning is embodied in phrases formed by the co-option of multiple 
+words and grammatical structures” [ 1]. From the viewpoint of phraseology, translation can be 
+regarded as a product of the co-option of the original language meaning and the lexical and 
+grammatical meanings of the translated language and their constituent meanings. Transla -
+tion quality assessment is a core thesis in translation research, which has received extensive 
+attention from translation theorists all over the world. Existing studies on translation quality 
+assessment are dominated by qualitative assessment, and quantitative studies are rare. From 

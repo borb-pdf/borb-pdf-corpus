@@ -1,0 +1,63 @@
+PLOS ONE | https://doi.org/10.1371/journal.pone.0320490  March 28, 2025 1 / 14
+ 
+ OPEN ACCESS
+Citation: Tian X (2025) Translators as 
+mediators to mend the psychological gap 
+between source text and target text: A corpus-
+based study on the Chinese English translation 
+of modal verbs in the Chinese Report on the 
+Work of the Government (2000–2022). PLoS 
+ONE 20(3): e0320490. https://doi.org/10.1371/
+journal.pone.0320490
+Editor: Michal Ptaszynski, Kitami Institute of 
+Technology, JAPAN
+Received:  October 28, 2024
+Accepted:  February 17, 2025
+Published: March 28, 2025
+Peer Review History: PLOS recognizes the 
+benefits of transparency in the peer review 
+process; therefore, we enable the publication 
+of all of the content of peer review and 
+author responses alongside final, published 
+articles. The editorial history of this article is 
+available here: https://doi.org/10.1371/journal.
+pone.0320490
+Copyright:  © 2025 Xujun Tian. This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.RESEARCH ARTICLE
+Translators as mediators to mend the 
+psychological gap between source text and 
+target text: A corpus-based study on the 
+Chinese English translation of modal verbs 
+in the Chinese Report on the Work of the 
+Government (2000–2022)
+Xujun Tian *
+School of Foreign Languages, Shanghai Lixin University of Accounting and Finance, Shanghai, China 
+* 20230010@lixin.edu.cn
+Abstract 
+This study examines the role of translators as mediators in bridging the psychological gap 
+between source text (ST) and target text (TT) through a corpus-based analysis of Chinese 
+English translation of modal verbs in the Chinese Report on the Work of the Government 
+from 2000 to 2022. The research reveals that translators frequently modulate high-value 
+Chinese modals into medium or low-value English equivalents. This strategic modula -
+tion, along with the use of explicitation and implicitation, reflects the translators’ efforts 
+to balance source text fidelity with target text acceptability. The findings underscore the 
+translators’ role in adapting authoritative Chinese political discourse to align with expecta -
+tions of the international audiences, thereby facilitating effective cross-cultural communica -
+tion. This study contributes to translation studies by providing insights into the translation 
+of modality in political texts and emphasizing the critical role of translators in mediating 
+linguistic and cultural differences.
+Introduction
+The field of translation studies has evolved significantly over the past few decades, empha -
+sizing not only linguistic fidelity but also the nuances of psychological distance between the 
+source text (ST) and target text (TT) [ 1]. This shift in focus recognizes the translator’s dual 
+role as both a linguistic converter and a mediator of meaning [ 2]. Particularly, in political and 
+official discourse, such as the Chinese Report on the Work of the Government (here in after as 
+RWG), the translator’s role becomes even more critical. As suggested by Hu and Tian [ 3], such 
+documents are not merely informative texts but are vehicles for conveying policies, intentions, 
+and national ethos. As argued by House [ 4], it is a challenge that requires both skill and deep 
+understanding to ensure that the translation resonates with the target audience while main -
+taining the original context.

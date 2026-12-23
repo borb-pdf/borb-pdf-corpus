@@ -1,0 +1,117 @@
+116 STAT. 715 PUBLIC LAW 107–195—JUNE 19, 2002
+Public Law 107–195
+107th Congress
+An Act
+To eliminate the deadlines for spectrum auctions of spectrum previously allocated
+to television broadcasting.
+Be it enacted by the Senate and House of Representatives of
+the United States of America in Congress assembled ,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the ‘‘Auction Reform Act of 2002’’.
+SEC. 2. FINDINGS.
+Congress finds the following:
+(1) Circumstances in the telecommunications market have
+changed dramatically since the auctioning of spectrum in the700 megahertz band was originally mandated by Congress in1997, raising serious questions as to whether the original dead-lines, or the subsequent revision of the deadlines, are consistentwith sound telecommunications policy and spectrum manage-ment principles.
+(2) No comprehensive plan yet exists for allocating addi-
+tional spectrum for third-generation wireless and otheradvanced communications services. The Federal Communica-tions Commission should have the flexibility to auction fre-quencies in the 700 megahertz band for such purposes.
+(3) The study being conducted by the National Tele-
+communications and Information Administration in consulta-tion with the Department of Defense to determine whetherthe Department of Defense can share or relinquish additionalspectrum for third generation wireless and other advancedcommunications services will not be completed until after theJune 19th auction date for the upper 700 megahertz band,and long after the applications must be filed to participatein the auction, thereby creating further uncertainty as towhether the frequencies in the 700 megahertz band will beput to their highest and best use for the benefit of consumers.
+(4) The Federal Communications Commission is also in
+the process of determining how to resolve the interferenceproblems that exist in the 800 megahertz band, especially forpublic safety. One option being considered for the 800 mega-hertz band would involve the 700 megahertz band. TheCommission should not hold the 700 megahertz auction beforethe 800 megahertz interference issues are resolved or a tenableplan has been conceived.
+(5) The 700 megahertz band is currently occupied by tele-
+vision broadcasters, and will be so until the transfer to digitaltelevision is completed. This situation creates a tremendous47 USC 309 note.47 USC 609 note.Auction Reform
+Act of 2002.June 19, 2002
+[H.R. 4560]
+VerDate 11-MAY-2000 00:43 Jun 26, 2002 Jkt 099139 PO 00195 Frm 00001 Fmt 6580 Sfmt 6581 E:\PUBLAW\PUBL195.107 apps27 PsN: PUBL195
+116 STAT. 716 PUBLIC LAW 107 –195—JUNE 19, 2002
+amount of uncertainty concerning when the spectrum will be
+available and reduces the value placed on the spectrum bypotential bidders. The encumbrance of the 700 megahertz bandreduces both the amount of money that the auction wouldbe likely to produce and the probability that the spectrumwould be purchased by the entities that valued the spectrumthe most and would put the spectrum to its most productiveuse.
+(6) The Commission ’s rules governing voluntary mecha-
+nisms for vacating the 700 megahertz band by broadcaststations —
+(A) produced no certainty that the band would be avail-
+able for advanced mobile communications services, publicsafety operations, or other wireless services any earlierthan the existing statutory framework provides; and
+(B) should advance the transition of digital television
+and must not result in the unjust enrichment of any incum-bent licensee.
+SEC. 3. ELIMINATION OF STATUTORY DEADLINES FOR SPECTRUM AUC-
+TIONS.
+(a) FCC T ODETERMINE TIMING OF AUCTIONS .—Section 309(j)
+of the Communications Act of 1934 (47 U.S.C. 309(j)) is amendedby adding at the end the following new paragraph:
+‘‘(15) C
+OMMISSION TO DETERMINE TIMING OF AUCTIONS .—
+‘‘(A) C OMMISSION AUTHORITY .—Subject to the provi-
+sions of this subsection (including paragraph (11)), butnotwithstanding any other provision of law, the Commis-sion shall determine the timing of and deadlines for theconduct of competitive bidding under this subsection,including the timing of and deadlines for qualifying forbidding; conducting auctions; collecting, depositing, andreporting revenues; and completing licensing processes andassigning licenses.
+‘‘(B) T
+ERMINATION OF PORTIONS OF AUCTIONS 31 AND
+44.—Except as provided in subparagraph (C), the Commis-
+sion shall not commence or conduct auctions 31 and 44on June 19, 2002, as specified in the public notices ofMarch 19, 2002, and March 20, 2002 (DA 02 –659 and
+DA 02 –563).
+‘‘(C) E
+XCEPTION .—
+‘‘(i) B LOCKS EXCEPTED .—Subparagraph (B) shall
+not apply to the auction of —
+‘‘(I) the C-block of licenses on the bands of
+frequencies located at 710 –716 megahertz, and
+740–746 megahertz; or
+‘‘(II) the D-block of licenses on the bands of
+frequencies located at 716 –722 megahertz.
+‘‘(ii) E LIGIBLE BIDDERS .—The entities that shall be
+eligible to bid in the auction of the C-block and D-block licenses described in clause (i) shall be thoseentities that were qualified entities, and that submittedapplications to participate in auction 44, by May 8,2002, as part of the original auction 44 short formfiling deadline.
+‘‘(iii) A
+UCTION DEADLINES FOR EXCEPTED BLOCKS .—
+Notwithstanding subparagraph (B), the auction of the
+VerDate 11-MAY-2000 16:48 Jun 21, 2002 Jkt 099139 PO 00195 Frm 00002 Fmt 6580 Sfmt 6581 E:\PUBLAW\PUBL195.107 APPS31 PsN: PUBL195
+116 STAT. 717 PUBLIC LAW 107 –195—JUNE 19, 2002
+C-block and D-block licenses described in clause (i)
+shall be commenced no earlier than August 19, 2002,and no later than September 19, 2002, and the proceedsof such auction shall be deposited in accordance withparagraph (8) not later than December 31, 2002.
+‘‘(iv) R
+EPORT .—Within one year after the date of
+enactment of this paragraph, the Commission shallsubmit a report to Congress —
+‘‘(I) specifying when the Commission intends
+to reschedule auctions 31 and 44 (other than theblocks excepted by clause (i)); and
+‘‘(II) describing the progress made by the
+Commission in the digital television transition andin the assignment and allocation of additional spec-trum for advanced mobile communications servicesthat warrants the scheduling of such auctions.
+‘‘(D) R
+ETURN OF PAYMENTS .—Within one month after
+the date of enactment of this paragraph, the Commissionshall return to the bidders for licenses in the A-block,B-block, and E-block of auction 44 the full amount of allupfront payments made by such bidders for such licenses. ’’.
+(b) C
+ONFORMING AMENDMENTS .—
+(1) C OMMUNICATIONS ACT OF 1934 .—Section 309(j)(14)(C)(ii)
+of the Communications Act of 1934 (47 U.S.C. 309(j)(14)(C)(ii))is amended by striking the second sentence.
+(2) B
+ALANCED BUDGET ACT OF 1997 .—Section 3007 of the
+Balanced Budget Act of 1997 (111 Stat. 269) is repealed.
+(3) C ONSOLIDATED APPROPRIATIONS ACT .—Paragraphs (2)
+and (3) of section 213(a) of H.R. 3425 of the 106th Congress,as enacted into law by section 1000(a)(5) of An Act makingconsolidated appropriations for the fiscal year ending Sep-tember 30, 2000, and for other purposes (Public Law 106 –
+113; 113 Stat. 1501A –295), are repealed.
+SEC. 4. COMPLIANCE WITH AUCTION AUTHORITY.
+The Federal Communications Commission shall conduct
+rescheduled auctions 31 and 44 prior to the expiration of the auctionauthority under section 309(j)(11) of the Communications Act of1934 (47 U.S.C. 309(j)(11)).
+SEC. 5. PRESERVATION OF BROADCASTER OBLIGATIONS.
+Nothing in this Act shall be construed to relieve television
+broadcast station licensees of the obligation to complete the digitaltelevision service conversion as required by section 309(j)(14) ofthe Communications Act of 1934 (47 U.S.C. 309(j)(14)).
+SEC. 6. INTERFERENCE PROTECTION.
+(a) I NTERFERENCE WAIVERS .—In granting a request by a tele-
+vision broadcast station licensee assigned to any of channels 52 –
+69 to utilize any channel of channels 2 –51 that is assigned for
+digital broadcasting in order to continue analog broadcasting duringthe transition to digital broadcasting, the Federal CommunicationsCommission may not, either at the time of the grant or thereafter,waive or otherwise reduce —
+(1) the spacing requirements provided for analog broad-
+casting licensees within channels 2 –51 as required by section
+73.610 of the Commission ’s rules (and the table contained
+therein) (47 CFR 73.610), or47 USC 337 note.47 USC 309 note.47 USC 309 note.47 USC 337 note.47 USC 309 note.
+VerDate 11-MAY-2000 16:48 Jun 21, 2002 Jkt 099139 PO 00195 Frm 00003 Fmt 6580 Sfmt 6581 E:\PUBLAW\PUBL195.107 APPS31 PsN: PUBL195
+116 STAT. 718 PUBLIC LAW 107 –195—JUNE 19, 2002
+LEGISLATIVE HISTORY —H.R. 4560:
+HOUSE REPORTS: No. 107 –443 (Comm. on Energy and Commerce).
+CONGRESSIONAL RECORD, Vol. 148 (2002):
+May 7, considered and passed House.June 18, considered and passed Senate, amended. House concurred in Senate
+amendment.
+Æ(2) the interference standards provided for digital broad-
+casting licensees within channels 2 –51 as required by sections
+73.622 and 73.623 of such rules (47 CFR 73.622, 73.623),
+if such waiver or reduction will result in any degradation in orloss of service, or an increased level of interference, to any televisionhousehold except as the Commission ’s rules would otherwise
+expressly permit, exclusive of any waivers previously granted.
+(b) E
+XCEPTION FOR PUBLIC SAFETY CHANNEL CLEARING .—The
+restrictions in subsection (a) shall not apply to a station licenseethat is seeking authority (either by waiver or otherwise) to vacatethe frequencies that constitute television channel 63, 64, 68, or69 in order to make such frequencies available for public safetypurposes pursuant to the provisions of section 337 of the Commu-nications Act of 1934 (47 U.S.C. 337).
+Approved June 19, 2002.
+VerDate 11-MAY-2000 16:48 Jun 21, 2002 Jkt 099139 PO 00195 Frm 00004 Fmt 6580 Sfmt 6580 E:\PUBLAW\PUBL195.107 APPS31 PsN: PUBL195

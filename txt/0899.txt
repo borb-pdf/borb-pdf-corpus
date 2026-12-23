@@ -1,0 +1,599 @@
+RESEA RCH ARTICL E
+Providing longer post-fledging periods
+increases offspring survival attheexpense of
+future fecundity
+David LoÂpez-Idia Âquez1,2*,Pablo Vergara1²,Juan Antonio Fargallo1,JesuÂsMartõ Ânez-
+Padilla3
+1Department ofEvolutionary Ecology, Museo Nacional deCiencias Naturales, Madrid, Spain, 2Department
+ofEcology, Universidad Comp lutense deMadrid, Spain, 3Research Unit ofBiodiversity (OU, CSIC, PA),
+Oviedo Univers ity,Mieres, Spain
+²Deceas ed.
+*davididi aquez@gmail .com
+Abstract
+The cost ofreproduction isakeyconcept inlife-history trade-offs. However, ourunderstand-
+ingofthereproductive costs isbiased towards measures ofreproductive effort obtained
+before offspring independence. During thepost-fledgin gdependence period (PFDP), itis
+well known thatparents feed andprotect their offspring. However, theeffort devoted to
+thisreproductive activity hasnever been considered inthecontext ofofthecosts ofrepro-
+duction. Moreover, thepotential fitness benefits andcosts foroffspring andparents,
+respectively, oftheduration ofthePFDP arelargely unknown. Weestimated theduration
+ofthePFDP over 5years using wild common kestrels (Falco tinnunculus) andstudied its
+association with survival probability andfuture parental reproductive performance. Our
+results show thatlonger PFDPs increase thesurvival probability offledglings, probably due
+tothebenefits obtained from parental care. Inaddition, wefound thatproviding longer
+PFDPs was associated with reduced clutch sizes butnotthenumber offledglings inthe
+subsequent breeding season inmales. Wesuggest thatincreased parental expenditures
+onoffspring during thePFDP may represent apotential cost ofreproduction inbreeding
+males.
+Introduction
+Life history theory posits that since resources arelimited, thedifferent strategies orlife-history
+traits may bebound together through trade-offs, whose balance determines individual fitness
+[1].The effect ofcurrent onfuture reproduction isoneofthebest studied trade-offs across dif-
+ferent taxa [2±7]. Life-history trade-offs aremediated bythecosts incurred from simulta-
+neously producing and maintaining different traits [3,4,8±10]. Particularly, thecost of
+reproduction implies that increasing current reproductive effort willreduce future reproduc-
+tion orsurvival [1].Given thecosts ofparental care [11], adult breeders may besubject to
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02031 52 September 10,2018 1/13a1111111111
+a1111111111
+a1111111111
+a1111111111
+a1111111111
+OPEN ACCESS
+Citation: LoÂpez-Idia Âquez D,Vergara P,Fargallo JA,
+MartõÂnez-Padilla J(2018) Providing longer post-
+fledging periods increases offspring survival atthe
+expense offuture fecundity. PLoS ONE13(9):
+e0203152. https://d oi.org/10.1371/j ournal.
+pone.020315 2
+Editor: Charles R.Brown, Univers ityofTulsa,
+UNITED STATES
+Received: February 14,2018
+Accepted: August 15,2018
+Published: Septembe r10,2018
+Copyright: ©2018 LoÂpez-Idia Âquez etal.Thisisan
+open access article distributed under theterms of
+theCreative Commons Attributio nLicense, which
+permits unrestricte duse,distribu tion,and
+reproduction inanymedium, provided theoriginal
+author andsource arecredited.
+Data Availabilit yStatement: Allrelevant dataare
+deposited atURI:http://hdl.ha ndle.net/10261/
+169111; DOI:http://dx.doi .org/10.203 50/
+digitalCSIC /8561.
+Funding: Thelong-term monitoring associated to
+thisstudy wasfunded byprojects CGL2004-
+04479/BOS ,CGL2007- 61395/BOS, CGL2010-
+15726/BOS andCGL2015-70 639-P from the
+Ministerio deEconomõ ÂayCompetitiv idad. The
+funders hadnoroleinstudy design, datacollection
+reduced survival prospects ortolower reproduction infuture breeding attempts [12,13]. How-
+ever, ourunderstanding oftheinfluence ofparental care and their associated costs isbased
+almost entirely onobservations and experiments made onparental expenditure during the
+pre-nesting and nesting stages [3,4,10,14]. This isparticularly relevant inbirds, ataxonomic
+group that hasbeen widely used tobuild thelife-history theory. Birds exhibit parental care
+after thenesting stage and yet,parental expenditure during thisphase hasrarely been consid-
+ered inresearch onthecosts ofreproduction and lifehistory. Inbirds, theperiod during
+which thefledglings become independent isacrucial stage that may greatly determine off-
+spring fitness [15]. Itdemands aconsiderable amount ofparental resources [13] and shows
+variable duration among species and individuals [15,16]. However, weknow rather little about
+thepotential cost forparents ofaprolonged stage ofparental care during thepost-fledging
+dependence period (PFDP).
+During thePFDP, fledglings obtain direct benefits from their parents interms offood [16],
+nutritional status improvement [17,18], competitive capacity [19] oracquiring foraging and
+flying skills [20±25], potentially improving survival prospects [17,26]. While very fewand
+recent examples confirm that higher parental expenditure results inalonger PFDP [16,27], the
+potential reproductive cost ofextended parental care paid later inlifehasbeen scarcely
+explored [13].
+Theoretically, aparent-offspring conflict emerges because each offspring within afamily
+demands greater parental investment since itismore related toitself than toitssiblings, while
+genetic similarity between parents and alloffspring does notdiffer [28,29]. This differential
+within-brood allocation during thePFDP hasbeen associated with phenotypic traits, such as
+melanin-pigmented plumage traits, sexand age[16,27]. These differences canarise duetodif-
+ferential parental investment according totheexpected fitness return ofeach fledgling [30].
+Forexample, parents caninvest more inthedispersing sexwhen there islimited resource
+availability inorder toavoid future competition [31]. Thus, inlight oftheparent-offspring
+conflict, itwould beexpected that anincreased parental expenditure during thePFDP will
+increase survival prospects ofoffspring, butalso impose areproductive cost tobreeders paid
+through reduced survival and/or future reproduction.
+Inthisstudy, weexplored thefitness consequences ofthelength ofthePFDP of315fledg-
+lings ofCommon Kestrels (Falcotiuusucslsm) over 5years. Wealso explore thepotential fit-
+ness costs ofthelength ofthePFDP onparents inthesubsequent breeding season. The
+duration ofthePFDP isvariable inkestrels [10,19] and webase ourpredictions ontheidea
+that PFDP iscostly forbreeding parents. Wetherefore predict that 1)parents raising offspring
+with longer PFDPs willpayafitness cost, either inreproduction orsurvival and 2)longer
+PFDPs willincrease survival rates offledglings.
+Methods
+Ethics statement
+Alllicences legally required tostudy, capture and handle kestrels were provided bythe
+Regional Government ofCastilla yLeoÂn(Ref:20171570001099 3),where ourpopulation is
+located. Inaddition, weheld allthenecessary licenses forcapturing kestrels approved bythe
+bioethical committee ofourresearch institute, Museo Nacional deCiencias Naturales (CSIC).
+Blood samples were taken following standard procedures aspreviously described inourkestrel
+population. During capture, handling orbleeding, wenever observed anyadverse effect either
+inadults orinoffspring. Finally, fieldwork wasconducted onprivate land under thepermis-
+sion oftheowners, theFinat Family.
+Post-fle dgling consequen cesforparents andoffspring
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02031 52 September 10,2018 2/13andanalysis, decision topublish orpreparation of
+themanuscript.
+Competing interests :Theauthors have declared
+thatnocompeting interests exist.
+Study species
+The Common Kestrel isamedium-sized diurnal raptor that exhibits amarked sexual dimor-
+phism inbody sizeand plumage colouration [32±34]. Atthebeginning ofthebreeding season,
+males perform courtship feedings increasing their hunting effort bytwo-fold ormore [32,35].
+The time that these courtship feedings begin hasastrong influence onthetime that females
+start laying eggs, eggquality, and clutch size[32,36±38]. Food provisioning during thebreed-
+ingseason isdone nearly exclusively bymales [19,32,39,40], while females mainly incubate the
+eggs [32]. Male food provisioning ismaintained throughout nearly theentire breeding season
+until thesecond half ofthenestling stage when females begin hunting, supporting males in
+feeding thebrood [32]. Fledgling plumage issimilar tofemales, displaying avariable propor-
+tion ofgrey colouration ontherump, atrait that hasbeen described asanindex ofquality and
+that isassociated with theduration ofthePFDP [19,41].
+General procedures
+The study wasconducted from 2005 to2017 intheCampo AzaÂlvaro region, aflatand treeless
+grassland located incentral Spain mainly devoted tocattle grazing (40Ê40'N, 4Ê20'W). During
+thebreeding season, nests were monitored todetect laying date (day thefirst eggwaslaid) and
+torecord clutch size(mean =4.98, range =3±7, n=86)and number offledglings (mean =
+4.13, range =1±6, n=86). Adult breeders were captured using nest traps when nestlings were
+10±13 days old. When nestlings were 26days old, they were weighed (tothenearest g)and
+their blood wassampled formolecular sexing. Inaddition, wealso measured theproportion of
+grey colouration onnestling rumps (0% corresponding toacompletely brown rump and 100%
+toafully grey rump [42]). Nestlings were marked with acombination ofcolour rings during
+2005±2007 and 2012 and with PVC rings with aunique alphanumeric code during theyear
+2013 toidentify fledglings from long distances [16]. Wecarried outafood-supplementation
+experiment in2006 [16], and only considered theun-manipulated individuals inthisstudy.
+PFDP duration, offspring and adult survival
+Weconsider thelength ofthePFDP asthenumber ofdays that fledglings remain inthesur-
+roundings ofthenest, with 31.3 days oldbeing theaverage ageatwhich thechicks begin fledg-
+ing[19]. The duration ofthePFDP wasestimated for315fledglings from 86nests during the
+months ofJune, July and August for5years (21nests in2005, 13in2006, 21in2007, 19in
+2012 and 12in2012) byidentifying allfledglings present around thenest every twodays. In
+ourstudy area, fledglings areeasily detectable from long distances. Breeding nest-boxes are
+located alongside fences and fledglings areusually seen perching onthem rather than onthe
+ground. Fledgling identification wasmade from acar,using atelescope (20x60) between 7:30
+and 19:30, atadistance sufficient toidentify thecoloured rings ortoread thePVC rings with-
+outinterfering with fledgling behaviour (see [19] forfurther information). Weconsidered
+ªday ofindependenceº asthelastdayanindividual wasobserved and theduration ofthe
+PFDP asthenumber ofdays since chicks were 32days old(age atwhich allnestling have
+fledged [19]) until thedayofindependence. Nest monitoring wasprolonged for7days from
+thelastdetection ofagiven offspring toincrease theaccuracy ofthePFDP duration estima-
+tion. This estimation oftheduration ofthePFDP canbeconsidered misleading since mortality
+before independence canalter theestimation ofthelength ofthePFDP. However, arecent
+review reported that weekly survival rates forpredator species during thefirst month are
+around 90% [43]. Inaddition, during thelong-term monitoring ofourpopulation, wedetected
+anextremely lowrate ofpredation during thePFDP (9outof1737 fledglings ringed from
+Post-fle dgling consequen cesforparents andoffspring
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02031 52 September 10,2018 3/13
+1998 to2016). Thus, weconsider that ourestimation oftheduration ofthePFDP ishighly reli-
+able, aspreviously shown [16,19].
+Weused recruitment asaproxy ofpost-fledging survival [10,44±46]. Inourpopulation,
+fledgling recruitment takes place during thefirst four years oflife(first year 44%, second year
+48%, third year 6%and fourth year 2%;n=130, period between 2004 and 2017). However,
+92% oftherecruits occurred during the2years following birth. Recruitment hasnever been
+observed after four years ofage. Forthisreason, wemonitored thefour years following the
+year ofbirth todetermine fledgling survival. Inaddition, kestrels inourpopulation donotskip
+breeding. Only seven outof153individuals (5%) that nested twoyears ormore inourpopula-
+tion were missing inanyintervening year, although theabsence ofthese individuals wasprob-
+ably duetotheimpossibility ofcapturing them rather than askipped breeding, assome nests
+canfailbefore capture. Adult survival wasthen estimated bytheir presence-absence asbreed-
+ersduring thetwosubsequent years.
+Both fledgling and adult survival were estimated bybanding individuals with PVC and
+metal ring codes and recapturing them inthesubsequent years asbreeders (using nest-traps
+when nestlings are10±13 days old), using nest camera recorders orreading ring PVC codes
+with theaidofatelescope when itwasnotpossible with either ofthetwofirst methods (see
+[47]).
+Statistical procedures
+Allmodels were conducted inRstatistical software using thele4r andca+packages [48,49].
+Weperformed three setsofmodels. The first setofmodels aimed toexplore theassociation
+between theduration ofthePFDP and survival inoffspring, using Generalised Linear Mixed
+Models (GLMM) with binomial distribution oferrors. Survival (1or0)wasthedependent var-
+iable and PFDP, chick sex,rump colouration, laying date and weight were included asexplana-
+tory terms. Interactions between PFDP and sexand PFDP and rump colouration were also
+included inthemodels. Inaddition, weperformed amodel toexplore theassociation between
+clutch sizeand thenumber offledglings and theduration ofthePFDP. Weperformed aLinear
+Mixed Model (LMM) with normal distribution oferrors inwhich PFDP wasincluded asa
+dependent variable, and laying date, clutch size, fledgling weight and sex,and thenumber of
+fledglings asexplanatory terms. Inboth models, since food conditions vary inter-annually [50]
+and duetothelownumber oflevels ofthisvariable (5levels corresponding toeach study
+year), year wasincluded inthemodel asafixed factor. Female identity wasincluded asaran-
+dom factor. Weused female instead ofnest because female quality may mediate theduration
+ofthePFDP [16] and because thesame female produced offspring indifferent years.
+The second setofmodels wascarried outtoexplore theassociation between theduration of
+PFDP experienced bybreeding adults inagiven year (t)and their reproductive output thefol-
+lowing year (tPp). Weused LMMs with normal distribution oferrors considering clutch size
+(CStPp),and thenumber offledglings (NFtPp)asdependent variables indifferent models. Since
+breeding adults inagiven year (t)may have raised offspring with different PFDP durations,
+weused themean duration ofthePFDP ofthebrood foreach adult each year (PFDPmean t)as
+anexplanatory variable. Tocontrol forthepotential effect ofcurrent reproductive effort, we
+included clutch size(CSt)and thenumber offledglings (NFt)inyear (t)asexplanatory vari-
+ables when CStPporNFtPpwere thedependent variables, respectively. Laying date (LDtPp)was
+also included inallmodels tocontrol forthedifferences inreproductive performance across
+thebreeding season. Previous studies inthisspecies have shown that clutch sizeispositively
+associated with ageinmales [51]. Tocontrol forthepotential effects ofthisvariable we
+included minimum ageasanexplanatory variable. Weincluded thisterm ofminimum age
+Post-fle dgling consequen cesforparents andoffspring
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02031 52 September 10,2018 4/13
+because wedonotreliably know therealageofalltheindividuals and including thelatter
+would cause areduction inthenumber ofobservations included inthemodels. Finally, year
+wasincluded asafixed factor tocontrol fortheinter-annual differences infood abundance
+(see above). Individual identity wasincluded asarandom factor.
+Inthethird setofmodels, weexplored theassociation between theduration ofthePFDP
+and adult survival tothefollowing breeding season formales and females separately. We
+included adult survival asadependent variable and PFDPmean tasanexplanatory term,
+using GLMMs with abinomial distribution oferrors. Wealso included CSatyeartasacovari-
+atetocontrol forthepotential effects ofpast parental expenditure onadult survival. Year was
+included asacovariate tocontrol forthepotential effects ofenvironmental heterogeneity [50]
+and individual identity asarandom factor. Inaddition, males and females were analysed sepa-
+rately asthey play different roles during breeding and thus they may experience different
+reproduction costs.
+Inallmodels, wecalculated theVariance Inflation Factors (VIFs) among ourexplanatory
+variables and found noevidence ofcollinearity (all<1.43Ðsee S1±S8 Tables).
+Results
+Wefound that themean duration ofthePFDP forthekestrel fledglings was15.25±0.40 days.
+Regarding offspring, wefound that thelength ofthePFDP waspositively associated with the
+probability ofoffspring survival (0.067±0.034, F=1.942,P=0.049, Fig1).Year wasretained as
+acovariate astwoofitslevels were significantly associated with theprobability ofsurvival
+(Year 2006,p=0.040; Year 2013,P=0.044). None oftheexplanatory variables (chick sex:F=
+0.021,P=0.647; rump colouration: F=0.518, p=0.414; laying date: F=0.535,P=0.531;
+weight: F=0.761,P=0.380) orinteractions (PFDPchick sex:F=0.869,P=0.351;
+PFDPrump colouration: F=0.395,P=0.535) explained theprobability ofsurvival. Wealso
+found asignificant positive association between PFDP and clutch size(1.478±0.571, F1,120.910 =
+6.685, p=0.010) butnotforthenumber offledglings (F1,166.220 =1.097, p=0.296). Inthe
+model, laying date (-0.235±0.049, F1,132.828 =22.564, p<0.001) and year (F4,147.16 =9.392,
+p<0.001) were retained asstatistically significant covariates. Nosignificant associations were
+found either forfledgling weight (F1,271.925 =0.039, p=0.842) orforsex(F1,276.32 =0.086,
+p=0.769).
+Inrelation tobreeding adults, wefound that themean length ofthePFDP and clutch size
+thefollowing year (tPp) were negatively associated (Table 1,Fig1)inmales. Norelationships
+were found either forNFtPp,orforthereproductive variables explored infemales (Table 1).
+Wefound nosignificant relationship between PFDPmean tand adult survival (Table 2).In
+both models, theresults remained unchanged when considering themaximum duration ofthe
+PFDP (see S9and S10Tables forfurther information).
+Discussion
+Our results reveal opposite relationships between thePFDP and fitness components ofparents
+and offspring. Alonger duration ofthePFDP seems toincrease survival infledglings onthe
+onehand and reduce future fecundity inparents ontheother.
+The positive association between theduration ofthePFDP and survival may arise from the
+benefits that offspring obtain during thisperiod. Forexample, breeding parents inbetter body
+condition areable toinvest more time and energy intheir offspring resulting inlonger PFDPs
+[16]. This investment isexpected toincrease thebody condition oftheoffspring [17], akey
+component forrecruitment and survival [52]. Also, during thisperiod fledglings spend much
+oftheir time practicing hunting with inanimate objects orrealprey (pers. obs., [32]). Thus,
+Post-fle dgling consequen cesforparents andoffspring
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02031 52 September 10,2018 5/13
+Fig1.(A)Relations hipbetween theprobabil ityofpost-fl edging survival andtheduration ofthepost-fl edging
+depende nceperiod measured indays. Dots represent each individual fledgling andtheboxplot represents themean
+length ofthepost-fledgin gdependence period indays forsurvivor s(survival probability =1)and non-sur vivors
+(survival probability =0).In(B),weshow therelationship between clutch sizeand mean duration ofthepost-fledgin g
+depende nceperiod. Values ofclutch sizerepresent theresiduals obtained from themodel (see Methods forfurther
+details). Inboth figures, sub-indi cesdenote current (t)orfollowi ngyear (tPp).
+https://d oi.org/10.1371/j ournal.pon e.0203152.g0 01
+Post-fle dgling consequen cesforparents andoffspring
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02031 52 September 10,2018 6/13
+after longer PFDPs fledglings areexpected toimprove flying and hunting skills that could
+potentially increase their survival probabilities [17]. Fledgling sexdidnotaffect theassociation
+between thelength ofthePFDP and survival rates. These results may beunexpected consider-
+ingthat females aresuperior competitors forfood compared totheir male sibsduring thenes-
+tling period [53] and that better body condition atfledging increases offspring survival [52]. In
+kestrels, during thenestling period, alower competitive capacity inmales results inareduction
+inbody condition with respect tofemale fledglings [10,53]. However, there isashift inthe
+access tofood provided byparents during thePFDP [19]. Specifically, males outcompete
+females intheir access tofood duetotheir enhanced flying skills [19]. This result may support
+theidea that there isasex-dependent improvement inbody condition inmale fledglings dur-
+ingthePFDP, compensating forthelower sibling competition abilities ofmales during the
+nestling period [53].
+Itcanbeargued that ourestimates ofsurvival arebiased duetothepotential confounding
+effects ofdispersing individuals, asithasbeen described that fledglings candisperse more than
+100km[54], although inadults, 84% ofindividuals disperse atdistances lessthan 10kmand
+94% lessthan 25km[46]. Our population islocated inanisolated nest-box population area
+[55] and ithasbeen reported that kestrels positively select nest-boxes forbreeding over other
+nest sites when provided [32,56,57]. Considering that every year during thestudy period apro-
+portion ofnest-boxes areleftunoccupied (varying from 31% to77% inthestudy period), weTable 1.Results oftheLinear Mixed Models exploring theassociati onbetween themean duration ofthepost-fledgin gdepende nceperiod (PFDP meant)and thefol-
+lowing years' (Yeart+1)clutch size (CSt+1)and number offledglings (NFt+1).
+Females (n=43) Males (n=29)
+CS t+1
+Parameter Estimate SE F P E.Seq Estimate SE F P E.Seq
+Mean PF -0.014 0.028 F1,34.38 =0.254 0.617 3 -0.104 0.036 F1,21=8.067 0.009
+LD t+1 -0.006 0.017 F1,32.34 =0.142 0.708 1 -0.078 0.017 F1,21=19.090 <0.001
+Year t+1 F4,26.69 =2.346 0.080 F4,21=3.327 0.029
+Minage t+1 -0.045 0.080 F1,36.84 =0.312 0.579 4 0.285 0.107 F1,21=7.123 0.014
+CSt 0.071 0.173 F1,31.44 =0.169 0.683 2 0.067 0.254 F1,20=0.070 0.793 1
+NF t+1
+Mean PF 0.009 0.063 F1,22.29 =0.024 0.877 1 -0.047 0.058 F1,20=0.656 0.427 1
+LD t+1 -0.012 0.039 F1,34.90 =0.101 0.752 2 -0.056 0.020 F1,13.12 =8.008 0.014
+Minage t+1 0.182 0.179 F1,39.88 =1.032 0.315 4 0.451 0.180 F1,26.00 =6.215 0.019
+Year t+1 F1,18.55 =0.575 0.684 3 F4,17.81 =1.937 0.148 3
+NF t -0.334 0.209 F1,39.02 =2.554 0.118 -0.272 0.207 F1,20.97 =1.726 0.203 2
+Minage x+1represent stheminimum ageforanindivid ualinourpopulation. Statistica llysignifica ntvariables arehighlighted inbold.
+https://do i.org/10.1371/j ournal.pone .0203152.t001
+Table 2.Results oftheGenerali sedLinear Mixed Models exploring theassociatio nbetween themean duration ofthepost-fledg ingdependence period
+(PFDPmean t)and survival tothefollowing reproduct iveseason (t+1).
+Females (n=86) Males (n=77)
+Parameter Estimate SE F P Estimate SE F P
+PFDPmea nt 0.039 0.061 F1=0.436 0.516 0.092 0.074 F1=3.328 0.217
+Year t F4=2.562 0.120 F4=1.084 0.210
+CSt -0.057 0.362 F1=0.026 0.873 1.310 0.528 F1=8.220 0.013
+Year and clutch size(CSt)areincluded ascovariates inthemodels. Statistica llysignifican tvariables arehighlighted inbold.
+https://do i.org/10.1371/j ournal.pone .0203152.t002
+Post-fle dgling consequen cesforparents andoffspring
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02031 52 September 10,2018 7/13
+believe thedispersal outside ourstudy area must bevery low. The distance between thetwo
+farthest nest-boxes inourstudy area is5km[48]. Thus, thestudy ofthedispersal between
+nest-boxes, asconducted inother studies [47, 54], would notbevery informative inourcase.
+Weareconfident inthereliability ofoursurvival estimation, aswedidnotfind anyindividuals
+breeding inthesurroundings ofourstudy area oranydispersing chicks breeding inanyofthe
+nearby nest-box populations (Villalar delosComuneros± 112kmfrom ourstudy area; San
+Martõ ÂndeValderaduey± 155kmfrom ourstudy area) that wealso study [58,59]. Nevertheless,
+forourpurposes, natal dispersal isconsidered acost interms offitness reduction, asit
+increases mortality [60,61].
+Our results also show that males that raised offspring forlonger PFDPs, paired upwith
+females that laidsmaller clutches thefollowing year. The cost ofreproduction implies that
+increasing current reproductive effort willreduce future reproduction orsurvival [1].Our
+results support thisidea, asthepotential cost ofcaring foroffspring during thePFDP may be
+paid interms ofsmaller clutches butnotinthenumber offledglings oradult survival inthe
+subsequent breeding season. This specific life-history trade-off between current and future
+reproduction hasbeen previously demonstrated inbirds [3,4,6], and explained byanincreased
+energy investment during reproduction. Wefound that adecrease inclutch sizewith an
+increase intheduration ofPFDP occurred only inmales, probably because ofthehigher
+resource expenditure ofmales compared tofemales intheir offspring during thepost-fledging
+period, likely infeeding and parental care [19,40]. Inaddition, ithasbeen experimentally
+shown that only breeding males increase their hunting effort asaresponse toenlarged broods
+[10]. Thus, thereduced clutch sizes thefollowing breeding season canbeexplained bythecost
+that males paid when raising offspring foralonger PFDP theprevious year, theeffect being
+only observed during theinitial stages ofreproduction, when thefemales arelaying eggs. How-
+ever, ourresults donotshow fitness differences associated with providing longer orshorter
+PFDPs, aswedidnotfind asignificant association between PFDP duration and thenumber of
+fledglings. Toexplain thisapparent contradiction, wespeculate that males providing longer
+PFDPs areofhigher quality, with these males being more efficient inchick-rearing, which
+allows them torecover from apotential fitness reduction asaresult ofthedecrease inthenum-
+berofeggs laid. This agrees with theªhypothesis ofclutch sizeerrorsº proposed byJ.M. Apari-
+cio(1993) [62] This hypothesis posits that therelationship between fitness and parental quality
+ismore dependent ontheprobability ofmisadjusting theclutch sizewith respect tothenum-
+beroffledglings that theparents canadequately rear, than producing larger orsmaller clutches
+p4+m4.Although speculative, thisidea isplausible and should beinvestigated bymanipulating
+theduration ofthePFDP.
+Finally, ourresults show that providing longer PFDPs didnothave anysignificant effects
+onsurvival probabilities ofthebreeding adults. Interestingly, however, those analyses also
+revealed asignificant and positive association between clutch sizeand theprobability ofsurviv-
+ingtothefollowing breeding season inmales. This result suggests that clutch size, rather than
+thenumber offledglings, isabetter proxy formale investment inthecommon kestrel [63].
+This association issupported byourresults that show that clutch sizeisabetter predictor of
+theduration ofthePFDP than thenumber offledglings, inagreement with previous studies
+stating that clutch sizeisagood predictor ofparental investment inoffspring [63] and ofmale
+quality [64].
+Taken together, ourresults suggest twoopposing selective forces within aparent-offspring
+conflict context. Ontheonehand, offspring willbepositively selected toextend theduration
+ofthePFDP, asthey increase their own probability ofsurvival. Ontheother, parental effort
+devoted toincreasing thetime spent caring foroffspring during thePFDP may lead tocosts in
+terms offuture productivity byreducing thenumber ofeggs laidthefollowing year. Future
+Post-fle dgling consequen cesforparents andoffspring
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02031 52 September 10,2018 8/13
+studies areneeded tounderstand why theclutch sizereduction experienced inmales providing
+longer PFDPs isnotreflected inadecrease inthenumber offledglings.
+Supporting information
+S1Table. Variance Inflation Factors (VIF) forthedependent variables used inthemodels
+exploring theassociation between themean duration ofthepost-fledgling dependence
+period (PFDPmean) and following years (t+1) reproductive output inmales.
+(DOCX)
+S2Table. Correlation coefficients between each pair ofvariables used asexplanatory inthe
+models exploring theassociation between themean duration ofthepost-fledgling depen-
+dence period (PFDPmean) and following years (t+1) reproductive output inmales.
+(DOCX)
+S3Table. Variance Inflation Factors (VIF) forthedependent variables used inthemodels
+exploring theassociation between themean duration ofthepost-fledgling dependence
+period (PFDPmean) and followings year (t+1) reproductive output infemales.
+(DOCX)
+S4Table. Correlation coefficients between each pair ofvariables used asexplanatory inthe
+models exploring theassociation between themean duration ofthepost-fledgling depen-
+dence period (PFDPmean) and followings year (t+1) reproductive output infemales.
+(DOCX)
+S5Table. Variance Inflation Factors (VIF) forthedependent variables used inthemodels
+exploring theassociation between thepost-fledgling dependence period (PFDP) length on
+fledgling recruitment.
+(DOCX)
+S6Table. Correlation coefficients between each pair ofvariables used asexplanatory inthe
+models exploring theassociation between thepost-fledgling dependence period (PFDP)
+length and thereproductive output oftheparents.
+(DOCX)
+S7Table. Variance Inflation Factors (VIF) forthedependent variables used inthemodels
+exploring theassociation between thepost-fledgling dependence period (PFDP) length
+and thereproductive output oftheparents.
+(DOCX)
+S8Table. Correlation coefficients between each pair ofvariables used asexplanatory inthe
+models exploring theinfluence ofthepost-fledgling dependence period (PFDP) length on
+fledgling recruitment.
+(DOCX)
+S9Table. Results oftheLinear Mixed Models exploring theassociation between themaxi-
+mum duration ofthepost-fledging dependence period (PFDPmax t)and thefollowing
+years' clutch size (CSt+1)and number offledglings (NFt+1).
+(DOCX)
+S10 Table. Results oftheGeneralised Linear Mixed Models exploring theassociation
+between themean duration ofthepost-fledging dependence period (PFDPmean t)and sur-
+vival tothefollowing reproductive season (t+1).
+(DOCX)
+Post-fle dgling consequen cesforparents andoffspring
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02031 52 September 10,2018 9/13
+Acknowledgmen ts
+Wethank Juan Navarro-Lo Âpez, Isabel LoÂpez-Rull and Juan SanTeodoro fortheir help during
+fieldwork. The study wascarried outontheFinat family property. Wethank Sarah Young for
+reviewing theEnglish. This isacontribution ofElVentorrillo Biological Station.
+Author Contributions
+Conceptualization: David LoÂpez-Idia Âquez, Pablo Vergara, Juan Antonio Fargallo, JesuÂsMar-
+tõÂnez-Padilla.
+Formal analysis: David LoÂpez-Idia Âquez, JesuÂsMartõ Ânez-Padilla.
+Investigation: David LoÂpez-Idia Âquez, Juan Antonio Fargallo, JesuÂsMartõ Ânez-Padilla.
+Resources: Juan Antonio Fargallo.
+Supervision: Juan Antonio Fargallo, JesuÂsMartõ Ânez-Padilla.
+Writing ±original draft: David LoÂpez-Idia Âquez, JesuÂsMartõ Ânez-Padilla.
+Writing ±review &editing: Juan Antonio Fargallo.
+References
+1. Stearns SC.The Evolutio nofLifeHistories. Oxford ,UK.: Oxford University Press; 1992.
+2. Candolin U.Reprodu ction under predat ionriskandthetrade-off between curren tandfuture reproduc-
+tioninthethreespi nestickleback .Proceedings oftheRoyal Society B.The Royal Society; 1998; 265:
+1171±1175. https:/ /doi.org/10.10 98/rspb.1 998.0415
+3. Gustafsson L,PaÈrtT.Acceleration ofsenescence inthecollare dflycatcher Ficedula albicoll isbyrepro-
+ductive costs. Nature. Nature Publishing Group; 1990; 347: 279±28 1.https://doi.or g/10.103 8/347279a0
+4. Gustafsson L,Suther land WJ. The costs ofreproduction inthecollared flycatcher Ficedula albicollis.
+Nature. Nature Publish ingGroup; 1988; 335: 813±815. https://doi.or g/10.1038/ 335813a0
+5. Rivalan P,PreÂvot-Julliard A-C, Choquet R,Pradel R,Jacquemin B,Girondot M.Trade-off between cur-
+rent reproductiv eeffort anddelay tonext reproduct ionintheleatherback seaturtle. Oecologia. 2005;
+145: 564±574 .https://doi.or g/10.1007/ s00442-005- 0159-4 PMID: 160280 96
+6. Hanssen SA,Hasselq uistD,Folstad I,Erikstad KE.Cost ofreproduction inalong-lived bird: incubatio n
+effort reduces immune function andfuture reproduction .Proceedings oftheRoyal Society B.The Royal
+Society; 2005; 272: 1039±1 046. https://doi.or g/10.109 8/rspb.2005 .3057 PMID: 16024362
+7. Hamel S,CoÃteÂSD,Festa-Bianc hetM.Tradeo ffbetween offspring mass andsubsequen treproduction
+inahighly iteroparou smammal. Oikos. Blackwell Publishing Ltd;2011; 120: 690±695. https:/ /doi.org/
+10.1111/ j.1600-0706 .2011.19382. x
+8. Metcalfe NB,Alonso-Alvar ezC.Oxidative stress asalife-hist oryconstraint: theroleofreactive oxygen
+species inshaping phenotypes from conception todeath. Functiona lEcology. Blackw ellPublishing Ltd;
+2010; 24:984±99 6.https://doi.or g/10.111 1/j.1365-243 5.2010.0 1750.x
+9. Alonso-Alvar ezC,Bertrand S,Deveve yG,Prost J,Faivre B,Chastel O,etal.Anexperime ntalmanipu-
+lation oflife-hist orytrajectories andresistance tooxidative stress. Evolution. 2006; 60:1913±1924.
+PMID: 170899 75
+10. Dijkstra C,Bult A,Bijlsma S,Daan S,Meijer T,Zijlstra M.Brood Size Manipula tions intheKestrel (Falco
+tinnuncul us):Effects onOffspring andParent Survival .JAnim Ecol. British Ecologi calSociety; 1990;
+59:269±285. https://doi.or g/10.2307/ 5172
+11. Clutton-B rock TH.The evolution ofparental care. Princeton University Press; 1991.
+12. Stearns SC.Trade-Offs inLife-Histor yEvolution. Functiona lEcology. [British Ecologica lSociety,
+Wiley]; 1989; 3:259±26 8.https://doi.or g/10.230 7/2389364
+13. Wheelwri ghtNT,Tice KA,Freeman -Gallant CR. Postfledg ingparental care inSavann ahsparrows: sex,
+size andsurvival. Animal Behavio ur.2003; 65:435±443.
+14. Owens IPF, Bennet tPM. Mortality Costs ofParental Care andSexual Dimorphism inBirds. Procee d-
+ings oftheRoyal Society ofLondon B:Biological Sciences. 1994; 257: 1±8.
+Post-fle dgling consequen cesforparents andoffspring
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02031 52 September 10,2018 10/13
+15. Martõ Ânez-Padilla J,PeÂrez-Rodr õÂguez L,Mougeot F,Ludwig SC,Redpath SM. Experi mentally elevated
+levels oftestosterone atindependen cereduce fitness inaterritorial bird. Ecology. Ecological Society of
+America; 2014; 95:1033±10 44.https://doi.or g/10.1890 /12-1905.1
+16. Vergara P,Fargallo JA,Martõ Ânez-Padilla J.Reach ingindependence :food supply, parent quality, and
+offspring phenotypic characters inkestrels. Behavioral Ecology. 2010; 21:507±51 2.https://doi.or g/10.
+1093/behec o/arq011
+17. Ridley AR,Raihani NJ.Variable postfledgi ngcare inacooperativ ebird: causes andconsequen ces.
+Behavioral Ecology. 2007; 18:994±10 00.https://doi.or g/10.109 3/beheco /arm074
+18. Emlen ST.Anevolutionary theory ofthefamily. Proceeding softheNational Academy ofSciences.
+1995; 92:8092±8 099.
+19. Vergara P,Fargallo JA.Sex, melanic colorati on,andsibling compet ition during thepostfledging depen-
+dence period. Behavioral Ecology. 2008; 19:847±853. https:// doi.org/10.10 93/behe co/arn035
+20. Yoda K,Kohno H,Naito Y.Development offlight performanc einthebrown booby. Proceedings ofthe
+Royal Society ofLondon B:Biological Sciences. 2004; 271: S240±S242 .
+21. Wheelwri ghtNT,Templeton JJ.Development offoranging skills andthetransition toindependence in
+juvenile savannah sparrows. The Condor. 2003; 105: 279±287. https:// doi.org/10.16 50/0010 -5422
+(2003)105 [0279:DO FSAT]2.0 .CO;2
+22. Marchetti K,Price T.Differenc esintheforaging ofjuvenile andadult birds: The importance ofdevelop-
+mental constrains. Biological Reviews. Blackwell Publish ingLtd;1989; 64:51±70. https://doi.or g/10.
+1111/j.146 9-185X.198 9.tb00638.x
+23. Davies NB.Parental Care andtheTransition ToIndependent Feeding intheYoung Spotted Flycatch er
+(Muscicapa Striata ).Behavio ur.1976; 59:280±29 4.https://doi.or g/10.116 3/156853976X 00415
+24. Johnson SJ.Developm entofhunting andself-sufficency injuvenile Red-taile dHawks (Buteo jamaicen-
+sis). Journal ofRaptor Research. 1986; 20:6.
+25. Bustamante J.Behaviour ofcolonial commo nkestels (Falcon tinunculus )during thepost-fled ging
+dependec eperiod insouthwestern Spain. Journal ofRaptor Researc h.Raptor Resea rchFoundation;
+1994.
+26. GruÈebler MU, Naef-Daenzer B.Survival benefits ofpost-fledging care: experiment alapproach toacriti-
+calpart ofavian reproductiv estrategies. JAnim Ecol. Blackwell Publishing Ltd;2010; 79:334±341.
+https://doi.or g/10.111 1/j.1365-265 6.2009.0 1650.x PMID: 20059611
+27. Arroyo BE,DeCornulier T,Bretagnoll eV.Parental investm entandparent±offs pring conflicts during the
+postfledgi ngperiod inMontagu's harriers. Animal Behaviou r.2002; 63:235±244. https:// doi.org/10.
+1006/anbe. 2001.1899
+28. Trivers RL.Parent-O ffspring Conflic t.American Zoologi st.1974; 14:249±264. https://do i.org/10.1093 /
+icb/14.1.24 9
+29. KoÈlliker M,Boos S,Wong JWY, RoÈllinL,Stucki D,Raveh S,etal.Parent±offspr ingconflict andthe
+genetic trade-offs shaping parental investment. Nature Commun ications. 2015; 6.https://do i.org/10.
+1038/nco mms7850 PMID: 25880586
+30. Stamps JA.When Should Avian Parents Differentia llyProvision Sons andDaughter s?The American
+naturalist .University ofChicago Press; 1990; 135: 671±685. https://doi.or g/10.108 6/285068
+31. Ridley AR,Huyvaert KP.Sex-biased preferent ialcare inthecooperativ elybreeding Arabian babbler.
+Journal ofEvolutio nary Biology. Blackw ellPublishing Ltd;2007; 20:1271±1276. https://do i.org/10.
+1111/j.142 0-9101.2007 .01356.x PMID: 17584222
+32. Village A.The Kestrel. London: T&A.D.Poyser; 1990.
+33. Palokangas P,Korpima ÈkiE,Hakkar ainen H,Huhta E,Tolonen P,Alatalo RV.Female kestrels gain
+reproductiv esuccess bychoosing brightly orname nted males. Animal Behavio ur.1994; 47:443±448.
+https://doi.or g/10.100 6/anbe.1994. 1058
+34. Massemi nS,Korpima ÈkiE,Wiehn J.Reverse dsexual size dimorphis minraptors: evaluatio nofthe
+hypotheses inkestrels breeding inatemporal lychangin genvironm ent.Oecologia. Springer- Verlag;
+2000; 124: 26±32. https://doi.or g/10.100 7/s00442005 0021 PMID: 28308409
+35. Masman D,Daan S,Dijkstra C.Time allocatio ninthekestrel (Falco tinnuncul us),andtheprincip leof
+energy minimiz ation. JAnim Ecol. 1988: 22.
+36. Meijer T.Reproducti vedecisions inthekestrel (Falco tinnuncul us).Univers ityofGroninge n.1988.
+37. Martõ Ânez-Padilla J,Dixon H,Vergara P,PeÂrez-Rodrõ Âguez L,Fargallo JA.Does eggcoloura tionreflect
+male condition inbirds? DieNaturwiss enschaften. Springer- Verlag; 2010; 97:469±477. https:// doi.org/
+10.1007/ s00114-010- 0660-4 PMID: 20309517
+Post-fle dgling consequen cesforparents andoffspring
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02031 52 September 10,2018 11/13
+38. Martõ Ânez-Padilla J,Fargallo JA.Food supply during prelaying period modifies thesex-depe ndent invest-
+ment ineggs ofEurasian kestrels .Behav Ecol Sociobi ol.Springer-Ver lag;2007; 61:1735±1742.
+https://doi.or g/10.100 7/s00265 -007-0405-3
+39. Tolonen P,Korpim aÈkiE.Determinan tsofparental effort: abehavio uralstudy intheEurasian kestrel,
+Falco tinnunculus .Behav Ecol Sociobi ol.Springer-Ver lag;1994; 35:355±362. https://doi.or g/10.100 7/
+bf00184424
+40. Boileau N,Bretagnoll eV.Post-fledging Dependen cePeriod intheEurasi anKestrel (Falco tinnuncul us)
+inWestern France. Journal ofRaptor Resea rch.The Raptor Research Founda tion, Inc.5400 Bosque
+Blvd., Suite 680, Waco TX76710, U.S.A; 2014; 48:248±25 6.https://doi.or g/10.335 6/JRR-11-70.1
+41. Vergara P,Fargallo JA,Martõ Ânez-Padilla J,Lemus JA.Inter-annua lvariation andinformati oncontent of
+melanin -based coloration infemale Eurasian kestrels. Biologica lJournal oftheLinnean Society. Black-
+well Publish ingLtd;2009; 97:781±790. https://doi.or g/10.111 1/j.1095-831 2.2009.0 1263.x
+42. Fargallo JA,Laaksonen T,Korpima ÈkiE,Wakam atsu K.Amelanin -based traitreflects environm ental
+growth conditions ofnestling male Eurasian kestrels. Evol Ecol. 2007; 21:157±171 .https://doi.or g/10.
+1007/s10 682-006-0 020-1
+43. Naef-Daenz erB,GruÈebler MU. Post-fle dging survival ofaltricial birds: ecologica ldetermin ants and
+adaptation .JField Ornithol. 2016; 87:227±25 0.https://doi.or g/10.111 1/jofo.12157
+44. LoÂpez-Rull I,Vergara P,Martinez- Padilla J,Fargallo JA.Early constraints insexual dimorph ism: sur-
+vival benefits offeminized phenotyp es.Journal ofEvolutio nary Biology. 2016; 29:231±240. https://doi.
+org/10.1111/ jeb.12779 PMID: 2649432 2
+45. Kim SY,Fargallo JA,Vergara P,Martinez- Padilla J.Multivaria teheredity ofmelanin-bas edcoloration,
+body mass andimmunity. Heredity (Edinb). The Genetic sSociety; 2013; 111: 139±146. https://doi.or g/
+10.1038/ hdy.2013.2 9PMID: 23591519
+46. Terraube J,Vasko V,Korpim aÈkiE.Mechanism sandreproduct iveconsequen cesofbreeding dispersal
+inaspecialist predator under temporal lyvarying food conditions .Oikos. Blackw ellPublish ingLtd;2015;
+124: 762±771 .https://doi.or g/10.1111/ oik.01974
+47. Navarro- LoÂpezJ,Fargallo JA.Trophic Niche inaRaptor Species: The Relationshi pbetween Diet Diver-
+sity, Habitat Diversity andTerrito ryQuality. PloS one. Public Library ofScience; 2015; 10:e0128855.
+https://doi.or g/10.137 1/journal.po ne.01288 55PMID: 26047025
+48. Bates D,Maechler M,Bolker BM, Walker S.Fitting Linear Mixed-Effe ctsModels Using lme4. Journal of
+Statistical Software. 2015.
+49. FoxJ,Sanford W.An{R}Companion toApplied Regression. Thousand Oaks CA: Sage; 2011.
+50. Fargallo JA,Martõ Ânez-Padilla J,Viñuela J,Blanco G,Torre I,Vergara P,etal.Kestrel-Prey Dynamic in
+aMediterranea nRegion: The Effect ofGeneralist Predation andClimatic Factors. PLoS ONE. Public
+Library ofScience; 2009; 4:e4311. https://doi.or g/10.137 1/journal.po ne.0004311 PMID: 19234618
+51. LoÂpez-Idia Âquez D,Vergara P,Fargal loJA,Martõ Ânez-Padilla J.Oldmales reduce melanin -pigmented
+traits andincrease reproductiv eoutcome under worse environm ental conditions incommon kestrels.
+Ecol Evol. 2016; 6:1224±1235. https://doi.or g/10.1002/ ece3.1910 PMID: 26941948
+52. Bouwhui sS,Vedder O,Garroway CJ,Sheldon BC.Ecologica lcauses ofmultilevel covariance between
+size andfirst-year survival inawild birdpopulat ion.JAnim Ecol. 2015; 84:208±21 8.https://doi.or g/10.
+1111/1365-2 656.122 64PMID: 24975718
+53. Fargallo JA,Laaksonen T,Korpimak iE,Poyri V,Griffith SC,Valkama J.Size-med iated dominan ceand
+begging behavio urinEurasi ankestrel broods. Evolutionary Ecology Research .2003; 5:549±558.
+54. Adriaensen F,Verwlmp N,Dhondt AA.Between cohort variatio nindispersal distance intheEuropean
+Kestrel Falco tinnunculus asshown byringing recoveri es.Ardea. 1998; 86:147:152.
+55. Fargallo JA,Blanco G,Potti J,Viñuela J.Nestbox provision inginarural populat ionofEurasi anKestrels:
+breeding performanc e,nest predation andparasitism. Bird Study. Taylor &Francis; 2001; 48:236±244.
+https://doi.or g/10.108 0/0006365010 946122 3
+56. CaveÂAJ.The Breeding oftheKestrel, Falco Tinnuncu lusL.,intheReclaim edArea Oostelijk Flevoland .
+Netherlan dsJournal ofZoology. Brill; 1967; 18:313±40 7.https://doi.or g/10.116 3/002829668X 00027
+57. Valkama J,Korpim akiE.Nestbox character istics, habitat quality andreproduc tivesuccess ofEurasian
+Kestrels. Bird Study. 1999; 46:81±88.
+58. Martõ Ânez-Padilla J,LoÂpez-Idia Âquez D,Lopez-Pere aJJ,Mateo R,Paz A,Viñuela J.Anegative associa-
+tionbetween bromad iolone exposure andnestling body condition incommon kestrels: managemen t
+implication sforvole outbreaks. Pest Manag Sci.2017; 73:364±37 0.https://doi.or g/10.100 2/ps.4435
+PMID: 276160 06
+59. Paz A,Jareño D,Arroyo L,Viñuela J,Arroyo B,Mougeot F,etal.Avian predators asabiologic alcontrol
+system ofcommon vole (Microtus arvalis) populations innorth-weste rnSpain: experiment alset-up and
+Post-fle dgling consequen cesforparents andoffspring
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02031 52 September 10,2018 12/13
+preliminary results. Pest Manag Sci.John Wiley &Sons, Ltd;2013; 69:444±450. https:// doi.org/10.
+1002/ps.3 289PMID: 225176 76
+60. Bowler DE,Benton TG. Variation indispersal mortality anddispersal propens ityamong individuals: the
+effects ofage, sexandresour ceavailability .JAnim Ecol. Blackwell Publishing Ltd;2009; 78:1234±
+1241. https://d oi.org/10.111 1/j.1365-265 6.2009.0 1580.x PMID: 19548883
+61. Matthyse nE.Multicausali tyofdispersal: areview. Dispersal Ecology andEvolutio n.Oxford University
+Press; 2012. pp.3±18. https:// doi.org/10.10 93/acpro f:oso/97801 99608898.003 .0001
+62. Aparicio JM.The Effect ofClutch Size Errors onFitness :AHypothesis. Oikos. [Nordic Society Oikos,
+Wiley]; 1993; 68:186±19 0.
+63. Fargallo JA,Laaksonen T,PoÈyriV,Korpima ÈkiE.Inter-sexual differen cesintheimmune response of
+Eurasian kestrel nestlings under food shortage .Ecology Letters. Blackwell Science Ltd;2002; 5:95±
+101. https://do i.org/10.1046 /j.1461-0248 .2002.00 290.x
+64. Navarro- LoÂpezJ,Vergara P,Fargallo JA.Trophic niche width, offspring condition andimmunity ina
+raptor species. Oecologia. Springer Berlin Heidelbe rg;2014; 174: 1215±1224. https://doi.or g/10.1007/
+s00442-013 -2855-9 PMID: 24368708
+Post-fle dgling consequen cesforparents andoffspring
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02031 52 September 10,2018 13/13

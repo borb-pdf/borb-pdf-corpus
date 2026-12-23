@@ -1,0 +1,101 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 10  Draft  Ok to Print
+AH XSL/XML Fileid: … rm-1120-s)/2025/a/xml/cycle07/source (Init. & Date) _______
+Page 1 of 21  14:41 - 6-Jan-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+2025
+Shareholder’s Instructions 
+for Schedule K -1
+(Form 1120 -S)
+Shareholder’s Share of Income, Deductions, Credits, etc.
+(For Shareholder’s Use Only)
+Section references are to the Internal Revenue Code 
+unless otherwise noted.
+Future Developments
+For the latest information about developments related to 
+Schedule K-1 (Form 1120-S) and its instructions, such as 
+legislation enacted after they were published, go to 
+IRS.gov/Form1120S .
+What’s New
+Schedule K-1, box 12, code X. P .L. 119-21, enacted 
+July 4, 2025, and commonly known as the One Big 
+Beautiful Bill Act, expanded section 181 to include certain 
+qualified sound recording production expenses. Code X 
+has been updated to include the additional expense. See 
+Code X  under Box 12 , later.
+Schedule K-1, box 17, code BA. Code BA is added to 
+report domestic research and experimental expenditures 
+needed when making a section 59(e) election. See Code 
+BA under Box 17 , later.
+P .L. 119-21 added section 174A, which pertains to 
+domestic research and experimental expenditures. 
+Section 174A(a) allows a deduction for domestic research 
+and experimental expenditures paid or incurred during the 
+tax year for tax years beginning after 2024.
+Section 174A(c) allows an election to charge research 
+and experimental expenditures to a capital account. 
+Under section 174A(c), you may elect to charge such 
+expenditures to a capital account rather than deducting 
+them and be allowed an amortization deduction of such 
+expenditures ratably over a period of not less than 60 
+months.
+P .L. 119-21, section 70302(f)(1), allows an election by 
+small business taxpayers to retroactively claim a 
+deduction for amounts expended or incurred after 2021 
+and before 2025. P .L. 119-21, section 70302(f)(2), allows 
+an election to deduct certain unamortized amounts paid or 
+incurred in tax years beginning after 2021 and before 
+2025.
+For more information about section 174A, and the 
+provisions contained in P .L. 119-21, sections 70302(f)(1) 
+and (2), see Rev. Proc. 2025-28.
+Schedule K-1, box 17, code ZZ. P .L. 119-21 added 
+section 1062, Gain from the sale or exchange of qualified 
+farmland property to qualified farmers. For tax years 
+beginning after July 4, 2025, an S corporation must complete a separate Schedule A (Form 1062) for each 
+sale or exchange of qualified farmland property to 
+qualified farmers as defined under section 1062 and 
+attach the form(s) to Form 1120-S and provide 
+shareholders with a copy of the convenant and information 
+regarding the gain from the sale or exchange of qualified 
+farmland property. See Code ZZ  under Box 17 , later.
+Section 139L allows a partial exclusion from the gross 
+income of interest received by qualified lenders on loans 
+secured by rural or agricultural real property. See section 
+139L and Code ZZ  under Box 17 , later. Also, see Notice 
+2025-71 .
+General Instructions
+Purpose of Schedule K-1
+The corporation uses Schedule K-1 to report your share of 
+the corporation’s income, deductions, credits, and other 
+items. Keep it for your records. Don’t file it with your tax 
+return unless backup withholding is reported in box 13 
+using code O. (See the instructions for Code O , later.) The 
+corporation files a copy of Schedule K-1 with the IRS.
+For your protection, Schedule K-1 may show only the 
+last four digits of your identifying number (social security 
+number (SSN), employer identification number (EIN), or 
+individual taxpayer identification number (ITIN)). However, 
+the corporation has reported your complete identifying 
+number to the IRS.
+Y ou may be liable for tax on your share of the 
+corporation’s income, whether or not distributed. Include 
+your share on your tax return if a return is required. Use 
+these instructions to help you report the items shown on 
+Schedule K-1 on your tax return.
+Y our share of S corporation income isn’t 
+self-employment income and it isn’t subject to 
+self-employment tax.
+Caution: The amount of loss and deduction you may 
+claim on your tax return may be less than the amount 
+reported on Schedule K-1. It is the shareholder’s 
+responsibility to consider and apply any applicable 
+limitations. See Limitations on Losses, Deductions, and 
+Credits , later.
+Schedule K-1 doesn’t show actual dividend 
+distributions the corporation made to you. The corporation 
+must report such amounts totaling $10 or more for the 
+calendar year on Form 1099-DIV , Dividends and 
+Distributions.
+Instructions for Schedule K-1 (Form 1120-S) (2025)  Catalog Number 11521O
+Jan 6, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

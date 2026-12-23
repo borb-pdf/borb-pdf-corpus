@@ -1,0 +1,42 @@
+RESEARCH ARTICLE
+Shaking Takete and Flowing Maluma . Non-
+Sense Words Are Associated with MotionPatterns
+Markus Koppensteiner *, Pia Stephan, Johannes Paul Michael Jäschke
+Department of Anthropology, University of Vienna, Vienna, Austria
+*markus.koppensteiner@univie.ac.at
+Abstract
+People assign the artificial words takete andkikito spiky, angular figures and the artificial
+words maluma andbouba to rounded figures. We examined whether such a cross-modal
+correspondence could also be found for human body motion. We transferred the bodymovements of speakers onto two-dimensional coordinates and created animated stick-fig-ures based on this data. Then we invited people to judge these stimuli using the wordstakete-maluma ,bouba -kiki, and several verbal descriptors that served as measures of
+angularity/smoothness. In addition to this we extracted the quantity of motion, the velocity ofmotion and the average angle between motion vectors from the coordinate data. Judgments
+oftakete (and kiki) were related to verbal descriptors of angularity, a high quantity of motion,
+high velocity and sharper angles. Judgments of maluma (orbouba ) were related to smooth
+movements, a low velocity, a lower quantity of motion and blunter angles. A forced-choiceexperiment during which we presented subsets with low and high rankers on our motionmeasures revealed that people preferably assigned stimuli displaying fast movements withsharp angles in motion vectors to takete and stimuli displaying slow movements with blunter
+angles in motion vectors to maluma . Results indicated that body movements share features
+with information inherent in words such as takete andmaluma and that people perceive the
+body movements of speakers on the level of changes in motion direction (e.g., body movesto the left and then back to the right). Follow-up studies are needed to clarify whetherimpressions of angularity and smoothness have similar communicative values across differ-ent modalities and how this affects social judgments and person perception.
+Introduction
+Onometopoeia, the relationship between the meaning of a word and its sound, is said to occur
+rarely in many languages [ 1]. However, despite representing different modalities, the sound of
+certain words (e.g., smooth sound) appears to share characteristics with certain shapes (e.g.,
+smooth shape).
+PLOS ONE | DOI:10.1371/journal.pone.0150610 March 3, 2016 1/1 3a11111
+OPEN ACCESS
+Citation: Koppensteiner M, Stephan P , Jäschke JPM
+(2016) Shaking Takete and Flowing Maluma . Non-
+Sense Words Are Associated with Motion Patterns.PLoS ONE 11(3): e0150610. doi:10.1371/journal.pone.0150610
+Editor: Katsumi Watanabe, University of Tokyo,
+JAPAN
+Received: October 27, 2015
+Accepted: February 16, 2016
+Published: March 3, 2016
+Copyright: © 2016 Koppensteiner et al. This is an
+open access article distributed under the terms of theCreative Commons Attribution License , which permits
+unrestricted use, distribution, and reproduction in anymedium, provided the original author and source arecredited.
+Data Availability Statement: All relevant data are
+within the paper and its Supporting Information files.
+Funding: The work was funded by the Austrian
+Science Fund (FWF; grant number P 25262-G16),www.fwf.ac.at . The funders had no role in study
+design, data collection and analysis, decision topublish, or preparation of the manuscript.
+Competing Interests: The authors have declared
+that no competing interests exist.

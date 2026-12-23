@@ -1,0 +1,741 @@
+MS:HA
+v-7U.S.DEPARTMENT OFCOMMERCE
+NATIONAL BUREAU OFSTANDARDS
+WashingtonLetter
+Circular
+LC-5^6
+(Supersede s
+LC-SO)
+Publications ional Bureau ofStandards.
+Page
+I.
+II.
+Ill.
+Chemical, aridphysical properties ofresofgases 7
+g
+12 Utilization offuel gases, gasappliances
+flame studies .
+IV.
+V.
+VI .Measurement ofgases
+Permeability . . . .
+Miscellaneous. . .16
+17
+IS
+Under each oftheabove classifications, thepapers are
+grouped inthefollowing order; Research Papers, Scientific
+Papers, Technologic Papers, Circulars, Miscellaneous Publi-
+cations, Publications inOther Journals.
+GENERAL INFORMATION
+This Letter Circular isaselected list ofpapers relating
+togases. Some ofthese havebeen published intheregular
+series ofpublications oftheBureau andothers invarious
+scientific andtechnical journals.
+Unless specifically stated, thepapers herein listed are
+notobtainable from theNational Bureau ofStandards. Those
+marked "OP" areoutofprint, but, ingeneral, maybeconsulted
+atthelibraries inlarge cities.
+Where theprice ofapublication isgiven, itcanbe
+purchased from theSuperintendent ofDocuments, Government
+Printing Office, Washington, D.C.Theprices quoted arefor
+delivery toaddresses intheUnited States anditsterritories
+and.possessions andinCanada, Colombia, Cuba, Dominican
+Republic, Ecuador, Guatemala, Honduras, Mexico, Newfoundland,
+theRepublic ofPanama, and.Venezuela. When remitting for
+delivery toother countries, one-third ofthetotal cost of
+publications should beadded tocover postage.
+Remitta ncesshould bemade payable tothe
+Superinten dent ofDocurren ts,Government
+Printing Office, Washington, D.C^and
+sent tohimwith order. (Stamps notaccepted.)
+
+2
+Serial letters areused todesignate publications ofthe
+National Bureau ofStandards.
+RP="Research Paoer". These arereprints ofarticles
+appearing inthe"Bureau ofStandards Journal of
+Research" (3S J.Research) andthe"Journal ofResearch
+oftheNational Bureau. ofStandards" (J.Research !TRS) ,
+thelatter being thetitle ofthisperiodical since
+July 193^ (volume 13,number l).
+S="Scientific Paoer" oftheNational Bureau ofStandards.
+This series wassuperseded bythe"Journal ofResearch"
+in192S.
+T="Technologic Paoer" oftheNational Bureau ofStandards.
+T1toT202 were issued each indeoendent oftheother
+with individual pagination. Later they were assembled
+tomake thefirst 15volumes ofthis series, andsubse-
+quent separates were given volume pagination (Tech.
+Paoers BS).
+This series hasalsobeen superseded by
+theJournal ofResearch.
+C="Circular" oftheNational Bureau ofStandards.
+M="Miscellaneous Publication" oftheNational Bureau of
+Standard s.
+Forpapers inother scientific ortechnical journals,
+thename ofthejournal isgiven inabbreviated form, with
+address inparentheses, andwith thevolume number, oage,
+andyear ofpublication, intheorder named. There indicated,
+reprints ofthepublished articles areavailable from the
+National Bureau ofStandards. Otherwise, thejournals may
+beobtained from thepublisher orconsulted inlibraries.
+
+I.CHEMICAL ANDPHYSICAL PROPERTIES OFGASES
+(Apparatus, Methods, Measurement and
+Theoretical Considerations)
+Forcalorimetry andsubjects dealing ^Ithutilization of
+fuel gases, see"Utilization ofFuel Gases". Seealso
+"GasAnalysis" and"Permeability".
+Series Price Title
+Resear chPapers
+RP111 01
+—1 Heat offormation ofsulohur dioxide. J.R.Eckman
+andF.D.Rossini. BSJ.Research R,597(1929).
+PP26050Heats ofcombustion ofmethane andcarbon monoxide
+F.D.Rossini. BSJ.Research 6,37(19^1).
+RP3^3 5iHeat offormation ofwater andhea.ts ofcombustion
+ofmethane andcarbon monoxide: Acorrection.
+F.D.Rossini. BSJ.Research 7,329(1931).
+RP4-S7 50 Calorimetric method fordetermining intrinsic
+energy ofgasasafunction ofpressure.
+E.W.Washburn. BSJ.Research 9,521(1932).
+RP499 5iHeat offormation ofhydrogen chloride andsome
+related thermodynamic data. F.D.Rossini.
+BSJ.Research 9,679(1932).
+RP50350 Calorimetric determination ofintrinsic energy of
+gases asafunction ofpressure. F.D.Rossini.
+BSJ.Research 9,733(1932).
+RP523 01
+—1Pressure ofsaturated water vapor inrange 100°
+to374°C .N.S.Osborne, H.F.Stimson, E.F.
+Fiock,and D.C.Ginnings. BSJ.Research 10,
+155(1933).
+RP53S 50Thevapor pressure ofliquid andsolid carbon
+dioxide. C.H.Mevers and M.S.VanDusen.
+BSJ.Research 10,'3^1(1933).
+RP616 5iFormula forspecific volumes ofsaturated vapors.
+C.H.Meyers. BSJ.Research 11,691(1933).
+RP64350Acritical test forthepurity ofgases. Martin
+Shepherd. BSJ.Research 12,184(1934).
+HP686 50 Calorimetric determination oftheheats ofcom-
+bustion ofethane, propane, normal butane, and
+normal pentane. F.D.Rossini. BSJ.Research
+12,735 (1934).
+
+Series ^rice-4-
+Title
+HP691
+RP692
+RP729
+RPS20
+RPS33
+RPS4-1
+RP915
+RP932
+RP933
+RP9&3
+RPIO2350Aformula andtables forthepressure ofsaturated
+water vapor intherange 0to37^-°C .F.S.
+Osborne andC.H.Meyers. J.Research FRSIt,
+1(193^).
+50Heats ofcombustion andofformation ofthenormal
+paraffin hydrocarbons inthegaseous state,
+andtheenergies oftheir atomic linkages.
+F.D.Rossini. J'Research FRSIt,21 (193^).
+50Fractionation oftheisotones ofhydrogen andof
+oxygen inacommercial electrolyzer.
+E.W.Washburn, E.R.Smith and F.A.Smith.
+J.Research FESIt,599(193*0.
+50Fractionation oftheisotones ofoxygen ina
+commercial electrolyzer -acorrection.
+E.R.Smith and M.Wojciechowski .J.Research
+MBS15,157(1935)•
+50Heat ofcombustion ofisobutane .F.D.Rossini.
+J.Research FBS15,357(1935).
+50Thedifference invanor nressures ofortho- and
+naradeuterium .F. 9. .Brickwedde, R.B.Scott,
+andH.S.Taylor. J.Research FBSI5>^63
+(1935)•
+50Empirical relation between theatomic dimensions
+andthemelting andsublimation points ofthe
+noble gases, halogens, andelements ofthe
+sulphur groun. D.H.Brauns. J.Research FBS
+11 .337 (1936 ).
+50Difference inatomic weighi/of oxygen from air and
+from water. E.R.Smith andH.Hatheson.
+J.Research FBS17,625(1936 ).
+50Heat ofhydrogenation ofethylene. F.D.^ossini.
+J.Research FBS17_>629 (1936 ).
+100Calorimetric determination ofthethermodynamic
+properties ofsaturated water inboth theliquid
+andgaseous states from 100to37^°C- F.S.Osborne
+H. F*.Stimson, and D.C.Ginnings. J.Research
+FBSIS, 3S9(1937).
+50Molecular volumes andexoansi vitiesofliquid
+normal hydrogen andoarahy drogen .R.B.Scott
+and F.G.Brickwedde. J.Research FBS 1_9,
+237(1937).
+
+5
+Series Price Title
+RP1024 5^Calorimetric determination oftheheats of
+combust ioi/of ethylene andpropylene .^.D.Rossini
+and J.,,r
+.Fnowlton. J.Research MBS19,24a
+(1237)
+RP1020 5jz$Heats ofcombustion andofformation ofthenormal
+olefin (alkene-l) hydrocarbons inthegaseous
+state. F.D.Rossini and J.W.Fnowlton. J.
+Research 19, 3R9(1937).
+RP1050 5iMethod andapparatus fortherapid conversion of
+deuterium oxide into deuterium. J.W.Fnowlton
+and F.D.Rossini. J.Research PBS19,609
+(1937).
+HPll^l 5^Heat andfree energy offormation ofcarbon dioxide
+andofthetransition between graphite anddiamond.
+F.D.Rossini andR.S.Jessup. J.Research TIBS
+21,491 ^193?';)..
+RF11S2 5^Preparation ofoxygen ofnigl purity. Martin
+Shepherd, E.R.Reaver, and S.F.Rickering.
+J.Research UBS22SOI(1939)
+S57
+s77
+SOI
+S123
+S136Scientifi cPacers
+15fantheestablishment ofthethermodynamic scale
+oftemperature bymeans oftheconstant-pressure
+gasthermometer. E.Buckingham. Bui* BS
+237(1907).
+mpTheatomic weight ofhydrogen, w.A.Foyes. Bui.
+BS4,179(1907).
+OPTheatomic weight ofchlorine. A.Foyes and
+H.C.P.weber. Bui. BS4,3^5(1907).
+OPThetheory oftheHamoson liouefier. E.Buckingham.
+Bui .BS6,125(1909).
+OP^nthedefinition oftheideal gas. E.Buckingham.
+Bui. BS6,409(1909).
+10stThelatent heat ofvaporization ofammonia. F.S.
+Osborne andM.S.RanDusen. Bui. BSl4,439
+(1910) .S315
+
+Series Price—6-
+Title
+S327 01
+—1
+Measurements ontheindex ofrefraction ofairfor
+wave lengths from 221$ Ato9000 A. ORF.Meggers
+and C.0.Peters. Bui. BSl4,697(1919).
+S359 OP Efflux ofgases through small orifices. Edgar
+Buckingham and J.D.Edwards. Sci. Pan. BSIQ,
+573 (1920).
+S369 105^Manor nressure ofammonia. C.S.Cragoe,C.H.Meyer
+and C.S.Taylor. Sci. Pan. BSl6,
+"1(1920).
+s465 OP Comnosition, purification, andcertain constants
+ofammonia. E.C.McKelvy andC.S.Taylor.
+Sci. Pan. IS,oSo(192?).
+s467 OP Snecific volume ofsaturated' ammonia vapor. C.S.
+Cragoe, E.C.McKelvy and 0.F.O'Connor.
+Sci) Pap. IS,707(1927).
+S901 15f! Snecific heat ofsunerheated ammonia vapor. ?t.S.
+Osborne, K.F.Stimson, T.S.Sligh, Jr.and
+C.S.Cragoe. Sci. Pap. 20,65(1924).
+S503 20^Aflow calorimeter forsnecific heats ofgases.
+IT.S.Osborne, H.F.Stimson,’ and T.S.Sligh, Jr.
+Sci. Pan. 20,119(1924).
+S529 15?S Areview oftheliterature relating tothenormal
+densities ofvariousgases .Marion Smith Blancharc'j
+and S.F.Pickering. Sci. Pan. 21,l4l(192?).
+I
+S54i 15^ Areview oftheliterature relating tothecritical
+constants ofvarious gases. S.F.Pickerirg .
+Sci. P;*n. 21,S97(1926).
+Technologic Papers
+TS9 OP Asnecific gravity balance forgases. J.D.Edwards
+Tech. Pap. BST$9(1917).
+T94 OP Effusion method, ofdetermining gasdensity.
+J.D.Edwards. Tech. Pan. BST9^(1917).
+Circula rs
+C&L 10^Bibliography ofscientific literature relating to
+helium. Cir. BSC$1(1919).
+C279 250Relations between thetemperatures, pressures and
+densities ofvarious gases. Cir. BSC279 (1926).
+
+-7-
+Publications inOther Journals
+(Thefollowing arenotGovernment publications and
+cannot beobtained from theSuperintendent ofDocuments.)
+Determination ofgasdensity. J.D.Edwards. J.Ind .Eng. Them.
+(706 Mills Bldg. Washington, D.G.)%790(1917).
+Ferrosilicon process forthegeneration ofhydrogen. S.R.Weaver
+Deport Fo.40 .Fourth annual report oftheFational Advisory
+Committee forAeronautics, 191$. (Available from ^ationa.1
+Bureau ofStandards.)
+Preparation andtesting ofhydrogen ofhigh purity. J.D.Edwards
+J.Ind. Eng. Chera. 11,961(1919).
+Inflammability ofjets ofhydrogen andinert gas. p
+.G.Ledig.
+J.Ind. Eng. Chem. 12,1090 (1920).
+Anairship slide rule. E.R.Weaver and S.F.Pickering.
+Report ITo .160 .Finth annual report ofFational Advisory
+Committee forAeronautics. (lc23)-
+Production ofhydrogen bythethermal decomposition ofoil.
+E.R,Weaver'. Chem. Met. Eng. 2$,764, 939 ,1072 (1923).
+Description ofnewtype ofgasdensity balance. S.F.Pickering.
+OilandGas J.20/ Dec. 26,1929.
+Thecomposition oftheatmosphere atapproximately 2i^9 kilo-
+meters. Martin Shepherd. TheRational Geog.Soc.-TJ.S.Army
+AirCorps Stratosphere Flight of1935i-ntheBalloon
+"Explorer II". (Natl. Geo. Soc.,Washington, D.C.)
+Stratosphere Series Fo .2.
+
+-3-
+II .GASANALYSIS
+Series Price Title
+Research Papers
+RP25 5iAstudy ofhyorogen-ant impnv-tinmethod fordeter-
+mination ofoxy:enincast irons. Bengt Nieriman
+andLouis Jordan. BSJ.Research 1,701(192$).
+RP75 10$z< Theaccurate determination ofthegasoline content
+ofnatural gasandtheanalytical separation of
+natural gases byisothermal fractional distilla-
+tion. Martin Shepherd. BSJ.Research 2,ll4b
+(1029)
+RPlSO 5iAsimple control stopcock forgasanalysis apparatus.
+Martin Shepherd. BSJ.Research 4,27(1950)
+HP177 biAgasanalysis pipette fordifficult absorptions.
+Martin Shepherd. BSJ.Research 4,7^7(1970).
+RP266 15 <tAnimproved apparatus andmethod fortheanalysis
+ofgasmixtures bycombustion -andabsorption.
+Martin Sheoherd.BSJ.Research 6,121(1971)•
+rps46 10jz$ Determination ofoxygen andnitrogen inirons and
+steels byvacuum fusion methods. H.C.Vacher
+and L.Jordan. BSJ.Research 7,375(1971).
+rjpi|PO51Gases obtained from commercial feldspars heated in
+vacuo. G.R.Shelton andH.H.Holscher. BS
+J.Research $,3^7(1932).
+RP4-94 5$Nitrogen content ofsome standard- sample steels.
+J.G.Thompson and E.H.Hamilton. BSJ.Research
+2,593 (1932 )-
+RP625 Critical study ofthedetermination ofethane by
+combustion over Platinum inthepresence of
+excess oxygen.T'artin Shepherd andJoseph
+R.Branham. BSJ.Research 11,733(1937)-
+pp66l Errors ingasanalysis arising from loss ofgas
+bysolution inrubber connections andstopcock
+lubricant. J.R.Branham. BSJ.Research 12,
+353(193^)•
+rp6So 5iSignificant vapor pressure considerations ofthe
+VanSlyke manometric method ofgasanalysis.
+Martin Shepherd. BSJ.Research 12,551(1974).
+HP715 Critical study ofthedetermination ofethane by
+explosion pith oxygen orair. J.R.Branham
+andMartin Shepherd. J.Research TIBSis,377
+(1974 ).
+
+Series "Price Title
+RP962
+HP976
+RP10l4
+RP1112
+RP1113
+RP1114
+RP1115
+RP1175
+S267
+3316
+S334
+S35O-9-
+50Saturation bywater ingasanalysis compensators.
+J.R.Branham, J.Research RBS13,59(lq37).
+10^ Coooerahive study ofmethods forthedetermination
+ofoxygen insteel. J.G.Thompson, H.G.Vacher
+and R.A.Bright. J.Research BBS13,259(1937).
+51Gases insome optical anc1other glasses. C.Hahner,
+G.Q.v oigt and A. IT
+.Finn. J.Research ttBS19,
+95(1937)•
+50Preparation andapplication ofchromous solutions
+fortheabsorption ofoxygen involumetric gas
+analysis. J.R.Branham. J.Researchi'mS21,
+45(1933).
+50Displacement ofnitrogen from anditssolution in
+certain reagents during volumetric gasanalysis.
+J.R.Branham andMaxSucher. J.ResearchTTRS
+21,63 (193?:
+)•
+5fHydrogen-reduction method forthedetermination of
+oxygen insteel. J.G.Thompson andV.G.F.
+Holm. J.Research BBS21,79(1933).
+100 Determira tionofoxygen inalloy steels. J .G.
+Thompson andV.C.F.Holm. J.Research HBS
+21,37(1933).
+100 Gasometric method andapparatus fortheanalysis
+ofmixtures ofethylene oxi^e andcarbon
+dioxide. J.R.Branham andMartin Sheoherd.
+J.Research FBS22,171(1939).
+Scientific Papers
+150 Colorimetric determination ofacetylene andits
+aonlication tothedetermination ofwater.
+E.R.Weaver. Bui. BSIF,27(191 6).
+50Gasinterferometer calibration. J.D.Edwards.
+Bui. BSl4,473(1913).
+OP Newforms ofinstruments forshowing thepresence
+andamount ofcombustible gasintheair.
+S.R.Weaver andE.E.vreibel .Sci. Pap. BS
+13,47(1019).
+OPEquilibrium conditions inthesystem carbon, iron
+oxide, andhydrogen inrelation totheLedebar
+method fordetermining oxygen insteel.
+J.R.Cain andL.Adler. Sci. Pap. BS15,
+353(1919).
+
+10-
+Series Price Title
+S55^
+S555
+S5595^Determination ofsulphur trioxide inoresence of
+sulphur dioxide, together with some analyses
+ofcommercial liquid suiohur dioxide. J.R.
+Eckman. Sci .Pap. PS22,277(1927).
+Aweight burette for themicromeasurement of
+liauid volumes. Martin Sheoherd. Sci. Pao.
+BS22,2S7(1927).
+5fAburette fortheaccurate measurement ofgas
+volumes without gasconnection toacompensator.
+E.R.Weaver andMartin Sheoherd. Sci. Pap.
+bs22
+,375(1927).
+Technol ogicPapers .
+T20 npDetermination ofsulphur inilluminating gas.
+R.S.McBride and E.R.Weaver. Tech. Pao.
+BST20(1913).
+T34 np Thedetermination ofammonia inilluminating gas
+J.D.Edwards. Tech. Pao. BST^4(1914 ).
+t4i OP Lead acetate test forhydrogen sulohide ingas.
+J.D.Edwards. Tech. Pao. BSt4i(1914).
+T126 op Astudy oftheOoutal method fordetermining
+carbon monoxide andcarbon dioxide insteels.
+J.R.Coin andE.Petti john. Tech. Pao .^S
+T12o (1919).
+T131 5^Aoplication oftheinterferometer togasanalysi
+J.D.Edwards. Tech. Pao. BSTI3I(1919).
+T2425siDetector forwater vapor inclosed pipes. E.R.
+Weaver and P.G.Ledig. Tech. Pao. BS17,
+637 (1923 )•
+T249 OP Thermal-conductivity method fortheanalysis
+ofgases. P.E.Palmer and E.R.Weaver.
+Tech. Pao. BS1%, 35(1924).
+
+11
+Publication sinOtherJournals
+(The following arenotGovernment publications andcan
+notbeobtained from theSuperintendent ofDocuments.)
+Aqualitative test forwater bytheuseoftheacetylene-
+cuprous chloride reaction. E.R.Reaver. J.Am. Chera.
+Soc.(Mills Bldg., Washington, D.c.)36 (2)2462 (1914).
+Gaswashing apparatus rath enclosed filter. E.R.leaver
+and J.D.Edwards. J.Ind .Eng. Chem./7, 53^(1919).
+(Mills Bldgs., Washington, 13.C.)
+Testing ofballoon gas. J.DEdwards. Reoort Ho.4l.
+Fourth Annual Reoort ofHat'l. Advisory Comm, for
+Aeronautics. 1917.
+Aweight buret forgasanalysis. E.R.Weaver andP.G.Ledig.
+J.Am. Chera. Soc. 42,1177 (1920).
+He”'-forms ofcombustion apparatus foruseingasanalysis.
+R.R.Weaver andP.G.Ledig. J.Tnd.Eng. Chem. 12,
+3bS(1920).
+Gaspurity recorder forelectrolytic oxygen andhydrogen.
+o.E.Palmer and C.P.Larrabee .Bulletin ofCompressed
+GasManufacturers' Association (llW.42nd St., HewYork,
+H.Y.)(1921).
+Absorption ofcarbon dioxide andammonia from gasbubbles.
+P.G.Ledig. Ind. andEng. Chem. 16,1271 (1924).
+Method forstudying therapid absorption ofgases byliquids.
+P.G.Ledig and E.R.Weaver. J.Am.Chem. Soc. 46,650
+(1924).
+Anadaptation ofthethermal conductivity method tothe
+analysis ofresoiratorv gases. P.G.Ledig andR.S.
+Lyman. J.Clinical Investigation 4,495(1927).
+Rubber stopcock lubricants forhigh vacuum andother uses.
+Martin Shepherd and P.G.Ledig. Ind. Eng. Chem. 19,
+1059 (1927 ).
+Anautomatic sample collecting vacuum pumo .E.R.Weaver
+andMartin Shepherd. Am.Chem. Soc. 1729 (1927).
+Iodine-pentoxide method foranalyzing products ofcombustion
+forsmall quantities ofcarbon monoxide. GasChemists
+Handbook (American GasAssociation, 420Lexington Ave.,
+HewYork, IT.Y.)3dEd. p.279(1929).
+Application ofthethermal-conductivity method ofgasanalysis
+tothestudy ofgasappliances. GasChemists Handbook
+3dEd. p.297(1929)4
+
+12
+Common errors ofgasanalysis andtheir remedies. Hartin
+Shepherd. Am.Cas J.(53parvPi.NewYork, N.Y.)
+134, 49and67(1971)•
+Calculating gasheating value from analysis. J.p
+.Branham.
+Am.Cas J.17R ,42(IQ31).
+Device forremoving "frozen" plugs from stopcocks. Harry PR
+Bailey. Ind. Eng. Chem. Anal. Ed. 4,124(19^2).
+III.UTILIZATION OFFUELCASES -CASAPPLIANCES -FLAME STUDIES
+Series Price Title
+Pesearch Papers
+RP$4 5;i
+Bunsen flames ofunusual structure. F.A.Smith
+and S.F.dickering. B3J.Pesearch (1921).
+HP446OP Amethod fordetermining themost favorable design
+ofgasburners. 3SJ.Pesearch 0,069(1932).
+J.H.Eiseman, E.R.”reaver and F.A.Smith.
+RPH53 5^Theeffect ofaltitude onlimits ofsafe operation
+ofgasappliances. J.H.Eiseman, F.A.Smith
+and C.J.Merritt. BSJ.Research 10,619 (l9P7
+).
+PP900 5^Measurement offlame velocity byamodified burner
+method. Francis A.Smith and S.F.Pickering.
+J.Research NBS17, 7 (1036 ).
+RP9S0 10^Effect ofthedepth ofdrilled ports onthelimits
+ofoperation ofdomestic gasburners. John .
+Eiseman and^rancis A.Smith. J.Research NBS
+IS,4S5(1937).
+Technologi cPacers
+Tl4 OP Legal specifications forilluminating gas.
+E .B.Rosa andR.S.McBride. Tech. Pap. BSTl4
+(1917) .
+T36 OP Industrial gascalorimetry. C .1,r
+.Y^idner and
+E.F.Mueller. Tech. Pap. BSTJ>6(I9l4).
+np Casmantle lighting conditions intenlarge cities
+intheUnited States. R.S.McBride and 0 .E.
+Reinicker. Tech. Pao. BST99(191 7).
+T99
+
+Series
+T110
+T117
+T133
+T1S7
+T193
+T200
+T212
+T222
+T290
+T3O3
+T301!-13-
+Price Title
+15$^ Influence ofquality ofgasanr1other factors
+ontheefficiency ofgasmantle 1annus .P.S.
+McBride, W.a.Dunkley, E.C.Crittenden,
+andi.H. Taylor. Tech. Pap. BST110 (l'-l S).
+Toluol recovery. R.S.McBride, C.E.Reinicker,
+andR.a.Dunkley. Tech. Pan. BSTil7(lql").
+°P Tests offlexible ga.stubing. p.S.McBride and
+W.M.Berry. Tech. Pap. BST1^3 (1919).
+5siExperimental retort tests oforient coal.
+R.S.McBride and I.V.Brumbaugh. Tech. Pap. "S
+TIB1!(lqlq).
+10$^ Coking ofIllinois coal inBonner s-type oven.
+R.S.McBride. Tech. Pap. BSTI37(l91 q).
+qPDesign ofatmospheric gasburners. W.M.Berrv,
+I.V.Brumbaugh, G.F.Moulton andG .B.Shawn.
+Tech. Pap. BST193 (1921) Superseded byCir.Fol+.
+CP Aninvestigation ofoxyacetvle'ne welding and
+cutting blowpipes with special reference to
+their economy inoperation, safety, anddesign.
+R.S.Johnston. Tech. Pap. BST200 (1921)
+10^ Carbon monoxide intheproduct gbfcombustion
+from natural gasburners. I.V.Brumbaugh
+andG.W.Jones. Tech. Pap. BS16,471(1921).
+OP Relative usefulne ssofgases ofdifferent heating
+value andadjustments ofburners forchanges
+inheating value andspecific gravity.
+1,r
+.M.Berry, I.V.Brumbaugh, J.w
+.Eiseman,
+G.F.Moult on,andG.B.Shawn. Tech. Pap.BS IF,
+13 (1922 ).
+30^Relation between theheating value ofgasand
+itsusefulness tothecustomer. E.R.Reaver.
+Tech. Pep.BS19,3^7(192B).
+30^Causes ofsomeaccidents from gasappliances.
+I.V.Brumbaugh. Tech. Pap. BS20,^7(1920).
+OP Amethod oftesting gasappliances todetermine
+their safety fromproducing carbon monoxide.
+E.R.Reaver, J.H.Eiseman, andG.B.Shawn.
+Tech. Pap. BS20,125(1925).
+
+Series Price-l4-
+Title
+Circulars
+c4g np Standard methods ofgastesting. Cir. BSC4g2nded
+(1916). (Toberevised)
+C55 OP Measurements forthehousehold. Cir.BS CS5 1sted.
+(1919). Contains chanter ondomestic useofgas.
+C65 op Gascalorimeter tables. Cir. BSC651sted.(1917)
+Superseded byC4l7 (193$).
+c6g OP Public utility service standards ofouality and
+safety .Cir. BSC6g(1917).
+C70 50^Materials forthehousehold. Cir. BSC701sted.
+(1917)- Contains chanter ondomestic useofgas.
+C75 OP Safety forthehousehold. Cir. BSC75, 1st ed.
+(191$). Contains chanter ondomestic useofgas.
+Superseded byC397(1972).
+cn6 5iHowtogetbetter service with less natural gasin
+domestic gasanpliances. Cir. PSCll6(1921).
+0394 -«L.O1
+—1
+Design ofgasburners fordomestic use. Cir.BS
+0394 (1931).
+C397 25^ Safety forthehousehold. Cir. PSC397 (1172).
+Contains achanter ongas.
+c4o4*)i Cautions regarding gasanpliance attachments.
+Cir. BS.C404 (1974).
+c405 20jZ< Standards forgasservice. Cir. MBS, C405 (1934)
+Rthed.
+C4i7 0(—
+1 Gascalorimeter tables. Cir. 'TPS, C4l7 (193$)
+Acondensed setofonerating andcomnuting
+instructions forusewith aflow gascalorimeter
+andtables ofcorrection data.
+C420 Pronane, butane, and.related fuels. E.D."'eaver.
+Cir. MBS, C420 (193$).
+
+Publ icatinns- inp-ther Journals
+(Thefollowing arenntGovernment publications anr1
+cannot heobtained from theSuper intend entof
+Document s.)
+Substitution ofheating value forcandlepower as a.standard for
+gasduality. R.S.McBride .International GasCongress(1
+Q1S).
+Cornoo sitionofgas inrelation totheoerformance oftheBunsen
+burner. R .S.McBride. Am.GasLight J.103(1Q15).
+(53Park PI.RetvYork City)
+Some principles underlying gasandfuel Supply. R.8 .McBride.
+GasAge(9E.RSth St.,PewYork City) 44,R29(101°).
+Effect oncombustion andefficiency ofreplacing thegrid ofan
+open-top gasrange,_ithanattachable solid top. J.R.
+Eiseman. Am.Gas J.,12G,27(1929). (33Park pi.Mew Yor": City’
+Comparing theresistance tocorrosion ofmaterials used as
+linings ingas-fired domestic ranges. Ott-oLutherer and
+S.R."haver .Am.Gas J.132, 4l (19RQ).
+Should fuel gasbesoldbytheheat unit? E.R.Reaver. Gas
+Age-Record, (9S.38thSt.,HewYork City) 66,R71(1970).
+Available inmime os‘replied form from theRational Bureau, of
+Standard g.
+Potatoes andtherms. E.R.Reaver.Paper presented before
+State Utility Commission Engineers, Rational Bureau of
+Standard dJune, 1932. Available fromBureau inmimeographed
+form.
+Problems ofstationary flames. Francis A.Smith. Chern. Rev.
+21,3S9(1937).
+Theeffect ofdiluting natural gaswith inert gas. E.R.r,Teaver.
+Paper presented before State Utility Commission Engineers,
+Rational Bureau ofStandards May, 1977. Available from
+Bureau inmimeographed form.
+Theodorizationofnatural gas. E.R.Reaver.Am.Gas J.l49,
+15(193$)- Paper presented atmeeting ofState Public Utility
+Commission Engineers May, 193$ •Available fromBureau in
+mimeographed form.
+
+Series Price
+^170
+RP~24
+pt>335
+PPI13C)
+PP90S
+Tll4
+TIS3
+T2$7-lb-
+IV.MEASUREMENT OFGASES
+(See also GasAnalysis)
+Title
+Pesearc hPapers
+70Anapparatus antimethod fordetermining compressi-
+bility ofagasandcorrection for "supercompre ssi-
+bility". H.S.Bean. BSJ.Research 4,645(1970)
+jj
+100 Multiple manometer andpiston gages forprecision
+measurements. C.H.Meyers andR.S.Jessup.
+BSJ.Research 6,106l (l9?l).
+170 Experiments onmetering oflarge volumes ofair.
+H.S.Bean, M.E.Benesh, andEdgar Buckingham.
+BSJ.Research 7,97(1931).
+7(Notes onorifice meter; Expansion factor forgases.
+E.Buckingham. ESJ.Research 9,6l(1972).
+10^ Joliet reference gasmeter. H.S.Bean, .M.E.Benesh
+andF.C .Uitting .J.Research MBS17,207 (1936).
+Techn ologicPapers
+50 Aportable cubic-foot standard forgas. M.K.
+Stillman. Tech. Pao. BSTll4 (1019).
+op Notes onsmall flow meters forair, especially
+orifice meters. E.Buckingham. Tech. PaxBc
+TIS3 (1920).
+op Ahot-wire anemometer formeasuring airflow
+through engine radiators. C.G.F.Zobel andL.P.
+Carroll. Tech. Pan. BS19,207(1927).
+
+17-
+V.'PERI® ABILITY
+SeriesPrice Title
+Research ^aners
+Passage ofgosthrough walls ofpyrometer protec
+tion tubes ethigh temperatures.T,,.P.Roeser.
+BSJ.Research 7,4S7(1971).
+PP750 5^Permeability ofsynthetic film-forming materials
+tohydrogen. T.P.Sasrer. J.Research nBSl-7
+,
+S79(1974).“
+RP1020 Permeability oforganic polysulohid.e resins to
+hydrogen. T.p. Sager. J.ResearchTTBS19,
+1B1(1937).
+RP1166 7jPermeability ofneoprene togases. J.Research
+FBS22,71(1979) _ .p.Sager andMaxSucher.
+Scientific Papers
+S3S7 \o>iPermeability ofrubber togases. J.D.Edwards
+and S.Flickering. Sci. Pap. BSl6,727(1920).
+Technol ogic Papers
+T113 OP Determination ofpermeability ofballoon fabrics.
+J.D.Edwards. Tech. Pan. BST117 (191S).
+Publications inOther Journals
+(Thefollowing arenotGovernment publications and
+cannot beobtained from theSuperintendent ofDocuments.)
+Characteristic exposure tests ofballoon fabrics. J.D.Edwards
+and I.L.Moore. Fifth Annual Report Rational Advisory
+Comm, forAeronautics (1919).
+Testing ofballoon fabrics. J.D.Edwards and I.L.Moore.
+Report Fo. 30,Fourth Annual Report Rational Advisory Comm,
+forAeronautics (191S)•
+Notes oncemented seams andrubber cements. J.D.Edwards
+and I.D.Moore. TheRu^^er Age and.Tire Fews, 4,4-22(1919).
+Significance ofoxygen inballoon gas. J.D.Edwards and
+P.G-.Ledig. Aviation(370,,r
+.42nd. St.FewYork City) Apr.15
+1919, p.725.
+
+13-
+Series
+P.P37
+^1153
+T12S
+TloOVI.VISCSLL APERTS
+^rlce Title
+Research'Pacers
+tjf vemoval .ofdissolved gases from 1ionic's "byvacuum
+sublimation. J.TJ
+.TJ
+~loben . J."Research 1,
+07(192Q).
+5^ Method, fordetermining uniformity oftemperature
+incryostats,. Martin Shepherd. J.Research 'TPS
+21,331(193S).
+Technologicparers
+5i'l/ffeet ofsolar radiation upon balloons. J.D.
+Edwards and.M.B.Long. Tech. Pap. BST12S (lQ19).
+5$^ Pauses andprevent! noftheformation ofnoncon-
+densible gases inammonia absorption refrigeration
+machines. E.C.McEelvy andA.Isaacs. Tech.13an.
+TlSO (1920).
+Other publications notlisted, deal ^ith spectroscopy, atomic
+physics, etc.

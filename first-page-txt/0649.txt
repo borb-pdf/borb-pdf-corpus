@@ -1,0 +1,38 @@
+RESEARCH ARTICLE
+Background Speech Effects on Sentence
+Processing during Reading: An Eye MovementStudy
+Jukka Hyönä1*, Miia Ekholm2
+1Department of Psychology, University of Turku, Turku, Finland, 2Stockholm South General Hospital
+(Södersjukhuset), Stockholm, Sweden
+*hyona@utu.fi
+Abstract
+Effects of background speech on reading were examined by playing aloud different types of
+background speech, while participants read long, syntactically complex and less complexsentences embedded in text. Readers ’eye movement patterns were used to study online
+sentence comprehension. Effects of background speech were primarily seen in rereadingtime. In Experiment 1, foreign-language background speech did not disrupt sentence pro-cessing. Experiment 2 demonstrated robust disruption in reading as a result of semanticallyand syntactically anomalous scrambled background speech preserving normal sentence-like intonation. Scrambled speech that was constructed from the text to-be read did not dis-rupt reading more than scrambled speech constructed from a different, semantically unre-lated text. Experiment 3 showed that scrambled speech exacerbated the syntacticcomplexity effect more than coherent background speech, which also interfered with read-ing. Experiment 4 demonstrated that both semantically and syntactically anomalous speechproduced no more disruption in reading than semantically anomalous but syntactically cor-rect background speech. The pattern of results is best explained by a semantic account thatstresses the importance of similarity in semantic processing, but not similarity in semantic
+content, between the reading task and background speech.
+Introduction
+Reading is done in many different physical environments. It may be done during a quiet even-
+ing lying on a couch undisturbed by any external sources of visual or auditory information. Itmay also be done in a noisy environment, such as a crowded cafeteria or a busy train or subwaycouch, where a lively discussion or a phone conversation may be heard in the background.
+Many people prefer to read in silence and find noisy environments distracting and disturbing
+for reading.
+The present study was designed to examine possible disruption effects by background
+speech on online text processing. Online processing was measured by registering readers ’eye
+movements while they read texts at their own pace. There is now ample evidence [ 1] that eye-
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 1/2 5
+OPEN ACCESS
+Citation: Hyönä J, Ekholm M (2016) Background
+Speech Effects on Sentence Processing duringReading: An Eye Movement Study. PLoS ONE 11(3):e0152133. doi:10.1371/journal.pone.0152133
+Editor: Kevin Paterson, University of Leicester,
+UNITED KINGDOM
+Received: November 17, 2015
+Accepted: March 9, 2016
+Published: March 22, 2016
+Copyright: © 2016 Hyönä, Ekholm. This is an open
+access article distributed under the terms of theCreative Commons Attribution License , which permits
+unrestricted use, distribution, and reproduction in anymedium, provided the original author and source arecredited.
+Data Availability Statement: All relevant data are
+within the paper and its Supporting Information files.
+Funding: The authors have no support or funding to
+report.
+Competing Interests: The authors have declared
+that no competing interests exist.

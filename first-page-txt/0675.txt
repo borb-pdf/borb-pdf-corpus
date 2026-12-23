@@ -1,0 +1,64 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 1 / 17
+ 
+ OPEN ACCESS
+Citation: Wall C, McMeekin P, Hetherington 
+V, Morris R, Vitorio R, Walker R, et al. (2026) 
+Retraining gait in Parkinson's Disease via a 
+personalised app: A study protocol. PLoS One 
+21(4): e0346508. https://doi.org/10.1371/
+journal.pone.0346508
+Editor: Anne E. Martin, Pennsylvania State 
+University Main Campus: The Pennsylvania 
+State University - University Park Campus, 
+UNITED STATES OF AMERICA
+Received:  May 6, 2025
+Accepted:  March 17, 2026
+Published: April 15, 2026
+Copyright:  © 2026 Wall et al . This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : n/a.
+Funding: This research is co-funded by 
+(i) a grant from the National Institute of 
+Health Research (NIHR) Applied Research 
+Collaboration (ARC) North East and North STUDY PROTOCOL
+Retraining gait in Parkinson’s Disease via a 
+personalised app: A study protocol
+Conor Wall1, Peter McMeekin2, Victoria Hetherington3, Rosie Morris4, Rodrigo Vitorio4, 
+Richard Walker5, Alan Godfrey1*
+1 School of Computer Science, Northumbria University, Newcastle upon Tyne, United Kingdom, 2 School 
+of Healthcare and Nursing Sciences, Northumbria University, Newcastle Upon Tyne, United Kingdom, 
+3 Cumbria Northumberland Tyne and Wear NHS Foundation Trust, Newcastle upon Tyne, United 
+Kingdom, 4 School of Sport, Exercise and Rehabilitation, Northumbria University, Newcastle upon Tyne, 
+United Kingdom, 5 Northumbria Healthcare NHS Foundation Trust, North Shields, United Kingdom 
+* alan.godfrey@northumbria.ac.uk
+Abstract 
+Parkinson’s disease (PD) is a progressive neurological disorder that often leads to 
+gait impairments and an increased risk of falls, negatively impacting quality of life. 
+Inertial-based wearables have extended gait evaluation beyond clinical settings, 
+but their technical integration and general accessibility hinder widespread adoption. 
+Smartphones, equipped with inertial sensors, present a scalable approach for gait 
+assessment and retraining/rehabilitation. Auditory cueing, specifically music, has 
+shown promise to retrain gait, yet its use and uptake is often limited by a lack of per -
+sonalisation. This paper outlines an exploratory and experimental protocol to evaluate 
+CuePD, a smartphone application/app that delivers near real-time gait assessment 
+and personalised auditory cues (including music) for gait retraining in people with 
+PD (PwPD). The protocol characterises beneficial and non-beneficial responses to 
+different cueing strategies and presents separate analysis for the technical validation 
+and gait response outcomes to reduce interpretive ambiguity between measurement 
+performance and behavioural effects. Specifically, the protocol presents: 1) validation 
+of CuePD’s spatio-temporal gait characteristics in a controlled laboratory setting; 2) 
+process to understand the usefulness of various auditory cues (metronome beats, 
+instrumental music, and vocal music) to improve gait stability (i.e., increase gait 
+speed and stride length while reducing gait variability); 3) evaluation of acceptance 
+and preference of PwPD for personalised music cues; and 4) relationship between 
+PwPD's musicality and their ability to adhere to auditory cues. Findings from the 
+study will inform the suitability of gait retraining via smartphone-based app technol -
+ogy, personalised to the individual. Personalisation (gait characteristics and music) 
+may potentially encourage long-term engagement for gait retraining which could 
+lead to reduce falls and improved quality of life for PwPD. By explicitly accounting 
+for individual variability, this protocol aims to clarify for whom and under what condi -
+tions auditory cueing is appropriate. Future work should systematically evaluate this 

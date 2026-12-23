@@ -1,0 +1,731 @@
+Letter
+Circular
+LC»513
+1.Periodicals
+2.Books
+,U.S.G-overnment radio publications
+„Publications' of .the-International
+Bureau oftiieTelecommunication
+Union, Berne, Switzerland.
+Radio laws andregulations
+6,Safety rules.
+1.Periodicals,
+Thefollowing isapartial list ofperiodicals largely devoted
+toradio. They aremonthly, except where otherwise stated. Anum-
+berofelectrical andgeneral magazines alsopublish considerable
+radio information,
+Aclassified list ofthearticles ofradio engineering inter-
+estappearing inperiodicals ispublished eachmonth intheBri-
+tishmagazine listed below, t/ireless Engineer. Ashort abstract
+ofeach article isgiven.•
+.. •
+Proceedings oftheInstitute ofRadio Engineers, 33^*West 4-2nd St,,
+NewYork, N.Y. (Technical),,
+Bell System Technical Journal. Published byAmerican Telephone
+andTelegraph Co., 195Bro.adway, NewYork, N.Y, (Technical)
+(Quarterly).
+Q,ST, Published byAm.erlcan Radio Relay League, West .Hartford, Conn
+(Technical).
+All-Wave Radio. Manson Publishing Corp., l6E.^3!St., NewYork,
+N.Y.('Semi-t eohnical).JHD:A.NK
+1-6DEPARTMENT OFCOI'IffiRCE
+NATIONAL BUREAU OFSTANDARDS
+WASHINGTON
+(Replaces Letter Circular 4-7^)
+Revised toFeb. B,1932»''
+SOURCES OFRADIO' INFORIiSATION
+Contents
+
+LC513 2/g/3S 2
+Electronics. McGraw--Hill Publishing Co., Inc., 33OW.^2nd St.,
+Ne^’''York, N.Y.(Technical).
+Communications. Bryant Davis Bublishing Co,, 19E,4-7th St,,
+MewYork, N,Y. (TecJnnical).*
+RCAReview. RCAInstitutes Technical Press, 75Varick St.,
+NewYork, N.Y, (Technical).
+RMAEngineer, Engineering Division, Radio Manufacturers Associa-
+tion, 1317 National Press Bldg,, Washington, D.C.(Technical),
+Radio News andShort-Wave Radio. ^6lEighth Ave,, NewYork, N.Y,
+(Semi-tecbnical)o
+Radio. 7^6cBeverly Blvd„, LosAngeles, Calif, (Technical).
+Short Wave andTelevision. Popular Book Corp,, 99-TCl Hudson St.,
+NewYork, N.Y. (Semi-tecnnical),
+Radiocraft. Radiocraft Publications, Inc,, 99Hudson St., NewYork,
+N.Y, (Semii-teciinical),
+Radio Digest, 7^60Beverly Blvd.,LosAngeles, Calif. (Technical).
+General Radio Experim.ent er .Published by'Genera.l Radio Co.,
+30State St., Cambridge, Mass. .(Trade,., technical).
+Radio RetSiiling, Published byMcGraw-Hill,Publ ishing Co,,Inc.,
+330W,^2nd St,, NewYork, N.Y. (Trade),
+Radio Today. Cald^^ell-Clement sInc., 4S0Lexinerton Ave., NewYork,
+N.Y. (Trade),
+Wireless Engineer. Published byIliffe &Sons, Ltd., Dorset House,
+Stamiford St,, London, S.E.l, England. (Technical).
+Marconi Review, Marconi’s Wireless Telegraph Co,, Lt.d.., 'Electra
+House, Victoria Embankment, London, England. (Technical).
+Wireless World. Dorset House, Stamford St., London, S,E. 1,
+England. (Semii-technical) (Weekly).
+Elektrische Nacnrichten-Technik. Published byV/eidm.annschen
+Buchhandlung, Berlin S.W. 6S,Germany, (Technical; inGerm.an) .
+Hochf requenztechnik undElektroakiustik (also called Jahrbuch der
+Drahtlosen Te.legraphie und-Telephonle) ,Published by- M'.Krayn,-'
+Genthiner Strasse 39,Berlin WIO, Germany. (Technical ;inGerman)
+
+LC513— '^1^1'}^^3.
+LlOnde Electrique, Pul^lished byE,Chiron,. 4-0ruedeSeine,
+.Paris, France. (Tqohnical; inFrench).
+2,Books
+Herewith arelisted afewofthemany books published onthe
+various phases ofradio. Under each_ subject thebooks arein
+chronological order. Asamatter ofconvenience, theprices of
+some ofthese books aregiven, buttheBureau cannotberes-
+ponsible for.theaccuracy ofthis information.
+Thesources ofGovernment publications onradio aredescribed
+inSection3below,
+^•
+Radio Principles
+Signaling through space without wires. SirOliver Lodge., 1S9^»
+Electrician Publishing Go., London, England.
+Electric .v/aves..H,Hertz. 19c6. English translation byD.E.
+Jones, MacMillan &Co., 60-^thAvenue, NewYork, N.Y.
+Principles ofwirqless telegraphy. G.W.•Pierce. 191O. McGraw-
+HillBook Co.,Inc., 33OWest 42nd St., NewYork, 'N.Y.
+Principles underlying radio comimunicatlon .2ndedition. 1922.
+Signal Corps Radio Commiunication Pamphlet No. 4c.Obtainable
+from the.Supeript endent of
+.Docum.ents, Government Printing Office
+Washington,,D.G.,|1.00,
+Radis telephony foramateurs,. S.Ballantine, 1922, David McKay
+Go,, philadelphiaj Pa.
+The'radio m.anual, 0,E.Dunlap, Jr. 1924-. Houghton-Mif flin Co.,
+Cambridge, Mass.
+Practical radio, Mo3^er &Wostrel. I926. McGraw-Hill Book, Co.,Inc
+330W.4-2nd, St., NewYork, N.Y.
+Fundamentals ofradio. J.L.Thomas. 1927» D*WanNostrand Co.,
+250Fourth Ave., NewYork, N.Y. $1.50.
+Robison’s mianual ofradio telegraphy andtelephony. 1927. United
+States Naval Institute, Annapolis, Md. $4-.00.
+Propa.gation ofwireless waves.
+_P.Pedersen.^ 1927* Vimmelskaf tet,
+Copenhagen, Denmiark.
+
+LC513 2/g/3^ 4.
+Radio engineering' nrlnclples. La.uer 5;Brown.. .2ndedition. 1927«
+McG-raw-Hlll Book Go.,inc,.,33®T. .42nd St., NewYork, N.Y, $3*50*
+Principles ofmodern radio receiving. L. G-.Hector. 1927. Burton
+Publishing Co.,Bigelow Bldg,, Buffalo, N.Y.
+Theoutline ofradio, J.V.L.Hogan. '1923. Little, Brown &Co.,
+Boston, Mass.”
+Wireless principles gnd-practice, L.S.Pa.lmer. 192-S. Longmans,
+G-reen dCo., Ne”^York, N.Y.
+Theradio manual. G.B.Sterling. 1929. D.HpnNostrand 'Go.,
+25(5Fourth Ave., NewYork, N.Y. $6.00.
+I.C.S.Handbook forradio operators. 1929. International Corres-
+pondence Schools,' Scranton, Pa.
+Elem.ents ofradio communication. J,H.Itorecroft, 1929. John
+Wiley &Sons, Inc., -440Fourth Ave., New-York, N.Y. $3*C'0.
+Radlotelegraphy andtelephony. Duncan andDrew. 1929. John Wiley
+&Sons, Inc,, 44oFourth Avenue, NewYork, N.Y. $7.5'2.''
+Foundations* ofradio. R,'L.Duncan. 1931. John Wiley &Sons, Inc.,
+44cFourth Ave.,NewYork, N.Y. 12.50.
+Experlmiental radio engineering. J.H.Morecroft. 1931. John ’Viley
+&Sons, Inc., 44oFourth Ave., NewYqrk,_ N.Y.^ .:|3.B0.
+The radio- handbook. J.A.Moyer and J.F,Wostrel. 19'31 •Jo-hn
+Wiley &Sons*, Inc., 44oFourth Ave.*, NewYork, N.Y. 53.5,0.
+Radio elementary principles. E.S,Burns. 1932. D.VanNostrand
+Co., NewYork, N.Y. '$2.00.
+Elementary principles ofwireless telegraphy. R,D.Bangay. Re-
+vised by0.F.Brown, 1933. llil^’e Sons, Ltd., Dorset House,
+Stamhord St., London, S.E.l, England. Price 10s.bd.
+Principles ofradio com,m.unication. ,J.H.Morecroft. 1934.
+3dedition. John Wiley &Sons, Inc., 44oFourth Avenue,
+NewYork, N.Y. .$7.50.
+Radio engineering handbook. K.Henney. 2dedition. 1935-
+McGraw-Hill Book Co._, Inc., 330W.42nd St,, NewYork, N.Y,
+$5 •00.
+
+LG513—2/g/3g.5.
+Thebook oforacticol ro.dio. John Scott-Tag'g'art .1935. Wireless
+andTelevision Review, Cobbs Court, Broadway, London, E.G.4-,
+England.,•
+Practical radio communication. A.'R.Nilson and J.L.Horning.
+1935 .McGraw-Hill Book Co«, 33^ ^'^nd St., NewYork, N.Y,
+$5.00.• • -
+Phenomena inhigh-frequency systems. A.Hund. 1935. McGraw-Hill
+Book 'Co., 330W.42nd St;, NewYork, N.Y. ?^6.00.
+Thefundamentals ofradio. R.R,Ramsey. 2ndedition. 1935*
+Bloomington, Ind, I3.5O.•
+Principles of.radio ene’ineerine:, R.S.Glasgovu 1935. I'lcGraw^Hill
+Book Co., 330 W.42nd St.,-NewYork, N.y'. 34;C0.-
+Foundations ofwireless, A.L.M. Sowerby .I936 .Iliffe &Sons Ltd.,
+London. 4s,6d.
+Wireless telegraphy Notes forstudents. 1935- Pitman Pub-
+•lishing Corp,, 2W,45th St., New-York, N.Y. S2.25.
+Radio receiving andtelevision tubes. J.A.Moyer andJ.F.Wostrel.
+1935 .31edition. McGraw-Hill Book Co., 33OW.42nd St.,
+Nev/York, N.Y. (I^R.OO- ...
+Communication andelectronics (Electrical Engineer's Handbook).
+H.Pender and' K.Mcllwaine. 1935. Jo'hn Wiley &Sons, 44o
+Fourth Ave., NewYork, N.Y. ^5.0G-.
+Radio physics course. A.A.Gherardi. 2ndedition, 1935. Radio
+Technical Publishing- Co., 45Astor Place, NewYork, N.Y. '|4,00.
+Comm-unica tion engineering. W.L.Everett. 2ndedition. 1937.
+McGraw-Hill Book Go., Inc., 33OWest 42nd St., NewYork, N.Y.
+J|5.00.'
+Radio engineerine:. F.E.Terraa.n. 2ndedition. 1937. McGraw--
+HillBook Co.^Inc., 33OW.42nd St., NewYork, N.Y. ^5.50.
+Experimental radio. 4th ed. 1937. R.R.Ramsey. Bloomington,
+Ind. ^2.75.
+Principles ofradio. Keith Kenney. 3dedition. 193^» John Wiley
+&Sons, Inc,, 44oFo'urth Ave., NewYork, N.Y. f|3.50.
+
+LCR13—2/g/3g. 6
+Hlrh Frequencies
+Lee o.ides electriqaes courtes (short electric waves). R.Mesny.
+1927 .LesPresses Unlversi taires deFrance, 40Boulevard
+Saint Michelj Paris, France,
+Short waves. G.R.Leutz andR,B,G-ahle, 1930* Inc.,
+Altoona, Pa. il3*00*
+Below 10meters.' 1932..’ National 'Go Malden, Mass.
+Themanual ofs'hort wave radio, 2volumes. 1932- National Go.,
+Malden, Mass. each pamp'nle't,
+Hochfrequenztec'hnik inderLuftfahrt (High-frequency technique in
+aircraft). H.Fasshender. I932.,
+'J.Soringer, Unter den
+Linden, Berlin'NWy, G-efmany. boRM.' ’
+Hof'tobuild andoperate short wave receivers. 1933’ Published
+byShort Wave Graft, 96-9^ Park Place, NewYork, N.Y.
+Theradio amateur's ha,ndbook. A.F.Collins andG.C.B.Rowe.
+7thedition. I933.’Thomas Y,Crowell Co., 393" Ave,,
+NewYork, N.Y,
+Short wave radio handbook.’ C.E.Denton. Radio 'andTechnical
+Publishing Co., Astor Place, NewYork, N.E. l93^* |1.00.
+Kruse's radiophone guide. 2dedition. 193^* S.Kruse.
+Published’by R.S.Kruse, huilford. Conn,
+World short-wave radiophone transmitters. BiayIS,1933* Bureau
+ofForeign and'Domiest icCommerce, Dept) ofCommerce,•Was'hington,
+‘D.C. 2Pj’.'
+Aguide toreception ofshort-wave broadcasting stations. Bureau
+of’Foreimn andDomestic Commerce, Dent, ofCommerce, Washington,
+D.G., 1936 .25c(.
+Physik undTochnlk derUltrakurzen Wellen. H.E.Hollm^ann.
+1stBand-Erzeugung ultrakurzwelllger Schwingungen (Physics and
+Engineering Development ofUltra-Short Waves -Vol.l -G-ener,"^-
+tion ofultra-short wave oscillations). J.Springer. ID36 .
+36R.M.
+Short WE’ve_ V'^ireless communication.' A.W.Ladner andC.,R. Stoner,
+1937 * 'edition.' John Wiley &Sons, Inc., J4-0Fourth Ave,,
+NewYork, N.Y. $;4.3C.
+
+LG513—2/3/3^. 7.
+Theradio amateur's hardhook. 193^» Amerlopn Radio Relay League,
+VJ.
+Hartford, Conn.
+_^l.DO.
+"Radio" handbook. 1933. Radio, 7^*-6oBeverly Blvd., LosAngeles,
+Calif. .^1.30.
+Radio telephony handbook. ,1933. Radio, 7^60Beverly Blvd., Los
+Angeles, Calif. 7^d.
+Radio antenna handbook. 1933. -Radio, 7^6oBeverly Blvd., Los
+Angeles, Calif, 75'Z^.
+Radio ama.teur 'newcomer 'shandbook. 1933.’ Radio', 7^60Beverly
+Blvd,, LosAngeles, Calif. 33‘2^*
+"Radio" noise reduction handbook. .1933. Radio, 7^3oBeverly
+Blvd., LosA.ngeles, Calif. 33®^*
+"Radio" ultra-hig'h frequency handbook. 1933. Radio, 7^'60Beverly
+Blvd., LosAngeles, Calif. .307.
+Howtobecome aradio amateur. 1933. American Radio Relay League,
+H.Hartford, Conn. 257.,
+Theradio amateur's license .manual .1933. American Radio Relay
+League, H.Hartford, Conn. 257.
+Building ana'mateur radiotelephone. 1933. American Radio Relay
+League, W,Hartford, Conn. 257.
+Radio amateur cour-se. 1933. Short Wave &Television, 99Hudson
+St., MewYork City.' 507,
+Short wa.ve coil data book. 1933. Radio Publications, 97Hudson
+St., NewYork City. 257.
+Radio Measuremient s
+Prepared radio measurements with self-computing charts. Ralph
+B-atcher. 1921. Wireless Press, Inc., 326Broadway, NewYork,N.Y
+Radio-frequency measuremicnts .T.B.Houllln, 2dedition. 1931.
+J.B.Lippincott, 227South 6thSt., Philadelphia, Pa. ^12.50,
+Radio-frequency electrical m.easurement s. H.A.Brown. 1931*
+McGraw-Hill Book Co.,Inc., 33OW.hpnd St.,NewYork, N.Y.
+^4.00 .
+High-frequency measurem.ents. A.Hund. 1933* McGrawr-Hlll Book
+Co., Inc., 330W.42nd Street, NewYork, N.Y. 35.00.
+
+LC531—2/g/3g.
+1933 R'?po^'t oftheStandards Gomnittee oftheInstitute ofRadio
+Engineers. Institute ofRcadio Engineers, 33^ ^2nd St.,
+NewYork, N.Y.
+Inductrnoe authority (inductance chairt s).E.M.Shiepe. 1933*
+H.Bernard, I35Liberty St.,NewYork, NhY« |2,00.
+Handbook oftechnical, instruction forwireless telegraphists.
+H.M.Dowsett, 5thedition. 193^- Iliffe &Sons, Ltd.,
+Dorset House, Stamford St., London, S.S.l, Eng'land,
+Rp<,dio receiver measurements. R.M.Bernard. 193^* Iliffe &Sons,
+Ltd., Dorset House, Stamford St., London,' S.E., England.
+Themeasurement ofinductance, capacity andfrequency. A.Gampbell
+and E,C.Childs. 1933. McMillan &Co., Ltd., London.
+,3Os.net.
+B/Iecisureraent sinradio engineering. F.E.Term<an, 1935•McGrav/-
+HillBook Go., 33OW.''"42nd St.,' NewYork, N.Y. $i+.00...
+Engineering handbook oftheNational Association ofBroadcasters.
+J.C.McNary. 1936’. Publ’ished byNational Association of
+Broadcasters, Nationa.l Press Bldg.,’ Washington, D.C. |10.00.
+Testing radio sets.3dedltio'n, 1937* Sherwood Press, 552
+Edgewater Branch, Cleveland, Ohio.
+Radio instruments andmea'surement s.B.S.Circular 7^.1937 I’e-
+print. Obtainable from Superintendent ofDocuments, C-overnment
+Printing Office, Wasbington, D.C., 60cents percopy.
+Vacuumi Tubes
+Thethermionic vacuum tube anditsapplication. H.J,Vander
+Bijl. 1920 .McG-raw-Hill Book Co.,Inc., 33OW.42nd St.,
+NewYork, N.Y. t’5-0C.
+Thermionic tubes inradio telegraphy andtelephony. Jo-hn Scott-
+Taggart. 1921 ,'Tireless Press, Ltd., London, England. Also
+326Broadway, NewYork, N.Y.
+Elementary textbook onwireless vacuum tubes. Jo^dn Scott-Taggart.
+-1922 .Wireless Press, Ltd., London, England. Also 326
+Broadway, MewYork, N.Y.
+Theory ofthermionic vacuumi tube circuits. L. -J.Peters, 1927*
+McG-raV'--ill Book Co., Inc., 33OW.42nd St.,NewYork, N.Y.
+
+LC513 2/30^* 9
+Electron tubes nndtheir application. J.
+John V/iley &Sons, Inc., 4-40Fourth Ave •}
+K.Morecroft. 1933.
+.,NewYork, N.Y,
+Theory ofthermionic vacuum tubes.
+YcG-raw-Hlll Bgok Co,,Inc.,33O -Y
+S6.00.
+.-
+,’.L.Chaffee, 1933*
+42rid St., New
+_York,N.Y
+Electronics,. R,G.
+.Hudson, 1933* John V/lley &Sons, Inc.,
+4-4oFourth. Aye.
+^NewYork, ^N.Y. $2,00,-_ ^
+Electron tubes inIndustry, K.Henney, 1934-..McGraw-Hill Book
+Co.,Inc.,.
+3p0”w.42nd 5t,,New'York, •N.Y. BR.OO.,,
+Electrons atwork. _C.R.Underhill. _1934-. McGraw-Hill Book Co.,
+'Inc., 330 W,42nd St., NewYork,
+_N..Y,43.00.
+The,.physics ofelectron tubes.'L.R,Koller, 1934, McGraw-Hill
+,Book Co,,Inc., 330-W..42nd St', NewYork, N.Y.
+.43.OO..
+Thermionic emission. .A.L.Reim.an. 1934. John.Yiley &Sons, Inc.,
+440Fourth Ave., NewYork,’N,Y.43,30,•
+,
+IndustricVl electronics. F..H.Gulliksen &E.H,Vedder. 1933*
+John Wilpy. &Sops, Inc,, '44cFourth .Ave., NewYork, N.Y. 43.50 .
+Electronics andelectron tubes. E.D.Mc.A.rthur. 1936. Jo'hn.Wil^y
+&Sons, 440Fourth Ave., NewYork, N.Y. 22.30.
+Fundamentals ofengineering electrons. W,Dow. 1937* John Wiley
+&Sons, 44oFourth'Ave., NewYork, N.Y. ^3*90.
+Photoelectric Phenomena.
+Photocells andtheir applications. Zworykin card "'.hlson. 1932.
+2dedition, John Wiley &Sons, Inc., 44oFourth Ave., NewYork,
+N.Y. 42'
+50 .
+Photoelectric ohenomiena. A.L.Hua:hes andL.A.DuBridge. 1933*
+Photoelectric cells; their properties, useandapplications.
+N.R.Campbell andDorothy Ritchie. Sir I.Pitman dSons,
+Ltd., NewYork, N.Y.3dedition. 1934. 33®75*
+Photoelectric cell applications. R.C.V/alker and T.M.C.Lfmce.
+2ndedition. 1933® Pitman Publishing Corp., 2West 43thSt.,
+NewYork, N.Y. •:2.50.
+
+10 LC513 2/3/3^-
+Television
+Television.' H.H,Sheldon nnd E.N.Grlsewood. ’1929.
+Nostrand Co.,NewYork, N.Y. •'$2.75.
+Television'-- Itsmethods anduses.'E.H.°Fellx. ’1932<. 'McGraw-
+HillBook Go,, Inc., 33c'W.'42nd 'St.,'NewYork, ’^N.Y. .32.50.
+First princioles oftelevision.’ A.Dihsdale. 1932. John V/iley
+&Sons, Inc., 44o ’Fourth'AvO.,NewYork, N.Y, 33'50.
+The’Outlook fortelevision.' 0. E.‘Dunlap. 1932» Harper &Bros,,
+IBE.26th St,,NOWYork, 'N.Y. 14.00.
+Television -Today andtomorrow.'.S.‘A.'Moseley and H.J,Barton-
+Chapole. '1934. SlhIsaac Fitmph '&Sons, Ltd,, London,' ’England.
+Television, t'neory andpractice. J.-H, Rayner..I93^» Chapman
+andHall, London. 12s.6d.
+Television (Collect ed'addresses andpapers 'onthefuture 'of t'he
+’newart'and itsredent technical developitents),vol.l, J'uly
+1936; vol.II, 1937» RCAInstitute's Technical Press, 75Varick
+St.,NewYork City.' '
+Television ’^hth cathode-rays (loose-leaf). A,H.Halloran, I936,
+Radio Ltd., 7^60 BeVerly 'Blvd.,LosAngeles, Calif. 32.75-
+Television optics -Anintroduction. L,M.Myers. Pitman Pub-
+lishing Go,, NewYork City. 1937- 3^-50-
+Television.technical termiS anddefinitions. E.J.G. Lewis, 1937-
+Pitman Publishing Gorp.,2'W.45th St,, NewYork, N.Y. $1.75-
+Television engineering., J.C.Wilson. Pitman Publishing Corp.,
+2W.4Bth St.,New‘Yohk, N.Y. .1937.' 3l0,00,
+Servicing Radio Equipment
+Servicing 'auto-radio receivers.'J.F.Rider. Radio Treatise Co.,
+Inc,, l44o Broadway, 'NewYork, N.Y.•
+.' '
+Radio pervice questions andanswers. J.F.Rider. 2volumes.
+Radio Treatise' Co., Inc., l44o ’Broadway, NewYork, N.Y.
+Practical radio repairing hints. J.F,Rider. 'Radio' Treatise
+Co.,Inc., l44o Broadway, NexaYork, N.Y.
+Practical testing systems. J.F.Rider. 1930. Radio Treatise
+Co,, Inc., l44o Broadxvay, Nex”''York, N.Y. 31-00.
+
+LC513.— 2/g/3g. 11 .
+Rpcllo Servicing Course. A.A.G-Jiercrdi andB.M.Free’d. 1930.
+Radio Technical Pub. Co., 4-5Astor Place, NewYork, N.Y. :^1.50.
+Servicing receivers bymeans of-resistance mbasurements. J.F.
+Rider, 1932. Radio Treatise Co,, Inc.,' l44o -Broadway,- New-
+York, .N.Y.'
+Servicing suoerheterodynes. J,F,Rider. Revised edition 1934.
+Radio Treatise Co,,Inc., l44o Broadway, NewYork, -N.-Y.•
+Soecialized auto radio manual.’ Vol.l, J.F.Ride're 1933<> Radio
+Treatise Co.,Inc.,l44o'Broad^'ray,NewYork, MoY,- >1^3:50;
+vol,2r,• - . . ^
+fractlc.al radio ‘construct ion.and repai.rlng Radio receiving t’ubes
+"Practical radio.- All‘three ofthese books by-Royer and;
+Wostrel.
+..1934 ,Published byMcCra'w-Hill -Book Co., Inc.,- •
+330 VR'42nd St., ?JewYork, N.Y. -Price forthree, 57.50*
+Perpetual trouble shooter's manual. J.F.Rider. Cvolumes.
+1935 *Radio ‘Treat iseCo., Inc.-, l44o Broadway. NewYork, N.Y.
+Vol;l, '$7.50;V0I.2,76,50; vol/t, 37.50;vol.4/ 37^50;
+V0I.5,37-50; V0I.6,37.50 ;vol,7, 410.00; vol.g, 510.00
+Official radio service mianual, 1931?:'^4.50 ;*1932,*45,00;
+1533 ?35-00; 1934, 'I3.5O;1935 ?37=>00. G-ernsback Publications,
+Inc., 99H’udson St., NewYork City.-'
+Auto-radio service manual andsupplement, 1936--2.50 .Gerns-
+back Publications Inc.; 99Hudson St., New'York City.
+Wireless servicing manual. W.T.Cocking, '}Tdedition. 1937-
+Illffe &Sons, Ltd., London,'England. 5-S-net.-
+Miscellaneou s
+Hox'rtopass 'U.S.Governmient radio license examinations. John Wiley
+&Sons, Inc., 440Fourth Ave., NewYork, N.Y; GC.-CO.
+Radio traffic mianual andoperating regulations. Duncan &Drew.
+John Wiley ScSons, Inc., 44cFourth Ave., New'York, N.Y. 32.00.
+Usef’ul radio tables. J.F.Rider. Radio Trea.tise Co.,Inc.,
+1440 Broadway, NevrYork, N.Y.
+V/ireless direction finding anddirectional reception. 2dedition.
+R.Keen. 1927= Iliffe &Sons, Ltd., Dorset House, Stamford St,
+London, England.
+
+LC513—2/g/3g. 12 .
+Electrioal condensers. P.R.Coursey. 1927» Sir I,Pitman &
+Sons, Ltd., London, England.
+Quartz resonators andoscillators. ?.Vigoureux. 1931» Obtain-
+able fromBritish Library ofInformation, 270Madison Ave.,
+NewYork, N.Y,
+High-frequency alternating currents. K.Mcllwain ajidJ.0.
+Brainard. 1931» John Wiley &Sons, Inc., 44oFourth Ave.,
+MewYork, N.Y, 36.00.
+Thecathode-ray oscillograph inradio research. R.A.Watson-
+Watt, J.F.Herd, L.H.Bainl ridge-Bell .1933» Published by
+H.M.Stationery Office, London, England, Obtainable from
+British Library ofInformation,
+270 Madison Avenue, NewYork, N.Y.
+Applied acoustics. H.Folsom a.nd F.Massa. 193^' Blakeston's
+Stone hCo,,Inc.,1012 Walnut St,,Philadelphia, Pa. 3^.'50.
+Electric circuits 'andwave filters. A,T,Stai'r, 1935* Pitman
+Publishing Corp., 2W,^Bth St,, NewYork City, Qb.OO.
+Thecathode-ray tube atwork. J.F.Rider. 1935® J*F-Rider,
+Publisher, l44-C Broadway, NewYork City, 72,50.
+Making aliving inradio, ZehBouck, 1935® McGraw-Hill Book
+Co., 330W.42nd St,, NewYork, N,Y. ;|2.00,
+Radio data charts. R.T.Beatty. 1936. Iliffe LSons, Ltd.,
+Dorset House, Stamford St,,London, S.E.l, England.
+Radio operating questions andanswers. 6th ed. 1937® Nilson
+&Horning, McGraw-Hill Book Co., Inc,, 33OW.42nd St.,
+NewYork, N.Y, 72.50.
+Radio interference andits.suppression. J.H,Reyner. Sherwood
+Press, Box552, Sdgewa.ter Branch, Cleveland, Ohio. 1937®
+34,00.
+Radio field service data, (loose-leaf). A,A.Gherardi, Radio &
+Tech. Publishing Co., NewYork, N.Y. 1937® 32.50.
+3.U.S.Government Radio Publica.t ions
+Alarge number ofpapers onradio sub.jects havebeen issued by
+theNational Bureau ofStandards. Somie ofthese ha.vebeen pub-
+lished bytheGovernment Printing Office and somie invarious
+periodicals. Most ofthem a.reofinterest primarily totheradio
+engineer orscientist. Alist ofthecurrent radio publications
+
+13 LC513—2/g/3g
+canbesecured byaddressing arequest totheNational Bureau of'
+Standards, Washington, D.C. News oftheBureau's radio work, and
+announcements ofnewpublications, aregiven in"Technical News
+Bulletin", araont'h].y publication which maybeobtained bymall
+inthe U...S.for50cents peryear from- theSuperintendent of
+Documents, G-overnment Printing Officer Thenotices, ofnewpub-
+lications state theprices atwhich each maybepurchased from
+theSuperintendent ofDocuments. Theoublications oftheNational
+Bureau ofStandards cover many subjects, including, besides radio,
+electricity, light, sound, heat, chemistry, metallurgy, engineering
+materials, standards ofweight andmeasure, andmany-other scien-
+tific andtechnical subjects.
+Abook, "International Radiotelegraph Conference, Madrid,
+1932 ",giving theInternational Telecommunication Convention and
+Radio Regulations (oublished bythe-State Dept.) maybeobtained
+for30cents from theSuperintendent ofDocuments, Government
+Printing Office, Washington, D.C.
+Seealso Section Bbelow forother Government radio publica-
+tions.
+:
+4.Publications ofInterna tional Bureau oftheTelecom.munica-
+fion Union, Berne, Switzerland.
+Thefollowing radio station lists areavailable from the
+International Bureau, atthe-prices stated.
+List offreauencies, andsupplements., (21Swiss gold francs,
+Including postage).
+List of.'coast stations andship stations. (4Swiss gold
+ffancs, including postage).
+List ofaircraft' andaerona.utical stations. (2.73 Swiss
+gold francs. Including postage).
+List' ofbroadcasting stations, andsupplements, (4.25 Swiss
+gold francs, including postage).
+List ofstations performing special services, andsupplements.
+(5*50 Swiss go]dfrancs, including postage).
+List ofcallletters offixed, land, andmobile, stations, and
+suoplements. (10Swiss gold francs, including postage).
+List offixed stations. (7.70 Swiss gold francs. Including
+pos'tage).'
+,,
+
+LG513 2/g/3S.Ih,
+Reini'ttanoe should bemadebyinternational money order to
+theInternational Bureau oftheTelecommunication Union, Berne,
+Switzerland.
+BeRadio Laws andRegulations
+Thelawprovides that inorder tooperate anyradio trans-
+mitting station, both astation license andanoperator license
+must besecured. Thelawprovides severe penalties fortheopera-
+tion ofatransmitting station without proper licenses.
+Astation used only forreceiving does notrequire astation
+license. Operators ofstations used only forreceiving donot
+require operators' licenses, butmust maintain secrecy inregard
+tomessages heard, other thanbroadcast messages.
+Information andthenecessary application blanks fortrans-
+mhtting station andoperator licenses areobtainable from the
+Federal Communications Commission, Washington, D.C.,.or thefield
+office oftheCommission inthe d.istrict inwhich theaoplicant
+resides.
+Radio District No.l- (includes: Connecticut, Maine, Massachusetts,
+NewHampshire, Rhode Island andVermont), Address: Inspector in
+Charge, Federal Communications Commission, Customhouse, y'thFloor,
+Boston, Mass.
+Radio IdstrictNo, 2,-(includes: TheCounties ofAlbany, Bronx,
+Columbia, Delaware, Dutchess, G-reene, Kings, Nassau, Orange, New
+York, Putna.m, Queens, Rensselaer, Richmond, Rockland, Schenectady,
+Suffolk, Sullivan, Ulster,- andWestchester oftheState ofNew
+York, andtheCounties ofBergen, Essex, Hudson, Hunterdon,
+Mercer, Middlesex, Monmouth, Morris, Passaic, Somerset, Sussex,
+Union andWarren oftheState ofNewJersey). Address: Inspector
+inCharge, Federal Communications Commission, 1C2H-1026-1030
+Federal Bldg., 64lWashington St.,NewYork, N.Y,
+Radio District No.I.-(includes; Adams, Berks, Pucks, C.^rbon,
+Chester, Cumberland, Dauphin, Delaware, Lancaster, Lebanon,
+Lehigh, 'Monroe, Montgomery, Northampton, Perry, Philadelphia,
+Schuylkill, andYork oftheState ofPennsylvania, andthe
+Counties ofAtlantic, Burlington, Camden, Cape May, Cumberland,
+Gloucester, Ocean, andSalem oftheState ofNewJersey; and
+theCounty ofNewcastle, -State ofDelaware). Address; Inspector
+inCharge, Federal Communications Commilssion, Room 1200, New
+U.S,Customhouse, 2ndandChestnut Sts., Philadelphia, Pa,
+Radio District No.4.-(includes.: TheState of.Maryland, theDis-
+trict ofColumbica, andtheCounties* ofArlington, Clark, Fairfax,
+Fauquier, Frederick, Loudoun, Page, Prince William, Rappahannock,
+
+LC513—2/g/3g. 13
+Shenandoah, andWarren oftheState ofVirginia, andtheCounties
+ofKent andSussex, oftheState ofDelaware). Address; Inspector
+inCharge, Federal Communications Commission, Fort McHenry,
+Baltimore, Md,
+Radio District No°3^-•(includes:* TheState ofVirginia, except
+theCounties ofArlington., Clark, Fairfax, Fauquier, Frederick,
+Loudoun, Page, Prince William, Rappahannock, Shenandoah, and
+Warren; andtheState ofNorth Carolina except theCounties of
+Ashe, Avery, Buncombe, Burke, Caldwell, Cherokee, Clay ,-Cleveland,
+Graham, Haywood, .Henderson, .'.Jackson, McDowell, Ma.con, Madison,
+Mitchell ,*Polk,' Rutherford, Sw^ain, Traiivsylvania, Watauga and.
+Yancy) .Address; Inspector inCharge,' Federal Gommunications
+Commission, Room' ’'^02,NewPostOffice Building, Norfolk, Va.
+Radio ‘Distric tNok 6o^~(includes: TheStates ofAlabama, Georgia,
+South Carolina, Tennessee, andtheCounties ofAshe, Avery, Bun-
+combe, Burke, Caldwell, Cherokee, Clay, Cleveland, Gra'harn, Ha.y-
+wood, Henderson, Jackson, McDowell ,'Macon, Madison, Mitchell,.'
+Polk, Rutherford, Swain, Transylvania^ Watauga., andYancy of,the
+State ofNorth Carolina. Address; Inspector inCharge, Federal
+Communications Commission, ^11Federal Annex, Atlanta, Ga.
+Sub-office.- Address; Radio Inspector, Federal Communications
+Commission, 20SPostoffice Bldg,, Savannah, Ga.
+Radio District No.7c"(Includes: TheState ofFlorida). Address:
+Inspector inCharge,. Federal Gommunications Commission, Post Office
+Box150,Miami, Fla. Sub-office: Address: Radio Inspector, Federal
+Gommunications Commission, 201Stovalls Professional Bldg,, Tampa,
+Fla..
+Radio District NOo'S. -(Includes: TheStates ofArkansas, Louisiana
+Mississippi, andtheCity of'.Texarkana only ofTexas). Address:
+Inspector inCharge, Federal .Comm.unlcations Commission, 326Custom-
+house, NewOrleans, La,
+Radio Distric tNo. 9«~.(Includes: TheCounties ofAransas, Bra-*
+zoria, •Brooks, Calhoun, Cameron, Chambers, Fort Bend, Galveston-,
+Goliad, Harris, Hidalgo, Jackson, Jefferson, JimWells, Kenedy,'
+Kleberg, Mantagorda, Nueces, Refugio'-, SanPatricio, Victoria,
+Wharton, andV/illacy^ oftheState' ofTexas). 'Address; Inspector
+inCharge,'Federal Com.raunications Commission, 4o4Federal Build-
+ing, Galveston, Texas,.•
+Radio District No.10.-(includes; TheState ofTexas, except the'
+Counties ofAransas, Brazoria, Brooks, Calhoun, Cameron, .Chambers,
+Fort Bend,. Galveston, Goliad, Harris, Hidalgo,' Jackson, .Jefferson,
+JimWells, Kenedy, Kleberg, Matagorda, Nueces, Refugio, SanPatricl
+Victoria, Wharton, andYancy, andtheCity ofTexarkana, andthe
+
+LC513—2/^/3^. l6.
+States ofNewMexico andOklahoma) .Address: Inspector inCharge,
+Federa.1 Communications Commission, 3^2U.S. Terminal Annex Bldg.,
+Dallas, Tex.
+Radio District No.11.-(includes: TheState ofNevada, Arizona,
+andtheCounties ofIro.perial, Kern, LosAngeles, Inyo, Orange,
+Riverside, SanBernardino, SanDiego, SanLuis Obispo, Santa
+Barbara, andVentura oftheState ofCalifornia). Address:
+Inspector inCharge, Federal' Communications Commission, 1105
+Rives-Strong Bldg., LosAngeles, Calif, Sub-office. -Address:
+Radio Inspector, Federal Communications Commission, Room 503? New
+California Building, SanDiego, Calif.
+Radio District No. 12.-(includes: theState ofCalifornia,
+except tb’C-counties 'ofImperial, Kern, LosAngles, Inyo, Orange,
+Riverside, SanBernardino, SanDiego, SanLuis Obispo, Santa
+Barbara, andVentura; theState ofNevada, .except theCounty of
+Clark; andGuam, Midway, andAmerican Samoa). Address: Inspector
+inCharge, Federal Com.munications Commission, 322Customhouse,
+SanFrancisco, Calif,
+Radio District No,13,-(Includes: theState ofOregon andthe
+State ofIdaho, except theCounties ofBenewah, Bonner, Boundary,
+Clearwater, Idaho, Kootenai, Latah, Lewis, NezPerce, andSho-
+shone). Address: Inspector inCharge, Federal Communications
+Commission 207NewU.S.Courthouse, Portland, Oregon.
+Radio District No.lA.~(includes; Alaska; theState ofWashington
+theCounties ofBenewah, Bonner, Boundary, Clearwater, Idaho,
+Kootenai, Latah, Lewis, NezPerce, andShoshone oft'heState of
+Idaho, andtheCounties ofBeaverhead, Broadwater, Ca^scade,
+Deerlodge, Flathead, Gallatin, Glacier, Granite, Jefferson, Lake,
+Lewis, andClark, Lincoln, Madison, Meagher, Mineral, Missoula,
+Ponders, Powell, Ravalli, Sanders, Silver Bow, Teton, a.ndToole
+oftheState ofMontana). Address: Inspector inCharge, Federal
+Communications Commission, 20SFederal Office Bldg., Seattle,
+Wash. Sub-office, -Addrbss: Radio Inspector, Federal Communica-
+tions Commission, P.O.Box 2719? J'aneau, Alaska.
+Radio District No.IB.-(includes: TheStates ofColorado, Uta'h,
+Wyoming, andMontana, except theCounties ofBeaverhead, Broad-
+water, Cascade, Deerlodge, Flathead, Gallatin, Glacier, Granite,
+Jefferson, Lake, Lewis andClark, Lincoln, Madison, Meagher,
+Mineral, Missoula, Ponders, Powell, Ravalli, Sanders, Silver Bow,
+Teton, andToole). Address; Inspector inCharge, Federal Com-
+m.unications Commission, 50^Customhouse, Denver, Colo.
+
+LC513— 2/5/3^. 17.
+Radio District No, I6,-(includes :.The-State? of..North 'Dakota,
+South Dakota,' Minnesota, and^the Counties ofAlger, Baraga,
+Chippewa, Delta, Dickinson, G-ogeblc, Houghton, ..Iron Keeweenaw,-
+Luce, Mackinac, Marquette, Menominee, Ontonagon, andSchool-
+craft oftheState ofMichigan, andtheState. ofWisconsin,
+except theCounties ofColumbia, Crawford,; Dane, Dodge, Grant,
+Green, Iowa, Jefferson, Kenosha, Lafayette, Milwaukee, Ozaukee,
+Racine, Richland, .Rock, 'Sauk, Walworth, Washington, andWaukesha).
+Address: Inspector InCharge, Fede-rel Communications' Commission,
+927Main Post OffIce.Bldg.,St.Paul, Minn,
+Radio' District No.17.--'(includes: theStates ofNebraska, Kansas,
+Missouri, andIowa, except theCounties ofAllamakee, Buchanan,
+Cedar, Claytbn, Clinton, Delaware, DesMoines, Dubuque, Fayette,
+Henry, Jackson, Jo'hnson, Jones,- Lee, Linn, Louisa, Muscatine,
+Scott, Was'hlngton, andWinneshiek). Address: Inspector InCharge,
+Federal Communications Commission, 609Pickwick Bldg., 903McGee
+St., Kansas City, Mo,
+••
+Radio District No,IS.-(includes: t'he..States ofIndiana, Illinois,
+andtheCounties ofAllamakee, Buchanan, Cedar, Clayton, Clinton,
+Delaware^ DesMoines, Dubuque, Fayette, Henry, Jackson, Johnson,
+Jones, Lee, Linn, Louisa, Muscatine, Scott,IVashlngton, and
+Wlnnes'hlek oftheState ofIowa; a.nd t'heCounties ofColumbia,
+Crawford,
+,Dane, Dodge, Grant, Green, Iowa, Jefferson, Kenosha,
+Lafayette, Milwaukee, Ozaukee, Racine, Richland, Rock, Sauk,
+Walworth, Washington and,Waukesha of-the.State ofWisconsin^
+Address: Inspector InCharge, Federal Communications Coitm.lsslon,
+246U.S. Courthouse Bldg., Chicago, 111.
+Radio District No.19.~(includes: TheState ofMichigan, except
+theCounties ofAlger, Baraga, Chippewa, Delta, Dickinson,
+Gogebic, Houghton, Iron, Keeweenaw, Luce, Mackinac, Marquette,
+Menominee,' Ontonagon andSchoolcraft; theStates ofO'hlo, Ken-
+tucky, andWest Virginia). .Address: Inspector InCharge, Federal
+Communications Comml sslon, 1025 Federal Bldg., Detroit, Mich.
+Radio District No.20.-(includes: t'heState ofNewYork, .except
+theCounties ofAlbany, Bronx, Columbia, Delaware, Dutchess,
+Greene, Kings, Nassau, NewYork, Orange, Putnam, Queens, Ren-
+sselaer, Richmond, Rockland, Sc'henectady, Suffolk, Sullivan,
+Ulster, andWestchester; t'heState of-Pennsylvania, except Adams,
+Berks, Bucks, Carbon, Chester, Cumberland, Dauphin, Delaware,
+Lancaster, Lebanon, Lehlg'h, Monroe, Montgomery, Northampton,
+Perry, Phlladelp'hla, Sc'huylklll, andYork). .Address: Inspector
+InCharge, Federal Communications ComIsslon, 51^Federal Bldg,,
+Buffalo, N.Y.
+
+LG513 ““2/g/32« Ig.
+Radio District No,21e~(.Includes Territory ofHawaii). Address;
+Inspector inGha.rge,' Federal Gommuni cations Commission, Aloha
+Tower, Honolulu, T.Ho•
+Radio District No.22 ,-
+(includes: The-Island ofPuerto Rico andthe
+Virgin Islands).' Address: Inspector inCharge, Federal Communica-
+tions Commission, 303Ochoa Rldg., SanJuan, P.R.
+TheCommission also hasthetwofollowing field offices: .
+Inspector inCharge, Federal Communications Comm.ission, Central
+Frequency Monitoring Station, P,0.BoxJSS, G-rand Island, Neb,;
+Inspector inCharge, Federal Communications Comraissiqn, Naval
+Training Station, Radio Station Bldg., G-reat Lakes, 111,
+Examination for'radio operators' licenses areheld, inthe
+district offices listed above andinaddition at:.
+Washington, D.G.
+Schenectady, N.Y.
+Winston-Salem, N.C
+Nashville, Tenn.SanAntonio, Tex.
+Oklahoma City, Okla
+Des.Moine^, Iowa-,
+St.Louis,-Mo,
+6,Safety Rules.Pittsburgh, Pa.
+Cleveland, Ohio
+Cincinnati, Ohio.
+Columbus, Ohio.'“
+.All’ordinary preca.utlons required for t'Jiesafeoperation of
+anyelectrical equipment should beobserved inevery radio sta-
+tion; forexample, allhigh-voltage wiring Sxbould becarefully
+insulated andkept asfaraspossible from other wiring and so
+placed astominimize thepossibility thatpersons maycome in
+contact with it,andsuitable danger tags should bedisplayed.'
+Insurance companies andcity governments make certain re-
+quirements regarding electrical installations inbuildings. The
+usual requirements aresummarized inasmall book, theNational
+Electrical Code, which maybesecured forfive cents from the
+National Board ofFire Underwriters, ^5John Street, NewYork,
+N.Y. Article SlOofthis Codegives therequirements forradio
+equipment.
+Requirements forsafe radio construction aregiven inNa-
+tional Bureau ofStandards Handbook H9,"Safety Rules forRadio
+Installations, "¥/hich maybeobtained from t'neSuperintendent of
+Documents, Covernment Printing Office, Washington, D.C., atten
+cents percopy. This 'handbook ycives,onpages, Jtol4,rules
+forerection ofantennas.'Some explanation ofthese rules and
+ofthereasons forthem 'isgiven inPart BoftheN.B.S. Hand-
+book h4,"Discussion oftheNational Electrical Safety Code,"
+theprice ofwhich is$1.00.
+
+LC513 2/g/32. 19
+Safety standards forradio transmitting’ equioment a.regiven
+intheReport oftheStandards Committee, obtainable from the
+Institute ofRadio Engineers, 33OV/est 4-2nd St,, NevYork, N.Y.
+Department ofCommerce,
+Washington, D.C.
+

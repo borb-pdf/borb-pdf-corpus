@@ -1,0 +1,696 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 1 / 16
+ 
+ OPEN ACCESS
+Citation: Luria D (2021) Copper technology 
+in the Arabah during the Iron Age and the role 
+of the indigenous population in the industry. 
+PLoS One 16(12): e0260518. https://doi.
+org/10.1371/journal.pone.0260518
+Editor: Anwar Khitab, Mirpur University of 
+Science and Technology, PAKISTAN
+Received:  May 26, 2020
+Accepted:  June 4, 2021
+Published: December 20, 2021
+Peer Review History: PLOS recognizes the 
+benefits of transparency in the peer review 
+process; therefore, we enable the publication 
+of all of the content of peer review and author 
+responses alongside final, published articles. The 
+editorial history of this article is available here: 
+https://doi.org/10.1371/journal.pone.0260518
+Copyright:  © 2021 David Luria . This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement: All relevant data 
+are within the manuscript and its Supporting 
+Information  files. Full information for the RESEARCH ARTICLE
+Copper technology in the Arabah during 
+the Iron Age and the role of the indigenous 
+population in the industry
+David Luria *
+Tel Aviv University, Tel Aviv, Israel 
+* dudiluria1@gmail.com
+Abstract 
+Following the Egyptian withdrawal in the mid-12th century BCE from their involvement in 
+the Arabah copper production, and after an additional period of organization, the degree 
+of copper efficiency and production at Timna and Faynan increased in the Early Iron Age 
+(11th–9th centuries), rendering the region the largest and most advanced smelting cen -
+tre in the Levant. The existing paradigm offered as an explanation for this technical and 
+commercial success is based on extraneous influence, namely, the campaign of Pharaoh 
+Sheshonq I near the end of the 10th century BCE that spurred a renewed Egyptian involve -
+ment in the Arabah copper industry. An alternative paradigm is suggested here, viewing 
+the advances in Arabah copper technology and production as a linear development and 
+the outcome of continuous and gradual indigenous improvements on the part of local 
+craftsmen, with no external intervention. Behind these outstanding technical achievements 
+stood excellent managerial personnel, supported by an innovative technical team. They 
+employed two techniques for copper-production optimization that can be defined based 
+on concepts taken from the world of modern industrial engineering: (i) "trial and error", in 
+which the effect of each production variable was tested individually and separately, and (ii) 
+"scaling-up", in which the size of some production elements (i.e., tuyère) was increased by 
+using existing techniques which required minimum developmental costs and experimental 
+risks.
+Introduction and background
+Large-scale copper production in the Arabah is known from extensive excavations and surveys 
+that focused mainly on the sites of Timna on the western side of the valley, in Israel, and Faynan, 
+ca. 100 km to the north on the eastern side of the valley, in Jordan [ 1,2]. Recently, the area of 
+Wadi Amram, south of Timna, has been explored as well [ 3–5]. The rich data accumulated per -
+tains both to the archaeological and to technological aspects of the copper production.
+In the Late Bronze Age (LBA), the operations at Timna were part of a wider industrial 
+establishment controlled by Egypt from the end of the 14th until the mid-12th centuries BCE 
+[6–8]. Following the Egyptian withdrawal from Canaan in the 12th century BCE, local cop -
+per production in the Arabah not only continued into the Early Iron Age (11th–9th centuries 
+BCE), but also expanded to include the site of Faynan, reaching an unprecedented scale, 
+
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 2 / 16PLOS One
+Copper technology in the Arabah during the Iron Age
+particularly at the latter site: the quantity of slag produced from 1200–1150 BCE was only 
+ca. 1,600 tons; from 1100–1050 BCE this gradually increased to ca. 5,600 tons, and from 
+1000–950 BCE to ca. 15,600 tons. The peak of production was achieved during 900–850 
+BCE, at ca. 23.000 tons. This widespread operation ceased quite abruptly towards the end of 
+the 9th century BCE [ 9,10].
+The existence paradigm of the organization of production of the Arabah copper 
+industry assumes that Egypt played a central technological and organizational role in the 
+Late Bronze Age and then again, after a period of absence in ca. 925 BCE. This paradigm 
+assumed that there had been no major change or innovation following the departure of 
+the Egyptians in the 12th century BCE, with local craftsmen utilizing existing ’Egyptian’ 
+LBA technology, which underwent minor improvements until a major technological leap 
+occurred in the late 10th century due to the renewed regional involvement of the Egyp -
+tians of the 22nd Dynasty, in wake of the Sheshonq I (Shishak) campaign. This led to the 
+introduction of innovations in technology and production organization that resulted in a 
+significant increase in the efficiency of copper production [ 11], The existing paradigm was 
+purportedly supported by the discovery of a scarab of Sheshonq I at Faynan [ 12], Further -
+more, the advocates of the existing paradigm suggested that Egypt became involved not 
+only in the technical part of the copper industry, but also exercised direct influence on the 
+organization of production and trade at this time [ 11].
+Ben-Y osef et al. 2019 [ 11] attempted to explain the assumed technological ’leap’ caused by 
+the extraneous intervention of the Egyptians following Sheshonq I’s campaign through the 
+lens of the theory of punctuated equilibrium. This theory [ 13] assumes stasis periods followed 
+by brief intervals of rapid evolutions. Thus, they suggest that the technological leap in the 
+Arabah occurred: "After generations of internal efforts to better the technology—with limited 
+success—the techno-social system was receptive of extraneous influences that facilitated the 
+same cause" [ 11].
+However, a close look at the involvement of the Egyptians shows that while there is no 
+question of their present at Timna during the latter part of the LBA, their exact role in Faynan 
+remains unclear. It has been shown [ 14,15] that the Hathor shrine (Site 200) was added on top 
+of and incorporated into an existing Semitic shrine, suggesting that the Egyptians took control 
+of the local, ongoing, copper-production activity, but were not its initiators. Avner et al. [ 5] 
+also suggested that the indigenous people were the geologists, the mining engineers and the 
+physicists behind this industry.
+This article questions the assumed critical impact of these external factors on the 
+Arabah copper production in the Early Iron Age. An alternative scenario is proposed, 
+emphasizing indigenous processes in which local craftsmen utilized high levels of engi -
+neering and managerial skills acquired and improved over years of continuous produc -
+tion, resulting in the huge success of this industry. The main sites discussed in this paper 
+are shown in Fig 1 .
+The archaeometallurgical data
+“Production Systems (PS)” .  Ben Y osef et al. [ 11, Fig 5 ] assess copper-production quality in 
+the Arabah from the LBA to the end of the 9th century BCE and define four stages in the devel -
+opment of smelting, designated "Production Systems" (PS) (see Fig 2 ).
+Ben Y osef et al. assume that the first stage, PS 0 (1300–1140 BCE), relates to the LBA and 
+refers to the small-scale production at Timna under Egyptian control, briefly noted above. At 
+this time, activities in the Faynan area were limited; evidence of moderate copper production 
+found only in the deepest layers of the excavations at KEN Area M (Layer M5) were consid -
+ered "ephemeral and opportunistic".specific specimens considered for this study 
+(including specimen numbers, repository infor -
+mation, and geographic locations) are provided 
+within their original publication, Ben-Yosef et 
+al. 2019, including Supporting Information   
+(S1 Table ). No new samples were examined 
+for the sake of this study. No permits were 
+required for the described study, which com -
+plied with all relevant regulations.
+Funding: No specific funding was received for 
+this work.
+Competing interests: The authors have 
+declared that no competing interests exist.
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 3 / 16PLOS One
+Copper technology in the Arabah during the Iron Age
+Fig 1 . Map with sites mentioned in the text.
+https://doi.org/10.1371/journal.pone.0260518.g001
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 4 / 16PLOS One
+Copper technology in the Arabah during the Iron Age
+The second stage, PS I (1140–1000 BCE), following the Egyptian withdrawal, relates to a 
+prolonged period that witnessed an increase in the efficiency in rate of copper production, as 
+well as the beginning of a process of centralization, in which the cooperation between Timna 
+and Faynan was established.
+The third stage, PS II (1000–925 BCE), relates to a continuation of the gradual technolog -
+ical improvement. Thus, both PS I and PS II show continuous and gradual improvement, but 
+they differ in regards to archaeological considerations, namely, the investment in fortifications 
+that were established at Khirbet en-Nahas in this phase.
+The fourth stage, PS III (925–830 BCE), relates to a major reorganisation of the industry and 
+the most advanced stage of the technical development, in which new, larger furnaces and tuyères 
+were utilized and a change of flux was initiated at Timna, from Fe-oxides to the more effective 
+Mn-oxides [ 11]. In addition, production was centralized at fewer sites—Timna, where only one 
+smelting site (Site 30) was active, while three sites operated at Faynan (Khirbat en-Nahas, Fay -
+nan 5 and Barqa al-Hetiye). This high level of standardization and centralization led to increased 
+internal production dependence and is one possible explanation for the ultimate simultaneous 
+collapse of the Arabah copper production system towards the end of the 9th century [ 16].
+The evidence for technical efficiency and standardization: Residual copper 
+content. Evidence for the improvement of technical standardization during these four stages 
+is shown in Fig 2 , which presents the average residual copper content within slag attained 
+from 143 samples, along with the Standard Deviation (STD); decrease of STD means a high 
+degree of standardization that reflects better skill in the monitoring of the production process, 
+and vice versa .
+Fig 2 . Average Cu content in slag samples plotted against their radiocarbon dates.  Taken as is from Ben-Y osef et 
+al. [11, Fig 3 ], the three distinct groups (marked by the rectangular frames) demonstrate the gradual development 
+from PS I, PS II, and PS III. The dashed lines at 1140 and 925 BCE represent historical events: The Egyptian with -
+drawal in 1140 BCE and the Sheshonq I campaign in 925 BCE. Ken = Khirbet en-Nahas, KAJ = Khirbet al-Jariye,  
+T = Timna.
+https://doi.org/10.1371/journal.pone.0260518.g002
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 5 / 16PLOS One
+Copper technology in the Arabah during the Iron Age
+The results of PS O include only one site at Timna, T3, dated to LBA, showing a relatively 
+high-quality production of copper, with 1.1% of residual copper in the slag (n = 45) and a 
+high level of standardization (STD = 0.77%) [ 17, p. 52–53]. The results of PS I show a residual 
+copper content of 1.65% Cu ± 0.87% (n = 56). Throughout the PS I–PS II stages, the produc -
+tion rate increased significantly (see [ 18, p. 93] for calculation of slag amounts), followed by 
+a gradual improvement in efficiency, evidenced by the residual copper in PS II (n = 46) being 
+reduced to 1.03% and the STD decreased to 0.57%. The mean copper content measured in the 
+PS III slag dropped to 0.51%, but more importantly, the STD decreased to a new low of 0.18%.
+The improvement in efficiency and standardization of copper production over the course 
+of the Early Iron Age (11th–9th centuries BCE) was accompanied by additional technical 
+advancements, including the initiation of slag crushing for the extraction of copper prills,  
+i. e., copper-iron droplets trapped within the slag material. [ 10, p. 734, 831], and the secondary 
+smelting of Early Bronze Age slag that served for exploitation of an additional available copper 
+source [ 19]. It was also suggested that the changes in efficiency may be the result of changing 
+the flux from iron oxides to manganese.
+An alternative approach to the technological stages in copper production. The 
+distinction between the Production Systems described above involved mainly archaeological 
+considerations, some unrelated to the technology, such as building activity at Khirbet 
+e-Nahas, as well as historical events [ 11]. However, in this unique case the focused should 
+be given to technology development, mostly carried out by a limited number of personnel. 
+Therefore, in our view, the developmental stages should be based only on technological 
+considerations. Such a consideration yields a division into two main Technological Phases: TP 
+I and TP II. Table 1  shows the correlation between the two proposed "Technological Phases" 
+to the paradigm of the four "Production Systems". TP I (= PS O—PS II) basically includes the 
+technology used at Timna during the LBA, which continued to exist until the change in the 
+technological tool kit in the 10th century BCE. TP II (= PS III) is the final and most advanced 
+production phase.
+The residual copper concentrations in the slag samples from the Arabah sites and their 
+average dates (as presented above in Fig 2 , as shown in ref. [ 11]) were subjected to Cluster 
+Analysis. The statistical procedure selected here was K-means [ 20], and the number of clusters 
+were determined using the Elbow Method. The outcome is shown in Fig 3 . It presents three 
+clusters: Clusters 1 and 2 include samples that are related to the first Technological Phase (TP 
+I), whereas Cluster 3 correlates to the second Technological Phase (TP II).
+The two clusters included in TP I present a complex development from the end of LBA 
+and throughout the early Iron Age, showing that following the withdrawal of the Egyptians 
+from Timna, there was a large decrease in efficiency, from ca. 1.1% Cu to 2.5% Cu, as indi -
+cated in Cluster 1 and the lowest point of Cluster 2. This phenomenon can be explained by 
+the expansion of the industry to include Faynan–a step that resulted in decreased control 
+over the mining and smelting activities, and possibly a shortage in trained personnel at this 
+initial stage. Thus, the duration of Cluster 1 can be defined as an adaptation phase. Thereafter, 
+the duration of Cluster 2 (ca. 1050–960 BCE) was characterized by continuous and gradual 
+improvement in efficiency.
+Ben-Y osef et al. [ 11] postulated that the interface between PS I to PS II took place at ca. 
+1000 BCE. However, Fig 3  demonstrates continuous technological improvement throughout 
+the period of Cluster 2. At the end of TP I, for the first time in the Iron Age, copper efficiency 
+reached the value already attained in LBA (ca. 1.1% Cu), with an even lower STD. In the 
+following Technological Phase (TP II), the copper concentration in the slag dropped (0.38% 
+Cu) and the STD decreased even more significantly to an unprecedented level (0.18% Cu), as 
+clearly shown by Ben Y osef et al. [ 11].
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 6 / 16PLOS One
+Copper technology in the Arabah during the Iron Age
+The Cluster Analysis shows that a significant decrease in copper content in the slag, 
+attesting to improved production efficiency, took place already at the time of KAJ C1. 
+According to the excavators, KAJ C1 was abandoned in the second half of the 10th century 
+[10, pp. 370–372]. Nevertheless, the wide range of radiocarbon dates does not allow precise 
+dating if this event which may or may not have preceded the Sheshonq I campaign in 925 Table 1 . Comparison between the "technological phases" to the "production systems".
+Geo-political situation Sites Production System (PS) 
+after: Ben-Y osef et al. 2019Number of 
+SamplesMean copper 
+(%)Standard  
+Deviation 
+(STD) (%)References Technological Phases (TP)
+Egyptian presence (LB IIB) Timna 3 PS 0
+1300–1140 BCE45 1.1 0.77 [7,8] TP I
+Smelting is based on LBA 
+technological principles
+LBA–10th centuryIndigenous Arabah popula -
+tion (Early Iron Age)Timna & 
+FaynanPS I
+1140–1000 BCE56 1.65 0.87 [11]
+PS II
+1000–925 BCE46 1.03 0.57TP II
+New smelting system
+Mid-late 10th cent.–late 9thPS III
+925–830 BCE41 0.51 0.18
+https://doi.org/10.1371/journal.pone.0260518.t001
+Fig 3 . Results of the cluster analysis.  Cluster 1 shows a decrease in copper-production efficiency after the with -
+drawal of the Egyptians from Timna. Cluster 2 shows a gradual and continued improvement, which reaches roughly 
+the same values achieved at Timna during the LBA. Cluster 3 shows advanced copper production of TP II. Cluster 
+data information provided in S1 Table .
+https://doi.org/10.1371/journal.pone.0260518.g003
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 7 / 16PLOS One
+Copper technology in the Arabah during the Iron Age
+BCE. However, despite the fact that KAJ C1 was assigned by our analysis to Cluster 3, there 
+are several technical reasons pointing to its affinity to Cluster 2:(i) The copper contents 
+in the slag is considerably higher than the rest of the samples included in this cluster 3, 
+and very similar to that measured in slag from KAJ A1, which is included in Cluster 2. (ii) 
+The STD is considerably higher than that of the rest of the samples in cluster 3, (iii) The 
+improved tool kit of TP II was not identified among the remains in this site. It thus appears 
+that the evidence from KAJ C1 may be taken to reflect a crucial step towards the initial 
+development of TP II: i.e., an unsuccessful attempt to increase efficiency using the same 
+hardware of TP I. This interface between the clusters appears to demonstrate the reason 
+why the local craftsmen decided to develop a new technology, TP II. Such a process is natu -
+rally invisible in the archaeological record.
+Punctuated equilibrium or gradual improvement?
+Analysis of the grand averages of PS I–PS III, marked by the enlarged triangles in Fig 2 , shows 
+a gradual and linear improvement of production efficiency over time (Y = 15X+808, R2 = 
+0.99). Nevertheless, this simplified calculation fails to satisfy the following requirements: it 
+ignores the adaptation period of Cluster 1, in which production efficiency had declined before 
+it increased, and is also limited to the mean results of each PS, thus, failing to take into consid -
+eration the results of each individual site.
+Fig 2  in Ben Y osef et al. [ 11] brings three separate sites ( Fig 2A –Khirbet e-Nahas [KEN]; 
+Fig 2B –Timna site 30 [T30]; Fig 2C –Khirbet al-Jariya [ 21, KAJ]) in support of the proposed 
+paradigm of "punctuated equilibrium" which, as stated above, assumes that there had been a 
+period of relative stasis in the quality of copper production until a critical leap occurred at the 
+beginning of PS III, triggered by the Egyptian campaign. However, two of the figures, Fig 2B 
+and 2C , cannot be used for this analysis: Fig 2B  shows results from T30, where only two layers 
+exist, which are not sufficient to show any trend/nature of the development; Fig 2C  shows 
+the results from KAJ, where none of the strata post-date the Sheshonq I campaign and thus, 
+these results are incapable of supporting the punctuate equilibrium paradigm. The only rele -
+vant stratigraphic evidence brought by Ben-Y osef et al. [11, Fig 2A ] is from Area M in KEN. 
+However, the results from KEN show linear behavior (R2 = 0.98) for the entire range of dates 
+(11th–9th centuries), with no signs of "stasis" or "leaps" before or after Sheshonq I’s campaign in 
+ca. 925 BCE (see Fig 4 ).
+Summing up, in the data presented in Ben-Y osef el al. [ 11], there is no any indication for 
+periods of "stasis" or for sudden "leaps", but rather, a gradual and continuous improvement 
+in copper efficiency that is mostly linear in form. Thus, the proposed suggestion to apply the 
+"punctuated equilibrium theory", to explain the developments of copper production in the 
+Arabah seems unsuitable in this case.
+Advanced techniques and managerial capabilities in the Arabah industry
+The production of copper requires four basic requirements: (i) adequate raw materials, i.e., 
+ores and flux; (ii) a constant supply of fuel, i.e., charcoal; (iii) a smelting protocol; (iv) the 
+proper equipment to execute the process, particularly bellows, tuyères and furnaces.
+It is assumed that for the development and production optimization, the following 
+advanced means were used:
+a. trial and error : an empirical method in which the final routine conditions are reached 
+through a series of optimisations of the production variables through strict monitoring of 
+the final yield.
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 8 / 16PLOS One
+Copper technology in the Arabah during the Iron Age
+b. scaling-up : a developmental technique intended for increasing the size of an existing 
+production component (i.e., tuyère, furnace) according to a predetermined scale by using 
+known production techniques. This procedure is beneficial for reducing experimental costs 
+and developmental risks.
+c. managerial quality:  an efficient management cooperating closely with the technical team, 
+monitoring and advancing the technical developments and day-by-day operation.
+This terminology has been coined during the modern era within the discipline of industrial 
+engineering, whereas the Arabah people might simply have referred to it as "common sense", 
+"intuition" or "good engineering and managerial practices". Nevertheless, such conclusions 
+need a further discussion.
+Anthropologists have shown that ancient peoples showed "good practices" guided by 
+"common sense", "intelligence", "intuition" and "rationality". Such practices would allow them 
+to accomplish and to maximize their best of interests [ 22]. Israel Aumann [ 23], recipient of the 
+Nobel Prize in Economics, assumes that advance achievements could have been reached through 
+a rational intuition he designates as "rules of thumb". Evidence presented by Henshilwood et. al. 
+[24] shows that humans living at least as early as 35,000 years ago had cognitive abilities similar 
+to that of modern humans. Schiffer and Skibo [ 25] describe behavioral chains of activities by 
+which craftsmen of earlier periods operated: through the integration of technical choices within 
+a process of "trial and error". The set of integrated technical choices that arises from this "trial 
+and error" process is termed by Schiffer and Skibo as "primary technology". This is exactly what 
+Fig 4 . Linear improvement in copper production at Timna and Faynan.  Based on ref. [11, Fig 2A–2C ].
+https://doi.org/10.1371/journal.pone.0260518.g004
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 9 / 16PLOS One
+Copper technology in the Arabah during the Iron Age
+was demonstrate in the Arabah—how small and successive steps could lead to advanced tech -
+nologies in the metallurgy of copper. It is also be assumed that such an advanced thinking was 
+also demonstrated at the managerial level of the Arabah, as will be discussed later. Warburton  
+[26, p. 170, 173] sums up his view on the advanced ancient Egyptian economic:
+Even the fragmentary evidence from ancient Egypt confirms the interlocking markets 
+where prices resulting from general equilibrium were available. The fact that the copper 
+and silver appearing in these transactions were themselves parts of the international market 
+economy […] [and] international equilibrium prices […] confirming the general lines of 
+Keynes’s General Theory.
+Thus, through clever and practical thinking provided by intuitive “rules of thumb” , ancient 
+people–were already able to apply advanced thinking such as the "trial and error" method and 
+the principles of Keynes’s General Theory thousands of years ago.
+Trial and error and its assumed implementation in the Arabah industry. In the attempt 
+to specify the exact technique used by the Arabah craftsmen for monitoring production, a 
+crucial question arises: today, the gradual improvement and efficiency of the production 
+process is detected, indirectly and inversely, by using advanced analytical techniques that 
+measure the residual copper left in the slag; the lower the copper contents, the better and 
+more efficient was the production. However, how was the quality of the smelting procedure 
+monitored 3,000 years ago? In antiquity, production efficiency could have been tested directly 
+by weighing refined copper, using a simple balance scale, well known from the 3th millennium 
+BCE and whose accuracy is most appropriate for this task [ 27]. The use of a balance scale is 
+depicted, for example, in wall paintings from the Old Kingdom Tomb of Mereruka, Saqqara 
+[28]. Our principle assumption suggests that trial and error could successfully lead to the 
+gradual, step-by-step improvement in smelting by changing one variable in the production 
+process at a time, while keeping all the other variables constant. It is assumed that only one 
+change could be implemented at each step, since otherwise the interpretation of the results 
+would not be possible. For example, should, in one experiment, both the tilting angle and the 
+specific location of the tuyère within the furnace be changed, resulting in a 2% improvement 
+in copper yield, it would not be possible to discern between the individual effects of each of 
+the independent variables, and the test would be useless. Hence, presumably, in each trial, 
+the specialists started from the latest working procedure, allowing for a minor and successive 
+change of one variable. This empirical approach was a remarkably long and tedious process, 
+but would eventually lead to significant improvements in copper production.
+Naturally, such a development process would not leave detectible evidence, as limited 
+amounts of slag would have been produced during the trial and error experiments in relation to 
+the huge amounts of slag produced during ongoing production. Thus, identifying the “experi -
+mental” slag among the “conventional” pieces would be akin to “finding a needle in a haystack” .
+Significantly, at the end of TP I, when residual copper in slag reached only ca. 1%, it 
+became more and more difficult to achieve additional improvement and drastic measures 
+were needed. Assumingly, this led the local craftsmen to the necessary developments in the 
+hardware of TP II.
+Scaling-up technique and the origin of the TP II tuyère. Before LBA, copper production 
+in the region was based on wind-operated furnaces, rather than on forced draft using bellows, 
+pipes and tuyères [ 19,29]. The "short tuyère" used throughout the LBA and the Iron Age I in 
+the Arabah was the same as the tuyère used in Sinai during the LBA [6, p. 29], [ 10, pp. 702, 989],  
+[30, p. 26], while the long tuyère was introduced in the late 10th century BCE at Timna Site 30 
+and at Khirbat en-Nahas [ 6, pp. 36–48], [ 10, p. 888]. Al-Shorman [ 29, pp. 115–116] describes 
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 10 / 16PLOS One
+Copper technology in the Arabah during the Iron Age
+a third tuyère type, designated a “reused tuyère”; such tuyères, dated to the Iron Age, were 
+unearthed at Bir Nasib, Sinai. This innovative device has never been found in the Eastern 
+Desert nor in the Arabah, suggesting that this was a local innovation at Bir Nasib. All three 
+tuyère types are described in Table 2 .
+The main problem with the operation of the short tuyère was its tendency to become 
+clogged, thus preventing the continuation of airflow from entering the furnace [ 6, pp. 35, 36], 
+[29, pp. 114–115, Fig 4.26]. This inherent problem is a direct result of the considerably large 
+temperature difference acting upon the tuyère. The inner nozzle’s tip is exposed to very high 
+temperatures (up to 13500 C) and to the superheated particles of the slag. At the same time, air 
+enters into the chamber at a relatively low temperature (ca. 400 C). Therefore, the air tends to 
+cool the tuyère and its surroundings, causing the superheated particles to solidify, resulting in 
+slag formation in the nozzle surroundings, as demonstrate schematically in Fig 5 , ultimately 
+leading to nozzle clogging. Heat flow considerations show that enlarging the dimensions of 
+the tuyère leads to a better temperature isolation of the nozzle, which reduces the likelihood of 
+clogging. For example, increasing the length of the nozzle by 10 mm reduces the temperature 
+gradient by ca. 1500 C (estimated from [ 29, p. 222, Fig 7.15]).
+The existence of reused tuyères indicates that the craftsmen at Bir-Nasib, Sinai faced the 
+same clogging problem that existed in the short tuyère in the Arabah. However, they arrived 
+at different solutions: (i) replacing the clogged nozzle with a new one, up to seven times and 
+(ii) increasing the dimensions of the short tuyère, although not to the same large dimensions 
+selected for the "long tuyère" in the Arabah ( Table 2 ).
+The small and long tuyères are similar in their principle design and raw materials and had 
+a very similar production technique [10, pp. 702–705]. Both are composed of two primary 
+components: a front part ("nozzle") made of refractory clay, and a back part made of reddish 
+clay, rich in crushed-slag inclusions. Notably, the long tuyères lack finishing marks, such as 
+cloth-wiping, on their exterior, as do the small ones. Instead, in the same location, there are 
+marks of organic material such as grass, or weeds. In addition, the long tuyère required a 
+multi-layered construction because of its increased size [ 10, pp. 702–705]. It seems probable 
+that the different tuyère prototypes were tested through trial and error for optimization of the 
+design parameters. It is assumed that the same scaling-up technique was also used for increas -
+ing the dimensions of the furnace, intended to improve the productivity.
+The role of the managerial quality of the Arabah on the economic success. It has already 
+been shown that humans living thousands of years ago had cognitive abilities similar to those 
+of modern ones [ 24], and that their economic perspective conformed with the general lines 
+of Keynes’s General Theory [ 26]. In a similar way, Schiffer and Skibo [ 25] demonstrate the 
+importance of "trial and error" in the ancient past, while in the modern era, "experimentation" Table 2 . The three types of tuyères used in LBA and iron age.
+Type & Technological 
+Phase (TP)Period Found location & Reference Length (cm) Diameter (cm) Air flow diameter 
+(cm)Inclination 
+(degrees)
+Short tuyère
+TP ILBA & Early Iron Age until 
+mid-late 10th century BCEaSouthern Levant, Egypt 
+and the Arabah [10, p. 989]4–9.2 5–8 2 25–40
+Long tuyère
+TP IIMid-late 10th century-late 
+10th centuryArabah [10, p. 720] 32 13–16.5 2.5 20–25
+Reused tuyère
+(A unique Sinai 
+type )Iron Age Bir Nasib, Sinai [29, pp. 
+115–116]10 10 2 20–25
+aBen-Y osef et al. [ 11, p. 9] suggest 925 BCE.
+https://doi.org/10.1371/journal.pone.0260518.t002
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 11 / 16PLOS One
+Copper technology in the Arabah during the Iron Age
+and "trial and error" remains an important and emphasized ideology for more than 400 
+of the world’s largest and most successful firms as shown by Patel and Pavitt [ 31] using 
+"experimentation" and "trial and error".
+Two main questions will be addressed in this discussion: (i) is it possible to recognize the 
+existence of a competent managerial team at Timna and Faynan based on the archaeological 
+evidence? And, (ii) what was the mandate of such a management?
+Similarity in paraphernalia and by-products revealed a centralized management that con -
+trolled both Faynan and Timna [ 11]. Naturally, the main objective of the management was to 
+increase copper production. To this end, the managerial team had the mandate to close unpro -
+ductive mines and smelting sites, to open new more efficient ones and to search for alternative 
+sources, i.e., secondary smelting of existing slag [ 10,19].
+The decision to employ secondary smelting of EBA slag was, most likely, a very difficult 
+choice to make. This would have required considering the following subjects: how does the 
+copper content in the mineral sources compare to the EBA slag? What is the amount of energy 
+(defined by volume of charcoal) needed by each of these alternatives in order to produce one 
+unit of copper? If the assumption is made that the content of copper in a natural mineral is 
+much higher than that left in the EBA slag, the question is raised of whether or not it would be 
+advantageous to save on the cost of mining in return for the additional energy costs required 
+Fig 5 . Schematic representation of a typical tuyère in a clogging process.
+https://doi.org/10.1371/journal.pone.0260518.g005
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 12 / 16PLOS One
+Copper technology in the Arabah during the Iron Age
+for smelting the lesser quality slag? It is logical to assume that the management of the copper 
+industry in the Arabah was able not only to raise these questions but also to have a technical 
+team that could help answer them. It is notable that excavation in Timna (T34, “Slave Hill”) 
+showed evidence for the existence of high level personnel [ 32], probably from the technical 
+and the managerial teams, that enjoyed high-quality food sources and fine items of clothing.
+An essential task of the management was to develop, by themselves or through proxies, 
+new international markets for the copper. The Arabah succeeded doing so via the King’s 
+Highway, which led Moab to establish lines of fortresses along her Eastern border as shown by 
+Homès-Fredericq [ 33], Finkelstein and Lipschits [ 34] and Lev-Tov et al. [35]. Recent evidence 
+demonstrates that the markets of the Arabah extended as far as Olympia and other Aegean 
+destinations [ 36].
+Summing up: The main tasks and the mandate of the managerial level of the Arabah were: 
+(1) day-by-day operation, (2) expanding production and improving efficiency in Timna and 
+Faynan, (3) closing unproductive mines and smelting sites and opening more efficient ones, 
+(4) finding alternative sources like secondary smelting, (5) developing international markets.
+It would be very difficult to accept the possibility of an Egyptian involvement in the man -
+agerial level during the period between Early to Late Iron Age because such presence would 
+have required the physical presence of qualified Egyptian personnel in the Arabah. However, 
+such evidence has not been found.
+Discussion
+Regional copper production
+Most of the operating sites in the Sinai can be dated to the Early Bronze, Middle Bronze and 
+Late Bronze Ages, while only a few can be dated within the Iron Age [ 30,37,38]. Rothenberg 
+[6] reported that after the 15th century BCE, the Egyptians failed to continue the operation of 
+their largest copper-production center near Bir Nasib, Sinai, however, it was operated during 
+part of the Iron Age and later during the Nabataean, Roman and Byzantine periods [ 30,39]. 
+Additional copper-smelting sites were operated in the northern part of the Eastern Desert 
+of Egypt. These sites are dated to the Late Prehistoric, Old Kingdom and Ptolemaic/Roman 
+periods in Egypt [30, p. 50]. Smaller copper production sites were also located at Qurayyah 
+and Tayma in the Arabian Peninsula. The Qurayyah site was active during the Late Bronze 
+Age, while that of Tayma was dated to the Roman/Late Roman periods; neither of them were 
+operational during the Iron Age [ 40]. However, it must be noted that the archaeology of 
+northwestern Arabia is only in its infancy and very little is known about its copper ores [ 41].
+Throughout the LBA, in addition to Egyptian-local production, copper was imported 
+from Cyprus, which was one of the richest copper sources during this time [ 18]. At the end 
+of the LBA, Egypt withdrew from many of the smelting regions and was also affected by the 
+collapse of the Mediterranean copper trade. Kassianidou [ 42, p. 267] assumes that after the 
+trade collapsed, the Cypriots turned their interest to the Aegean and beyond to the Central 
+Mediterranean, where they found new markets. In addition, the process of iron dissemination 
+to Egypt was slower than in the Levant and reached its peak only in the second half of the first 
+millennium BCE [ 43, pp. 167–168]. Therefore, the need for copper consumption inside Egypt 
+during the Iron Age did not decrease, as it had in other areas throughout the Levant where 
+copper was replaced by iron. All these factors most probably led to a copper deficiency in 
+Egypt during the first millennium BCE [ 44]. Under these circumstances, it would be expected 
+that Egypt would increase its internal copper production, but just the opposite happened. 
+Furthermore, since copper production in Egypt increased considerably in later periods, such 
+as the Nabataean, Roman and Byzantine periods [ 30, p. 50; 49, p. 17–18], the deficiency in 
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 13 / 16PLOS One
+Copper technology in the Arabah during the Iron Age
+Egyptian copper production during the Iron Age cannot be related to the exhaustion of local 
+mineral sources. Alternatively, poor managerial capabilities and lack of technical skills may 
+have prevented the Egyptians from exploiting inner copper resources and fulfilling their inter -
+nal demand.
+Thus, the macro historical circumstances support the assumption that after the withdrawal 
+of the Egyptians from Canaan, the indigenous people of the Arabah had no other alternative 
+rather than to take the initiative to develop their own technical and managerial capabilities, 
+benefitting from the advantage of having few copper competitors, if any, in the arena. Thus, 
+I agree with Fantalkin and Finkelstein [ 44] who argued that the objective of Sheshonq I’s 
+campaign was to "preserve and promote" the copper production in the Arabah, as, at that 
+time, the Arabah source "must have been the major—if not only- source of copper for Egypt". 
+As Sheshonq I was aware of the huge reduction in copper production in Egypt during the Iron 
+Age [ 30,37,38] he decided to secure a steady copper supply from the Arabah to Egypt.
+Egyptian involvement
+In general, the policy of Egypt in regards to external production sites ranged from indirect 
+influence to direct involvement in the production and/or the organization of production 
+[1,16]. Petrie [ 45, pp. 109–110] describes some of the Egyptian procedures with the locals, 
+such as dividing the labour into numerous different tasks and camps for "obtaining great 
+results from small minds". The recent publication by Ben Y osef et al. [ 11] describes the Egyp -
+tian’s doctrine as "imposed or triggered". However, if true, this would require at least some 
+degree of their physical presence at the copper-production sites, which is not supported by the 
+archaeological evidence at hand.
+A scarab bearing the name of Sheshonq I [ 12], and other Egyptian artefacts, were reported 
+from Faynan. These include glass beads, small figurines and seals as well as 10 Egyptian 
+amulets (mostly dated from the reigns of Siamun and Sheshonq I), covering most of the 10th 
+century BCE (ca. 980 to 900 BCE) [ 46, p. 759]. However, none of these artifacts can serve as 
+solid proof of Egyptian physical presence at Faynan and may have reached the region as a 
+result of trade. Similar finds from other sites in the southern Levant were not taken as proof 
+for Egyptian presence (e.g., numerous Egyptian amulets unearthed at Tel Rehov [ 17]. The 
+archaeological evidence for the physical presence of Egyptians in the southern Levant is well 
+known from the time of the 19th and 20th Dynasties, when at sites such as Jaffa and Beth Shean, 
+such presence was reflected in the architecture, inscriptions, sculptures, cult and the robust 
+occurrence of Egyptian and Egyptianizing pottery, all of which were present at Timna during 
+LBA, but completely lacking at Faynan (e.g. [ 47,48]).
+Concerning the technological and managerial aspects of Egyptian involvement in the 
+period between Early and Late Iron Age, It seems difficult to accept the paradigm that the 
+advanced TP II technology was introduced by the Egyptians following the military campaign 
+of Sheshonq I, for the following reasons:
+(i) TP II technology was never identified in Egypt or Sinai, therefore, most probably, could 
+not have been introduced by the Egyptians.
+(ii) If TP II was an Egyptian technology, it would have required the physical presence of 
+qualified Egyptian personnel in the Arabah. However, as noted above, no substantial evidence 
+[49] for such a presence can be gleaned from the finds.
+Summary and conclusions
+The prevalent explanation for the processes that took place following the Egyptian departure 
+from the Arabah in the mid-12th century BCE suggests that for most of this period there was 
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 14 / 16PLOS One
+Copper technology in the Arabah during the Iron Age
+a continuation of LB technology with a small degree of local development. This lasts until an 
+external event, the Sheshonq I campaign to Canaan in ca. 925 BCE, introduced innovated 
+technologies and a new organization, thus resulting in a major qualitative change in the 
+copper smelting technology. This was suggested to have taken place according to the model of 
+’’punctuated equilibrium’’ , which emphasizes a dramatic change (or ’leap’) following periods 
+of stasis [ 11].
+In contrast, this work suggests that the gradual and continuous developments in copper 
+technology in the Arabah during the course of the Early Iron Age, following the departure of 
+the Egyptians in ca. 1140 BCE and up to the abandonment of the site in the late 9th century, 
+were attained independently through ongoing investment and innovation by the local crafts -
+men. This process was accomplished by the continuous application of techniques that can 
+be defined, according to modern industrial engineering terminology, as "trial and error" and 
+"scaling-up". It is assumed that sometime during the 10th century BCE, when the local crafts -
+men achieved the peak quality attainable by the original Egyptian technology (understood by 
+the residual ca. 1% copper in the slag), they decided to enhance the basic hardware, TP I, and 
+set forth development on a new tool kit (mostly new tuyères and large furnaces), defined here 
+as TP II. This developmental stage left no archaeological evidence. After the developmental 
+stage was successfully terminated, sometime in the middle of the 10th century BCE, the large 
+tuyère and enhanced furnace were introduced simultaneously at the smelting sites in a "sud -
+den event".
+On the other hand, it is not possible to find any tangible evidence for the existing parallel 
+paradigm, which suggests that such changes and other improvements were the result of extra -
+neous or sudden intervention by foreign powers.
+I accept the alternative explanation of Fantalkin and Finkelstien [ 44] regarding the impact 
+of the Sheshonq I campaign on the Arabah copper industry; namely, that the Egyptian 
+endeavor was, in fact, the result of an existing copper shortage in Egypt at that time. Thus, 
+the technological advances in the Arabah industry during the course of the 10th century BCE 
+were most likely implemented for the sake of coping with the growing demands for copper in 
+the Egyptian market, rendering the Egyptians the consumers rather than the producers and 
+innovating technologists.
+Supporting information
+S1 Table. 
+(XLSX)
+Acknowledgments
+I would like to thank Naama Y ahalom-Mack for assisting me in writing this paper, 
+Nava Panitz-Cohen for her editing and valuable comments, Ruhama Bonfil compiled 
+Figs 3 and 4, and Itamar Ben Ezra illustrated Fig 1 . Oded Luria kindly assisted with the 
+statistics.
+Author contributions
+Conceptualization:  David Luria.
+Methodology:  David Luria.
+Writing – original draft:  David Luria.
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 15 / 16PLOS One
+Copper technology in the Arabah during the Iron Age
+References
+ 1. Levy TE, Najjar M, Ben-Y osef E. Conclusion. In: Levy TE, Najjar M, Ben-Y osef E (eds.). New Insights 
+into the Iron Age Archaeology of Edom, Southern Jordan, Los Angeles: Cotsen Institute of Archaeol -
+ogy. UCLA. 2014; 977–1002
+ 2. Levy TE, Najjar M, Higham T, Arbel Y , Muniz A, Ben-Y osef E, et al. Excavations at Khirbat en-Nahas 
+2002–2009: unearthing an Iron Age copper production center in the lowlands of Edom (Southern Jor -
+dan). In: Levy TE, Najjar M, Ben-Y osef E (eds.). New Insights into the Iron Age Archaeology of Edom, 
+Southern Jordan, Los Angeles: Cotsen Institute of Archaeology, UCLA. 2014; 9–245.
+ 3. Avner U, Ginat H, Shalev S, Shilstein S, Langford B, Frumkin A, et al. Ancient Copper Mines at Nahal 
+Amram, Southern Arabah. In: Ben-Y osef E. (ed.), Mining for Ancient Copper–Essays in Memory of 
+Beno Rothenberg, Tel Aviv. 2018; 147–77 .
+ 4. Shilstein S, Kan-Cipor-Meron T, Avner U, Shalev S. Detecting changes in copper technology by ana -
+lyzing slag from Nahal Amram Israel. Archaeological and Anthropological Sciences. 2020; 1–11 .
+ 5. Avner U, Ginat H, Shem-Tov R, Lang FB, Frumkin A, Shalev S, et al. Ancient copper mines at Nahal 
+Amram, a new study. Negev, Dead Sea and Arava Studies. 2014; 6 (4): 1–16. (Hebrew).
+ 6. Rothenberg B. The Ancient Metallurgy of Copper. London. 1990.
+ 7. Y agel OA, Ben-Y osef E, Craddock PT. Late Bronze Age Copper Production in Timna: New Evidence 
+from Site 3, Levant. 2016; 48: 1–19.
+ 8. Y agel OA. Late Bronze Age Copper Smelting Technology at Timna: Site 3 as a Case Study. M.A. 
+Thesis, Tel Aviv University. Tel Aviv. 2016.
+ 9. Finkelstein I. The Southern Steppe of the Levant ca. 1050–750 BCE: A Framework for Territorial His -
+tory. Palestine Exploration Quarterly. 2014. 146: 89–104.
+ 10. Ben-Y osef E. Technology and Social Process: Oscillations in Iron Age Copper Production and Power 
+in Southern Jordan. Ph. D. dissertation. University of California, San Diego; 2010.
+ 11. Ben-Y osef E, Liss B, Y agel OA, Tirosh O, Najjar M, Levy TE. Ancient technology and punctuated 
+change: Detecting the emergence of the Edomite Kingdom in the Southern Levant. PLOS ONE. 2019; 
+18: 1–16. https://doi.org/10.1371/journal.pone.0221967  PMID: 31532811
+ 12. Levy TE, Münger S, Najjar M. A newly discovered scarab of Sheshonq I: recent Iron Age explorations 
+in southern Jordan. Antiquity. 2014; 341 .
+ 13. Matthew W, Pennell MW, Harmon LJ, Uyeda JS. Is there room for punctuated equilibrium in macro -
+evolution? Trends in Ecology & Evolution. 2014; (29): 23–32.
+ 14. Rothenberg B. The Egyptian Mining Temple at Timna. London. 1988.
+ 15. Avner U. Egyptian Timna–Reconsidered. In: Tebes J. M. (ed.), Unearthing the Wilderness–Studies on 
+the History and Archaeology of the Negev and Edom in the Iron Age (Ancient Near Studies, Supple -
+ment 45). Leuven. 2014; 103–62.
+ 16. Ben-Y osef E, Sergi O. The Destruction of Gath by Hazael and the Arabah Copper Industry: A 
+Reassessment. In: Itzhaq S, Jeffrey R. Chadwick L (eds.) Tell it in Gath—Studies in the History and 
+Archaeology of Israel, Essays in Honor of Aren M. Maeir on the Occasion of his Sixtieth Birthday. 
+2018; 461–80. https://www.researchgate.net/publication/328968669
+ 1 7. Herrmann C. Faience A, Statuettes A. In: Mazar A and Panitz-Cohen N. Tel Rehov Excavations, 
+1997–2012. Qedem. In press.
+ 18. Rademakers FW, Rehren T, Pernicka E. Copper for the Pharaoh: Identifying multiple metal sources 
+for Ramesses’ workshops from bronze and crucible remains. Journal of Archaeological Science. 2017; 
+80: 50–73.
+ 19. Hauptmann A. The Archaeometallurgy of Copper–Evidence from Faynan, Jordan. Springer, Heidel -
+berg. Berlin, New Y ork; 2007 .
+ 20. Lloyd SP . Least Squares Quantization in PCM. IEEE Transactions on Information Theory. 1982; 28: 
+129–137 .
+ 21. Ben-Y osef E, Levy TE, Higham T, Najjar M, Tauxe L. The beginning of Iron Age copper production 
+in the southern Levant: new evidence from Khirbat al-Jariya, Faynan, Jordan. Antiquity. 2010; 84: 
+724–46.
+ 22. Runciman WG. Stone age sociology. Journal of the Royal anthropological Institute. 2005; 11: 129–42.
+ 23. Aumann RJ. Rationality and bounded rationality. Games and Economic Behavior. 1997; 21: 2–14.
+ 24. Henshilwood CS, d’Errico F , Y ates JZ, Tribolo C, Duller GA, Mercier S, et al. Emergence of Modern 
+Human Behavior: Middle Stone Age Engravings from South Africa. Science. 2002; 295: 1278–79. doi: 
+https://doi.org/10.1126/science.1067575  PMID: 11786608
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 16 / 16PLOS One
+Copper technology in the Arabah during the Iron Age
+ 25. Schiffer MB., Skibo JM. The Explanation of Artifact Variability. American Antiquity, 1997; 62: 27–50.
+ 26. Warburton DA. The Egyptian economy: sources, models and history. In: Hudecz, A, Metrik, M. (Eds.), 
+Commerce and Economy in Ancient Egypt. Proceedings of the Third International Congress for Y oung 
+Egyptologists 25–27 September 2009, Budapest. BAR International Series 2131 . Hadrian Books. 
+2010; 165–75.
+ 2 7. Alberti ME, Asccalone E, Peyronel L. Weights in Context: Bronze Age Weighing Systems of Eastern 
+Mediterranean: Chronology, Typology, Material and Archaeological Contexts, Proceedings of the Inter -
+national Colloquium, Roma 22nd–24th November 2004. 2006.
+ 28. Davey CJ. Early Bronze Age Refining of Copper, in Ben-Y osef E(ed.), Mining for Ancient Copper–
+Essays in Memory of Beno Rothenberg. Tel Aviv 2018; 495–502.
+ 29. Al-Shorman AH. Refractory Ceramic Through the Ages: An Archaeometric Study from Faynan, Jordan 
+and Other Sites. Ph.D. Dissertation, University of Bochum, Bochum. 2009.
+ 30. Abdel-Motelib A, Bode M, Hartmann R, Hartung U, Hauptmann A, Pfeiffer K. Archaeo Metallurgical 
+Expeditions to the Sinai Peninsula and the Eastern Desert of Egypt (2006, 2008). Metalla. 2012; 19: 
+3–59.
+ 31. Patel P , Pavitt K. Technological Competencies in the World’s Largest Firms: Characteristics, Con -
+straints and Scope for Managerial Choice, Laxenburg Austria. International Institute for Applied 
+Systems Analysis. 1995.
+ 32. Ben-Y osef E. Back to Solomon’s Era: Results of the First Excavations at "Slave Hill" (Site 34, Timna, 
+Israel). American Schools of Oriented Research. 2016; 376: 98–169.
+ 33. Homès-Fredericq D. Late Bronze and Iron Age evidence from Lehun in Moab, In: Bienkowski P . (Ed.), 
+Early Edom and Moab, the Beginning of the Iron Age in Southern Jordan. Collins Publications. 1992; 
+187–202.
+ 34. Finkelstein I, Lipschits O. The Genesis of Moab: A Proposal. Levant. 2011; (43): 139–152.
+ 35. Lev-Tov JS, Porter BW, Routledge B. Measuring local diversity in early Iron Age animal economies: a 
+view from Khirbat al-Mudayna al-‘ Aliya (Jordan). BASOR. 2011; (361): 67–93.
+ 36. Kiderlen M, Bode M, Hauptmann A, Bassiakos Y . Tripod cauldrons produced at Olympia give evi -
+dence for trade with copper from Faynan (Jordan) to South West Greece, c. 950–750 BCE. Journal of 
+Archaeological Science: Reports. 2016; (8): 303–13.
+ 3 7. Beit Arieh I. An Early Bronze Age II Site near Sheikh ‘ Awad in Southern Sinai. Tel Aviv 1981; 8: 95–127 .
+ 38. Pfeiffer K. The Technical Ceramics for Metallurgical Activities in Tal Hujayrat al-Ghuzlan and Compara -
+ble Sites in the Southern Levant. Prehistoric Aqaba. 2009; 305–419.
+ 39. Rothenberg B. An Archaeological Survey of South Sinai: Preliminary Report, Palestine Exploration 
+Quarterly. 1970; 102: 4–29.
+ 40. Liu S, Rehren T, Pernicka E, Hausleiter A. Copper Processing in the Oases of Northwest Arabia: 
+Technology, Alloys and Provenance. Journal of Archaeological Science. 2015; 53: 492–503.
+ 41. Ben-Y osef E. Provenancing Egyptian metals: A methodological comment, Journal of Archaeological 
+Science. 2018; 96: 208–215.
+ 42. Kassianidou V. Cypriot Copper for the Iron Age World of the Eastern Mediterranean. Studies in Medi -
+terranean Archaeology. 2014; 261–271 .
+ 43. Ogden J. Metals. In: Nicholson PT, Shaw I (eds.), Ancient Egyptian Materials and Technology, Cam -
+bridge; 2000; 149–176.
+ 44. Fantalkin A, Finkelstein I. The Sheshonq I Campaign and the 8th Century BCE Earth Quake, More on 
+the Archaeology and History of the South in the Iron I-IIA. Tel Aviv. 2006; 33: 18–42.
+ 45. Petrie MF , Currelly CT. Researches in Sinai. London. John Merkay. 1906.
+ 46. Munger S, Levy TE. The Iron Age Egyptian Amulet Assemblage. In: Levy TE, Najjar M, Ben-Y osef E 
+(eds.). New Insights into the Iron Age Archaeology of Edom, Southern Jordan, Los Angeles: Cotsen 
+Institute of Archaeology. UCLA. 2014; 741–66.
+ 4 7. Panitz-Cohen N, Mazar A. Excavations at Tel Beth-Shean 1989–1996. Jerusalem. 2009.
+ 48. Martin AS. Egyptian-Type Pottery in the Late Bronze Age Southern Levant. Verlag der Österre -
+ichischen Akademie der Wissenschaften. 2011 .
+ 49. Levy TE, Münger S, Najjar M. A newly discovered scarab of Sheshonq I: recent Iron Age explorations 
+in southern Jordan. Antiquity. 2014; 341 .

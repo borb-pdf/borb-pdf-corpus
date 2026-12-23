@@ -1,0 +1,39 @@
+139 STAT. 659 PUBLIC LAW 119–39—NOV. 25, 2025 
+Public Law 119–39 
+119th Congress 
+An Act 
+To amend the Internal Revenue Code of 1986 to require additional information 
+on math and clerical error notices. 
+Be it enacted by the Senate and House of Representatives of 
+the United States of America in Congress assembled, 
+SECTION 1. SHORT TITLE. 
+This Act may be cited as the ‘‘Internal Revenue Service Math 
+and Taxpayer Help Act’’. 
+SEC. 2. IMPROVEMENT OF NOTICES OF MATH OR CLERICAL ERROR. 
+(a) I NGENERAL .—Section 6213(b)(1) of the Internal Revenue 
+Code of 1986 is amended— 
+(1) by striking ‘‘ ERRORS .—If the taxpayer’’ and inserting 
+‘‘ERRORS .— 
+‘‘(A) I N GENERAL .—If the taxpayer’’, 
+(2) by striking ‘‘Each notice’’ in the second sentence and 
+inserting ‘‘Subject to subparagraph (B), each notice’’, and 
+(3) by adding at the end the following new subparagraph: 
+‘‘(B) S PECIFICITY OF MATH OR CLERICAL ERROR  
+NOTICE .— 
+‘‘(i) I N GENERAL .—The notice provided under 
+subparagraph (A) shall— 
+‘‘(I) be sent to the taxpayer’s last known 
+address, 
+‘‘(II) describe the mathematical or clerical 
+error in comprehensive, plain language, including— 
+‘‘(aa) the type of error, ‘‘(bb) the section of this title to which the 
+error relates, 
+‘‘(cc) a description of the nature of the 
+error, and 
+‘‘(dd) the specific line of the return on 
+which the error was made, ‘‘(III) an itemized computation of any direct 
+or incidental adjustments to be made to the return in correction of the error, including any adjustment to the amount of— 
+‘‘(aa) adjusted gross income, ‘‘(bb) taxable income, ‘‘(cc) itemized or standard deductions, ‘‘(dd) nonrefundable credits, ‘‘(ee) credits under section 24, 25A, 32, 
+35, or 36B, credits claimed with respect to 26 USC 6213. 26 USC 1 note. Internal Revenue 
+Service Math and Taxpayer Help Act. Nov. 25, 2025 
+[H.R. 998] 

@@ -1,0 +1,32 @@
+OMB  Number:    3235-0 723 
+Expires:        January 31, 2028 
+Estimated av erage burden 
+hours per response ...…… .1.50 
+SEC 2916 (6-15) Potential persons who are to respond to the collection of information contained in this 
+Form are not required to respond unless the Form displays a currently valid OMB 
+control number . UNITED STATES  
+SECURITIES AND EXCHANGE COMMISSION 
+Washington, D.C. 20549 
+FORM 1 -Z 
+EXIT REPORT UNDER REGULATION A 
+GENERAL INSTRUCTIONS  
+(1) The following information must be provided in the XML-based Form 1-Z available through
+the EDGAR portal. The format shown below may differ from the electronic version available on
+EDGAR.
+(2) An issuer filing this Form pursuant to Rule 257(a) must only complete the Preliminary
+Information and Part I.(3) An issuer filing this Form to suspend its duty to file reports under Rule 257(d) must
+complete the Preliminary Information and Part II. Such issuer must also provide Pa rt I if it has
+not previously provided the Part I information in a Form 1- K filing.
+* * * * * * 
+PRELIMINARY INFORMATION 
+Exact name of issuer as specified in the issuer’s charter:  
+Address of Principal Executive Offices:  
+Phone: ( )  
+Commission File Number(s): 
+PART I  
+Summary Information Regarding the Offering and Proceeds 
+Date of qualification of the offering statement:  
+Date of commencement of the offering:   
+Amount of securities qualified to be sold in the offering:  
+Amount of securities sold in the offering:  
+Price per security:  $  OMB APPROVAL  

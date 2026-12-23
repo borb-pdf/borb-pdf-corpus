@@ -1,0 +1,557 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0346172  December 2, 2026 1 / 11
+ 
+ OPEN ACCESS
+Citation: Dias Alves M, Dulaurent E, Lafond 
+S, Mougin G, Vion-Dury J (2026) Baroque 
+music in depressive disorder‘s anxiety: A 
+phenomenological approach. PLoS One 21(12): 
+e0346172. https://doi.org/10.1371/journal.
+pone.0346172
+Editor: Tara Rajendran, Annamalai University 
+Faculty of Fine Arts, INDIA
+Received:  August 21, 2025
+Accepted:  October 13, 2026
+Published: December 2, 2026
+Copyright:  © 2026 Dias Alves et al . This is an 
+open access article distributed under the terms 
+of the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : The data 
+underlying this study cannot be made publicly 
+available due to restrictions imposed by the 
+study promotor, which retains ownership 
+of the data, and concerns regarding the 
+effective anonymization of the dataset. Given 
+the sensitive nature of the data, sharing the RESEARCH ARTICLE
+Baroque music in depressive disorder‘s anxiety: 
+A phenomenological approach
+Manuel Dias Alves1,2,4*, Esther Dulaurent3, Sophie Lafond4, Gaëlle Mougin5,  
+Jean Vion-Dury1,2,4
+1 Centre Hospitalier Intercommunal de Toulon La Seyne-sur-Mer, Toulon, France, 2 Aix Marseille Univ, 
+CNRS, PRISM, Marseille, France, 3 Département Universitaire de Médecine Générale, Faculté des 
+Sciences Médicales et Paramédicales, Marseille, France, 4 Délégation à la Recherche Clinique et à 
+l’Innovation, Centre Hospitalier Intercommunal de Toulon La Seyne-sur-Mer, Toulon, France, 5 IPHEX, 
+Institut de Phénoménologie Expérientielle, Marseille, France, 
+* manuel.diasalves@gmail.com
+Abstract 
+Major depressive disorder (MDD) is a common heterogeneous condition that limits 
+psychosocial functioning and impairs quality of life. Music-based interventions are 
+increasingly opted as complementary therapy for patients with MDD. The objective of 
+this study was to describe the effects of Baroque music listening on anxiety symp -
+toms in patients with MDD and associated anxious distress. A mixed-methods study 
+was conducted using five self-administered questionnaires, two psychometric scales 
+and experiential phenomenological interviews, in France from May 2021 to February 
+2022. Eighteen patients completed the: i) State-Trait Anxiety Inventory (STAI)-State, 
+ii) Quantified Assessment of Fluidity of Consciousness (QAFC)-State and iii) the 
+Beck Depression Inventory-II (BDI-II) questionnaires followed by the STAI-Trait and 
+QAFC-Trait questionnaires before and after listening to a 31-minute baroque music 
+playlist with seven musical pieces. Patients were interviewed after the intervention 
+to describe their listening experiences. Most patients were female (66.67%), had 
+a mean age of 51.28 ± 14.78 years, had severe depressive symptom (mean BDI-II 
+score = 34.77 ± 9.78), and high levels of anxiety (mean STAI-Trait score = 65.72 ± 7.84) 
+at baseline. The mean QAFC-Trait score was 48.5 ± 9.15. The mean STAI-State 
+score was lower after listening to Baroque music (p ≤ 0.001), and the mean QAFC-
+State score was higher (p ≤ 0.001). Phenomenological analysis of the interviews 
+revealed participants’ expressions of imagination and emotion. Our findings provide 
+preliminary, exploratory evidence that listening to Baroque music may be associated 
+with reduced anxiety in patients with MDD, warranting further investigation of music-
+based interventions in this population.
+Trial registration
+ClinicalTrials.gov NCT04903522
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346172  December 2, 2026 2 / 11Introduction
+Major depressive disorder (MDD) is a common, complex and multifactorial disorder 
+that limits psychosocial functioning and impairs quality of life [ 1]. Its 12-month prev -
+alence varies from country to country and has been estimated at 2% worldwide [ 2]. 
+The DSM-V defines a depressive episode as a sad mood and/or anhedonia lasting 
+at least 15 days. These symptoms are variably associated with appetite disturbance, 
+sleep disturbance, psychomotor slowing or agitation, asthenia, guilt and worthless -
+ness feelings, decreased concentration and suicidal ideation or acts [ 3]. Severity, 
+classified as mild, moderate or severe, is assessed according to the symptom inten -
+sity [1]. Agitation, anxiety and/or hyperactivity may also be associated with MDD [ 4].
+The DSM-V defines anxious distress as an additional feature of MDD. Anxious 
+distress is defined as the feeling of being tense and unusual restlessness, and 
+difficulty concentrating due to worry or fear [ 3]. Rates of anxious distress range from 
+54% to 78% in patients with MDD [ 5]. The most commonly used treatments for MDD 
+are antidepressants and psychotherapy, indicated according to symptom intensity [ 6]. 
+Although these treatments have been shown to be effective, remission rates remain 
+variable [ 7,8]. In this context, patients may turn to complementary or alternative ther -
+apies, such as music-based interventions: music therapy or music medicine (without 
+therapist) [ 9–12]. Music-based interventions (MBI) are considered to be complex. 
+MBI include non-linear causal pathways and multiple interactive components. They 
+require a solid theoretical understanding of the mechanism bringing about change 
+[13]. Mixed methods research is therefore well suited for MBI research [ 14].
+Clinical trials using musical interventions in MDD are heterogeneous [ 10]. In a 
+meta-analysis, Tang et al. showed differing effects of music therapy and music med -
+icine on MDD symptoms, with greater effects for short (1–4 sessions) and medium 
+(5–12 sessions) intervention periods than for long intervention periods (>13 ses -
+sions). Music medicine showed a greater effect in reducing depressive symptoms. 
+Nevertheless, the study emphasized the literature’s heterogeneity on music therapy. 
+Studies investigating music medicine have used a broad range of musical styles [ 11]. 
+Castillo-Perez et al. suggested that listening to specific Baroque music styles may 
+benefit patients suffering from MDD [ 15].
+Baroque musicians developed a musical rhetoric based on note groupings, dis -
+sonance resolution, tonalities expressing moods, intervals and meaningful chords, 
+in order to move soul passions, in addition to specific instrumentation [ 16,17]. In 
+order to obtain proof of concept, Dulaurent et al. explored the effects of listening to 
+a structured sequence of Baroque music pieces on the contents of consciousness 
+in five participants free from psychiatric disorders [ 18]. Contents of consciousness 
+are defined as the thoughts, emotions, perceptions, sensations, images, memories, 
+and bodily experiences present in an individual's awareness. These pieces were 
+chosen for their rhetorical characteristics, that is, musical features intended to evoke 
+or shape particular emotions or affective states in the listener, with the aim of influ -
+encing participants’ moods and feelings during listening. Contents of consciousness, 
+whether reflexive consciousness or background experiences (non-reflexive con -
+sciousness), were considered [ 19] and had been collected from each participant by individual-level dataset could pose a risk of 
+participant re-identification. These restrictions 
+are intended to protect participants’ confi -
+dentiality and comply with applicable data 
+protection requirements. Access to the data 
+may be considered upon reasonable request to 
+the study promotor, subject to its authoriza -
+tion and applicable ethical and legal require -
+ments. The data are securely stored by the 
+promotor’s Department of Clinical Research 
+and Innovation. Access to the data may be 
+granted to qualified researchers upon request 
+(recherche.promotion@ch-toulon.fr ), subject 
+to approval by the sponsor and in accordance 
+with applicable ethical and legal and data 
+protection regulations.
+Funding: The author(s) received no specific 
+funding for this work.
+Competing interests: I have read the journal’s 
+policy and the authors of this manuscript have 
+the following competing interests: Manuel Dias 
+Alves received honoraria from Janssen-Cilag 
+for participating as site investigator to clinical 
+study and scientific committee participation.
+Abbreviations : BDI-II, Beck Depression 
+Inventory; MDD, Major Depressive Disorder; 
+PCA, Principal Component Analyses; 
+QAFC, Quantified Assessment of Fluidity of 
+Consciousness; STAI, State Trait Inventory 
+Anxiety; cBMS, Curated Baroque Music 
+Selection; MBI, Music-Based Intervention.
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346172  December 2, 2026 3 / 11an experiential phenomenological interview describing consciousness structures and contents [ 20,21]. The results showed 
+participants’ aesthetic experiences and mood evolution as they listened to the different Baroque pieces. Moreover, the 
+rich imaginary scenes associated with listening were described by participants, sometimes creating a framework of one 
+or more imaginary stories unfolding in parallel with listening to several pieces, a phenomenon which had already been 
+demonstrated in literature [ 22].
+In the present study, we investigated the effects of structured sequence of Baroque music pieces on the anxiety of 
+patients suffering from MDD with anxious distress using a mixed methods approach (using psychometric scales and 
+experiential phenomenological interviews). We aimed to explore whether the sequence of musical pieces in the cBMS, 
+through the rhetorical structure of the musical discourse, was associated with changes in anxiety among patients with 
+MDD.
+Materials and methods
+Patients
+We studied the effect of a single listening session of a curated Baroque Music Selection (cBMS) on anxiety in patients 
+with MDD. In this study, patients served as their own controls with measurement before and after music listening. The 
+study was conducted at the Centre Hospitalier Intercommunal de Toulon La-Seyne-sur-Mer  in France. The recruitment 
+period was from May 28, 2021 to February 17, 2022. Participants were aged 18 years or older and met DSM-5 criteria for 
+MDD. Patients with hearing loss considered incompatible with participation in the study, neurodegenerative disorders or 
+other associated or suspected neurological conditions, or comorbid psychotic disorders were excluded.
+Patients were followed as outpatients in the adult psychiatry department of the Centre Hospitalier Intercommunal de 
+Toulon La-Seyne-sur-Mer in France.
+We aimed to detect a mean difference of 10 points on the total score of the State-Trait Anxiety Inventory (STAI)-State 
+questionnaire, corresponding to a change in anxiety intensity level [ 23]. The sample size calculation was performed for 
+a two-tailed paired Student's t-test. To ensure a conservative approach, a common standard deviation (SD) of 12 was 
+selected, representing the upper bound of SDs typically observed for the STAI-State in adult populations [ 23]. Further -
+more, the correlation between the pre- and post-intervention measures was conservatively set at 0.30 to account for a 
+low-to-moderate correlation in a repeated-measures design, thereby preventing sample size underestimation. Assuming 
+a type I error rate of 0.05 and a statistical power of 0.80, the minimum number of participants required was determined to 
+be 18.
+All enrolled patients were informed of the research methods and gave their informed consent to participate.
+Curated Baroque Music Selection (cBMS)
+The curated Baroque Music Selection (cBMS) was made by two musicians and experts in Baroque music. The cBMS 
+comprises seven pieces, two instrumental pieces and five vocal pieces. The listening session duration was set to 31 
+minutes, which lies within the range reported in previous studies for a single session (20–120 min) [ 11]. Of the five vocal 
+pieces, two came from operas (with female voices) and three came from religious pieces (two of them were large French 
+motets with choirs). We deliberately included vocal pieces because the human voice has specific perceptual and affective 
+characteristics that may influence listeners’ emotional responses [ 24,25]. Three atmospheres characterized the musical 
+journey: i) lamentations, ii) meditations with return of hope, and iii) a phase of renewed vitality. Table 1  summarizes the 
+composition of the musical journey as detailed in previous literature [ 18].
+Questionnaires and scales
+Five self-administered questionnaires and two scales were used.
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346172  December 2, 2026 4 / 11Table 1 . Composition of the cBMS.
+Presenta -
+tion orderMusical 
+atmo -
+spherecBMS Composer Composi -
+tion typeDescription Duration
+1 Lamenta -
+tionsDido's Lament: 
+“When I am laid in 
+Earth” in Dido and 
+AeneasHenry Purcell Vocal (aria) Dido's lament, before her death, at Aeneas’ departure. Dido 
+abandons herself to death. The piece is a soprano aria for 
+soprano and orchestra, over a ground bass (chaconne). It 
+is a very sad, quiet piece. It is a metaphor for melancholy 
+and mourning.~ 5 minutes
+2 “Leçons de 
+ténèbres ” Third 
+piece.François 
+CouperinVocal 
+(cantata)This piece is part of the Leçons des ténèbres,  the evening 
+services of Holy Week. It is a nocturnal meditation on the 
+future death of Christ. Two sopranos are accompanied by 
+continuo (organ and viola da gamba). Characteristic of this 
+work is the refrain in major mode, which consists of the two 
+voices sliding through a succession of second intervals 
+and resolving them. The result is a high degree of dramatic 
+intensity, which is balanced out in the verses.~ 10 minutes 
+30 seconds
+3 Meditation 
+and hope 
+rebirthMotet Usquequo 
+Domine  (How long 
+wilt thou forget 
+me, Lord?) First 
+verse.Henri 
+DesmaretsVocal 
+(choir)A motet for soloists and choir. This is a hopeful supplica -
+tion, at once spare and intense. French-style ornamenta -
+tion forms an almost musical subtext, expressing subtle 
+variations in affects. Numerous diminished 7th chords and 
+second resolutions. A powerful pulse opens up an inner 
+space.~ 3 minutes
+4 Aria
+Lascia ch'io 
+pianga  in Rinaldo, 
+HWV 7a Act IIGeorge Frid -
+eric HandelVocal (aria) This well-known piece by Handel is a minor-mode sara -
+bande from the opera Rinaldo . The text reads: “Let me 
+weep, on my cruel fate, and sigh to freedom.” The heroine 
+is a prisoner far from her lover. It's a lament, less serious 
+than Dido's death, in which freedom is hoped for and 
+expressed with overflowing sensuality, underscored by the 
+pulse of the sarabande and the continuo of the theorbo.~4 minutes 
+40 seconds
+5 Renewed 
+vitalityFantasia for tra -
+versio in A minor 
+No. 2 (played by 
+Barthold Kuijken)Georg Philipp 
+TelemannInstrumental In this fantasia, the Baroque transverse flute (traverso) 
+stands alone. The first part of the piece is a free and 
+meditative prelude, followed by a rapid, chromatic second 
+movement evoking the simple joy of a child in a field of 
+flowers.~ 3 minutes 
+19 seconds
+6 Flute sonata in 
+E minor Adagio, 
+BWV 1034Johann 
+Sebastian 
+BachInstrumental The first movement of this sonata in E minor for flute 
+and harpsichord, of extreme harmonic and polyphonic 
+complexity, evokes the departure into the real world and 
+the recognition of its complexity. The density of the work, 
+which combines the soft, warm sound of the traverso 
+and the sour polyphony of the harpsichord, exemplifies 
+the hard, slow insertion into life, step by step, but without 
+melancholy. It moves forward, settles, becomes fixed, and 
+crosses over. But melancholy is no more than a memory, 
+and the traverso, light and subtle, underlines the hope that 
+emerges. It is like a smiling call to something else.~ 3 minutes 
+30 seconds
+7 Motet: Dominus 
+regnavitJean-Joseph 
+Cassanéa de 
+MondonvilleVocal 
+(choir)This “grand motet à la française” with a large choir pro -
+duced for the Chapelle Royale de Versailles in France, 
+conveys an impressive vitality in its dynamism. After a 
+highly danceable, imitative orchestral introduction, the 
+choir proclaims its faith and hope. Gradually, all voices are 
+summoned. After a burst of intense elation, the whole ends 
+in serene calm~ 4 minutes 
+30 seconds
+https://doi.org/10.1371/journal.pone.0346172.t001
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346172  December 2, 2026 5 / 11The 21-item BDI-II (Beck Depression Inventory) questionnaire was used to assess MDD severity [ 26]. The BDI-II is a 
+self-assessment questionnaire that measures depressive symptoms severity over the past two weeks. The score ranges 
+from 0 to 63 and indicates the depressive state intensity: ‘minimal’ (0–9), ‘mild’ (10–18), ‘moderate’ (19–29) and ‘severe’ 
+(30–63).
+The STAI (State-Trait Inventory Anxiety) questionnaire assessed anxiety [ 23]. It comprised two distinct forms, the STAI-
+State and the STAI-Trait. The STAI is a psychological inventory consisting of 40 self-report items assessed on a 4-point 
+Likert scale. It measures two types of anxiety – state anxiety, i.e., momentary anxiety, and trait anxiety, i.e., overall anxiety. 
+STAI scores are generally classified as follows: ‘low anxiety’ (20–35), ‘moderate anxiety’ (36–45), ‘high anxiety’ (46–60) 
+and ‘very high anxiety’ (>60).
+The QAFC (Quantified Assessment of Fluidity of Consciousness) questionnaire is a self-report questionnaire. It con -
+tains 17 items assessed on a 4-point Likert scale and comes in a “state” and “trait” version [ 27]. This scale was designed 
+to assess the conscious experience of letting go developed by a group of experts in phenomenology. Despite the limited 
+data currently available on its psychometric properties, which have yet to be fully explored, the QAFC has been used in 
+prior research [ 28] and represents one of instruments specifically designed to assess the phenomena explored in this 
+study. It takes the form of a ‘trait’ or ‘state’ questionnaire assessing the subject's ability to have a ‘fluid’ consciousness 
+or, in other words, their ability to ‘let go’. It defines four dimensions: i) availability to self and environment, ii) letting go, iii) 
+relative passivity towards the world, and iv) change acceptance.
+A proposed familiarity assessment based on a Likert scale [ 29] was also performed. Patients scored 0 if the music was 
+totally unfamiliar to them, and 10 if they had played Baroque music themselves. An enjoyment assessment was also per -
+formed based on a Likert scale [ 29]. Participants scored 0 if the proposed music was greatly displeasing, and 10 if it was 
+very pleasant.
+Experiential phenomenological interview
+Experiential phenomenological interview is part of qualitative phenomenological methods and based on Husserl's tran -
+scendental phenomenology [ 19–21]. It consists of guided introspection by a trained clinician allowing participants to revisit 
+their lived experience by studying the reflexive and non-reflexive contents of consciousness. Participants are invited to 
+relive their experience (in this case, listening to cBMS) in order to describe it as accurately as possible, leaving aside any 
+preconceived ideas. All interviews were recorded with the participants’ consent. The interviews were conducted by two 
+team members trained in experimental phenomenological interview (EPE) in an office following the cBMS listening ses -
+sion. Analysis and coding of EPE was conducted independently by three researchers. Any disagreements regarding the 
+coding or interpretation of themes were discussed until consensus was reached. Furthermore, investigator triangulation 
+was employed to enhance the trustworthiness of the findings.
+Study protocol
+The study was carried out in four stages ( Fig 1 ). After patients had been informed and had signed the inclusion agree -
+ment, they completed the STAI-State, QAFC-State and BDI-II self-questionnaires, followed by the STAI-Trait and QAFC-
+Trait self-questionnaires. The cBMS was then presented to the patient, with Beyer Dynamic DT-770 ® headphones con -
+nected to a Roland UA-Ex ® sound card and a laptop. After the end of the cBMS, the states of anxiety and consciousness 
+fluency were again assessed by the STAI-State and QAFC-State self-questionnaires. Patients then completed familiarity 
+and enjoyment assessments. Lastly, the investigator conducted the experiential phenomenological interviews, in which 
+the participants described their experiences. The interviews were recorded using a digital recorder, then transcribed onto 
+paper for analysis.
+QAFC; 17-item QAFC; The Quantified Assessment of Fluidity of Consciousness Questionnaire, STAI; State-Trait Anxi -
+ety Inventory Questionnaire, BDI-II; 21-item Beck Depression Inventory-II
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346172  December 2, 2026 6 / 11Statistical analysis
+Distribution of statistical populations was evaluated by box plots. Normality of statistical populations was analyzed. Age 
+and score means were compared using a Student's t test for paired series in case of normal data distribution, and a Wil -
+coxon test in case of non-normal data distribution. Correlation between self-questionnaire variables was calculated using 
+Pearson's or Spearman's correlation coefficient, depending on data distribution. The statistical significance level was set 
+at p = 0.05.
+Experiential phenomenological interviews were analyzed using the salience-resonance method from audio recordings 
+[30]. Relevant contents describing each participant’s experience were noted, then classified into various descriptive cat -
+egories. Regularities observed in the descriptions of different experiences were recorded. Resonances with concepts or 
+theories from different paradigms (including musicological, ethnological and neurocognitive) were also collected.
+Statistical analyses were performed using the R data analysis program (R Development Core Team (2008); R: A lan -
+guage and environment for statistical computing. R Foundation for Statistical Computing, Vienna, Austria ).
+Ethical considerations
+This study was the subject of a clinical research protocol entitled BARHEPSY, sponsored by the Centre Hospitalier Inter -
+communal de Toulon La-Seyne-sur-Mer in France. This protocol was submitted to and accepted by the ethics committee 
+(CPP Nord-Ouest III – 2021-A00216-35). All research procedures were carried out in accordance with the Declaration 
+of Helsinki. The study was registered at www.clinicaltrials.gov  (ClinicalTrials.gov identifier, NCT04903522). All patients 
+received oral and written information prior to the study and all gave their written consent to participate and for voice 
+recording.
+Results
+The study involved 18 patients (6 men and 12 women). The mean age was 51.28 years (±14.78; minimum: 18 years; 
+maximum: 77 years). There was no significant difference between males mean age and females mean age (p = 0.96). 
+The BDI II score reported “mild” intensity of depressive symptoms for 2 patients (11%), “moderate” for 2 (11%) patients 
+and “severe” for 14 (78%) patients. The mean BDI-II score was 34.77 (±9.78), corresponding to severe depression 
+(BDI-II > 30). The STAI-Trait score reported anxiety symptoms of “moderate” intensity for 1 patient (6%), “severe” for 2 
+patients (11%) and “very severe” for 15 (83%) patients. The mean STAI-Trait score was 65.72 (±7.84), corresponding to 
+very high anxiety (STAI-Trait > 65). The mean QAFC-Trait score was quite low at 48.5 (±9.15).
+STAI-State and QAFC-State scores
+STAI-State and QAFC-State scores are presented in Table 2 . The mean STAI-State score after listening was significantly 
+lower than the mean STAI-State score before listening (p ≤ 0.001) ( Fig 2a ). The mean QAFC-State score after listening 
+Fig 1 . Study flowchart.
+https://doi.org/10.1371/journal.pone.0346172.g001
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346172  December 2, 2026 7 / 11
+was significantly higher than the mean QAFC-State score before listening (p ≤ 0.001) ( Fig 2b ). For the QAFC-State 
+sub-dimensions, only the acceptance of change dimension showed no significant difference before and after listening 
+(p = 0.27) ( Table 2 ).
+The relationships between variables were analysed using Spearman's correlation coefficients ( ρ). In order to prevent an 
+increase in the risk of type I error due to the multiplicity of comparisons (45 tests performed), a Bonferroni correction was 
+applied. The initial alpha significance threshold ( α = .05) was thus adjusted to αc = 0.0011 (0.05/45). Only results below this 
+threshold (0.0011) were considered statistically significant.
+There was a significant negative correlation between anxiety and consciousness fluency, for the QAFC-State scores 
+before and after listening (respectively: (rs = −0.81, p < 0.001; z = −1.12, SE = 0.27); (rs = −0.79, p < 0.001; z = −1.064, 
+SE = 0.27)). No other significant correlation was shown.
+The mean familiarity assessment score was 5.44 (±3.78) and the mean enjoyment assessment score was 7.8 (±1.65).Table 2 . Comparison of the means of self-administered questionnaire scores of 18 patients with MDD and associated anxious distress before 
+and after listening to Baroque music.
+Characteristics Before listening (n = 18) After listening (n = 18) p-value
+Mean SD Mean SD
+STAI-State 60.17 8,89 44.11 12.02 ≤0.001*
+QAFC-State 36.72 6,78 44.11 10,42 0.001*
+QAFC-State sub-scores
+Availability to self and 
+environment8.39 1.50 10.39 2.73 0.001*
+Letting go 9.00 1.85 11.28 2.45 0.001†
+Relative passivity towards the 
+world7.89 2.70 9.94 2.69 0.0012*
+Accepting change 11.44 2.62 12.50 4.02 0.27†
+SD; standard deviation, STAI; State-Trait Anxiety Inventory, QAFC; The Quantified Assessment of Fluidity of Consciousness Questionnaire BDI-II; Beck 
+Depression Inventory-II, *based on the Student test for paired series, †based on the Wilcoxon test for paired series
+https://doi.org/10.1371/journal.pone.0346172.t002
+Fig 2 .  a) Comparison of the mean STAI-State scores before and after listening to the melodic lines of baroque music, b) Comparison of the mean 
+QAFC-State scores before and after listening to the melodic lines of Baroque music. STAI-S: State-Trait Anxiety Inventory, QAFC-S: QAFC; State-  
+Quantified Assessment of Fluidity of Consciousness Questionnaire.
+https://doi.org/10.1371/journal.pone.0346172.g002
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346172  December 2, 2026 8 / 11
+Experiential phenomenological interviews
+An analysis of the relevant features of interviews revealed several common points experienced by the participants. 
+Listening to the cBMS was a pleasant, enjoyable experience for 83% of the patients with MDD (n = 15). Participants also 
+reported relaxation (55%, n = 10) and reduced anxiety (77%, n = 14). Some participants reported increased concentration 
+(44%, n = 8), a strong flow of thoughts followed by a sense of “letting go” (50%, n = 8), and changes in their perception of 
+time (44%, n = 8). Half the participants reported drowsiness (50%, n = 9). Music also triggered memories (50%, n = 9) and 
+images of opera or instrumentalists (33%, n = 6). One group of participants (n = 6) described their experience as pleasant 
+and soothing. Another group (n = 5) felt upset or disturbed, while those in a third group (n = 7) experienced drowsiness or 
+deep relaxation. The interview results are available in supplementary material.
+Discussion
+In this exploratory study, we evaluated the effect of cBMS listening on patients with anxiety associated with MDD. We 
+used a mixed methods approach (using psychometric scales and experiential phenomenological interviews). Given the 
+exploratory nature of this study, the reported p-values should be interpreted cautiously as descriptive indicators of poten -
+tial associations or effects rather than as evidence supporting definitive inferential conclusions.
+Our findings showed that listening to Baroque music could reduce anxiety in patients with MDD and anxiety symptoms, 
+with a significant reduction in their STAI-State scores. These findings are consistent with previous studies demonstrating 
+the effectiveness of MBI in reducing anxiety among patients with MDD [ 31]. The effect on anxiety was immediate, which 
+was consistent with findings of the effect of a single musical listening session in other situations such as pre-operative 
+anxiety [ 32]. Since anxiety is a symptom frequently associated with MDD [ 5], our results support the use of musical inter -
+ventions as an adjunctive treatment in MDD symptoms management [ 33]. However, our results cannot predict whether 
+this effect will be present in the case of repeated listening. Music medicine has an effect on MDD over short and medium 
+intervention periods rather than long intervention periods [ 10]. The lack of variety in the musical selection may lead to a 
+saturation effect when listening to same music during several sessions in MDD [ 11]. Future studies should be conducted 
+to find out whether listening to this cBMS is effective on other symptoms of MDD with multiple sessions.
+We observed a significant increase in the QAFC-State score after listening, suggesting an increase in “letting go”. Only 
+the QAFC change acceptance sub-dimension was not significant before and after listening. A single listening session of 
+the cBMS was probably not sufficient to vary this sub-dimension. We showed a negative correlation between conscious -
+ness fluidity and anxiety state. Inability to let go is a significant predictor of anxiety which may explain this result [ 34]. 
+Anxiety reduction may therefore be mediated by an increased sense of letting go induced by listening to the cBMS.
+We found no significant correlation between the “know” and “like” scores and the STAI-State and QAFC-Trait scores. 
+Therefore, these results suggest that the cBMS effect on anxiety therefore appears to be universal and independent of 
+knowing or liking the music.
+Interviews analysis indicated that patients accessed imaginative experiences while listening to cBMS. For example, one 
+patient reported “ Concentrated on the instruments, and the actors of the music (...) I imagined them”  or “Dark colors like 
+an opera house appeared, focused on musicality.” or  “Cute little creature roaming the forests”.  Music is known to activate 
+mental imagery [ 35]. Mental imagery appears to play a role in amplifying and maintaining depressive moods states [ 36]. 
+Depression is associated with an increase in negative mental images, but also with a decrease in positive mental images 
+[37]. We hypothesize that, in some patients, listening to cBMS may facilitate the emergence of mental imagery. More -
+over, mental imagery is known to strongly interact with emotional processes, suggesting that the imaginative experiences 
+induced by music may support emotional regulation [ 38].
+Listening to cBMS also elicited emotional responses in patients as indicated in the interview analysis. While some 
+participants reported feelings of joy, others described experiencing sadness or emotional distress. Previous research sug -
+gests that music can facilitate the expression and processing of emotions [ 31]. A similar mechanism has been described 
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346172  December 2, 2026 9 / 11
+in psychotherapy, where increased emotional processing is associated with a reduction in depressive symptoms during 
+treatment [ 39]. Emotional activation, whether positive or negative, may contribute to the therapeutic effects of cBMS. 
+Notably, although some patients reported experiencing sadness or distress while listening to cBMS, they did not describe 
+the overall experience as negative.
+In MDD, time is often perceived as passing more slowly [ 40]. This altered time perception is considered part of a 
+broader disturbance of lived time [ 41]. Such changes in temporal perception may reflect deeper alterations in emotional 
+processing associated with depression [ 42]. Music is known to modify the relationship with time [ 43]. In our study, some 
+patients (44%) reported a change in their time perception while listening to cBMS. This modification of time perception 
+could result from the effects of cBMS, both through its musical structure and through the emotions it evokes.
+Analysis of the phenomenological interviews seems to highlight an effect of listening to cBMS on mental imagery, emo -
+tions, and time perception. These three components were not found systematically in all patients, suggesting inter-  
+individual variability underlying other factors.
+Limitations
+Regarding its limitations, this exploratory study was conducted over a single session and did not include a control group. 
+This design was chosen to assess the feasibility and tolerability of the musical intervention in patients with MDD, as well 
+as the applicability of the mixed-methods approach. Consequently, the findings should be interpreted with caution and 
+considered preliminary. Future studies should explore whether anxiety reduction lasts over time and whether a mood 
+effect is present. It would also be interesting to explore whether the consciousness fluctuation as well as the interviews 
+salience changes over several sessions. Another limitation was the listening was performed through headphones and we 
+were unable to study the vibrotactile of the cBMS.
+Conclusions
+We found that listening to a Baroque cBMS was associated with reduced anxiety and increased consciousness fluidity 
+in patients with MDD. This specific musical pathway, through its rhetorical musical structure, appears to elicit affects and 
+facilitate access to the imagination.
+Our results could reinforce the music medicine use in anxiety management in MDD. We also demonstrated the value 
+of using a mixed method in an experimental protocol evaluating a musical intervention in psychiatric pathology. Further 
+studies are needed to clarify and explore the effects of listening to this baroque cBMS in MDD. Our findings suggest that 
+the therapeutic effects of music may extend beyond the regulation of specific emotions, involving broader changes in 
+emotional experience, imagination, and the perception of time.
+Supporting information
+S1 Table. Descriptions of resonant imagery by 18 patients with major depressive disorder (MDD) when listening 
+to baroque music. 
+(DOCX)
+Acknowledgments
+The authors would like to thank the Centre Hospitalier Intercommunal de Toulon La Seyne-sur-Mer for supporting this 
+research. We would like to thank Masoud Rahmati for proofreading this text and improving the English.
+Author contributions
+Formal analysis:  Manuel Dias Alves, Esther Dulaurent, Gaëlle Mougin, Jean Vion-dury.
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346172  December 2, 2026 10 / 11
+Investigation:  Manuel Dias Alves, Esther Dulaurent, Sophie Lafond.
+Methodology:  Gaëlle Mougin, Jean Vion-Dury.
+Supervision:  Jean Vion-Dury.
+Writing – original draft:  Manuel Dias Alves, Esther Dulaurent, Gaëlle Mougin, Jean Vion-Dury.
+References
+ 1. Malhi GS, Mann JJ. Depression. The Lancet. 2018;392:2299–312. https://doi.org/10.1016/S0140-6736(18)31948-2  
+ 2. Kessler RC, Bromet EJ. The epidemiology of depression across cultures. Annu Rev Public Health. 2013;34:119–38. https://doi.org/10.1146/
+annurev-publhealth-031912-114409  PMID: 23514317
+ 3. American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders. 5th ed. American Psychiatric Association. 2013. https://
+doi.org/10.1176/appi.books.9780890425596  
+ 4. Friedman ES, Anderson IM. Diagnosis. Handbook of Depression. Tarporley: Springer Healthcare Ltd. 2014. p. 19–29. https://doi.
+org/10.1007/978-1-907673-79-5_3  
+ 5. Ionescu DF, Niciu MJ, Henter ID, Zarate CA. Defining anxious depression: A review of the literature. CNS Spectr. 2013;18(5):252–60. https://doi.
+org/10.1017/S1092852913000114  PMID: 23507190
+ 6. Kennedy SH, Lam RW, McIntyre RS, Tourjman SV, Bhat V, Blier P, et al. Canadian Network for Mood and Anxiety Treatments (CANMAT) 2016 
+Clinical Guidelines for the Management of Adults with Major Depressive Disorder: Section 3. Pharmacological Treatments. Can J Psychiatry. 
+2016;61(9):540–60. https://doi.org/10.1177/0706743716659417  PMID: 27486148
+ 7. Gartlehner G, Wagner G, Matyas N, Titscher V, Greimel J, Lux L, et al. Pharmacological and non-pharmacological treatments for major depressive 
+disorder: review of systematic reviews. BMJ Open. 2017;7(6):e014912. https://doi.org/10.1136/bmjopen-2016-014912  PMID: 28615268
+ 8. Sinyor M, Schaffer A, Levitt A. The sequenced treatment alternatives to relieve depression (STAR *D) trial: a review. Can J Psychiatry. 
+2010;55(3):126–35. https://doi.org/10.1177/070674371005500303  PMID: 20370962
+ 9. Haller H, Anheyer D, Cramer H, Dobos G. Complementary therapies for clinical depression: an overview of systematic reviews. BMJ Open. 
+2019;9(8):e028527. https://doi.org/10.1136/bmjopen-2018-028527  PMID: 31383703
+ 10. Tang Q, Huang Z, Zhou H, Ye P. Effects of music therapy on depression: A meta-analysis of randomized controlled trials. PLoS One. 
+2020;15(11):e0240862. https://doi.org/10.1371/journal.pone.0240862  PMID: 33206656
+ 11. Leubner D, Hinterberger T. Reviewing the effectiveness of music interventions in treating depression. Front Psychol. 2017;8:1109. https://doi.
+org/10.3389/fpsyg.2017.01109  PMID: 28736539
+ 12. Bradt J, Potvin N, Kesslick A, Shim M, Radl D, Schriver E, et al. The impact of music therapy versus music medicine on psychological outcomes 
+and pain in cancer patients: a mixed methods study. Support Care Cancer. 2015;23(5):1261–71. https://doi.org/10.1007/s00520-014-2478-7  PMID: 
+25322972
+ 13. Golden TL, Springs S, Kimmel HJ, Gupta S, Tiedemann A, Sandu CC, et al. The use of music in the treatment and management of serious mental 
+illness: A global scoping review of the literature. Front Psychol. 2021;12:649840. https://doi.org/10.3389/fpsyg.2021.649840  PMID: 33868127
+ 14. Bradt J, Burns DS, Creswell JW. Mixed methods research in music therapy research. J Music Ther. 2013;50(2):123–48. https://doi.org/10.1093/
+jmt/50.2.123  PMID: 24156190
+ 15. Castillo-Pérez S, Gómez-Pérez V, Velasco MC, Pérez-Campos E, Mayoral M-A. Effects of music therapy on depression compared with psycho -
+therapy. The Arts in Psychotherapy. 2010;37(5):387–90. https://doi.org/10.1016/j.aip.2010.07.001  
+ 16. Stricker R. Musique du baroque. Gallimard. 1968. 
+ 17. Favier J. La rhétorique musicale et les émotions : éveil ou expression des affects ? : perspectives historiques et théoriques. Université de Stras -
+bourg. 2017. https://theses.hal.science/tel-01830467v1/document  
+ 18. Dulaurent E. Les affects véhiculés par la musique baroque et sa rhétorique peuvent-ils diminuer l’anxiété chez des patients présentant un état 
+dépressif associé à des symptômes anxieux ?. Aix-Marseille University. 2022. https://dumas.ccsd.cnrs.fr/dumas-03706027v1/file/THESE%20
+DULAURENT%2022-06-22%20FINALE%2001062022%20REVUE%20pdf  
+ 19. Husserl E. Idées directrices pour une phénoménologie. Editions Gallimard. 1985. 
+ 20. Mougin G, Vion-Dury J. L’entretien phénoménologique expérientiel de premier et de deuxième ordre : vers la découverte des « métamorphoses 
+expérientielles ». 2017. https://hal.science/hal-01591788/document  
+ 21. Vion-Dury J, Mougin G. L’exploration de l’expérience consciente : archéologie d’une démarche de recherche. Vers l’entretien phénoménologique 
+expérientiel (EPE). Chroniques phénoménologiques. 2018. p. 43–57. 
+ 22. Vion-Dury J. L’homonculus musical, ou le contenu des vécus préréflexifs dans l’écoute de la musique. Chron Phénoménologiques. 2016;:40–51. 
+ 23. Spielberger CD. State-Trait Anxiety Inventory for Adults. 1983. 
+ 24. Clement C. Miroirs du sujet. Paris: Union Générale d’Éditions. 1975. 
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346172  December 2, 2026 11 / 11
+ 25. Ihde D. Listening and Voice: Phenomenologies of Sound, Second Edition. State University of New York Press. 2007. https://doi.org/10.1353/
+book5250  
+ 26. Beck AT, Steer RA, Brown G. Beck Depression Inventory–II (BDI-II). 1996. https://doi.org/10.1037/t00742-000  
+ 27. Vion-Dury J, Mougin G, Chen C-Y, Turcq S, Begnis M. « Lâcher prise » et fluidité de la conscience. Mise au point d’un questionnaire d’évaluation, 
+d’inspiration phénoménologique. Annal Médico-psychologiques, revue psychiatrique. 2021;179:44–53. https://doi.org/10.1016/j.amp.2020.02.011  
+ 28. Vion-Dury J, Micoulaud-Franchi J-A, Grousset B, Kanny G, Dubois O. Psychosomatic states and their correlation with letting-go: two newly evalu -
+ated core factors for investigating the therapeutic effect of spa treatment. Int J Biometeorol. 2023;67(10):1643–50. https://doi.org/10.1007/s00484-
+023-02526-z  PMID: 37481483
+ 29. Jebb AT, Ng V, Tay L. A review of key Likert scale development advances: 1995-2019. Front Psychol. 2021;12:637547. https://doi.org/10.3389/
+fpsyg.2021.637547  
+ 30. Vion-Dury J, Mougin G. L’analyse des entretiens phénoménologiques expérientiels par la méthode des saillances résonances. Vers une pensée 
+multi paradigmatique. Chroniques phénoménologiques. 2020;:34–7. 
+ 31. Aalbers S, Fusar-Poli L, Freeman RE, Spreen M, Ket JC, Vink AC, et al. Music therapy for depression. Cochrane Database Syst Rev. 
+2017;11(11):CD004517. https://doi.org/10.1002/14651858.CD004517.pub3  PMID: 29144545
+ 32. Bradt J, Dileo C, Shim M. Music interventions for preoperative anxiety. Cochrane Database Syst Rev. 2013;2013(6):CD006908. https://doi.
+org/10.1002/14651858.CD006908.pub2  PMID: 23740695
+ 33. Braun Janzen T, Al Shirawi MI, Rotzinger S, Kennedy SH, Bartel L. A Pilot Study Investigating the Effect of Music-Based Intervention on Depres -
+sion and Anhedonia. Front Psychol. 2019;10:1038. https://doi.org/10.3389/fpsyg.2019.01038  PMID: 31133945
+ 34. Caswell JR, Duggirala AN, Verhaeghen P. Letting Go as an Aspect of Rumination and Its Relationship to Mindfulness, Dysphoria, Anxiety, and 
+Eudemonic Well-Being. Behav Sci (Basel). 2022;12:369. https://doi.org/10.3390/bs12100369  
+ 35. Herff SA, Cecchetti G, Taruffi L, Déguernel K. Music influences vividness and content of imagined journeys in a directed visual imagery task. Sci 
+Rep. 2021;11(1):15990. https://doi.org/10.1038/s41598-021-95260-8  PMID: 34362960
+ 36. Holmes EA, Lang TJ, Deeprose C. Mental imagery and emotion in treatment across disorders: Using the example of depression. Cogn Behav 
+Ther. 2009;38 Suppl 1:21–8. https://doi.org/10.1080/16506070902980729  PMID: 19697177
+ 37. Görgen SM, Joormann J, Hiller W, Witthöft M. The role of mental imagery in depression: Negative mental imagery induces strong implicit and 
+explicit affect in depression. Front Psychiatry. 2015;6:94. https://doi.org/10.3389/fpsyt.2015.00094  PMID: 26217240
+ 38. Holmes EA, Blackwell SE, Burnett Heyes S, Renner F, Raes F. Mental imagery in depression: Phenomenology, potential mechanisms, and treat -
+ment implications. Annu Rev Clin Psychol. 2016;12:249–80. https://doi.org/10.1146/annurev-clinpsy-021815-092925  PMID: 26772205
+ 39. Pinheiro P, Gonçalves MM, Sousa I, Salgado J. What is the effect of emotional processing on depression? A longitudinal study. Psychother Res. 
+2021;31(4):507–19. https://doi.org/10.1080/10503307.2020.1781951  PMID: 32558621
+ 40. Kent L, Van Doorn G, Klein B. Time dilation and acceleration in depression. Acta Psychol (Amst). 2019;194:77–86. https://doi.org/10.1016/j.act -
+psy.2019.02.003  PMID: 30798221
+ 41. Wyllie M. Lived time and psychopathology. ppp. 2005;12(3):173–85. https://doi.org/10.1353/ppp.2006.0017  
+ 42. Mura F, Catrambone V, Valenza G, Van Wassenhove V, Mioni G, Gentili C. Emotional blunting and time estimation in depression. Biol Psychiatry 
+Glob Open Sci. 2025;6(1):100626. https://doi.org/10.1016/j.bpsgos.2025.100626  PMID: 41438416
+ 43. Droit-Volet S, Ramos D, Bueno JLO, Bigand E. Music, emotion, and time perception: the influence of subjective emotional valence and arousal?. 
+Front Psychol. 2013;4:417. https://doi.org/10.3389/fpsyg.2013.00417  PMID: 23882233

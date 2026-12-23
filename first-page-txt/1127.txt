@@ -1,0 +1,103 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 10  Draft  Ok to Print
+AH XSL/XML Fileid: … (form-990)/2025/a/xml/cycle02/source (Init. & Date) _______
+Page 1 of 22  19:15 - 14-Jan-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+2025
+Instructions for Schedule A 
+(Form 990)
+Public Charity Status and Public Support
+Section references are to the Internal Revenue Code 
+unless otherwise noted.
+Future Developments
+For the latest information about developments related to 
+Form 990 and its instructions, such as legislation enacted 
+after they were published, go to IRS.gov/Form990 .
+What’s New
+Requirements for Type I and Type III supporting or-
+ganizations. Final regulations (T .D. 9981) issued in 
+October 2023 provide guidance on certain requirements 
+for T ype I and T ype III supporting organizations. The 
+regulations reflect changes to the law made by the 
+Pension Protection Act of 2006. Schedule A and these 
+instructions have been updated to reflect changes made 
+by the final regulations.
+General Instructions
+Note: T erms in bold  are defined in the Glossary  of the 
+Instructions for Form 990, Return of Organization Exempt 
+From Income T ax.
+Purpose of Schedule
+Schedule A (Form 990) is used by an organization that 
+files Form 990, Return of Organization Exempt From 
+Income T ax, or Form 990-EZ, Short Form Return of 
+Organization Exempt From Income T ax, to provide the 
+required information about public charity  status and 
+public support.
+Who Must File
+An organization that answered “Y es” to Form 990, Part IV , 
+line 1, must complete and attach Schedule A (Form 990) 
+to Form 990. Any section 501(c)(3) organization (or 
+organization treated as such) that files a Form 990-EZ 
+must complete and attach this schedule to Form 990-EZ. 
+These include:
+•Organizations that are described in section 501(c)(3) 
+and are public charities ;
+•Organizations that are described in section 501(e), 
+501(f), 501(j), 501(k), or 501(n); and
+•Nonexempt charitable trusts  described in section 
+4947(a)(1) that aren’t treated as private foundations.
+If an organization isn’t required to file Form 990 or 
+990-EZ but chooses to do so, it must file a complete return 
+and provide all of the information requested, including the 
+required schedules.Tip: Any organization that is exempt from tax under 
+section 501(c)(3) but is a private foundation and not a 
+public charity shouldn’t file Form 990, Form 990-EZ, or 
+Schedule A (Form 990), but should file Form 990-PF , 
+Return of Private Foundation or Section 4947(a)(1) T rust 
+T reated as Private Foundation. See the instructions for 
+Part I.
+Accounting Method
+When completing Schedule A (Form 990), the 
+organization must use the same accounting method it 
+checked on Form 990, Part XII, line 1; or Form 990-EZ, 
+line G. The organization must use this accounting method 
+in reporting all amounts on Schedule A (Form 990), 
+regardless of the accounting method it used in completing 
+Schedule A (Form 990) for prior years, except that in Part 
+V , Sections D and E, distributions must be reported on the 
+cash receipts and disbursements method.
+If the accounting method the organization used in 
+completing the 2024 Schedule A (Form 990) was different 
+from the accounting method checked on the 2025 Form 
+990, Part XII, line 1; or the 2025 Form 990-EZ, line G, the 
+organization shouldn’t report in either Part II or Part III the 
+amounts reported in the applicable columns of the 2024 
+Schedule A (Form 990). Instead, the organization should 
+report all amounts in Part II or Part III using the accounting 
+method checked on the 2025 Form 990, Part XII, line 1; or 
+the 2025 Form 990-EZ, line G.
+Tip: If the organization changed its accounting method 
+from a prior year, it should provide an explanation on 
+Schedule O (Form 990), Supplemental Information to 
+Form 990 or 990-EZ.
+Example 1. An organization checks “Cash” on Form 
+990, Part XII, line 1. It should report the amounts in Part II 
+or Part III using the cash method. If the organization filed a 
+2024 Schedule A (Form 990) using the cash method, it 
+should report in the 2021 through 2024 columns on the 
+2025 Schedule A (Form 990) the same amounts that it 
+reported in the 2021 through 2024 columns on the 2024 
+Schedule A (Form 990).
+Example 2. An organization checks “Accrual” on Form 
+990, Part XII, line 1. The organization reports grants on 
+Form 990, Part VIII, line 1, in accordance with the 
+Financial Accounting Standards Board FASB ASC 958 
+(see the instructions for Form 990, Part VIII, line 1). During 
+the year, the organization receives a grant to be paid in 
+future years. The organization should report the grant’s 
+present value on the 2025 Schedule A (Form 990). The 
+organization should report accruals of present value 
+increments to the unpaid grant on Schedule A (Form 990) 
+in future years.
+Instructions for Schedule A (Form 990) (2025)  Catalog Number 11294Q
+Jan 14, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

@@ -1,0 +1,109 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 10  Draft  Ok to Print
+AH XSL/XML Fileid: … m-1098-f/202504/a/xml/cycle04/source (Init. & Date) _______
+Page 1 of 2  10:16 - 15-Jan-2025
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Form 1098 -F
+(Rev. April 2025)
+Fines, Penalties, and Other Amounts
+Section references are to the Internal Revenue Code 
+unless otherwise noted.
+Future Developments
+For the latest information about developments related to 
+Form 1098-F and its instructions, such as legislation 
+enacted after they were published, go to IRS.gov/
+Form1098F .
+Y ou can get the general instructions from IRS.gov/
+1099GeneralInstructions .
+What’s New
+E-filing returns. The T axpayer First Act of 2019 
+authorized the Department of the T reasury and the IRS to 
+issue regulations that reduce the 250-return e-file 
+threshold. T .D. 9972, published February 23, 2023, 
+lowered the e-file threshold to 10 (calculated by 
+aggregating all information returns), effective for 
+information returns required to be filed on or after January 
+1, 2024. Go to IRS.gov/InfoReturn  for e-file options.
+Information Reporting Intake System (IRIS). The IRS 
+has developed IRIS, an online portal for e-filing 
+information returns. Go to IRS.gov/IRIS  for more 
+information.
+Reminders
+In addition to these specific instructions, you should also 
+use the current General Instructions for Certain 
+Information Returns. Those general instructions include 
+information about the following topics.
+•Who must file.
+•When and where to file.
+•Electronic reporting.
+•Corrected and void returns.
+•Statements to recipients.
+•T axpayer identification numbers (TINs).
+•Backup withholding.
+•Penalties.
+•Other general topics.
+Continuous use revision. Use these instructions for tax 
+year 2025 and subsequent years until a superseding 
+revision is issued.
+Online fillable Copy B. T o ease statement furnishing 
+requirements, Copy B has been made fillable online in a 
+PDF format, available at IRS.gov/Form1098F . Y ou can 
+complete this copy online for furnishing statements to 
+recipients and for retaining in your own files.
+Threshold amount. Pursuant to Regulations section 
+1.6050X-1(f)(6) the threshold amount for reporting is 
+$50,000. Reporting is required for a suit, order, or 
+agreement that becomes binding on or after January 1, 
+2022. See T .D. 9946, available at IRS.gov/TD9946 .Specific Instructions
+Who Must File
+The appropriate official of a government or governmental 
+entity (including a nongovernmental entity treated as a 
+governmental entity) must file Form 1098-F , Fines, 
+Penalties, and Other Amounts. The Form 1098-F reports 
+the amount required to be paid pursuant to a suit, court 
+order (order), or agreement with respect to any violation of 
+a law or the investigation or inquiry into the potential 
+violation of a law, if the aggregate amount involved in all 
+suits, orders, or agreements equals or exceeds an amount 
+determined by the Secretary (“threshold amount”). The 
+amount required to be paid includes costs to provide 
+services or to provide property. A separate Form 1098-F 
+must be filed with respect to each payer that is a party to 
+the suit, order, or agreement.
+Statements to be furnished to payers. If you are 
+required to file Form 1098-F , you must provide a statement 
+to the payer. For more information about the requirement 
+to furnish a statement to the payer, see part M in the 
+current General Instructions for Certain Information 
+Returns.
+Truncating payer's TIN on statements to payers. 
+Pursuant to Regulations section 301.6109-4, all filers of 
+this form may truncate a payer’s TIN (social security 
+number (SSN), individual taxpayer identification number 
+(ITIN), adoption taxpayer identification number (ATIN), or 
+employer identification number (EIN)) on statements to 
+payers. T runcation is not allowed on any documents the 
+filer files with the IRS. A filer’s TIN may not be truncated 
+on any form. See part J in the current General Instructions 
+for Certain Information Returns.
+Filer’s name, address, and telephone number box. 
+Enter the name, address, and telephone number of the 
+filer of Form 1098-F . Use this same name and address on 
+Form 1096.
+Payer's name and address boxes. Enter the name and 
+address, in the appropriate boxes, of the person with 
+respect to whom Form 1098-F is filed.
+Box 1. Total Amount To Be Paid Pursuant to the 
+Suit, Order, or Agreement
+If the aggregate amount required to be paid pursuant to a 
+suit, order, or agreement to, or at the direction of, a 
+government or governmental entity in relation to the 
+violation of a law, or for the investigation or inquiry into the 
+potential violation of a law, equals or exceeds $50,000, 
+enter the total amount required to be paid pursuant to the 
+suit, order, or agreement. This rule applies regardless of 
+whether any separate amount required to be paid 
+pursuant to a suit, order, or agreement is less than the 
+threshold amount. This rule also applies if the aggregate 
+Instructions for Form 1098F (Rev. 4-2025)  Catalog Number 71404E
+Jan 15, 2025 Department of the T reasury  Internal Revenue Service   www.irs.gov

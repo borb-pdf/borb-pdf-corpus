@@ -1,0 +1,327 @@
+G.TV:GSM
+1-9
+DEPART!- iSITTOFC01MERCS
+NATIONAL BUREAU OFSTANDARDS
+WASHINGTON
+October 9,1940Letter
+Circular
+LC-61.0
+(Supersedes
+LC-553)
+Hiectrie Batteries andStandard Cells:
+fthe ilg
+toother sources ofPublications bytheStaff oftheNational Bureau of
+Standards andrefeience
+information
+Contents
+General Information -----------
+Drycells----------------
+Storage batteries ------------
+Rectifiers -----------------
+Standard cells andpotential measurements-
+References tobooks andspecifications, not
+Government publications -------
+General InformationPage
+1
+2
+4
+5
+Some ofthepublications inthis list have appeared in
+theregular series ofpublications oftileBureau andothers
+invarious scientific andtechnical journals. Unless specif-
+ically stated, papers arenotobtainable from theNational
+Bureau ofStandards.
+Where theprice isstated, thepublication canbepurchased
+from theSuperintendent ofDocuments, Government Printing
+Office, Washington, D.C.Theprices quoted arefordelivery
+toaddresses intheUnited States anditsterritories and
+possessions andincertain foreign countries which extend
+thefranking privilege. Inthecase ofallother countries,
+one-third thecost ofthepublication should beadded to
+cover postage. Remittances should bemade either bycoupons
+(obtainable from theSuperintendent ofDocuments insets of
+20for41.00 andgood until used), orbycheck ormoney order
+payable tothe"Superintendent ofDocuments, Government Print-
+ingOffice" andsent tohimwith order.
+Publications marked "OP" areoutofprint, but, in
+general, maybeconsulted attechnical libraries.
+Forpapers inother scientific ortechnical journals,
+thename ofthejournal oroftheorganization publishing the
+article isgiven inabbreviated form, together with thevolume
+number (underscored), page, andyear ofpublication inthe
+order named. TileBureau cannot supply copies ofsuch journals
+norreprints from them, anditisunable tofurnish informa-
+tion astotheir availability orprice. They, too, can
+usually beconsulted attechnical libraries.
+
+2
+Series letters with serial numbers areused todesignate
+Bureau publications:-
+S="Scientific Paper". SItoS329 are"Reprints" from
+the"Bulletin oftheBureau ofStandards". S330 toS572
+were published as"Scientific Papers oftheBureau of
+Standards". This series wassuperseded bythe"Bureau of
+Standards Journal ofResearch" in1928.
+T="Technologic Paper". T1toT370. This series was
+superseded bythe"Bureau ofStandards Journal ofResearch"
+in1928.
+RP="Research Paper". These arereprints ofarticles
+appearing inthe"Bureau ofStandards Journal ofResearch"
+andthe"Journal ofResearch oftheNational Bureau of
+Standards". Thelatter isthetitle ofthis periodical
+since July 1934 (volume 13,number 1).
+C="Circular".
+Federal Specifications, relating todrycells and
+storage batteries, arelisted under thesymbols WBandOA.
+These specifications have been approved bytheDirector of
+Procurement, Treasury Department, andare apart ofthe
+Federal Standard Stock Catalogue.
+Circular C24andsupplements, thecomplete list of
+theBureau’s publications (1901-1936), issold bythe
+Superintendent ofDocuments for 55cents. Announcement of
+newpublications ismade eachmonth intheTechnical News
+Bulletin which isobtainable bysubscription at50cents
+peryear.
+DryCells
+Title Series Price
+Electrical characteristics andtesting of
+drycells. (2nd ed.) (1923) C79 OP
+Relation ofvoltage ofdrycells tothe
+hydrogen-ion concentration. H.D. Holler
+andL.M, Ritchie. Sci.Pap.BS 1_5,659
+(1919-1920)‘S364 OP
+Automatic apparatus forintermittent
+testing. G-.W, Vinal andL.M.Ritchie
+(1920) T171 OP
+
+3
+Electromotive force ofcells atlow
+temperatures. G-.7/.Vina1anaE.7/.A11rup.
+Sci.pap .BS17,627(1922) S434 54
+American Standard Specification fordry
+cells andbatteries. (1937) . C414 54
+Government specifications fordrycells.
+G.7/.final. Commercial Standards Monthly
+(Natl .Bureau ofStandards, Wash. ,D.C .)
+7,35(1930) OP
+Batteries andcells, dry. federal Standard
+Stock Catalogue, Specification Symbol
+77-3-101a (May 7S1935) W-B-lOla 54
+Electrical characteristics ofdrycells. G.W.Vinal and
+L.M.Ritchie .Ciiem. andMet. Eng. (McGraw-Hill Publish-
+ingCo.,HewYork, N.Y.), 27., 54-6and603(1922).
+TheGovernment specification fordrycells, No. 3. G.7V.final
+(National Association ofPurchasing Agents, NewYork, N.Y.)
+(1930)
+ASACommittee keeps standard ondrycells up-to-date. G.W.
+final. Industrial Standardization (American Standards
+Association, 29West 39tilStreet, NewYork)8.,49(1937)
+Storage Batteries
+Title Series Price
+Cadmium electrode forstorage-battery
+testing. H.D.Holler andl.M.Braham.
+(1919) T146 OP
+Estimation ofnitrates andnitrites in
+battery acid. L.B.Sefton. (1920) T149 OP
+Operation andcare ofvehicle-type
+batteries. (1920) C92 OP
+Oscillograph measurements ofcurrent and
+voltage inthebattery circuit of
+autornobiles. G.77.Vina1andC.L.Snyder.
+(1921) T136 OP
+Anewmethod fordetermining therate of
+sulphation ofstorage-battery plates.
+G.77.final andL.M.Ritchie. (1922) T225 54
+
+Electromotive force ofcells atlow
+temoer&tur es .G.M.Final andF.W.Altrup.
+Sci'.Pap.BS 17627(1922) S434
+Measurement ofelectrical resistance and
+mechanical strength ofstorage battery
+C.L .Snyder.
+18',619(1924-1923)separators.
+Tech. Pan .K
+T271
+Storage batteries, ignition, lighting and
+starting. Federal Standard Stock
+Catalogue, Specification Symbol W-B-l3lb,
+1939-'
+V.B-131b
+Determination ofsmall quantities ofvolatile
+organic acids insulphuric -acid solutions.
+D.N.Craig. ESJMResearch 6,169(1931) 1RP267
+Viscosity ofsulphuric acid solutions used
+forbatterv electrolytes. G.V/.Vinal and
+D.N.Craig. BS1.Research 10,781(1933) RP566
+Composition ofgrids forpositive plates of
+storage batteries asafactor influencing
+thesulphation ofnegative plates. G.W.Vinal,
+D.N.Craig andC.L.Snyder. BS j".Research
+10,795(1933) HP567
+Resistivity ofsulphuric -acid solutions andits
+relation toviscosity andtemperature.
+G.Vinal andD.N.Craig. J.Research NIBS
+13,689(1934) RP738
+Chemical reactions inthelead storage battery.
+GHV.Vinai andD.N.Craig. 1.Research MBS
+U,449(1935) RP778
+Acid, sulphuric, (for) storage batteries.
+Federal Standard Stock Catalogue, Spec-
+ification Symbol 0A111, 1935 (December
+18,1935) 0A111
+Solubility oflead sulphate insolutions of
+sulphuric acid, determined bydithizone
+with photronic cell. D.N.Craig and
+G.W.Vinal. 1.Research NBS _22, 55(1939) RPH65
+Hydrometers. Syringe (forlead-acid storage
+batteries) Federal Standard Stock Catalogue,
+Specification Symbol GG-H-941, 1940
+(March 7,1940 ) GG-H-941
+
+5
+Thermodynamic properties ofsulfuric -acid
+solutions andtheir relation totheelectro-
+motive force andheat ofreaction ofthe
+lead storage battery. D.N.Craig andG.W.
+Vinal .T.Research UBS 24-, 4-73 (194-0)
+Note ontheeffect ofCobalt andNickel in
+Storage Batteries. G.W.Vinal, D.N.Craig
+and C.L.Snyder .J.Research 1T3S 25.,
+(1940)
+Storage battery electrolytes. G../.Vinal
+andG.N.Schramm. Trans. An.Inst. Elec.
+Eng.(Am .Inst. Elec.Engineers,NewYork,
+N.Y.), 44,288(1925)
+Storage batteries. G.W.Vinal. (John Wiley and
+Sons, NewYork, il.Y.)2nded.1930 (see entry
+onpage 6ofthis circular).
+Storage batteries. G.W.Vinal. J.Opt.Soc. and
+Rev.Sci .Instruments .(Ithaca, N.Y.),11,253(1925).
+Effect oftemperature andother factors ontheperformance
+ofstorage batteries. G.i.Vinal andC.L.Snyder.
+Trans .An.Electrochemical Soc.(An.Electrochemical Soc.,
+NewYork, N.Y.),_53,233(1928).
+Rectifiers
+Theory andperformance ofrectifiers.
+K.D.Holler andJ.P.Schrodt .Tech. Pap.BS
+18,465(1924-1325) T265 20{4
+Standard Cells andPotential MeasurementsRl1294 5^
+RP1335 (Inpress)
+Title Series Price
+Preliminary speci fications forClark and
+Weston cells. E.A.Wolff and C.E.Waters.
+Bui. BS 623(1907) S67 OP
+Clark andWeston standard cells .E.A.Wolff
+andC.E.Waters. Bui .BS4,1(1907) S70 OP
+Theelectrode equilibrium ofthestandard
+cell. E.A.Wolff andC.E.Waters. Bui. BS
+4,81(1907-1908) S71 0?
+
+6
+Temperature formula oftheWeston standard
+cell. F.A.Wolff. Bui. BS5,309(1908-1909)
+S104
+Announcement ofachange inthevalue ofthe
+international volt.(1910) 029
+Thetwocommon failures oftheClark standard
+cell. M.P.Shoemaker andE.C.McKelvy.
+Sci.Pap .BS16,409(1920) S390
+Amethod ofstudying ele
+andpolarisation. H.D
+BS20,133(1924-1926)
+International comparison
+standards. G.W.Final.
+8,72o(1932)
+Effect ofservice temper;
+theelectromotive fore
+portable standard cell
+BSI.Research 10., 89jtrode potentials
+.I-Ioller. Sci.Pap.
+3504
+ofelectrical
+BSI.Research
+RP44S
+iture conditions on
+3ofunsaturated
+3.J.K.Park.
+:1933 ) RP51S
+Atemperature controlled boxforsaturated
+standard cells. E.F.Mueller and II.F.
+Stimson. I.Research MBS 13.,699(1934) RP739
+Effect ofglass containers onelectromotive
+force ofWeston normal cells. G.W.Vinal
+andM.L.Howard. BS1.Research 11,253
+(1933) RP588
+Solubility ofmercurous sulphate
+acid solutions. D.N.Craig and
+andF.E.Vinal. J.Research PBS
+(1936)insulphuric-
+G.W.Vinal
+17,709
+RP939
+Electromotive force ofsaturated Weston
+standard cells containing deuterium oxide.
+L.H.Brickwedde andG.W. 'Final . <J.Research
+NBS 20,599(1938) iP1094OP
+OP
+OP
+OP
+5^
+5/
+Maintenance ofthevolt. G.W.Vinal. Trans .Am.Electrochemical
+Soc. (Am.Electrochemical Soc.,NewYork, N.Y.)34,247(1928).
+Units ofelectrical measurement. G.W.Final. Trans .Am.Electro-
+chemical Soc. (An.Electrochemical Soc., NewYork, N.Y.)
+53,43(1929).
+Thedefinition ofpolarization, overvoltage anddecomposition
+potential. W.Blum andG.W.Final. Trans. Electrochemical
+Soc. (Electrochemical Soc. Inc., NewYork, N.Y.)66,359(1934)
+
+7
+Standards ofelectromotive force. G.N.V inal,D.IT.Craig
+andL.K.Brickwedde .Trans ,Electrochemical Soc.
+(Electrochemical Society, Inc., NewYork, N.Y.) 68,
+139(1935).
+TO MD ECIFICATIONS ONBATTERY SUBJECTS
+TheNational Bureau ofStandards receives frequent in-
+quiries regarding manufacturing processes andrequests for
+other information "which isnotspecifically covered inits
+publications. Tomeet theneeds ofsuch inquiries avery
+brief list ofrecent books relating toprimary batteries
+andstorage batteries isgiven below with abrief statement
+ofthescope ofthebook andthename oftheauthor and
+publisher. Specifications issued byEngineering Societies
+arelisted inSection (c)below.
+(a)Primary Batteries
+Primary batteries. '•/.H.-Cooper .(D.VanNustrand Co.,NewYork,
+N.Y.) 2ndedition, 19-17. Theory, construction anduseof
+thevarious forms ofprimary batteries.
+(b)Storage Batteries
+Storage batteries. G.Y.Vmal, (John Niley ASons, N~wYork,
+N.Y.) 3rdedition, 1940 (Inpress). Describes manufacturing
+processes, properties oftheelectrolyte, theory ofre-
+actions, operating characteristics, andtesting. Uses for
+storage batteries arediscussed.
+Alkaline accumulators. J.T.Crennell and F.If.Lea. (Longmans
+Green andCo.,NewYork, N.Y.) 1928. Development, construc-
+tion andmanufacture ofalkaline storage batteries including
+several types. Electrochemical theory, electrical
+characteristics, operation, maintenance andapplications.
+Storage batteries. Morten Arendt .(D.VanNostrand Co.Inc.,
+NewYork, N.Y.) 1928. Ageneral book onthesubject,
+describing manufacture, assembly, upkeep andcare of
+batteries.
+
+-8-
+(c)Specifications
+(Forspecifications published bytheGovernment seepage 3)
+American Standard specification fordrycells andbatteries,
+C18-1937, approved January 4,1937 (American Standards
+Association, 29'Jest 39th Street, NewYork, N.Y.)
+Standards forstorage batteries, No.36,February 1928
+(American Institute ofElectrical Engineers, 33hast 39th
+Street, NewYork, N.Y.)Approved asAmerican Standard by
+theAmerican Standards Association, C40-1928, October 1928.
+S.A.S. Standard forstorage batteries (Automotive types)
+approved January 1938 (Society ofAutomotive Engineers,
+29"Zest 39th Street, NewYork, K.Y.)

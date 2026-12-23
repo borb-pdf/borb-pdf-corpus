@@ -1,0 +1,983 @@
+RESEARCH ARTICLE
+Background Speech Effects on Sentence
+Processing during Reading: An Eye MovementStudy
+Jukka Hyönä1*, Miia Ekholm2
+1Department of Psychology, University of Turku, Turku, Finland, 2Stockholm South General Hospital
+(Södersjukhuset), Stockholm, Sweden
+*hyona@utu.fi
+Abstract
+Effects of background speech on reading were examined by playing aloud different types of
+background speech, while participants read long, syntactically complex and less complexsentences embedded in text. Readers ’eye movement patterns were used to study online
+sentence comprehension. Effects of background speech were primarily seen in rereadingtime. In Experiment 1, foreign-language background speech did not disrupt sentence pro-cessing. Experiment 2 demonstrated robust disruption in reading as a result of semanticallyand syntactically anomalous scrambled background speech preserving normal sentence-like intonation. Scrambled speech that was constructed from the text to-be read did not dis-rupt reading more than scrambled speech constructed from a different, semantically unre-lated text. Experiment 3 showed that scrambled speech exacerbated the syntacticcomplexity effect more than coherent background speech, which also interfered with read-ing. Experiment 4 demonstrated that both semantically and syntactically anomalous speechproduced no more disruption in reading than semantically anomalous but syntactically cor-rect background speech. The pattern of results is best explained by a semantic account thatstresses the importance of similarity in semantic processing, but not similarity in semantic
+content, between the reading task and background speech.
+Introduction
+Reading is done in many different physical environments. It may be done during a quiet even-
+ing lying on a couch undisturbed by any external sources of visual or auditory information. Itmay also be done in a noisy environment, such as a crowded cafeteria or a busy train or subwaycouch, where a lively discussion or a phone conversation may be heard in the background.
+Many people prefer to read in silence and find noisy environments distracting and disturbing
+for reading.
+The present study was designed to examine possible disruption effects by background
+speech on online text processing. Online processing was measured by registering readers ’eye
+movements while they read texts at their own pace. There is now ample evidence [ 1] that eye-
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 1/2 5
+OPEN ACCESS
+Citation: Hyönä J, Ekholm M (2016) Background
+Speech Effects on Sentence Processing duringReading: An Eye Movement Study. PLoS ONE 11(3):e0152133. doi:10.1371/journal.pone.0152133
+Editor: Kevin Paterson, University of Leicester,
+UNITED KINGDOM
+Received: November 17, 2015
+Accepted: March 9, 2016
+Published: March 22, 2016
+Copyright: © 2016 Hyönä, Ekholm. This is an open
+access article distributed under the terms of theCreative Commons Attribution License , which permits
+unrestricted use, distribution, and reproduction in anymedium, provided the original author and source arecredited.
+Data Availability Statement: All relevant data are
+within the paper and its Supporting Information files.
+Funding: The authors have no support or funding to
+report.
+Competing Interests: The authors have declared
+that no competing interests exist.
+tracking is a sensitive and reliable measure to study different aspects of on-line language pro-
+cessing, from word recognition through syntactic parsing to discourse processing. Thus, the
+method provides a real-time protocol of the comprehension process as it evolves through timeand space.
+To our knowledge, the study of Cauchard et al [ 2] is the only one investigating disruption
+effects on the online reading process. They found overall slow-down in reading short text pas-
+sages when it was performed in the presence of background speech (a radio talk show). A sig-nificant portion of the slow-down was due to rereading fixations made during the first-pass
+reading of sentences and also due to later look-back fixations launched to the target sentences
+from subsequent text sentences.
+Although studies on the effects of background speech on the online reading process are
+largely lacking, there is rather extensive literature on disruption effects by background speech
+on language comprehension, measured after reading; for effects on proofreading, see [ 3–5].
+Martin et al. [ 6] assessed the end result of the comprehension process by asking questions
+about the text contents after reading. The study showed that when meaningful material (prose
+or random words) was presented in the background during reading, comprehension scoreswere poorer than with non-meaningful background stimuli. They concluded that reading com-prehension is disrupted by irrelevant background stimuli only when the distracting stimuli call
+upon the same processing mechanisms and representations (i.e., semantic processing) than the
+primary task. Oswald et al. [ 7] studied the effects of irrelevant meaningful and meaningless
+speech in a task, in which subjects were asked questions about single sentences. The study
+showed that both types of irrelevant speech brought about a disruption effect in comparison to
+the silent condition, but the effect was significantly greater for meaningful speech. The studyprovides evidence that irrelevant speech is capable of interfering with semantic processing dur-
+ing sentence comprehension. Sörqvist et al. [ 8] found that participants made more errors in
+answering to reading comprehension questions when reading short texts for comprehensionwhen an auditorily presented story was played in the background, compared to silence. On theother hand, using error rates and decision times in making judgments of the semantic accept-
+ability of syntactically complex and less complex sentences Boyle and Coltheart [ 9] did not
+observe irrelevant speech or other vocal sounds to significantly impair reading comprehension.Finally Robison and Unsworth [ 10] found no difference between the silent reading condition
+and the bar noise (voices, music, etc.) condition in the accuracy in answering to comprehension
+question.
+Effects of background speech have also been studied on text memory. Banbury and Berry
+[11] found robust effects of background speech (radio program or recorded office noise with
+speech) on serial recall of a short text passage. They also found meaningless background speech(Greek speech presented to native English speakers) to disrupt text memory. Sörqvist et al. [ 12]
+found memory for prose, measured with comprehension questions asked after reading, to be
+poorer when irrelevant speech was played in the background, compared to silence. Similarresults were obtained by Sörqvist [ 13] when the background speech condition was compared
+to aircraft noise. On the other hand, Haapakangas et al. [ 14] found no effect of background
+speech (excerpts from different radio talk shows mixed with each other) on free recall of the
+contents of a relatively long expository text.
+Another goal of the present study was to shed light on the nature of irrelevant background
+speech effects on online text comprehension. Theorizing about the nature of interference in
+reading comprehension due to irrelevant speech has resulted in several alternative accounts.One possibility is offered by the seminal model of working memory put forth by Baddeley [ 15–
+16]. According to his theory, verbal materials are temporarily buffered as verbatim representa-
+tions in the phonological store. All speech inputs, including task-irrelevant background speech,
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 2/2 5
+gain obligatory access to the phonological store, whereas written materials need to be recoded
+into subvocal speech by the rehearsal mechanism to yield access to the phonological store.
+Thus, when phonological representations constructed and retained in the phonological loopsystem (phonological store + rehearsal mechanism) for the written text coexists with irrelevantspeech having automatic access to the store, interference in written language comprehension
+will result by the irrelevant speech corrupting the phonological representations built for the
+written text. According to the model, all speech-like inputs will lead to disruption effectsregardless of the meaningfulness of the irrelevant speech (however, it does not deny the possi-
+bility that meaningful speech may lead to greater disruption than meaningless speech). Gather-
+cole and Baddeley [ 17] further propose that the phonological loop is particularly pertinent in
+comprehending long and syntactically complex sentences.
+Using in-depth analyses of neurological patients as evidence, Martin and colleagues [ 18–19]
+have proposed a multiple-components view of verbal working memory. According to theirmodel, temporary retention of verbal materials requires separate capacities for phonological,
+semantic and syntactic information. If so, irrelevant speech may disrupt phonological, seman-
+tic or syntactic processing and temporary retention. Martin and colleagues emphasize theimportance of semantic capacities. More specifically, they [ 6] proposed that the interference
+effect in reading comprehension due irrelevant background stimuli is semantic in nature. They
+suggest that when the distracting stimuli call upon the same semantic processing mechanisms
+and representations as the primary reading task, reading comprehension is disrupted. Joneset al. [ 4] offered a similar explanation that makes reference to two streams of information both
+calling for analysis at the level of meaning. The same idea is put forth by the interference-by
+process account of auditory distraction proposed by Marsh et al. [ 20–21]. These views contra-
+dict with that of Baddeley in that they do not predict interference by meaningless speech (e.g.,
+foreign language speech), whereas Baddeley ’s model predicts all speech input to interfere with
+written language comprehension. As reviewed above, previous research on irrelevant speecheffects on reading comprehension indeed suggests that meaningful speech may be more dis-ruptive than meaningless speech [ 4–7].
+Another possibility, not directly addressed by prior studies, is that interference by irrelevant
+speech is syntactic in nature. This would be in line with the multiple-components view of Mar-tin and colleagues. Such hypothesis may also be motivated on the basis of the separate-sen-
+tence-interpretation-resource (SSIR) model of verbal working memory by Caplan and Waters
+[22]. The model assumes a separate sentence interpretation module, which is equipped with an
+independent resource pool that is responsible for syntactic processing. The system is assumed
+to be modular in the sense that it processes linguistic input in a reasonably automatic fashion.
+On the assumption that this sentence interpretation unit automatically processes all availableverbal stimuli (analogously to the phonological loop), its workings may be interfered by feeding
+into the module task-irrelevant verbal input that cannot be syntactically parsed or is difficult to
+parse. Thus, although not explicitly stated by Caplan and Waters, the SSIR model appears topredict an interference effect in reading as a result of concurrently presented speech, particu-larly when it is syntactically illegal. It may be further predicted that the interference effect is
+more pronounced when reading syntactically complex than less complex sentences. This is
+because two types of difficult-to-process verbal stimuli, syntactically complex sentences to beread and auditorily presented syntactically illegal sentences, will be fed into the sentence inter-
+pretation module.
+As mentioned above, the present study had two main goals. First, we wanted to examine
+whether background speech has adverse effects on online written language processing. Second,
+we aimed to test whether the interference is primarily phonological, semantic or syntactic in
+nature. Four eye-tracking experiments were conducted, where participants read texts for
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 3/2 5
+comprehension while different types of irrelevant speech were played in the background.
+Effects of background speech were examined for long target sentences, for which syntactic
+complexity was also manipulated.
+In Experiment 1, meaningful (native language) and non-meaningful (foreign language)
+speech was played in the background. It was carried out to test the prediction derived from the
+phonological loop model [ 15], which assumes all kind of verbal input, regardless of its mean-
+ingfulness to interfere with reading comprehension. In the subsequent experiments, we inter-fered with syntactic and semantic processing of the to-be-read text by presenting in the
+background semantically and/or syntactically anomalous speech. For Experiment 2, we pre-
+pared two types of syntactically and semantically anomalous speech outputs by scrambling theorder of words of two coherent texts and by reading them aloud with normal sentence intona-
+tion. In the Scrambled-Same condition, the scrambled speech was created by scrambling the
+order of words of the same text the participants were reading, while in the Scrambled-Differentcondition the speech was created from a different text. The idea here was to test whether shared
+semantic representations between the text to-be-read and the background speech (i.e., the
+Scrambled-Same condition) would be particularly disruptive. In Experiment 3, effects ofscrambled background speech were directly compared to those of coherent speech. Finally, inExperiment 4 we contrasted a background speech condition that was semantically anomalous
+but syntactically correct to a condition that was both semantically and syntactically anomalous.
+The idea behind Experiment 4 was to contrast the syntactic and semantic accounts outlinedabove. According to the syntactic account adding syntactic anomaly should exacerbate the dis-
+ruption effect.
+According to Gathercole and Baddeley [ 17], disruption in reading due to irrelevant speech
+is more likely to manifest when reading is made more difficult. An exactly opposite prediction
+is recently made by Sörqvist and Marsh [ 23]. They argue that difficulty in processing increases
+concentration in the primary task, which in turn shields against distraction by task-irrelevantstimuli. We manipulated reading difficulty by manipulating the syntactic complexity of long,center-embedded relative clause sentences embedded in text. Two types of sentences were
+formed. In the easier ones, the word order of the main clause complied with the default sub-
+ject-verb-object (SVO) order in Finnish (the native language of the participants); in the moredifficult ones, the word order was syntactically marked (object-verb-subject = OVS, or object-
+subject-verb = OSV). The difficulty manipulation had two aims. First, it allowed us to examine
+the contrasting accounts made by Gathercole and Baddeley and Sörqvist and Marsh. Second,the manipulation had particular significance for addressing the syntactic account sketched
+above.
+In Finnish word order is fairly flexible, although the SVO order is by far the most commonly
+used [ 24]. Yet, OVS and OSV orders are also possible. Consider Sentence (1), in which the
+main clause begins with a syntactic object, and the subject appears only after the relative clause.
+Compare this to Sentence (2), in which the main clause conforms to the default SVO wordorder.
+1.Pyramidialuetta ,joka oli tärkeä osa kaupunkia ,ihmiset kutsuivat nimellä Kuolleiden kau-
+punki .
+“The pyramid area that was an important part of the town people called the Town of the
+Dead. ”
+2.Pyramidialue ,joka oli tärkeä osa kaupunkia ,muodosti niin sanotun Kuolleiden kaupungin .
+“The pyramid area that was an important part of the town comprised the so-called Town of
+the Dead. ”
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 4/2 5
+The initial constituent in Sentence (1) (i.e., pyramidialuetta ) appears in the so-called parti-
+tive case, which is one of three case inflections to grammatically mark a clause object in Finn-
+ish. The clause subject (i.e., ihmiset = people) succeeds the relative clause and appears in the
+nominative case. On the other hand, in Sentence (2) the initial constituent is the clause subject(morphologically marked as such), which is first followed by the relative clause and then by the
+verb and the object phrase of the main clause.
+Hyönä and Hujanen [ 25] have demonstrated that sentences beginning with an object are
+more difficult to parse in Finnish than sentences with the default SVO order. In the readers ’
+eye fixation records, the processing difficulty was already apparent in the initial encounter with
+the first constituent, but it was also seen in increased number of reinspective fixations directedback to the initial constituent. That object-fronted clauses indeed induce a processing difficulty
+has also been demonstrated by MacWhinney and Pléh [ 26] for Hungarian (a language related
+and structurally similar to Finnish), by Hemforth et al. [ 27] for German, and several studies for
+English [ 28–30]. Gibson [ 31] has put forth a theoretical processing model that can account for
+the aforementioned word order effects (and other syntactic complexity effects).
+In addition to the marked word order, the difficulty of the sentence construction in Sentence
+(1) is exacerbated by the fact that the discourse entity (i.e., ‘pyramid area ’) referred to by the
+initial constituent of the main clause and by the relative pronoun of the embedded clause occu-
+pies two different syntactic roles; it is at the same time the object of the main clause and the
+subject of the relative clause. On the other hand, in Sentence (2) both the initial constituentand the relative pronoun are clause subjects. That this dual-role feature in Sentence (1) indeed
+produces an additional comprehension difficulty was demonstrated by Kliegl et al. [ 32] for
+similarly structured sentences in German; see also [ 29].
+In general, sentence constructions in which part of an uncompleted clause needs to be kept
+active in working memory while processing another clause [ 30–31] are instances of sentences
+whose processing are assumed to require some sort of working memory system. The readermay temporarily store clause fragments in a verbatim form with the help of the phonologicalloop [ 9,17] or in some more abstract form. The key point here is that if disruption by irrelevant
+speech exists in reading the effects are likely to be seen when processing the type of syntacti-
+cally complex sentence employed in the present study. The pairs of more and less complex sen-tences were practically identical in length and highly similar in their semantic content. We
+embedded the target sentences in texts rather than presented them in isolation so that the
+experimental task would maximally mimic a natural reading situation.
+Experiment 1
+In Experiment 1, reading of long sentences embedded in text was tested in three different back-
+ground speech conditions: in silence, with Italian background speech (non-meaningful to the
+participants), and with Finnish background speech (meaningful to the participants). Based onthe phonological loop model [ 15], it was hypothesized that if phonological loop is in operation
+during the comprehension of long, syntactically complex sentences, sentence processing is dis-
+rupted by the presence of background speech, in comparison to the silent condition, regardlessof the meaningfulness of the background speech (yet, meaningful background speech may dis-rupt more than meaningless background speech). The model further predicts a more robust
+syntactic complexity effect during the two irrelevant speech conditions compared to the silent
+condition. This prediction is based on the assumption that syntactic complexity increases thecomprehender ’s reliance on the contents of the phonological short-term store [ 17] and that
+irrelevant speech corrupts or overwrites its contents so that the verbatim representation of the
+initial constituent of the main clause will be lost by the time the reader encounters the rest of
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 5/2 5
+the main clause. This loss is assumed to be more detrimental to the processing of complex than
+less complex sentence constructions. On the other hand, the view advocated by Sörqvist and
+Marsh [ 23] does not predict such an effect, as processing difficulty is assumed to shield against
+distraction by task-irrelevant stimuli.
+The inclusion of two irrelevant speech conditions makes possible to examine whether the
+meaningfulness of the background speech is capable of modulating the disruption effect. As
+reviewed above, a wealth of evidence exists of the effects of meaningfulness of background speechon memory. Yet, as comparable studies on online reading process are largely lacking, it was
+deemed important to examine it in the context of text processing. According to the phonological
+loop model, all speech-like stimuli should be disruptive. On the other hand, according to thesemantic interference account [ 6], only meaningful speech will interfere with reading compre-
+hension. A similar prediction may be made on the basis of the above-outlined syntactic account.
+The syntactic module would process native-language speech but not foreign-language speech.
+We employed Italian as the non-meaningful background stimuli with our Finnish-speaking
+readers, because phonetically Italian resembles Finnish. These two languages have similar con-
+sonant-vowel clusters, diphthongs, and double consonants; moreover, words typically end witha vowel in both languages. We ensured that the participants did not speak or understandItalian.
+When studying effects of irrelevant speech on written language processing using the eye-
+tracking technique, the most likely index of disruption effects are the re-reading fixations thatreflect efforts to reprocess and/or reactivate relevant parts of the text. As noted above, this was
+exactly what Cauchard et al. [ 2] observed in their eye-tracking study. Moreover, numerous
+studies have demonstrated that reinspective fixation time is a particularly sensitive index ofsyntactic reanalysis of sentences [ 33]. Moreover, a study [ 34] have demonstrated that readers
+retain relevant information by looking back to the text location that contains it.
+Method
+Participants. Forty-two university students served as participants to fulfill a course
+requirement. All were native Finnish speakers, who did not understand or speak Italian. Awritten informed consent form was signed by each participant prior to the beginning of the
+experiment. None of the participants in Experiment 1 or in the subsequent experiments was a
+minor. Participants were also told that, if wished to do so, they could terminate the experimentat any time. The same procedure was applied to all subsequent experiments. Experiment 1 was
+administered to the participants by the second author. In order to anonymize the participants ’
+identity, in all data files the participants were identified using number codes.
+Apparatus. Eye movements were collected by the EyeLink I eye-tracker manufactured by
+SR Research Ltd. (Canada). The eye-tracker is an infra-red video-based tracking system com-
+bined with hyperacuity image processing. There are two cameras mounted on a headband (onefor each eye) including two infra-red LEDs for illuminating each eye. The cameras sample
+pupil location and pupil size at the rate of 250 Hz. Recording is monocular and is performed
+for the selected eye by placing the camera and the two infra-red light sources 4 –6 cm away
+from the eye. The resolution of eye position is 15 seconds of arc and the spatial accuracy is bet-ter than 0.5 degrees. Head position with respect to the computer screen is tracked with the help
+of a head-tracking camera mounted on the centre of the headband at the level of the forehead.
+Four LEDs are attached to the corners of the computer screen, which are viewed by the headtracking camera, once the subject sits directly facing the screen. Possible head motion is
+detected as movements of the four LEDs and is compensated for on-line from the eye position
+records.
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 6/2 5
+Materials. Text materials. Two types of target sentences, syntactically more complex and
+less complex sentences, were embedded in three texts, 10 complex and 10 less complex sen-
+tences in each text. One text was read in silence, one with Finnish background speech, and onewith Italian background speech. All target sentences began with a noun phrase constituting the
+initial constituent of the main clause (either subject or object), followed by a center-embedded
+relative clause, and completed by the rest of the main clause. For the more complex sentences,the initial noun phrase was a clause object (it was marked with the so-called partitive case
+inflection), whereas for the less complex sentence it was a clause subject (it appeared in the
+nominative case, i.e., in the base-form with no case inflection). Matched pairs of sentenceswere created, which conveyed a highly similar meaning, but differed in syntactic complexity.
+An example of a sentence pair is given below with literal English translations.
+More complex :Pyramidialuetta ,joka oli tärkeä osa kaupunkia ,ihmiset kutsuivat nimellä
+Kuolleiden kaupunki .
+“The pyramid area that was an important part of the town people called the Town of the
+Dead. ”
+Less complex :Pyramidialue ,joka oli tärkeä osa kaupunkia ,muodosti niin sanotun Kuollei-
+den kaupungin .
+“The pyramid area that was an important part of the town comprised the so-called Town of
+the Dead. ”
+The center-embedded relative clause was always identical in the two versions. In the less
+complex sentences, the structure of the main clause conformed to the default SVO word order
+in Finnish in that it was initiated with a clause subject, whereas the word order of the morecomplex sentences was syntactically marked in that they began with a clause object and the
+subject appeared only after the relative clause. The syntactic complexity in the object-fronted
+sentences is exacerbated by the fact that the discourse entity referred to by the initial nounphrase (i.e., pyramidialuetta in the above example) and by the relative pronoun (i.e., joka =
+that) is associated with two syntactic roles: the object of the main clause and the subject of the
+relative clause. For the less complex sentences, this dual-role feature does not exist, but the
+entity appears as the syntactic subject in both clauses.
+The target sentence length was closely matched across the sentence pairs both as the num-
+ber of words (the average was 12.0 words for both sentence types) and as the number of charac-
+ters (the average was 92.9 and 94.2 for the less complex and more complex sentences,respectively). Each participant read only one version of each sentence pair. Two versions of
+each text were prepared, and the two members of each sentence pair appeared in different ver-
+sions. The text versions were counterbalanced across participants so that each sentence wasread with an equal number of times. The target sentences were spread across the texts so that
+they never appeared adjacent to each other.
+The three texts in which the target sentences were embedded were entitled “The holy Gan-
+ges”,“The Egyptian pyramids ”, and “The riddle of Stonehenge ”. The texts were written with
+the help of encyclopaedias and other written sources. The length of the texts varied between
+532 and 598 words. The participants read all three texts, one in each experimental condition.
+The texts were counterbalanced across the background speech conditions so that each textappeared in each condition an equal number of times. Also the order of the background speech
+conditions was counterbalanced across participants.
+True-false statements. Twenty true-false statements were constructed for each text, one for
+each target sentence. The true statements were paraphrases of the target sentences, while the
+false statements contradicted some aspect of the target sentence. For each participant, of theprobed sentences 10 sentences were presented in the text in OVS word order and 10 sentences
+in SVO word order. Response accuracy was not influenced by background condition or
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 7/2 5
+sentence type ( F<1; see Table 1 ). This was true for the other experiments too; thus, these data
+are not presented for the subsequent experiments.
+Sound materials. The irrelevant speech was stored in a CD ROM disk and was played with
+the volume level of 80 –85 dBA via two loud speakers that were placed on either side of the
+computer monitor. The Finnish speech comprised an excerpt of a novel, and the Italian speech
+was a collection of language course materials. Both speeches were delivered by a male voice.The speeches were made long enough to extend over the whole time the participants spent
+reading the text. In a short questionnaire given after reading, the participants reported irrele-
+vant speech to feel moderately disruptive; Finnish background speech was assessed more dis-rupting that Italian background speech (the means were 3.81 and 2.40 using a 5-point scale; t
+(41) = 8.78, p<.001).
+Procedure. Before the actual experiment, the eye-tracker was calibrated for each partici-
+pant. Participants were instructed to read the texts to be able to answer true-false statements
+about the text contents. They were also told to ignore the background speech. Reading was self-
+paced with the restriction that returning to a previous page was prevented. Before a new textscreen was presented, the participant had to look at a fixation point at the top-left corner of themonitor for an automatic correction of calibration. There were 6 –7 lines of text per page. A
+short practice trial preceded the first text to adjust the participants to the eye-tracking equip-
+ment and to present the instructions. After each text, participants responded to 20 true-falsestatements. At the end of the session, they filled in a short questionnaire about their reading
+habits, and gave a rating of how much they were disturbed by the two types of background
+speech. The experimental session lasted for about one hour.
+Dependent variables. Several eye fixation indices were employed as sentence processing
+measures. First, a distinction was made between first-pass and second-pass reading. First-pass
+reading consists of fixations made when the target sentence was initially read through, whilesecond-pass reading comprises all look-back fixations that return to a target sentence from asubsequent sentence. Our definition for first-pass reading [ 35] departs somewhat from the cri-
+teria typically used in the eye movement literature. As the target sentences were typically pre-
+ceded by other sentences on the same page, readers sometimes looked back to a previoussentence well before completing reading the target sentence. Therefore, the use of the standard
+first-pass measure, for which the inclusion of fixations is terminated whenever a fixation is
+made out of the target sentence, may give a somewhat misleading picture of the processing.Therefore, we adopted a first-pass measure that allows fixations to a previous sentence without
+terminating the target sentence ’s first-pass reading, as long as there are at least two returning
+fixations to the target sentence that land further into the sentence than any of the fixationsprior to backtracking.
+Table 1. Means and Standard Deviations (%) of the Accuracy in Responding to the True-False State-
+ments Constructed for the Target Sentences, as a Function of Sentence Complexity and Background
+Condition (Silent, Italian, Finnish).
+Sentence Type
+Complex Less complex
+Background Condition M SD M SD Grand mean
+Silent 76 15 80 15 78
+Italian 79 15 77 14 78
+Finnish 75 14 74 12 75
+doi:10.1371/journal.pone.0152133.t001
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 8/2 5
+Within our first-pass measure, we made a further distinction between progressive and reread-
+ing fixations. By definition, progressive fixations land on previously unread portions of the target
+sentence, while rereading fixations are fixations that land on target sentence regions that havealready once been fixated. The distinction between progressive and rereading fixations was madeby flagging the horizontal position of the fixation that has proceeded furthest in the given sen-
+tence. When the following fixation was positioned further into the sentence as the last flagged fix-
+ation, it was considered a progressive fixation; if not, it was considered a rereading fixation.
+Progressive fixation time and rereading time is the summed duration of progressive versus
+rereading fixations. Rereading time is analogous to one proposed by Liversedge et al. [ 33]o r
+the first-pass regression time of Van Gompel et al. [ 36], applied to whole sentences as targets.
+Finally, second-pass reading of sentences was examined by look-back fixation time. This mea-
+sure sums up the fixations that land on the target sentence from a subsequent sentence after
+the first-pass reading of the sentences was terminated. In addition to the duration measures,we also computed comparable fixation frequency measures. However, as the results for the
+number of fixation measures were very similar to those for the duration measures, we report
+here only the duration measures.
+Statistical analyses and experimental design. Repeated measures analyses of variance
+were computed with sentence type and background speech condition as within-participants
+variables. The dependent variables (all sentence-level variables) were first-pass fixation time,
+which was further divided into first-pass progressive fixation time and first-pass rereadingtime, and look-back fixation time. We provide the data for all four experiments in S1 Dataset .
+Results
+First-pass reading. For the first-pass fixation time, the main effect of sentence type was
+significant, F(1, 41) = 9.47, MSE = 236995, p<.01,ηp2= .19; syntactically more complex sen-
+tences were read with longer first-pass fixation times than less complex sentences (a difference
+of 189 ms, see Table 2 ). The main effect of background condition was nonsignificant, F(2,40) =
+2.25, MSE = 323220, p>.1,ηp2= .05. However, the quadratic trend proved significant, F(1,41)
+= 4.05, MSE = 292140, p= .05, ηp2= .09. It reflects the fact that first-pass fixation time was
+shorter in the Italian background condition than the other two conditions. Sentence type did
+not interact with background speech, F<1.
+As noted above, first-pass fixations were further divided into progressive and rereading fixa-
+tions. Progressive fixation time did not show any significant effects (all Fs<1.31; see Table 3 ).
+On the other hand, a reliable main effect of sentence type emerged in the rereading time, F(1,
+41) = 12.31, MSE = 134644, p= .001, ηp2= .23; syntactically more complex sentences were read
+with longer rereading times than less complex sentences (see Table 4 ). The main effect of back-
+ground speech was marginally significance, F(2,40) = 2.50, MSE = 154080, p= .09, ηp2= .06.
+This marginal effect reflects the tendency for the Italian background speech producing theshortest rereading fixation time. The interaction remained non-significant, F<1.
+To sum up the analyses of the first-pass reading, the observed syntactic complexity effect
+did not interact with the type of background speech, but it was comparable in size across thethree conditions. There was a hint suggesting that non-meaningful speech would disrupt read-ing less than meaningful speech. Yet, meaningful speech did not differ from silence. The
+observed effects were due to rereading fixations, whereas progressive fixations were not reliable
+affected by the manipulations.
+Look-back fixation time. In order to examine whether any effect may have appeared with
+some time lag, we analyzed the fixations that returned back to the target sentence from a subse-
+quent sentence. However, these look-back fixations were not affected by the manipulated
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 9/2 5
+variables (all Fs<1; see Table 5 ). As apparent from the huge standard deviations, some readers
+looked back in text quite extensively, while others looked back only minimally; for marked indi-vidual differences in the number of look-back fixations among competent adult readers, see [ 37].
+Table 3. Means and Standard Deviations of the First-Pass Progressive Fixation Time (in ms) for the Target Sentence in Experiments 1 –4, as a
+Function of Sentence Complexity and Background Condition.
+Sentence Type
+Complex Less complex
+Background condition M SD M SD Grand mean
+Experiment 1
+Silent 3216 692 3179 639 3198
+Italian 3116 524 3137 629 3127
+Finnish 3213 673 3149 595 3181
+Experiment 2
+Silent 2954 760 2915 660 2935
+Scrambled-Different 3020 655 2960 719 2990
+Scrambled-Same 2993 570 2969 720 2981
+Experiment 3
+Silent 3194 875 3108 805 3151
+Coherent 3201 836 3220 972 3210
+Scrambled 3313 915 3229 940 3271
+Experiment 4
+Silent 3251 713 3186 662 3219
+Scrambled-Semantic 3327 783 3260 759 3294
+Scrambled-Syntactic+Semantic 3292 616 3197 642 3245
+doi:10.1371/journal.pone.0152133.t003Table 2. Means and Standard Deviations of the First-Pass Fixation Time (in ms) for the Target Sentence in Experiments 1 –4, as a Function of Sen-
+tence Complexity and Background Condition.
+Sentence Type
+Complex Less complex
+Background condition M SD M SD Grand mean
+Experiment 1
+Silent 4343 1167 4134 910 4239
+Italian 4183 899 4084 904 4134
+Finnish 4448 1053 4189 891 4319
+Experiment 2
+Silent 3708 937 3598 883 3653
+Scrambled-Different 4153 1021 3929 1058 4041
+Scrambled-Same 4156 857 3909 1026 4032
+Experiment 3
+Silent 4161 1273 3915 1099 4038
+Coherent 4271 1225 4242 1307 4257
+Scrambled 4683 1681 4288 1432 4485
+Experiment 4
+Silent 4416 1102 4205 1090 4311
+Scrambled-Semantic 4682 1358 4575 1257 4629Scrambled-Syntactic+Semantic 4679 1035 4512 1133 4596
+doi:10.1371/journal.pone.0152133.t002
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 10 / 25
+Table 4. Means and Standard Deviations of the First-Pass Rereading Time (in ms) for the Target Sentences in Experiments 1 –4, as a Function of
+Sentence Complexity and Background Condition.
+Sentence Type
+Complex Less complex
+Background condition M SD M SD Grand mean
+Experiment 1
+Silent 1127 734 955 589 1041
+Italian 1067 662 947 542 1007
+Finnish 1235 648 1040 537 1138
+Experiment 2
+Silent 754 360 683 403 718
+Scrambled-Different 1133 653 969 564 1051
+Scrambled-Same 1163 647 940 555 1051
+Experiment 3
+Silent 967 796 807 512 887
+Coherent 1070 694 1023 656 1046
+Scrambled 1370 1250 1059 843 1214
+Experiment 4
+Silent 1165 650 1018 666 1092
+Scrambled-Semantic 1355 923 1315 804 1335Scrambled-Syntactic+Semantic 1387 811 1315 769 1351
+doi:10.1371/journal.pone.0152133.t004
+Table 5. Means and Standard Deviations of the Look-Back Fixation Time (in ms) for the Target Sentences in Experiments 1 –4, as a Function of
+Sentence Complexity and Background Condition.
+Sentence Type
+Complex Less complex
+Background condition M SD M SD Grand mean
+Experiment 1
+Silent 815 963 821 1212 818
+Italian 759 802 737 785 748
+Finnish 839 936 766 734 803
+Experiment 2
+Silent 515 760 419 701 467
+Scrambled-Different 535 1151 452 814 494
+Scrambled-Same 515 920 560 957 538
+Experiment 3
+Silent 405 614 405 517 405
+Coherent 523 644 559 782 541
+Scrambled 692 954 438 599 565
+Experiment 4
+Silent 612 815 536 685 574
+Scrambled-Semantic 580 698 515 519 548
+Scrambled-Syntactic+Semantic 694 699 587 674 641
+doi:10.1371/journal.pone.0152133.t005
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 11 / 25
+Discussion
+The results of Experiment 1 established a clear syntactic complexity effect in sentence process-
+ing during text reading. Additional first-pass fixation time was devoted to sentences in which
+word order in the main clause was changed from the default SVO order to a less common butacceptable OVS or OSV order. An added difficulty of the marked word-order sentences stems
+from the fact that the relative pronoun referring to the initial noun phrase of the main clause is
+syntactically incongruent with its referent; that is, the pronoun is the clause subject, whereas itsreferent occupies the role of syntactic object.
+More importantly for the present study, we found no evidence for the interference in read-
+ing by background speech. We only found a tendency for the non-native language backgroundspeech producing less first-pass fixation time than the other two background speech condi-tions. The syntactic complexity effect was not found to be modulated by the presence of irrele-
+vant background speech. The phonological loop model [ 15,17] predicts that the syntactic
+complexity effect in reading should have been more robust during irrelevant speech than dur-ing silence. However, the predicted interaction was clearly non-significant in all processing
+measures we employed. Thus, we were not able to find support for the view put forth by Gath-
+ercole and Baddeley [ 17] that phonological loop would particularly contribute to the process-
+ing of long, syntactically complex sentences. On the other hand, the results are generally
+consistent with the view of Sörqvist and Marsh [ 23], who posit that processing difficulty may
+shield against disruption by task-irrelevant stimuli.
+The main outcome of Experiment 1 was the lack of interference in reading due to back-
+ground speech. It appears exposure to non-native-language background speech or coherent
+native-language background speech does not disrupt the comprehension of center-embedded
+relative clause sentences. It is possible that a stronger manipulation is required to interfere withthe online syntactic and semantic encoding of sentence information (see Gordon et al., 2001).
+Thus, in the subsequent experiments, we aimed to interfere more strongly with semantic and
+syntactic processing using anomalous background speech.
+Experiment 2
+On the basis of the interference-by process account of auditory distraction of Marsh et al.
+(2008), it may be argued that disruption in reading comprehension due to irrelevant back-
+ground speech is caused by the two information sources (written text and background speech)calling for and activating shared semantic representations and processes. In the Introduction,
+we sketched an analogous account for syntactic information. According to this account, shared
+syntactic representations and processes between the text to-be-read and the background speechwould be responsible for the disruption effects in reading.
+In Experiment 2, we interfered with semantic and syntactic processing by presenting during
+reading anomalous speech in the background. Anomalous background speech was producedby first scrambling the word order of a coherent text and then reading aloud the scrambled
+words in normal sentence intonation. As grammatical roles of clause constituents are denoted
+by case-marking in Finnish (there are 13 inflectional cases in active use), scrambling the wordorder of a coherent text results in the speech being absolutely “non-parsable ”syntactically.
+Moreover, even though isolated words in scrambled speech as such are meaningful and com-
+prehensible, their sequences are also semantically non-interpretable.
+We created two types of scrambled speech, coined the Scrambled-Same and the Scrambled-
+Different condition. In the Scrambled-Same condition, we played in the background a scram-
+bled version of the text the reader was currently reading. Thus, the words that appeared in the
+written text also appeared in a random order in the background speech. There is namely
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 12 / 25
+evidence that the effect of background speech on memory is greater when the irrelevant speech
+is semantically related to the to-be-remembered words [ 20,38]. For the Scrambled-Different
+condition, on the other hand, a scrambled version was created of a text dissimilar in content tothe experimental texts. If similarity in semantic features between the two information sourcesis a pertinent factor in interference, the Scrambled-Same condition should be particularly dis-
+ruptive. On the other hand, if syntactically anomalous background speech interferes with writ-
+ten sentence processing, the two anomalous background conditions should lead to disruptionof similar magnitude. This is because they are syntactically equally anomalous. Similarly to
+Experiment 1, we assumed the disruption in reading to materialize particularly as increased
+number of rereading fixations done during the target sentence processing.
+How plausible is it to assume that scrambled background speech will interfere with reading?
+A study [ 39] provided evidence that syntactically and semantically illegal background speech
+indeed disrupts language comprehension. It was observed that particularly syntactically illegalbackground speech produced a robust interference effect on correctly answering auditorily pre-
+sented questions. It produced the most interference among the irrelevant speech conditions
+tested (semantically related, semantically unrelated, and non-word condition). The two seman-tic conditions produced more interference than the non-word condition.
+Moreover, a neuroimaging study [ 40] provided evidence that scrambled speech spoken with
+normal intonation gains access to the syntactic module responsible for parsing normal sen-
+tences. It examined the cortical activation produced by auditorily presented normal and scram-bled sentences that were output either with normal or list-like prosody. Relevant to the present
+study is the comparison between normal and scrambled sentences when they are presented
+with normal prosody. The study found that a dorsal region of the left anterior temporal lobealong the superior temporal gyrus responded both to syntactically structured sentences and to
+syntactically anomalous speech with sentence-like prosody. It is speculated that this region par-
+ticipates in the integration of prosodic cues with syntactic computations. What is relevant inthe present context, the study found a brain region that responds equally strongly to normalspeech and scrambled speech output with sentence-like prosody. Thus, the assumption that
+syntactically anomalous speech spoken with normal intonation gains access to the module
+responsible for sentence parsing seems neurally plausible.
+Finally, more indirectly related to Experiment 2, a study [ 41] found that overhearing only a
+half of a phone conversation ( “halfalogue ”) disrupts processing in attentional tasks more than
+hearing both sides of the dialogue. This is presumably due to the halfalogue being less predict-able in information content than a dialogue. Scrambled word salad used in Experiment 2 is
+another type of highly unpredictable speech. Thus, also from this perspective, it is likely to
+result in disruption in information processing, in our case in reading.
+Method
+Participants. Thirty-six university students participated in the experiment to fulfill a
+course requirement. All were native Finnish speakers. None had participated in Experiment 1.
+The experiment was administered to the participants by a research assistant familiar with eyemovement recording.
+Apparatus. An EyeLink II eye-tracker was used to record readers ’eye fixation patterns.
+EyeLink II is an upgraded version of EyeLink I used in Experiment 1. The sampling rate was
+upgraded to 500 Hz.
+Materials. The same texts were used as in Experiment 1. However, the background speech
+conditions were different. The silent condition was compared to two anomalous speech condi-
+tions, which were read by the same male speaker and played back to the participants via two
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 13 / 25
+speakers positioned on each side of the monitor. The average loudness level was adjusted to be
+analogous to the one used in Experiment 1. The background speech materials were created by
+scrambling the words of coherent texts and reading aloud these scrambled-word lists with anintonation mimicking that of coherent speech. To preserve the overall intonation pattern ofcoherent Finnish speech, the speaker segmented the words into “sentences ”and adjusted his
+intonation accordingly. Two scrambled word lists were created. The Scrambled-Different con-
+dition was created by randomizing the order of words of a newspaper article on national poli-tics. The Scrambled-Same condition was created by randomizing the order of words of the
+three experimental texts and presenting in the background that scrambled version of the text
+the participant was currently reading.
+Procedure. The experimental procedure was identical to that of Experiment 1.
+Results
+An analogous set of analyses was conducted as in Experiment 1 using univariate analyses of
+variance.
+First-pass reading. The main effect of sentence type was highly significant, F(1,35) =
+12.25, MSE = 165706, p= .001, ηp2= .26, in the first-pass fixation time (see Table 2 ). The syn-
+tactically more complex sentences were read with 194 ms longer first-pass fixation times than
+the less complex sentences. The effect is comparable in size to that observed in Experiment 1.The main effect of background speech proved also significant, F(2,70) = 12.24, MSE = 289219,
+p<.001, η
+p2= .26; the two irrelevant speech conditions produced much longer first-pass fixa-
+tion times than the silent condition (the difference is almost 400 ms), but the type of irrelevantspeech did not seem to matter, as the difference between the two types of anomalous speechwas only 9 ms. The Sentence Type x Background Speech interaction was non-significant, F<1.
+When the first-pass fixations were further divided into progressive and rereading fixations,
+it became clear that the observed effects were primarily due to rereading fixations. In the first-pass progressive fixation time (see Table 3 ), there was only a suggestion for a main effect of sen-
+tence type, F(1,35) = 2.56, MSE = 35816, p>.1,η
+p2= .07. On the other hand, the rereading fixa-
+tion time (see Table 4 ) was affected both by sentence type, F(1,35) = 12.62, MSE = 99629, p=
+.001, ηp2= .27, and background speech, F(2,70) = 16.14, MSE = 164920, p<.001, ηp2= .32.
+The size of the syntactic complexity effect was 153 ms and that of the background speech effect
+333 ms (the rereading fixation time was identical for the two types of anomalous backgroundspeech). The interaction remained non-significant, F<1. As the two scrambled speech condi-
+tions behaved highly similarly, we computed an average of the two and compared it to the
+silent condition in a 2x2 ANOVA. The interaction was statistically marginal, F(1,35) = 3.21,
+MSE = 42165, p= .08. The syntactic complexity effect in rereading fixation time was 71 ms in
+silence and 193 ms with the scrambled background speech.
+In sum, the analyses of first-pass reading demonstrated a syntactic complexity effect, which
+was marginally bigger in size when reading was done with anomalous speech played in thebackground than in silence. Scrambled background speech reliably disrupted reading, but the
+disruption was comparable in size regardless of the overall semantic content of the scrambled
+speech. The observed effects were primarily due to first-pass rereading fixations.
+Look-back fixations. Look-back fixation time was not reliably influenced by the manipu-
+lated factors, all Fs<2 (see Table 5 ).
+Discussion
+Experiment 2 replicated the syntactic complexity effect observed in Experiment 1 and many
+previous studies. More importantly for the present study, the two syntactically and
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 14 / 25
+semantically anomalous background speech conditions produced robust interference in read-
+ing. The first-pass fixation time on the target sentences was almost 400 ms longer in the two
+background speech conditions than in the silent reading condition. This effect was primarily aresult of an increased rereading made during the first-pass reading through the target sentence,as the difference between the silent and the two background speech conditions was 333 ms in
+the rereading time.
+The background speech effect did not differ in size between the two scrambled speech con-
+ditions. If anything, the effect was slightly bigger when the scrambled speech contained words
+that were semantically unrelated to the text to be read than when the scrambled speech was
+constructed of the same text the participants were reading. This finding is inconsistent with theview that there is a significant lexical-semantic component in the observed disruption effect, at
+least when it comes to disruption by shared overall semantic content. Instead, the data of
+Experiment 2 are more compatible with the view that the effect is more syntactic in nature.First, as the two background speech conditions are equally anomalous syntactically, they
+should be equally disruptive –an effect obtained in Experiment 2. Second, a statistically mar-
+ginal tendency was observed in the rereading fixation time for a greater syntactic complexityeffect for the target sentences in the scrambled speech condition (average of the two) than insilence. Although generally consistent with the syntactic account, the findings may also be
+explained by the semantic account. Syntactic complexity brings with it also semantic difficulty.
+Thus, scrambled speech may interfere with semantic processing without a need for the twoinformation sources being similar in content. A further comparison of the semantic and syn-
+tactic accounts was carried out in Experiment 4.
+Taken together the main findings of Experiment 1 and 2, it appears that meaningful, coher-
+ent speech does not notably disrupt the reading of long, syntactically complex sentences, but
+syntactically and semantically anomalous background speech significantly interferes with sen-
+tence processing. The finding that meaningful background speech does not bring about robustinterference in reading is inconsistent with off-lines studies of reading comprehensionreviewed in the Introduction. Thus, it is a surprising finding that needs to be replicated. Experi-
+ment 3 was conducted with this aim in mind.
+Experiment 3
+The first goal of Experiment 3 was to re-examine whether it is indeed the case that coherent
+speech would not lead to marked disruption in reading, compared to silence, as observed inExperiment 1. The second aim of Experiment 3 was to directly compare disruption effects bymeaningful speech (Experiment 1) to those of scrambled speech obtained in Experiment 2
+(both semantically unrelated to the text to be read). Experiment 1 suggested that coherent irrel-
+evant speech does not interfere markedly with sentence parsing, while Experiment 2 providedevidence for notable disruption in sentence processing due to anomalous background speech.
+In Experiment 3, we pitted these two background speech conditions against each other as a
+within-participants comparison. More robust interference by anomalous speech than coherentspeech would be evidence supporting both the syntactic and semantic account. If the process-
+ing system makes attempts at processing syntactically and semantically anomalous speech, it
+should bring about interference in semantic and syntactic processing during reading.
+Method
+Participants. Thirty-six university students participated in the experiment to fulfill a
+course requirement. All were native Finnish speakers. None had participated in Experiment 1
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 15 / 25
+or 2. One participant had to be discarded due to poor calibration of the eye-tracker. The experi-
+ment was administered to the participants by the first author.
+Apparatus. An EyeLink II eye-tracker was used to record readers ’eye fixation patterns.
+The sampling rate of 500 Hz was used.
+Materials. The same texts were used as in Experiment 1 and 2. There were three back-
+ground speech conditions: The silent condition was compared to two irrelevant speech condi-
+tions, scrambled speech and coherent speech. For the scrambled speech condition, the order ofwords of an unrelated text (about healthy nutrition) was randomized, and this scrambled-word
+list was read aloud with an intonation mimicking that of coherent speech. To preserve the over-
+all intonation pattern of coherent Finnish speech, the speaker segmented the words into “sen-
+tences ”and adjusted his intonation accordingly. For the coherent speech condition, another
+unrelated text (a globalization critique) was chosen. The scrambled word list and the coherent
+text were read by the same male speaker and played back to the participants via two speakerspositioned on each side of the monitor. The average loudness level was adjusted to be analo-
+gous to the one used in Experiment 1 and 2.
+After reading, participants were asked to rate, using a 5-point scale, how disturbing the two
+types of background speech were. They rated the scrambled speech somewhat more disturbingthan the coherent speech, t(34) = 3.43, p<.01; the means were 3.49 and 2.97 for the scrambled
+and coherent speech, respectively (1 = not at all disturbing; 5 = highly disturbing). Surprisingly,
+only half of the participants noticed that the other background speech was anomalous.
+Procedure. The experimental procedure was identical to that of Experiment 1 and 2.
+Results
+An analogous set of ANOVAs as in Experiment 2 was computed for the target sentences.
+First-pass reading. In the first pass fixation time, the main effect of sentence type was sig-
+nificant, F(1,34) = 7.58, MSE = 345408, p<.01,ηp2= .18. More complex target sentences
+resulted in 223 ms longer first-pass fixation times than less complex sentences (see Table 2 ).
+The main effect of background speech was also reliable, F(2,68) = 6.92, MSE = 505995, p<.01,
+ηp2= .17. The pairwise two-tailed ttests (all other ttests reported below are also two-tailed)
+showed that the silent condition differed reliably ( p<.025) from both background speech con-
+ditions, whereas the two background conditions did not differ from each other. Moreover, the
+two main effects were qualified by a reliable interaction, F(2,68) = 3.04, MSE = 195821, p= .05,
+ηp2= .08. The syntactic complexity effect was largest in the scrambled background speech con-
+dition (395 ms) and negligible in the coherent background speech condition (29 ms); in the
+silent condition the effect size was 246 ms. In pairwise comparisons of the three backgroundspeech conditions, the two-way interaction only emerged significant when coherent and
+scrambled conditions were compared to each other, F(1,34) = 5.26, MSE = 223494, p<.05.
+The first-pass fixation time was again broken down to progressive and rereading fixation
+time. The progressive fixation time demonstrated an almost significant syntactic complexity
+effect, F(1,34) = 3.78, MSE = 35569, p= .06, η
+p2= .10, and a reliable background speech effect,
+F(2,68) = 3.35, MSE = 75386, p<.05,ηp2= .09. A pairwise ttest showed that the silent condi-
+tion produced significantly shorter ( p<.025) progressive fixation times than the scrambled
+background speech condition (see Table 3 ).
+In the first-pass rereading time, both the main effect of sentence type, F(1,34) = 6.13,
+MSE = 255406, p<.02,ηp2= .15, and the main effect of background speech, F(2,68) = 5.56,
+MSE = 336473, p<.02,ηp2= .14, proved significant. Pairwise ttests showed that the silent con-
+dition differed from the two background speech conditions (p <.02), but the background
+speech conditions did not differ from each other (see Table 4 ). The interaction was nearly
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 16 / 25
+significant, F(2,68) = 2.76, MSE = 111182, p= .07, ηp2= .08. The scrambled condition produced
+the greatest syntactic complexity effect (321 ms) and the coherent condition the smallest com-
+plexity effect (47 ms). In pairwise comparisons of the three background speech conditions, itappeared that the syntactic complexity effect tended to be greater in the scrambled speech con-dition than either in the coherent speech, F(1,34) = 3.92, MSE = 155395, p= .06, or in the silent
+condition, F(1,34) = 2.97, MSE = 67461, p= .09.
+The marginal interaction between syntactic complexity and background speech (silent vs.
+scrambled) compares favorably with an analogous marginal effect in Experiment 2. In order to
+increase statistical power, we pooled the data of these two experiments. In the pooled analysis,
+the interaction proved significant, F(1,69) = 6.09, MSE = 54630, p<.02,η
+p2= .08. The com-
+plexity effect in rereading fixation time across the two experiments was 115 ms in silence and
+252 ms when scrambled speech was played in the background.
+Look-back fixations. Look-back fixation time was marginally influenced by background
+speech, F(2,68) = 2.76, MSE = 190066, p= .07, ηp2= .08. Pairwise ttest showed that the silent
+condition differed significantly from the scrambled speech condition ( p= .05) and marginally
+(p= .08) from the coherent background speech (see Table 5 ). This main effect was qualified by
+a Sentence Type x Background Speech interaction, F(2,68) = 4.32, MSE = 101344, p<.02,
+ηp2= .11. To break down the interaction, the syntactic complexity effect was tested in pairwise
+comparisons of the three background conditions. These analyses revealed that the interaction
+was significant both when the scrambled speech condition was compared to the silent condi-tion, F(1,34) = 8.40, MSE = 67267, p<.01, and to the coherent speech condition, F(1,34) =
+5.40, MSE = 136235, p= .03. As is apparent from Table 5 , only the scrambled speech condition
+demonstrated a syntactic complexity effect.
+Discussion
+We replicated the results of Experiment 2 by demonstrating that anomalous background
+speech significantly interferes with reading long, syntactically complex sentences. It is a robust
+effect, as the difference between the silent condition and the scrambled speech condition wasconsistently observed in all our eye fixation measures. Unlike in Experiment 1, we nowobtained clear evidence that also coherent irrelevant speech disrupts written sentence process-
+ing. It is possible that difference in the voice characteristics may be at stake here. Although in
+both experiments the coherent speech was produced by a male speaker, the speaker in Experi-ment 1 had a more monotonous and peaceful voice than the speaker in Experiment 3. At this
+point this is only speculative but certainly worth studying in the future. Generally in line with
+the above speculation, prior studies of irrelevant speech effects on serial recall have demon-strated a greater disruption effect when the irrelevant speech involves phonological variability
+than when the same utterance is constantly repeated in the speech stream [ 42–43].
+Based on the semantic and syntactic accounts, we also predicted anomalous speech to inter-
+fere more with reading than coherent, meaningful speech. In line with this prediction, the sen-
+tence complexity effect in reading was greater in the scrambled speech than in the coherent
+speech condition. This became apparent both in the first-pass and look-back fixation time ofthe target sentences. Anomalous background speech also produced a more sizeable sentencecomplexity effect in reading than the silent condition. This was seen in the rereading fixation
+time (particularly when the data from Experiment 2 and 3 were pooled) and look-back fixation
+time. These data suggest that anomalous background speech notably interferes with on-lineprocessing of long, syntactically complex sentences. This may be interpreted as support for
+both the semantic and syntactic account, as the interfering scrambled speech was anomalous
+both semantically and syntactically.
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 17 / 25
+We asked our participants after reading whether they noticed anything bizarre in either of
+the background speeches. Surprisingly, only half of the readers admitted doing so. Many of
+those who did not notice anything bizarre were very surprised to hear about the anomalousspeech condition. We conducted post-hoc analyses to see whether any of the observed effectswould be different in size between the readers who did or did not notice the bizarreness of the
+anomalous background speech. However, we found no suggestion in the data to support the
+view that the awareness of anomaly would have produced any discernible effects in written sen-tence processing (the details of the analyses are not reported). This suggests that, in order to
+materialize, disruption effects due to anomalous background speech do not need to be accom-
+panied by conscious awareness of the nature of the interfering irrelevant speech.
+Experiment 4
+As regards the nature of the effect of anomalous background speech in reading, the data ofExperiment 2 and 3 can be accommodated either by the syntactic or the semantic account, as
+long as the emphasis is on shared processing and not on shared representations between the
+two information sources. This is because Experiment 2 obtained no evidence for the view thatsimilarity in general semantic content between the two sources of information would exacer-
+bate the disruption effect in reading. However, on the basis of Experiment 2 and 3 it is not pos-
+sible to tease apart the relative contribution of the semantic and syntactic component, as thescrambled speech used was anomalous both syntactically and semantically. The random word
+salad did not conform to the syntactic rules of the language, neither did it express any sensible
+meanings, but rather strange combinations of words that may sometimes appear humorous.Experiment 4 was designed to help tease apart the effect of the two types of anomaly. This wasdone by testing disruption effects in reading for two types of scrambled speech: one that is both
+syntactically and semantically anomalous (similarly to Experiment 2 and 3) and another that is
+semantically anomalous but syntactically correct. The latter condition was created by first ran-domizing the order of words of a coherent text and then editing the word list in order to con-
+struct syntactically correct but semantically anomalous sentences. If syntactic anomaly is
+particularly disruptive, we should then find more robust interference effects for scrambledspeech that is both syntactically and semantically anomalous than for scrambled speech that is
+only semantically anomalous.
+Method
+Participants. Thirty-six university students, all native speakers of Finnish, participated in
+the experiment to fulfill a course requirement. None had participated in any of the previousexperiments. The experiment was administered to the participants by the first author.
+Apparatus. An EyeLink II eye-tracker was used to record readers ’eye fixation patterns.
+The sampling rate of 500 Hz was used.
+Materials. The same texts were used as in the previous experiments. There were three
+background speech conditions: The silent condition was compared to two irrelevant speech
+conditions, both of which contained scrambled speech. The other scrambled speech conditionwas the same as used in Experiment 3. For this scrambled speech condition, the order of wordsof an unrelated text (about healthy nutrition) was randomized, and this scrambled-word list
+was read aloud with an intonation mimicking that of coherent speech. This condition is called
+Scrambled-Syntactic+Semantic, as it violated the syntactic structure of sentences and it wasalso semantically anomalous. For the other scrambled speech condition, called Scrambled-
+Semantic, the syntactic structure of sentences was correct but the sentences were semantically
+anomalous. The Scrambled-Semantic condition was created by randomizing the order of
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 18 / 25
+words of a coherent text dealing with sports and health; thus, it was semantically unrelated to
+any of the texts to be read. The word list was edited to make syntactically correct but semanti-
+cally anomalous sentences. This was done by changing the inflectional endings of nouns andadjectives and, if required, changing the word order and the verb forms. Similarly to Experi-ment 3, in order to preserve the overall intonation pattern of coherent Finnish speech, in both
+conditions the speaker segmented the words into “sentences ”and adjusted his intonation
+accordingly. The scrambled speech was produced by the same male speaker and played back tothe participants via two speakers positioned on each side of the monitor. The average loudness
+level was adjusted to be analogous to the one used in the previous experiments.
+After reading, participants were asked to rate, using a 5-point scale, how disturbing the two
+types of background speech were. They rated the Scrambled-Syntactic+Semantic condition
+somewhat more disturbing than the Scrambled-Semantic condition, t(35) = 2.28, p<.05; the
+means were 3.36 and 2.97 for the Scrambled-Syntactic+Semantic and the Scrambled-Semanticcondition, respectively. We also asked after reading all texts whether they noticed anything
+bizarre in the background speech. Twenty out of 36 participants (56%) reported noticing some
+bizarreness.
+Procedure. The experimental procedure was identical to that of the previous experiments.
+Results
+An analogous set of ANOVAs as in Experiment 2 and 3 was computed for the target sentences.
+First-pass reading. First pass fixation time revealed a significant main effect of sentence
+type, F(1,35) = 7.41, MSE = 191228, p= .01, ηp2= .18 (see Table 2 ). Syntactically complex sen-
+tences were read with 161 ms longer first-pass fixation times than less complex sentences. Themain effect of background speech also reached significance, F(1,35) = 4.13, MSE = 532964, p=
+.02,η
+p2= .11. An analysis of Helmert contrasts revealed that the silent condition produced
+shorter first-pass fixation times than the two scrambled-speech conditions, F(1,35) = 10.04,
+p<.01, which did not differ from each other, F<1. The interaction was non-significant, F<1.
+The first-pass fixation time was again broken down to progressive and rereading fixation
+time. The only significant effect observed in progressive fixation time was the main effect ofsentence type, F(1,35) = 11.54, MSE = 26685, p<.01,η
+p2= .25; complex sentences received
+76 ms more progressive fixation time than less complex sentences (see Table 3 ). In rereading
+fixation time, the main effect of background speech was significant, F(1,35) = 5.55, MSE =
+274331, p<.01,ηp2= .14, whereas the main effect of sentence type failed to reach significance,
+F(1,35) = 2.74, MSE = 147176, p= .11, ηp2= .07. The silent condition produced shorter reread-
+ing fixations times than the two scrambled speech conditions, F(1,35) = 14.21, p= .001, which
+did not differ from each other, F<1 (see Table 4 ). The interaction was non-significant, F<1.
+Look-back fixations. For look-back fixation time (see Table 5 ), all effects remained non-
+significant, F<2.81.
+Discussion
+Experiment 4 replicated some of the results of Experiment 2 and 3 by demonstrating that read-
+ing is disrupted by scrambled background speech. Participants needed to reread the target sen-tences for longer time during first-pass reading when scrambled speech was played in the
+background than when no background speech was present. The new aspect of Experiment 4
+was to examine whether scrambled speech that is both syntactically and semantically anoma-lous would produce more disruption in reading than scrambled speech that is only semanti-
+cally anomalous. Experiment 4 found no evidence supporting the view that syntactic anomaly
+would exacerbate the interference effect. This became apparent in the two scrambled speech
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 19 / 25
+conditions producing a disruption effect of similar size. In the General Discussion, we discuss
+in more detail the implication of this result in relation to other key findings observed in the
+present study.
+The results of Experiment 4 depart from those of Experiment 2 and 3 by not providing evi-
+dence for the view that scrambled background speech would exacerbate the effect of syntacticcomplexity in sentence reading. Such an effect was observed in the pooled analysis of the
+rereading time in Experiment 2 and 3. What appears to be at stake here is that the participants
+of Experiment 4 reread the target sentences overall to a greater extent than those of Experiment2 and 3 (see Fig 1 ). This is particularly noticeable for the scrambled speech conditions, where
+also the less complex target sentences were often partly reread. This diminished the difference
+in rereading time between the syntactically complex and less complex target sentences, leadingto a non-existent Background Speech x Syntactic Complexity interaction. It is understandable
+given that even the less complex target sentences, containing a center-embedded relative clause,
+are syntactically quite complex.
+Fig 1. Rereading fixation time during first-pass reading of the target sentences, as a function of syntactic complexity and type of background
+speech. (A) Experiment 1. (B) Experiment 2. (C) Experiment 3. (D) Experiment 4.
+doi:10.1371/journal.pone.0152133.g001
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 20 / 25
+General Discussion
+The present study was conducted to examine disruption effects in reading long, syntactically
+complex sentences due to different types of background speech played while participants were
+engaged in reading expository texts. Readers were asked to ignore the background speech andconcentrate only on reading. Effects of background speech were investigated by registering
+readers ’eye movement patterns for a selected set of sentences embedded in relatively long
+texts. The target sentences were center-embedded relative clause sentences. For a half of thetarget sentences, syntactic complexity was further increased by changing in the main clause the
+word order from the default order (SVO) to a marked and more infrequent order (OSV or
+OVS).
+The key findings of the present study are summarized in Fig 1 , which depicts the results for
+the time spent rereading the target sentences during first-pass reading. Rereading time was the
+measure where the disruption effects due to background speech appeared most strongly and
+consistently. The main findings are the following: (1) Foreign language background speech(Italian) did not interfere with reading (see Fig 1A ). (2) Anomalous background speech (the
+order of words of coherent speech was randomized and this scrambled list of words was pre-
+sented auditorily with an intonation mimicking normal speech) produced marked disruptioneffects in written sentence processing (see Fig 1B, 1C and 1D ). (3) Anomalous background
+speech produced more interference in reading than meaningful, coherent background speech.
+This was primarily seen in reading syntactically complex sentences (see Fig 1C ). (4) The
+semantic relatedness of the scrambled word list to the to-be-processed written text did not leadto more severe disruption in reading than semantically unrelated scrambled speech (see Fig
+1B). (5) Disruption effects in reading due to scrambled speech were equally robust when the
+scrambled speech was both semantically and syntactically anomalous than when it was onlysemantically anomalous (see Fig 1D ).
+As noted above, the disruption effects in processing due to background speech were
+observed in the rereading fixations (see also [ 2]) made during the first-pass reading of the tar-
+get sentences, that is, before proceeding to the following sentence. Rereading fixations are
+known to index local comprehension difficulty and efforts in resolving such comprehension
+difficulties by reprocessing the text segments that have caused the comprehension difficulty. Inthe present study, this became apparent in the processing of long, syntactically complex sen-
+tences. Rereading fixations may also be used reactivate in the reader ’s working memory rele-
+vant text information that may have been temporarily lost [ 34]. In the present study, this may
+frequently have happened in a situation where continuous speech is heard in the backgroundduring reading. Background speech may override the evolving mental representations of the
+text contents, which will then be reactivated by rereading the relevant text segments.
+What may be the nature of the mental representations disrupted by background speech? In
+the Introduction, we outlined three alternative accounts regarding the nature of the disruption
+effects, the phonological, semantic and syntactic account. The underlying idea in all of them is
+that online text comprehension involves mental representations and/or processes that are auto-matically activated also by the task-irrelevant background speech. The shared representations
+and/or processes between the two information sources then interfere with the task perfor-
+mance, especially when task demands are high, as is the case in reading long, syntactically com-plex sentences.
+The pattern of results does not provide support for the view that the disruption effects
+would be phonological in nature, as assumed by the working memory model of Baddeley [ 15].
+According to the model, all speech-like sounds should interfere with written language compre-hension, as they gain automatic access to the phonological short-term store that is assumed to
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 21 / 25
+be utilized in language comprehension. The interference is assumed to be particularly pro-
+nounced for long, syntactically complex sentences [ 17]. The evidence inconsistent with the
+phonological account is as follows. First, we found no evidence that foreign language back-ground speech (phonetically similar to the readers ’native language) would interfere with read-
+ing long, syntactically complex sentences. As pointed out above, according to the model all
+irrelevant speech input should interfere with reading. Second, Background Speech x Syntactic
+Complexity interactions are problematic for a pure phonological account. Such an interactionwas obtained in Experiment 3. This is problematic since coherent and anomalous background
+speech were phonologically identical in that they both conformed to the normal speech intona-
+tion and should thus have produced interference effects of similar size.
+Researchers [ 6,20,21] have proposed a semantic account to explain interference effects in
+reading comprehension due to background speech. They proposed that reading comprehen-
+sion is disrupted by irrelevant background stimuli when the distracting stimuli call upon thesame semantic processing mechanisms and representations than the primary task. The finding
+that native-language background speech is more disruptive than foreign-language background
+speech (Experiment 1) is consistent with the semantic account. So is the finding that semanticanomaly of background speech was equally disruptive than semantically and syntacticallyanomalous background speech (Experiment 4). On the other hand, Experiment 2 provided evi-
+dence that is not completely in line with it. Scrambled speech created from the to-be-read text
+was found to be no more disruptive than scrambled speech created from a text different insemantic content with the to-be-read text. This finding suggests that similar semantic contents
+between the text to-be-read and the background speech is not crucial for producing interfer-
+ence in reading. However, this does not rule out the notion that the disruption effects are dueto the two information sources both calling for semantic processing. In other words, it is not
+the shared semantic representations but shared semantic processing that may be at stake.
+Underlying this notion is the idea that background speech activates semantic processing evenwhen it is ignored as irrelevant to the task at hand. Indeed, according to the interference-by-process account [ 20,21], performance in semantic memory tasks is impaired by auditory dis-
+traction due to the similarity of process activated by the task-relevant and task-irrelevant infor-
+mation, not due to similarity in content.
+The syntactic account was theoretically derived from the SSIR model of verbal working
+memory [ 22]. The model assumes an independent syntactic module with its own resource
+pool. On the assumption (not explicitly stated in the theory) that this sentence-interpretationmodule attempts to parse all available linguistic input (including to-be-ignored irrelevant
+speech), it would unavoidably run into difficulties in attempting to parse syntactically anoma-
+lous background speech. These difficulties would in turn be reflected in simultaneous readingof syntactically complex sentences. Robust disruption effects in reading observed for anoma-
+lous background speech (Experiment 2 and 3) are generally consistent with this account. More-
+over, the finding obtained in Experiment 3 that the disruption effect by anomalous speech wasparticularly robust for reading syntactically more complex sentences accords with the syntacticaccount. Finally, the finding that semantic relatedness between the words comprising the
+anomalous speech and those of the written text did not exacerbate the disruption effects in sen-
+tence processing (Experiment 2) is generally in line with the syntactic account. However, thereis one puzzling result for the syntactic account. Semantically anomalous but syntactically cor-
+rect background speech produced equal amount of interference for background speech that
+was both semantically and syntactically anomalous. If the interference is predominantly syn-tactic in nature, the presence of syntactic anomaly should have magnified the size of the inter-
+ference effect.
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 22 / 25
+To conclude the above discussion concerning the nature of the observed disruption effect in
+reading due to task-irrelevant background speech, we propose that the pattern of results
+obtained in the present study is best explained by a semantic account that stresses the impor-tance of similarity in semantic processing, but not similarity in semantic content, between thereading task and background speech [ 20,21]. In other words, irrelevant background speech
+automatically activates semantic processing which then disrupts semantic processing of the
+text. The claim that the activation is automatic is supported by the finding that the interferenceeffects in reading were similar in size between the participants who noticed or did not notice
+the anomaly of the scrambled background speech. Needless to say, further evidence will be
+needed to support our claims.
+Yet another possibility is offered by the attentional capture account [ 44–46]. It is possible
+argue that anomalous background speech captures periodically readers ’attention and thus
+temporarily distracts the performance of the actual reading task. It may be further argued thatall anomaly, be it semantic and/or syntactic in nature, has the capacity of capturing the reader ’s
+attention. Yet, it should be noted that the present study does not provide direct evidence for or
+against this account.
+Before closing, we would like to point to the potential fruitfulness of the interference para-
+digm in studying online language comprehension. By manipulating the nature and timing of
+the irrelevant background speech it is possible to discern what processes and representations
+are active in any given time during language comprehension. Inhoff et al. [ 47] have designed
+an attractive paradigm for controlling the timing of the background speech in relation to the
+text to-be-read. They examined phonological processing of words during reading by presenting
+auditorily a word that was identical, phonologically similar or dissimilar to the target word. Byemploying the boundary paradigm [ 48], auditory presentation of words was made contingent
+on the time when a fixation started on the target word. To study interference effects not limited
+to individual words, a more global manipulation of the irrelevant speech, as done in the presentstudy, may be preferable.
+Supporting Information
+S1 Dataset. The file contains the data of all four experiments in different worksheets.
+(XLS)
+Acknowledgments
+We thank Juha Toivonen for his help in collecting and analyzing the data of Experiment 2.
+Author Contributions
+Conceived and designed the experiments: JH ME. Performed the experiments: JH ME. Ana-lyzed the data: JH ME. Wrote the paper: JH.
+References
+1. Rayner K. Eye movements in reading and information processing: 20 years of research. Psychol Bull.
+1998; 124:372 –422. PMID: 9849112
+2. Cauchard F, Cane JE, Weber UW. Influence of background speech and music in interrupted reading:
+An eye-tracking study. Appl Cogn Psychol. 2012; 26:381 –90.
+3. Halin N, Marsh JE, Haga A, Holmgren M, Sörqvist P. Effects of speech on proofreading: Can task-
+engagement manipulations shield against distraction. J Exp Psychol Appl. 2014: 20:69 –80. doi: 10.
+1037/xap0000002 PMID: 24099531
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 23 / 25
+4. Jones DM, Miles C, Page J. Disruption of proofreading by irrelevant speech: Effects of attention,
+arousal or memory? Appl Cogn Psychol. 1990; 4:89 –108.
+5. Venetjoki N, Kaarlela-Tuomaala A, Keskinen E, Hongisto V. The effect of speech and speech intelligi-
+bility on task performance. Ergonomics. 2006; 49:1068 –91. PMID: 16950722
+6. Martin RC, Wogalter MS, Forlano JG. Reading comprehension in the presence of unattended speech
+and music. J Mem Lang. 1988; 27:382 –98.
+7. Oswald JP, Tremblay S, Jones DM. Disruption of comprehension by the meaning of irrelevant sound.
+Memory. 2000; 8:345 –50. PMID: 11045242
+8. Sörqvist P, Halin N, Hygge S. Individual differences in susceptibility to the effects of speech on reading
+comprehension. Appl Cogn Psychol. 2010; 24:67 –76.
+9. Boyle R, Coltheart V. Effects of irrelevant sounds on phonological coding in reading comprehension
+and short-term memory. Q J Exp Psychol. 1996; 49A:398 –416.
+10. Robison MK, Unsworth N. Working memory capacity offers resistance to mind-wandering and external
+distraction in a context specific manner. Appl Cogn Psychol. 2015; 29:680 –690.
+11. Banbury S, Berry DC. Disruption of office-related tasks by speech and office noise. Br J Psychology.
+1998; 89:499 –517.
+12. Sörqvist P, Ljungberg JK, Ljung R. A subprocess view of working memory capacity: Evidence from
+effects of speech on prose memory. Memory 2010; 18:310 –326. doi: 10.1080/09658211003601530
+PMID: 20182946
+13. Sörqvist P. Effects of aircraft noise and speech on prose memory: What role for working memory capac-
+ity? J Environ Psychol. 2010; 30:112 –118.
+14. Haapakangas A, Hongisto V, Hyönä J, Kokko J, Keränen J. Effects of unattended speech on perfor-
+mance and subjective distraction: The role of acoustic design in open-plan offices. Appl Acoustics.
+2014; 86:1 –16.
+15. Baddeley AD. Working memory. Oxford: Oxford University Press; 1986.
+16. Baddeley AD, Hitch GJ. Working memory. In: Bower E, editor. The psychology of learning and motiva-
+tion, Vol. 8. New York: Academic Press; 1974. p. 47 –90.
+17. Gathercole SE, Baddeley AD. Working memory and language. Hove: Erlbaum; 1993.
+18. Martin RC, Romani C. Verbal working memory and sentence comprehension: A multiple-components
+view. Neuropsychol. 1994; 8:506 –23.
+19. Martin RC, Shelton JR, Yaffee LS. Language processing and working memory: Neuropsychological
+evidence for separate phonological and semantic capacities. J Mem Lang. 1994; 33:83 –111.
+20. Marsh JE, Hughes RW, Jones DM. Auditory distraction in semantic memory: A process-based
+approach. J Mem Lang. 2008; 58:582 –600.
+21. Marsh JE, Hughes RW, Jones DM. Interference by process, not content, determines semantic auditory
+distraction. Cognition. 2009; 110:23 –38. doi: 10.1016/j.cognition.2008.08.003 PMID: 19081558
+22. Caplan D, Waters GS. Verbal working memory and sentence comprehension. Behav Brain Sci. 1999;
+22:77 –126. PMID: 11301522
+23. Sörqvist P, Marsh JE. How concentration shields against distraction. Curr Dir Psychol Sci 2015;
+24:267 –272. PMID: 26300594
+24. Hakulinen A, Karlsson F, Vilkuna M. Suomen tekstilauseiden piirteitä :Kvantitatiivinen tutkimus [Fea-
+tures of Finnish text sentences: A quantitative study]. Department of General Linguistics, University ofHelsinki; 1980.
+25. Hyönä J, Hujanen H. Effects of case marking and word order on sentence parsing in Finnish: An eye fix-
+ation analysis. Q J Exp Psychol. 1997; 50A:841 –58.
+26. MacWhinney B, Pléh C. The processing of restrictive relative clauses in Hungarian. Cognition. 1988;
+29:95 –141. PMID: 3168422
+27. Hemforth B, Konieczny L, Strube G. Incremental syntax processing and parsing strategies. Proceed-
+ings of the XVth Annual Conference of the Cognitive Science Society . Hillsdale, NJ: Erlbaum; 1993.
+p. 539 –44.
+28. Holmes VM, O'Regan JK. Eye fixation patterns during the reading of relative clause sentences. Journal
+Verbal Learning Verbal Behav. 1981; 20:417 –30.
+29. King J, Just MA. Individual differences in syntactic processing: The role of working memory. J Mem
+Lang. 1991; 30:580 –602.
+30. Gordon PC, Hendrick R, Johnson M. Memory interference during language processing. J Exp Psychol
+Learn Mem Cogn. 2001; 27:1411 –23. PMID: 11713876
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 24 / 25
+31. Gibson E. Linguistic complexity: Locality of syntactic dependencies. Cognition. 1998; 68:1 –76. PMID:
+9775516
+32. Kliegl R, Mayr U, Junker M, Fanselow G. Testing age invariance in language processes. In: Kemper S,
+Kliegl R, editors. Constraints on language: Aging, grammar, and memory. Boston: Kluwer; 1999. p.
+137 –68.
+33. Liversedge SP, Paterson KB, Pickering MJ. Eye movements and measures of reading time. In: Under-
+wood G, editor. Eye guidance in reading and scene perception. Oxford: Elsevier; 1998. p. 55 –67.
+34. Murray WS, Kennedy A. Spatial coding in the processing anaphor by good and poor readers: Evidence
+from eye movement analyses. Q J Exp Psychol. 1988; 40A:693 –718.
+35. Hyönä J, Lorch RF Jr, Rinck M. Eye movement measures to study global text processing. In: Hyönä J,
+Radach R, & Deubel H, editors. The mind's eye: Cognitive and applied aspects of eye movement
+research. Amsterdam: Elsevier Science; 2003. p. 313 –34.
+36. Van Gompel RPG, Pickering MJ, Traxler WJ. Reanalysis in sentence processing: Evidence against
+current constraint-based and two-stage models. J Mem Lang. 2001; 45:225 –58.
+37. Hyönä J, Lorch RF Jr, Kaakinen JK. Individual differences in reading to summarize expository text: Evi-
+dence from eye fixation patterns. J Educ Psychol. 2002; 94:44 –55.
+38. Marsh JE, Perham, Sörqvist P, Jones DM. Boundaries of semantic distraction: Dominance and lexical-
+ity act at retrieval. Mem Cogn. 2014; 42:1285 –1301.
+39. Johnston M, McAnally K. The influence of syntax and semantics on the intelligibility of competing
+speech stimuli. Aust J Psychol. 2002; 54:54.
+40. Humphries C, Love T, Swinney D, Hickok G. Response of anterior cortex to syntactic and prosodic
+manipulations during sentence processing. Hum Brain Map. 2005; 26:128 –38.
+41. Emberson LL, Lupyan G, Goldstein MH, Spivey MJ. Overheard cell-phone conversations: When less
+speech is more distracting. Psychol Sci. 2010; 21:1383 –88. doi: 10.1177/0956797610382126 PMID:
+20817912
+42. Jones DM, Madden C, Miles C. Privileged access by irrelevant speech to short-term memory: The role
+of changing state. Q J Exp Psychol. 1992: 44A:645 –69.
+43. LeCompte DC. An irrelevant speech effect with repeated and continuous background speech. Psychon
+Bull Rev. 1995; 2:391 –7. doi: 10.3758/BF03210978 PMID: 24203721
+44. Bell R, Röer JP, Dentale S, Buchner A. Habituation of the irrelevant sound effect: Evidence for an atten-
+tional theory of short-term memory disruption. J Exp Psychol Learn. 2012; 38:1542 –1557.
+45. Cowan N. Attention and memory: An integrated network. Oxford, UK: Oxford University Press.
+46. Hughes RW, Vachon F, Jones DM. Disruption of short-term memory by changing and deviant sounds:
+Support for a dublex-mechanism account of auditory distraction. J Exp Psychol Learn. 2007; 33:1050 –
+1061.
+47. Inhoff AW, Connine C, Eiter B, Radach R, Heller D. Phonological representation of words in working
+memory during sentence reading. Psychon Bull Rev. 2004; 11:320 –5. PMID: 15260200
+48. Rayner K. The perceptual span and peripheral cues in reading. Cogn Psychol. 1975; 7:65 –81.
+Background Speech and Reading
+PLOS ONE | DOI:10.1371/journal.pone.0152133 March 22, 2016 25 / 25

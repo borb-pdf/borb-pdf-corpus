@@ -1,0 +1,1032 @@
+RESEA RCH ARTICL E
+Onthedevelopment ofgestural organization:
+Across-sectional study ofvowel-to-vowel
+anticipatory coarticulation
+Elina Rubertus1*,Aude Noiray1,2
+1Department ofLinguistics, University ofPotsdam, Potsdam, Germany ,2Haskins Laboratorie s,New
+Haven, Connec ticut, United States ofAmerica
+*rubertus @uni-potsd am.de
+Abstract
+Inthefirstyears oflife,children differ greatly from adults inthetemporal organization oftheir
+speech gestures influent language production. However, dissent remains astothematura-
+tional direction ofsuch organization. The present study sheds new light onthisprocess by
+tracking thedevelopment ofanticipatory vowel-to-vowel coarticulation inacross-sectional
+investigation of62German children (from 3.5to7years ofage) and13adults. Itfocuses on
+gestures ofthetongue, acomplex organ whose spatiotemporal control isindispensa blefor
+speech production. The goal ofthestudy was threefold: 1)investigate whether children as
+well asadults initiate thearticulation foratarget vowel inadvance ofitsacoustic onset, 2)
+testiftheidentity oftheintervocalic consonant matters andfinally, 3)describe age-related
+developments ofthese lingual coarticulatory patterns. Toachieve thisgoal, ultrasound ton-
+gueimaging was used torecord lingual movements andquantify changes incoarticulation
+degree asafunction ofconsonantal context andage. Results from linear mixed effects mod-
+elsindicate thatlikeadults, children initiate vowels' lingual gestures well ahead oftheir
+acoustic onset. Second, while theidentity oftheintervocalic consonant affects thedegree of
+vocalic anticipation inadults, itdoes notinchildren atanyage. Finally, thedegree ofvowel-
+to-vowel coarticulation issignificantly higher inallcohorts ofchildren than inadults. How-
+ever, among children, adevelopmental decrease ofvocalic coarticulation isonly found for
+sequences including thealveolar stop /d/which requires finer spatiotempor alcoordination
+ofthetongue's subparts compared tolabial andvelar stops. Altogether, results suggest
+greater gestural overlap inchild than inadult speech andsupport theview ofanon-uniform
+andprotracted maturation oflingual coarticulation calling forthorough considerations ofthe
+articulatory intricacies from which subtle developme ntaldifferences may originate.
+Introduction
+Inspoken language, speech segments overlap with each other. These coarticulatory effects
+have been detected intheacoustic output ofspeech aswell asintheshapes, positions, and
+movements oftheactive articulators ofspeech, thelips, thetongue, thevelum, and thelarynx
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 1/21a1111111111
+a1111111111
+a1111111111
+a1111111111
+a1111111111
+OPEN ACCESS
+Citation: Rubertus E,Noiray A(2018) Onthe
+developm entofgestural organization: Across-
+sectional study ofvowel-to- vowel anticipat ory
+coarticula tion.PLoS ONE13(9): e0203562. https://
+doi.org/10.13 71/journal.pone .0203562
+Editor: Marcus Perlman, University ofBirmingha m,
+UNITED KINGDOM
+Received: February 12,2018
+Accepted: August 22,2018
+Published: Septembe r14,2018
+Copyright: ©2018 Rubertus ,Noiray. Thisisan
+open access article distributed under theterms of
+theCreative Commons Attributio nLicense, which
+permits unrestricte duse,distribu tion,and
+reproduction inanymedium, provided theoriginal
+author andsource arecredited.
+Data Availabilit yStatement: Thedatasetis
+incorporated assupporting information.
+Funding: Thiswork wassupported bythe
+Deutsche Forschung sgemeinscha ftgrants nÊ:
+1098 and255676067. http://www .dfg.de. We
+arealsograteful forthesupport oftheDeutsche
+Forschungs gemeinschaft andOpen Access
+Publishing Fund ofUniversity ofPotsdam.
+Competing interests :Theauthors have declared
+thatnocompeting interests exist.
+(for areview seeHardcastle &Hewlett [1]). The present study focuses onlingual coarticulatory
+processes and aims tooutline their maturation across childhood. Inadults, thepositioning and
+shaping ofthetongue isnotonly determined bythesegment currently under production but
+shows characteristics ofneighboring speech segments atthesame time. These gestural overlaps
+exist inheterorganic sequences employing different articulators forachieving theconsonantal
+and vocalic gestures (e.g., /ba/ where thetongue body anticipates alowback position for/a/
+during theproduction of/b/) aswell asinhomorganic sequences involving thesame primary
+articulator forboth gestures (e.g., thepoint ofcontact between thetongue body and thepalate
+orvelum for/g/varies with thefrontness ofthefollowing vowel) (e.g., [2]). The domain a
+vowel caninfluence thisway isnotrestricted toitsadjacent neighbors butcanspan several seg-
+ments inanutterance (e.g., [3]). While astillgrowing body ofliterature hasdescribed adults'
+lingual anticipatory processes extensively, similar scrutiny forthematuration ofthisorganiza-
+tional scheme inchildhood haslacked. Most developmental studies have focused oncoarticu-
+latory processes within thesyllabic domain (intrasyllabic coarticulation; e.g., [4±8]). Yet,
+research onintersyllabic processes iscrucial because ittackles abroader organization ofspeech
+production processes and therefore addresses questions about theinterplay between cognitive
+(e.g., phonological planning, gestural phasing) and motor domains (the physical
+implementation).
+Tobegin tofillthisgap, thepresent study tracked thematuration ofvowel-to-vowel (V-to-
+V)coarticulation infour groups ofGerman children (from 3to7years ofage) incomparison
+toadults. Before presenting ourdata, wefirst briefly review existing evidence ofV-to-V coarti-
+culation inadults aswell assuggested implications forplanning and motor processes and pro-
+vide anoverview oftheexisting body ofliterature inthedevelopmental field that thepresent
+study aims toaugment. Finally, werelate ourfindings toprevious literature and discuss
+whether theoutcome pattern could beexplained bydifferences between children's and adult's
+gestural organization.
+Vowel-to-vowel coarticulation inadults
+Adults begin toproduce thevowel foraforthcoming syllable during apreceding syllable.
+Multiple studies have provided evidence forcoarticulatory effects ofV2inthedomain ofthe
+transconsonantal vowel V1invowel 1-consonant-vowel 2(V1CV 2)sequences. This lingual
+anticipation hasbeen either measured intheacoustic signal bycomparing formant values
+(e.g., [9±13]) or(additionally) inthearticulatory signal bydirectly observing changes intongue
+positioning (e.g., x-ray: [14,15]; electropalatography: [16,17]; electromagnetic articulography:
+[18]). The magnitude ofthese V-to-V coarticulatory effects however, wasshown tovary with
+several factors: Among others, data from Beddor, Harnsberger, &Lindemann [12] and Manuel
+[19] suggest alanguage dependency according towhich vowels from dense inventories are
+anticipated toalower degree than those from relatively sparse inventories. Suprasegmental
+factors also impact onthedegree ofvocalic anticipation with stressed vowels being lessaffected
+bycontextual effects than unstressed vowels [10]. One ofthemain characteristics ofunstressed
+vowels being areduction ofarticulatory strength approaching schwa (e.g., [20]), itfollows logi-
+cally that schwa ismore malleable and therefore affected toahigher degree bycoarticulatory
+processes than fullvowels (for adiscussion, seeBrowman &Goldstein [15]).
+The role oftheintervocalic consonant. Finally, another influencing factor ofparticular
+interest forthecurrent study isthenature oftheintervocalic consonant. Inmeasures ofvowel
+anticipation during thepreceding consonant itself (i.e., V-to-C-coarticulation), there arecon-
+sistent effects ofaconsonant-specific property [2,21,22]: ªcoarticulatory resistanceº [23] refers
+tohow likely asegment's articulatory gestures aretobecoproduced with those ofanother. As
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 2/21
+conceptualized intheDegree ofArticulatory Constraints model (DAC), themore thetongue
+dorsum isconstrained during theproduction ofasegment, thelesslikely thissegment isto
+coarticulate with itsneighbors [24]. Accordingly, labial consonants were shown todisplay
+lower coarticulatory resistance and therefore more lingual coarticulation with following vowels
+than alveolar consonants [22,25,26]. Palatal consonants like/ɲ/ontheother hand, putmore
+constraints onthetongue dorsum and were found tobeeven more resistant tovocalic influ-
+ences than alveolar consonants (e.g., [21]). However, velar consonants like/g/display arather
+lowcoarticulatory resistance despite ofemploying thetongue dorsum [2],because thelocation
+oftongue body contact with thepalate isrelatively flexible [27]. Consequently, /g/'s exact place
+ofarticulation usually varies along thefront-back dimension according toitsvocalic context.
+This differing permeability ofconsonants canbeattributed tomechanisms ensuring the
+achievement ofphonetic targets and their intelligibility. However, whether those mechanisms
+areimplemented inthespeech production system atarather early level adjusting thespeech
+plan with regard tocontextual variation (e.g., look-ahead models /feature-spreading models)
+oratalater stage ofphysical implementation inthevocal tract (e.g., coproduction models) isa
+matter ofdispute (cf.[28] foroverview and discussion). While theformer theories assume var-
+iable gestural plans (e.g., [29,30]), thelatter build ontemporally invariant underlying gestures
+(e.g., [18,31]).
+Expanding theconcept ofcoarticulatory resistance and context sensitivity toV1CV 2
+sequences, onecould hypothesize high resistant consonants toalso limit V2'sinfluence onV1.
+Indeed, among others, Recasens [11,16], and Fowler &Brancazio [18] found influences ofthe
+intervocalic consonant's resistance onthedegree ofV-to-V coarticulation. However, innone
+ofthese three studies results were entirely consistent. First, within therather limited setsof
+participants, there were some speakers whose V-to-V coarticulation wasnotatallaffected by
+theintervocalic consonant's resistance. And second, instances ofV1CV 2sequences were found
+that indicated anticipatory V-to-V coarticulatory effects butatthesame time noV-to-C effects
+[16,18]. Despite high resistant consonants' articulation notbeing affected bythevocalic ges-
+tures themselves, they didthus notalways attenuate V2'sinfluence onthepreceding vowels.
+These occasional findings ofdiscontinuous coarticulatory effects were interpreted asevidence
+foraspeech production model assuming gestural plans ofrelatively invariant phasing and acti-
+vation curves tobecombined and coproduced influent speech [18,31]. According toFowler &
+Saltzman [31], itisimplausible forthese discontinuous effects tobepart ofaspeech plan
+because there isnoreason tostart, stop, and restart producing avocalic gesture. Within the
+coproduction framework thesequencing ofconsecutive gestures intheplanning phase ofan
+utterance ispredetermined and quasi blind tocontextual variations. Consequently, coarticula-
+tory effects arenotpart ofthespeech plan (ascontrarily suggested byWhalen [30]) butoccur
+only during thephysical implementation ofthegestures inthevocal tract.
+Taken together, theliterature onV-to-V lingual coarticulation inadults shows that vowels
+areinitiated already during theproduction ofpreceding segments. The strength ofthisvocalic
+anticipation seems todepend onseveral factors, oneofwhich isthecoarticulatory resistance of
+theintervocalic consonant. How and inwhich conditions exactly theconsonant's resistance
+modulates V-to-V coarticulation, however, isnotconsistently deducible from existing studies
+yet.
+Coarticulatory processes inchildren
+Intrasyllabic coarticulation. Turning tothematuration ofcoarticulatory processes in
+children's speech, previous studies have almost exclusively focused onmeasures ofintrasylla-
+bicV-to-C coarticulation. The overarching aim ofmost ofthese studies wastoinfer theunit
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 3/21
+sizeofgestural organization and control atdifferent ages. While alowdegree ofcoarticulation
+between consecutive segments isinthat respect interpreted toindicate asegment-driven lan-
+guage organization, ahigh degree ofcoarticulation suggests control units larger than theseg-
+ment. However, diverging results were found: Anincreasing orstable coarticulation degree
+across ageinsome studies (e.g., [32±34]) aswell asadecreasing coarticulation degree with age
+inother studies (e.g., [4,35±37]). Hence, there isalarge discrepancy inthetheoretical proposi-
+tions ofresearchers ranging from theories suggesting that organizational units grow from the
+sizeofasegment to(atleast) syllable sizewith ageand language experience, toviews suggest-
+ingareduction ofunit sizewith language development such that children initially organize
+their speech inbroad (possibly syllabic) units and develop finer and more differentiated con-
+trolforsingle segments only later.
+Inprevious analyses ofthepresent sample ofGerman participants, wenoted adecrease of
+intrasyllabic coarticulation degree from 3years ofagetoadulthood [37]. This finding raised
+thequestion whether vocalic anticipation inyoung children extends beyond thesyllabic
+domain. Furthermore, wefound consistent effects oftheconsonant's coarticulatory resistance
+onthedegree ofV-to-C-coarticulation with thevowel's tongue position being anticipated
+most during /b/,toanintermediate degree during /g/,and least during theproduction of/d/.
+This result provided amain incentive forthepresent investigation ofconsonant-related differ-
+ences inintersyllabic coarticulation effects.
+Intersyllabic coarticulation. Intheliterature addressing coarticulation across syllable
+boundaries inchild speech, findings areasinconsistent asthey areforintrasyllabic coarticula-
+tion. The early studies measured second formant frequencies insyllable-final schwas followed
+byasyllable with afullvowel nucleus [38,39]. Repp [38] reported V-to-V coarticulation from
+thefullvowel tothepreceding schwa inanEnglish-speaking adult aswell asinhis9-year-old
+participant butnotinhis4-year-old participant. Inamore extensive study of10participants
+peragecohort, Hodge [39] reached similar results with anage-related increase incoarticula-
+tory degree from vowels topreceding schwas inªasteeº and ªastewº utterances: 3-year-olds
+showed anon-significant trend towards V-to-V coarticulation, and 5-year-olds anticipated the
+upcoming vowel toalesser degree than 9-year-olds who inturn exhibited lesscoarticulation
+than adults. While these results suggest that V-to-V coarticulation becomes stronger with age,
+other studies provided evidence that young children already exhibited amagnitude ofV-to-V
+coarticulation similar tothat ofadults: 3-,5-,and 7-year oldchildren and adults displayed sig-
+nificant effects ofthevowel's second formant frequency onthat ofschwa inEnglish schwa-
+C-V (əCV) sequences [4,40]. The magnitude ofthisV-to-V coarticulation didnotvary with
+age. Interestingly, across Nittrouer's [40] whole data settheeffect ofthevowel ontheschwa
+interacted with thefactor stop consonant identity. Expanding Recasens' [11,16] and Fowler &
+Brancazio's [18] findings, herresults therefore provide evidence forvowel anticipation during
+schwa tobestronger in/k/contexts than in/t/contexts. Inalongitudinal study, Goodell &
+Studdert-Kennedy compared acoustic coarticulatory effects ofdifferent segments inEnglish
+CəCV sequences between children at22and 32months ofageand adults [41]. While theabso-
+luteformant values suggested adecrease ofanticipatory V-to-V coarticulation with age, after a
+normalization procedure accounting forthedifferences invocal tract size, group differences
+disappeared forutterances ending in/i/,and forthose ending in/a/only 22-month-olds
+remained toshow significantly greater V-to-V coarticulation than 32-month-olds and adults.
+Contradicting these findings, there isalso evidence that children show stronger acoustic
+effects ofvowel anticipatory coarticulation than adults do:Inastudy comparing typical to
+atypical speech production development inDutch, thetypically developing 5-to7-year-olds
+exhibited stronger V-to-V coarticulation than theadult control group [35]. Similar tothe
+previously reported studies, they looked atmeasures ofschwa's second formant inəCV
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 4/21
+utterances. The hypothesis that thispattern could bespecific totheDutch language, iscalled
+into question byanother study onEnglish-speaking children providing evidence forstronger
+V-to-V coarticulation in3-,4-,and 5-year-olds than inadults asmeasured infirst and second
+formant frequencies ofEnglishəCV sequences [42].
+Alldevelopmental studies reported sofarhave employed acoustic measurements oflingual
+V-to-V coarticulation. While articulatory data canprovide more direct insights into speech
+production mechanisms, most articulatory data collection techniques arenotsuitable for
+young children duetotheir invasiveness (e.g., articulography, MRI). Inthelasttwodecades
+however, ultrasound imaging hasbecome apopular method forobserving and collecting ton-
+guedata intheyoung age(e.g., inkindergarten: [7,37,43]; intoddlers: [44]). Barbier and col-
+leagues [45] report ononeofthefewstudies investigating thematuration oflong-distance
+coarticulation with articulatory inaddition toacoustic measurements. They compared Cana-
+dian French 4-year-old's articulation ofVCV sequences tothat ofadults. While significant lin-
+gual V-to-V coarticulation wasobserved inadult speakers, only some ofthechildren exhibited
+vocalic anticipation. The authors therefore concluded that asagroup, children were unable to
+anticipate avowel's tongue configuration during theproduction oftransconsonantal vowels. It
+should benoted however, that contrary totheprevious studies, they didnotinvestigate the
+vowel's effect onapreceding schwa butonfullvowels (/ε/and /a/).
+Insummary, while most studies showed that children anticipate avowel during apreceding
+schwa atleast tosome extent, there isconflicting evidence forallthree possible scenarios ofthe
+V-to-V coarticulation degree's development: Adecrease with age, anincrease with age, ora
+similar coarticulation degree throughout development. Several reasons may (inpart) explain
+thediscrepancies inresults found forboth intrasyllabic and intersyllabic coarticulation. First,
+decisions about thedesign ofthestudy such astheutterance type and thedata collection tech-
+nique (e.g., method, measurement time point) might beasource ofcontradiction. Inaddition,
+ashortcoming ofespecially theearly studies isthevery limited number ofparticipants and its
+impact onstatistical power. Given thefastand multi-faceted developments taking place inthe
+anatomical, cognitive, and speech motor control domains during childhood, thespeech of
+children isknown tobehighly variable both within and between speakers. Itistherefore
+important toinvestigate large samples ofchildren and narrow theagerange within acohort to
+aminimum.
+Goal and research questions
+The overarching goal ofthisstudy istouncover thedevelopment ofV-to-V coarticulation in
+German children. Incombination with other studies within ourresearch agenda, weaim to
+provide insights into theunderlying mechanisms oftypical speech production tobeused for
+diagnostic and potentially therapeutic purposes among German children with speech impair-
+ments. Wehope toovercome some oftherestrictions ofprevious research outlined above by:
+a)Investigating four larger agecohorts across childhood and onecohort ofadults. Each age
+cohort includes atleast 13participants within anarrow agerange tominimize age-related vari-
+ability within thecohorts and therefore increase statistical power. b)Employing awell-con-
+trolled setofstimuli varying inplace ofarticulation toinvestigate differences incoarticulatory
+degree between phonetic contexts. c)Recording speech material with ultrasound tongue imag-
+ing, anon-invasive technique allowing fordirect access totongue positions rather than their
+estimation viaacoustic measures.
+Toassess whether children differ from adults inhow strong vocalic gestures areactivated
+and coproduced with apreceding schwa, measures ofthevowel-related change inthehorizon-
+talposition ofthehighest point ofthetongue body during schwa inschwa-C-V sequences
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 5/21
+were analyzed according tothefollowing three research questions: First, doweobserve antici-
+patory V-to-V coarticulation inchildren ofevery ageinvestigated aswell asinadults? Ifthe
+horizontal tongue body position during schwa varies asafunction oftongue position during
+thefollowing vowel, itwillprovide evidence foranticipatory V-to-V coarticulation. Although
+itsmagnitude varied tremendously inprevious studies, evidence foranticipatory V-to-V
+coarticulation inchildren wasfound inmost studies. Wetherefore expect every cohort to
+anticipate theupcoming vowel during schwa. Second, isthedegree ofanticipatory V-to-V
+coarticulation modulated bytheresistance oftheintervocalic consonant? Ifso,lessV-to-V
+coarticulation should befound incases inwhich consonantal resistance ishigher (i.e., alveolar
+context) than when resistance islower (i.e., labial context). However, predictions arehard to
+formulate because thisquestion hasbeen addressed only sparsely inadults providing compli-
+cated outcome patterns [11,16,18] and wasonly investigated onthemargins forchildren sofar
+[40]. Based onNittrouer's [40] findings, weexpect ahigher degree ofV-to-V coarticulation in
+sequences with lowresistant intervocalic consonants (here /b/and /g/)than insequences with
+high resistant consonants (here /d/). The flexibility oftheplace ofpalate contact for/g/might
+trigger vowel-related fronting orbacking ofthetongue during schwa resulting inahigh (but
+`mediated') V-to-V coarticulation degree. And third, arethere developmental changes in
+terms ofcoarticulation degree and consonantal effects? This question willbeaddressed by
+investigating differences between agecohorts. Again, theconflicting results ofprevious investi-
+gations prevent aclear formulation ofpredictions. Yet, theconsiderable decrease ofV-to-C-
+coarticulation degree with ageintheprevious analysis ofthisdata corpus [37] leads ustopre-
+dict thesame direction forthecurrent investigation ofV-to-V coarticulation.
+Method
+Participants
+Intotal, 75participants offivedifferent agecohorts were recorded: 193-year-old children (10
+females, agerange: 3;05±3;09 (Y;MM), mean: 3;06), 144-year-old children (7females, age
+range: 4;04±4;08, mean: 4;05), 145-year-old children (7females, agerange: 5;04±5;07, mean:
+5;06), and 157-year-old children attheend oftheir first orbeginning oftheir second grade in
+primary school (10females, agerange: 7;00±7;06, mean: 7;02). The adult cohort included 13
+adults (7females, agerange: 19±28 years, mean: 23). Allparticipants were from monolingual
+German families and none ofthem reported anylanguage-related, hearing-related, orvisual
+problems. Adult participants aswell astheparents ofthechild participants gave written
+informed consent forparticipation inthestudy and allwere provided with theoption tostop
+participation atanytime without negative consequences. The study wasapproved bytheEthic
+Committee oftheUniversity ofPotsdam.
+Stimulus material
+Trochaic pseudowords oftheform consonant 1-vowel-consonant 2-schwa (C1VC 2ǝ)that were
+recorded byanative German female adult speaker served asmodel stimuli forarepetition
+task. The consonants used inboth positions were /b/,/d/,and /g/.The three places ofarticula-
+tion were chosen because they vary incoarticulatory resistance. The vowel setconsisted ofthe
+tense and long vowels /i/,/y/,/u/,/a/,/e/,and /o/which represent theGerman vowel space
+quite adequately. C1Vswere designed asafully crossed setofCsand Vstowhich thesecond
+syllable wasadded, C2wasnever thesame asC1.These pseudowords were embedded inacar-
+rierphrase with theGerman female article /aɪnə/ resulting inutterances such asforexample
+/aɪnə bi:də/. Anticipatory V-to-V coarticulation wasmeasured between thefullvowel ofthe
+pseudoword and thepreceding schwa inthearticle.
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 6/21
+The total number oftrials perchild varied with group because 4-and 7-year-olds' stimulus
+setsincluded theadditional C1/z/which isnotanalyzed here. Repeating every word 3times,
+3-and 5-year-olds ended upwith 108trials and 4-and 7-year-olds with 138trials. Forall
+cohorts ofchildren, trials were presented in6semi-randomized blocks. Adults' stimulus set
+included /z/inboth consonant positions adding toatotal number of216trials, which were
+presented in9randomized blocks. Mispronounced trials were noted down bytheexperiment-
+ersand ifpossible repeated attheend oftheblock. Atable summarizing thenumber oftrials
+used forthepresent analyses perconsonant context peragecohort isprovided inS1Table.
+Experimental procedure
+Allrecordings took place attheLaboratory forOral Language Acquisition (LOLA) atUniver-
+sityofPotsdam (Germany). Participants were asked torepeat aseries ofpre-recorded audito-
+rilypresented stimuli while they were recorded within theSOLLAR-platform (Sonographic
+and Optical Linguo-Labial Articulation Recording system [46]). This child-friendly setup
+allows forsimultaneous recordings oftongue motion using ultrasound imaging (Sonosite, sr.:
+48Hz), labial movement viavideo recording (camera SONY, sr.:50Hz) and theaudio speech
+signal (microphone Shure, sr.:48kHz). Fortherecording, adult participants satinacomfort-
+able chair and children inacar-seat adjustable inheight. The ultrasound probe waspositioned
+straight below theparticipant's chin between themaxillary bones torecord thetongue surface
+contour inthemidsagittal plane. Itisfixed onacustom-made probe holder tobeflexible in
+thevertical dimension following natural speech-related vertical jawmovements butprevents
+motion inlateral and horizontal translations. Additional head-to-probe stabilization wasnot
+employed tomaximize thenaturalness ofspeech and make therecording comfortable for
+young children. Instead, asparkling golden starconforming totheexperimental decoration
+wasplaced right above thecamera helping thechildren tokeep their head stable and look
+straight. Trials during which participants moved were discarded subsequent totherecordings
+viavisual inspection ofthevideo data.
+Teams oftwoexperimenters conducted therecordings. The first onefamiliarized thepar-
+ticipant with theSOLLAR platform and introduced thechildren tothestory theproduction
+task wasembedded in.Shemaintained aface-to-face connection with theparticipant through-
+outtherecording, controlled forhead movement aswell ascorrect pronunciation, and
+prompted theaudio stimuli. The second experimenter operated SOLLAR's recording equip-
+ment from adesk notvisible totheparticipant. S/he controlled forthequality ofthedata col-
+lection bythoroughly monitoring both video and audio streams and interrupted ifnecessary.
+The recording room wasdecorated inauniverse theme allowing theexperiment tobe
+introduced tochildren asaspace ship journey during which they hadtorepeat foreign words
+from other planets' languages. This stimulated their interest and engagement inthetask.
+Except forthechair, thesetup wasthesame forchildren and adults, however, theadults were
+notintroduced totheplanet story.
+Data processing
+The acoustic signal wasrecorded both inrelation totheultrasound device and thevideo cam-
+era,enabling thegeneration ofacommon time code forthethree streams. Across-correlation
+function within MATLAB [47] wasused tosynchronize thestreams (cf.[7,48]).
+Acoustic data served asareference todefine therelevant time points intheultrasound sig-
+nal.Therefore, target utterances and segments were first phonetically labeled using Praat [49].
+Foradults, thedetection oftarget words and segments wasdone semi-automatically using
+WebMAUSBasic [50] and manual correction when necessary. Forchildren, native speakers of
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 7/21
+German identified and manually labeled thetarget words forsubsequent detection and manual
+labelling ofthetarget segments. Astable periodic cycle intheoscillogram aswell asastable for-
+mant pattern, especially aclearly detectable second formant, were used asindices forvocalic
+segments. The first ascending zero-crossing intheoscillogram atthebeginning oftheperiod-
+icity wasaccordingly used asschwa and vowel onset, thefirst ascending zero-crossing after the
+end ofperiodicity and disappearance ofF2asthebeginning ofthefollowing consonant. From
+theresulting intervals, therelevant time stamps forthecurrent analysis, thetemporal midpoint
+oftheschwa and thetemporal midpoint ofthevowel were automatically extracted.
+Repetitions that didnotcorrespond tothemodel speaker's word were discarded from fur-
+ther analysis, except forthose of3-year-olds. Here, theapproach wastouseasmany correctly
+produced first syllables aspossible, sowords were kept aslong asəC1Vcorresponded tothe
+model speaker and C2didnotdiffer inplace ofarticulation from themodel word (e.g., /aɪnə
+ba:tə/ waskept formodel /aɪnə ba:də/). This way, twoinstances ofwords with C2=/k/were
+kept for/g/,17with C2=/t/for/d/,and tenwith C2=/v/for/b/.
+Ultrasound frames ofinterest were selected based onthecorresponding time stamps ofthe
+acoustic data. Foreach relevant frame, tongue contours were semi-automatically detected with
+scripts custom-made forMATLAB [47] aspart oftheSOLLAR platform. Aspline wasauto-
+matically fittoreference points that were manually placed onthevisible midsagittal tongue
+surface contour foreach frame individually. X-and y-coordinates foreach of100points of
+these splines were automatically extracted (see S1Figforanillustration). Forthepresent analy-
+ses,weused only thex-coordinate, hence thehorizontal position, ofthehighest point ofthe
+tongue body surface contour asarepresentation offrontness ofthetongue body.
+Data analysis
+Weused R[51] and lme4 [52] toinvestigate thethree research questions. Our first research
+question addressed whether children inallagecohorts aswell asadults anticipated thelingual
+position ofthevowel during thepreceding schwa. Because ofprevious evidence forthedegree
+ofV-to-V coarticulation tobemodulated bytheintervocalic consonant's resistance, each con-
+sonant context waschecked separately foreach cohort. More specifically, weinvestigated
+whether thehorizontal position ofthehighest point ofthetongue body during theschwa mid-
+point (Xə)varied systematically depending ontheposition ofthehighest point ofthetongue
+body during thevowel midpoint (XV).
+Toaddress thisand theother tworesearch questions, wefitted alinear mixed effects model
+regressing XəonXV,consonant context (Consonant1), and Cohort with their interactions.
+The random effect structure wasselected following Bates and colleagues' suggestions touse
+principal component analysis (PCA) forchecking thedimensionality ofthemodel and likeli-
+hood ratio tests forassessing itsgoodness offit[53]. Starting from thefullrandom effects
+structure bysubject and word, smallest variance components were dropped step bystep until
+convergence wasreached and thePCA showed that thenumber ofdimensions wassupported
+bythedata. This procedure resulted inarandom effect structure including intercepts forsub-
+jects and words aswell asby-subject random slopes fortheeffect oftheconsonant and by-
+word random slopes fortheeffect ofcohort. The model's assumptions were checked viavisual
+inspection ofresidual plots and outliers were checked individually toeither beremoved
+(experimental errors) orcorrected (processing errors). This didnotchange theoutcome
+pattern.
+The second research question focused onpossible differences inV-to-V coarticulation
+degree between thethree consonant contexts (/b,d,g/)within each cohort. Weapplied pair-
+wise comparisons oftheinteractions between XVand Consonant1 using generalized linear
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 8/21
+hypothesis tests with adjustedp-values (glht, multcomp package [54],p-value adjustment fol-
+lowed thetruncated closed testprocedure from Westfall [55]). Allpairwise comparisons for
+theXV:Consonant1 interaction were obtained bymanually setting thecontrast matrix.
+Finally, age-related developmental differences incoarticulation degree within thethree con-
+sonant contexts were addressed using pairwise glht comparisons oftheinteractions between
+XVand Cohort that were again obtained with amanually setcontrast matrix using Westfall-
+adjustedp-values. Additionally, thethree-way-interactions ofXV,Cohort, and Consonant1
+indicated whether thedifferences oftheconsonant contexts' effects oncoarticulation magni-
+tude (i.e.thecoarticulation pattern) vary with agecohort.
+Results
+Vowel-to-vowel coarticulation inevery agecohort
+The effect ofthetongue's horizontal position during thevowel onitsposition during thepre-
+ceding schwa issignificant foreach consonant context ineach agecohort (p<0.001, seeS2
+Table fordetailed model output). The coarticulation degree however, differs between the
+investigated agecohorts and consonant contexts ascanbeseen inthedisplay oftheregression
+coefficients (Fig 1).Statistical relevance ofthese differences willbeaddressed inthefollowing
+sections.
+Consonantal impact only inadults
+The results ofthepairwise comparisons between theconsonant contexts within each cohort
+aresummarized inTable 1.The intervocalic consonant only hasaneffect ontheV-to-V
+Fig1.Regression coeffic ients forthethree consonan tcontexts /b,d,g/percohort. Error bars represent onestandard error ofthecoefficients.
+https://do i.org/10.1371/j ournal.pone .0203562.g00 1
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 9/21
+coarticulation degree inadults withəgV sequences allowing formore V-to-V coarticulation
+than bothəbV andədV sequences. Innone ofthecohorts ofchildren does thenature ofthe
+intervocalic consonant significantly impact thedegree ofV-to-V coarticulation. There isonly
+atrend (p=0.0834) for/g/-contexts toallow formore coarticulation than /d/-contexts in
+7-year-old children.
+Developmental decrease ofV-to-V coarticulation magnitude
+Toassess differences incoarticulation degree between thecohorts, first, pairwise glht compari-
+sons oftheXV:Cohort interactions were run(see Table 2).Forevery consonant context, the
+degree ofV-to-V coarticulation issignificantly lower intheadult cohort than ineach ofthe
+cohorts ofchildren. Inthe/b/and /d/-contexts, there areadditional statistically significant dif-
+ferences between the3-year-olds and each ofthe7-year-olds: The youngest participants show
+ahigher degree ofcoarticulation from thevowel tothepreceding schwa than theoldest cohort
+ofchildren forəbV andədV sequences
+Inasecond step, coarticulatory patterns were compared between cohorts byrunning
+three-way-interactions oftheeffects ofXV,Cohort, and Consonant1. Table 3provides
+themodel output forthose interactions that reached significance orindicated atrend.
+The difference inV-to-V coarticulation degree between /b/- and /g/-contexts isdifferent
+between adults and each ofthethree younger cohorts ofchildren (3-,4-,and 5-year-olds). It
+isalso different between 7-year-olds and thetwo youngest agecohorts (only marginally sig-
+nificant between 3-year-olds and 7-year-olds). Fig1visualizes these differences: While for
+adults /g/-contexts allow formore coarticulation than /b/-contexts, thedirection ofthe
+(non-significant) difference istheother way around foryoung children. Regarding thedif-
+ference between /d/- and /g/-contexts, adults' pattern only differs significantly from 4-year-
+olds' with atrend incomparison to3-year-olds. Inaddition, 4-year-olds differ from 7-year-
+olds.Table 1.Results ofthelinear hypothes estests forconsonant aldifferences within cohort.
+Cohort Hypothes is Estimat e SE z p-value direction
+C3 b-d 0.03921 0 0.037024 1.059 0.539
+b-g 0.03337 8 0.035412 0.943 0.613
+d-g -0.00583 2 0.038511 -0.151 0.987
+C4 b-d 0.02630 0.03214 0.818 0.691
+b-g 0.04617 0.03162 1.460 0.310
+d-g 0.01988 0.03453 0.576 0.833
+C5 b-d 0.04643 8 0.033473 1.387 0.347
+b-g -0.00413 7 0.034414 -0.120 0.992
+d-g -0.05057 4 0.034717 -1.457 0.312
+C7 b-d 0.02949 0.03115 0.947 0.6103
+b-g -0.04169 0.03166 -1.317 0.3855
+d-g -0.07118 0.03340 -2.131 0.0834 .
+A b-d 0.00461 0.02317 0.199 0.97836
+b-g -0.08467 0.02345 -3.611 0.00087b<g
+d-g -0.08928 0.02565 -3.481 0.00135d<g
+Results were obtained viaglht comparison swith Westfallp-value adjustment .Cohort abbreviat ions areC3Ð3-year-old children, C4Ð4-ye ar-old children, C5Ð5- year-
+oldchildren, C7Ð7-ye ar-old children, and AÐadults. The lastcolumn indicates thedirection ofsignifican teffects. Significance codes '':p<.001; '':p<.01;'':p<
+.05;'.':p<0.1
+https://do i.org/10.1371/j ournal.pone .0203562.t001
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 10/21
+Table 2.Results ofthelinear hypothes estests forcohort differenc eswithin consonant contexts .
+Consonan t Hypothesis Estimate SE z p-value direction
+b AÐC3 -0.489537 0.030386 -16.111 <0.001A<C3
+AÐC4 -0.422136 0.026773 -15.767 <0.001A<C4
+AÐC5 -0.419119 0.026814 -15.631 <0.001A<C5
+AÐC7 -0.365634 0.024724 -14.789 <0.001A<C7
+C7ÐC3 -0.123903 0.031742 -3.903 <0.001C7<C3
+C7ÐC4 -0.056502 0.026632 -2.122 0.208
+C7ÐC5 -0.053484 0.027010 -1.980 0.273
+C5ÐC3 -0.070419 0.032696 -2.154 0.196
+C5ÐC4 -0.003018 0.029451 -0.102 1.000
+C4ÐC3 -0.067401 0.030860 -2.184 0.184
+d AÐC3 -0.45494 0.03406 -13.357 <0.001A<C3
+AÐC4 -0.40045 0.03081 -12.998 <0.001A<C4
+AÐC5 -0.37729 0.02816 -13.396 <0.001A<C5
+AÐC7 -0.34075 0.02733 -12.469 <0.001A<C7
+C7ÐC3 -0.11418 0.03531 -3.234 0.0105C7<C3
+C7ÐC4 -0.05970 0.03081 -1.937 0.2946
+C7ÐC5 -0.03654 0.02898 -1.261 0.7127
+C5ÐC3 -0.07765 0.03528 -2.201 0.1773
+C5ÐC4 -0.02316 0.03237 -0.715 0.9524
+C4ÐC3 -0.05449 0.03568 -1.527 0.5416
+g AÐC3 -0.37149 0.03250 -11.429 <0.001A<C3
+AÐC4 -0.29130 0.03063 -9.511 <0.001A<C4
+AÐC5 -0.33859 0.02939 -11.519 <0.001A<C5
+AÐC7 -0.32265 0.02823 -11.431 <0.001A<C7
+C7ÐC3 -0.04884 0.03395 -1.439 0.601
+C7ÐC4 0.03136 0.03047 1.029 0.841
+C7ÐC5 -0.01593 0.02972 -0.536 0.983
+C5ÐC3 -0.03290 0.03427 -0.960 0.872
+C5ÐC4 0.04729 0.03245 1.457 0.589
+C4ÐC3 -0.08020 0.03337 -2.403 0.113
+Results were obtained viaglht comparison swith Westfallp-value adjustment .Cohort abbreviat ions areC3Ð3-year-old children, C4Ð4-ye ar-old children, C5Ð5- year-
+oldchildren, C7Ð7-ye ar-old children, and AÐadults. The lastcolumn indicates thedirection ofsignifican teffects. Significance codes '':p<.001; '':p<.01;'':p<
+.05;'.':p<0.1
+https://do i.org/10.1371/j ournal.pone .0203562.t002
+Table 3.Summary ofthesignifican tand margina llysignificant three-way-int eractions oftheeffects ofXV,Cohort, and Consonant1 .
+Consonan ts Cohort s Estimat e SE tvalue p-value
+b/g A/C3 0.11804 5 0.04223 9 2.795 0.005513
+A/C4 0.13084 0.03920 3.338 0.001026
+A/C5 0.08053 0.03874 2.079 0.037877
+C7/C3 0.07506 5 0.04453 6 1.686 0.093453 .
+C7/C4 0.08786 0 0.03942 4 2.229 0.026535
+g/d A/C3 0.08344 0.04610 1.810 0.071136 .
+A/C4 0.10915 0.04293 2.542 0.011679
+C7/C4 0.09105 0.04298 2.118 0.0348
+Cohort abbreviat ions areC3Ð3-year-old children, C4Ð4-ye ar-old children, C5Ð5- year-old children, C7Ð7-year-o ldchildren, and AÐadults. Significance codes '':
+p<.001; '':p<.01;'':p<.05;'.':p<0.1
+https://do i.org/10.1371/j ournal.pone .0203562.t003
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 11/21
+Discussion
+Long-distance coarticulatory processes have been shown toprovide valuable information
+about general speech production mechanisms. However, after OÈhman's work onlingual
+vowel-to-vowel coarticulation's implications forprinciples ofthespeech production process
+[9],extensive investigations ofthetopic have been scarce. Similarly, while asubstantial num-
+berofstudies have compared children's intrasyllabic coarticulation toadults' (e.g., inthe
+acoustic domain: [4,33]; inthearticulatory domain: [7,32,37]), coarticulation beyond thesyl-
+labic frame hasbeen thetopic ofonly ahandful ofdevelopmental studies sofar.Yet, longer-
+distance coarticulatory processes canhelp toelucidate what aspects of(co)articulation may be
+planned while others may rather reflect byproducts ofthegestures' implementation inthe
+vocal tract. From adevelopmental standpoint, thisisahighly relevant question because itcan
+shed light onthematuration ofspoken language fluency and tease apart thefactors that may
+impact thisprocess.
+The current study aimed tocontribute tothisendeavor bythoroughly investigating lingual
+vowel-to-vowel coarticulation inalarger participant pool ofadults than previously examined
+aswell asinfour different agegroups across childhood. Inaddition totesting forthepresence
+ofV-to-V coarticulation ineach agecohort, weexamined thepotential impact ofintervocalic
+consonants onthedegree ofV-to-V coarticulation. Most importantly, wecompared coarticu-
+latory patterns (both interms ofdegree and consonantal impact) between agecohorts tounveil
+thematuration ofthese aspects ofthespeech production process. The discussion section is
+framed along these three main questions.
+Vocalic gesture's anticipation
+Results from thisstudy provide strong evidence that adults anticipate afullvowel's horizontal
+tongue position during apreceding schwa inəCV sequences. This finding extends previous
+research [9±19] with alarger sample ofadult participants and provides insights into V-to-V
+coarticulatory patterns inGerman, alanguage whose coarticulation patterns have notbeen
+extensively investigated (e.g., [17,56]).
+Asecond main finding isthat allfour cohorts ofchildren exhibited strong vowel anticipa-
+tion across syllable boundaries aswell. This result isinlinewith themajority ofstudies
+addressing children's V-to-V coarticulation [4,35,40±42] and augments previous evidence
+with data from German. However, thisresult conflicts with those ofthree existing studies. In
+particular, Repp [38] and Hodge [39] didnotfind anysignificant vocalic effect onthepreced-
+ingschwa in4-and 3-year-olds respectively, butonly intheir older participants ([38]: 9years,
+[39]: 5&9years). Onthecontrary, ourdata show that at3.5years ofage, German children do
+anticipate thetongue body position fortarget vowels well ahead oftheir acoustic onsets. Note
+that Repp's [38] results arebased onasingle speaker peragegroup only, which prevents strong
+conclusions. Hodge's [39] sample sizeof10children peragecohort however, yields greater sta-
+tistical power and generalizability. Yet, incontrast toother studies including ours, sheused
+utterances containing /st/clusters (ªastewº versus ªasteeº) instead ofsingleton intervocalic
+consonants. Itiswell known that stable productions ofconsonant clusters areachieved rela-
+tively lateinchildhood (for areview, see[57]). Forexample, Smit and colleagues [58] reported
+that English-speaking children donotreach 75% production accuracy for/st/clusters before
+theageof4;06. Given thisprotracted maturation, studies addressing coarticulatory degree in
+sequences containing clusters and those testing singleton consonants arenotdirectly
+comparable.
+Inamore recent study using ultrasound tongue imaging, Barbier and colleagues [45]
+reported neither acoustic norarticulatory evidence forV-to-V coarticulation in4-year-old
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 12/21
+children. This strong contradiction with ourfinding may stem from substantial methodologi-
+caldifferences between thetwostudies (e.g., V1being afullvowel versus aschwa, using the
+whole tongue contour versus apoint measure). Furthermore, theauthors found asignificant
+effect ofvowel anticipation intheacoustic (effect ofV2onV1'ssecond formant) aswell asin
+thearticulatory data (vocalic anticipation inthefront-back dimension) ofsome 4-year-old
+children. Itistherefore surprising that they didnotelaborate onthese results butinstead sug-
+gested anªinability toanticipate V2inV1during theproduction ofV1-C-V 2sequencesº for
+4-year-olds (p.4).
+From ourresults, itisclear that likeadults, children from atleast 3.5years ofageanticipate
+thehorizontal tongue position ofafullvowel during theproduction ofapreceding schwa
+across anintervocalic consonant. Whether thisprocess should beinterpreted asanªabilityº or
+rather asaninevitable byproduct ofcontinuous speech willbediscussed inmore detail inthe
+following sections.
+The impact oftheintervocalic consonant
+Inlinewith previous evidence [9,18,59] wefound asignificant impact oftheconsonant context
+onthedegree ofvocalic anticipation inadults: InəgV sequences, vowel anticipation wasstron-
+gerthan inəbV and inədV sequences.
+BothəgV andədV arehomorganic sequences because thetongue provides theprimary
+articulators involved intheproduction ofboth consonantal and vocalic gestures. However,
+while thelocation oftongue body contact with thepalate for/g/isrelatively flexible without
+affecting intelligibility, thecontact point for/d/ismore constrained inthealveolar region [27].
+Inaprevious investigation ofintrasyllabic coarticulation inourcohort ofadults, thisstrong
+difference incoarticulatory resistance between /g/and /d/wasreplicated [60]. The present
+finding ofmore vocalic anticipation inəgV than inədV sequences istherefore neatly inline
+with theidea that theconsonant's resistance notonly accounts forthedegree ofcoarticulation
+during theconsonant production butalso forthedegree ofinterference with transconsonantal
+coarticulation processes. Yet, iftheconsonant's resistance were theonly factor here, one
+would expectəbV sequences toexhibit thehighest degree oflingual V-to-V coarticulation
+because thetongue body isnotrecruited forthelabial occlusion gesture and cantherefore
+anticipate theupcoming vowel's gestures freely. Many studies including ourprevious analyses
+found thepredicted high degree oflingual anticipation during /b/inintrasyllabic coarticula-
+tion [2,18,25,26,37]. The present findings inintersyllabic coarticulation however, provide evi-
+dence for/b/toallow V-to-V coarticulation (only) tothesame extent asthehigh resistant /d/
+instead ofbeing very permeable fortransconsonantal vowel anticipation asexpectable forlow
+resistant consonants like/b/and /g/.Acloser look atFowler &Brancazio's [18] data also
+reveals lessV-to-V coarticulation in/b/than in/g/sequences fortongue fronting inoneof
+twospeakers and forF2changes, both speakers exhibited lessV-to-V coarticulation in/b/con-
+texts than in/g/and /d/contexts.
+However, theorigins of/b/'s and /g/'s lowresistance arecertainly distinct and must be
+acknowledged inorder tounderstand their contrasting impact onV-to-V coarticulation:
+While /g/engages thesame primary articulator asfollowing vowels (the tongue body),əbV
+sequences areheterorganic with /b/notactively recruiting thetongue body. So,while forgV
+sequences, theposition oftheprimary articulator, ischanged bycoproduction with thefollow-
+ingvowel, gestural blending does notaffect theprimary articulator of/b/(the lips) butanartic-
+ulator that isnotactively controlled fortheproduction of/b/.Although both consonants are
+classified aslowresistant because oftheflexibility ofthetongue body's horizontal position, the
+sources ofthishigh degree ofcoarticulation arethus very different innature.
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 13/21
+Looking only atthechange ofthetongue body's position during theconsonant, thisdiffer-
+ence results inmore coarticulation during /b/than during /g/because anunspecified orinac-
+tivearticulator canbechanged most flexibly. However, inlong-distance processes likevowel-
+to-vowel coarticulation across these consonants, thepicture changes: The primary articulator
+oftheconsonant must start moving towards itstarget during theschwa toensure thecorrect
+place ofcontact. For/g/thismeans that during schwa, thetongue body moves towards aposi-
+tion inthevelar orpalatal region that willbemore front inthecase offollowing front vowels
+orback forfollowing back vowels. The process ofvowel-to-vowel coarticulation inəgV
+sequences could therefore beunderstood asbeing reinforced by/g/:because ofthecoproduc-
+tion with thevocalic gesture, thecontact point ofthetongue body and thepalate orvelum is
+changed for/g/;Inaddition tothedirect vocalic anticipation, theinitiation of/g/therefore
+increases thestrength towards afront orback positioning ofthetongue body during schwa.
+Yet, for/b/theprimary articulators arethelips, sothey aretheones starting tomove towards
+each other during schwa inaəbV sequence. There isnoconsonant-induced need however for
+thetongue back tostart moving towards aspecific position because itisunspecified for/b/.
+While during /b/thevowel's tongue position isthus anticipated, there isonly aweaker vowel-
+related movement ofthetongue towards that target during schwa.
+Turning tochildren, innone oftheinvestigated agegroups didthenature oftheintervo-
+calic consonant influence thedegree ofV-to-V coarticulation significantly. There isonly a
+marginally significant trend for7-year-olds tocoarticulate more in/g/-than in/d/-contexts
+similar toadults (p=0.0834). Because previous developmental research hasnotfocused on
+consonantal effects onvowel anticipation, thelack ofconsonantal impact isanimportant
+finding, especially given thesizeable difference found incomparison toadults. Although Nit-
+trouer [40] examined theintervocalic consonant's effect onV-to-V coarticulation inherdata
+setof3-,5-,and 7-year oldchildren and adults and found stronger vowel anticipation in/k/
+compared to/t/contexts, herstudy wasnotdesigned toaddress developmental differences of
+thiseffect. The age-related differences intheconsonant's impact that wefound inourstudy as
+well asitsimplications forourunderstanding ofthedevelopment ofspoken language fluency
+willbediscussed inthefollowing section.
+Developmental differences
+The overarching aim ofthepresent study wastoinvestigate thedevelopment ofintersyllabic
+V-to-V lingual coarticulation. Expanding onourearlier findings regarding theorganization of
+intrasyllabic V-to-C-coarticulation [37], thepresent results provide strong evidence forchil-
+dren toexhibit amuch higher degree ofV-to-V coarticulation than adults (cf., Fig1).Children
+therefore seem toexhibit alarger extent ofgestural overlap notonly between theconsonant
+and thefollowing vowel butalso earlier during thepreconsonantal schwa. This suggests that
+children initiate vocalic gestures earlier incomparison toadults. Kent [34] described develop-
+ing(aswell asimpaired) speech production tofollow aprinciple ofªeverything moves atonceº
+(p.70). Aconceivable reason forthisgreater gestural overlap inchildren compared toadults
+might bethelack ofinhibitory control that iswell attested invarious cognitive domains for
+young children (e.g., [61]). Alower inhibition level might accordingly lead tomore simulta-
+neously activated gestures and hence more articulatory overlap (cf.[62]).
+Among thedifferent cohorts ofchildren, wealso noticed atrend towards adevelopmental
+decrease incoarticulation degree from 3.5to7years ofage, butitonly yields significance for
+thealveolar and bilabial context, notforthevelar one. Indeed, forsequences involving the
+resistant consonant /d/theyoungest group ofchildren at3.5years ofageexhibits significantly
+more coarticulation than theoldest group. Both thealveolar stop /d/and thebilabial stop /b/
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 14/21
+requires avery fine spatiotemporal coordination ofdifferent articulators: The tongue's sub-
+parts (e.g., thetongue tipand thetongue body) inədV sequences, thelipsand thetongue body
+inəbV sequences. Whether amaturation ofthiscoordination between 3and 7years ofageis
+thereason forourpreliminary finding should beinvestigated more thoroughly with alarger
+setofconsonants requiring fine lingual coordination (e.g., /d,t,z,s,l,n,f,w,m,n/).Yet, this
+result accords well with previous reports onthenon-uniform development ofarticulatory con-
+trols forspeech (lips and jaw: e.g., [63,64]; forthetongue: e.g., [7,65]). Itfurther suggests that
+thedevelopmental spurts and plateaus often reported forother articulators intheliterature
+(e.g., great change inlipmovements variability between 2and 6years [66], variability plateau
+between 7and 12years [64]) should becarefully interpreted inrelation tothespeech material
+investigated and thecomplexity ofthegestural coordination involved. Inpractice, thediffer-
+ences inV-to-V coarticulatory degree within childhood certainly callformore scrupulous
+investigations ofcoarticulatory patterns intightly clustered agegroups. Such research would
+provide adescription ofgestural control development across childhood preventing important
+transitions from remaining unnoticed. Itwould further provide much needed normative data
+todisentangle coarticulatory differences that reflect typical trajectories from those that may
+predict later articulatory disfluencies. This may forinstance beparticularly relevant forthe
+early assessment ofchildren with developmental apraxia ofspeech known toshow impair-
+ments ofspeech motor control (see review in[67]).
+Interestingly, thedevelopments ofV-to-C and V-to-V coarticulation donotseem togouni-
+formly hand inhand. While thepresent study unveiled achange inV-to-V coarticulation
+degree during childhood only between theyoungest and theoldest children forsequences
+involving thealveolar stop /d/and thebilabial /b/,ourearlier results onV-to-C coarticulation
+provided evidence forsignificant differences between cohorts ofchildren for/b/(C3>C7)
+and /g/(C3>C7,C5>C7)butnotfor/d/[37]. This finding again highlights thevery differ-
+entrole thearticulatory properties ofaconsonant play forinter- and intrasyllabic coarticula-
+tion processes outlined above.
+Inourstudy, thegapinthemagnitude ofcoarticulation between 7-year-olds and adults
+remains tremendous across allconsonants. Children atthebeginning ofprimary school are
+therefore stilldeveloping theorganization oflingual gestures forarticulatory fluency. This
+result supports previous research pointing attheprotracted development ofspatiotemporal
+control ofspeech gestures [64]. Despite anincreasing interest foraddressing early language
+development inrecent years, future research should include latechildhood investigations to
+locate transitions towards adult-like patterns ofcoarticulation and identify thefactors respon-
+sible fordevelopmental differences across childhood. Note that thenature ofthose factors may
+change over time. While age-related differences might initially bedriven bydiscrepancies in
+lexical knowledge (e.g., [68,69]) and/or speech motor control, coarticulatory differences
+between older groups ofchildren may beaffected bytheacquisition ofnew skills (e.g., inhibi-
+tory control [62]) orconsolidation ofrecently acquired ones.
+The second developmental difference found inourdata isthat theconsonant's identity
+impacts onthedegree ofV-to-V coarticulation inadults but(except foramarginally signifi-
+cant trend for7-year-olds) notinchildren. While wefound adult-like patterns ofconsonants'
+coarticulatory resistance inourprevious analyses onchildren's intrasyllabic coarticulation
+[37], thestrong discrepancy between ages inintersyllabic coarticulation seems surprising at
+first glance. However, aspredicted, adults' effects oftheconsonant's identity seem tobestron-
+gerinintra- than inintersyllabic coarticulation. Being relatively subtle, consonantal effects
+might therefore beconcealed bythehigher variability inchildren's intersyllabic coarticulation.
+Taking theconducted three-way-interactions ofthefactors XV,Cohort, and Consonant1 into
+account, itbecomes obvious however, that thedifferent behavior ofadults and children cannot
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 15/21
+solely result from toohigh variability: The /g/>/b, d/pattern observed inadults seems only to
+develop across theinvestigated agecohorts. While for3-and 4-year-olds both therelations
+between the/b/- and /g/-context and that between the/d/- and /g/-context differ from that of
+adults, itisonly theb-grelation that isdifferent between 5-year-olds and adults. 7-year-olds
+pattern inthesame way asadults. Albeit thecoarticulation degree of7-year-olds isstillvery
+different from that observed inadults, thecoarticulatory pattern regarding therelation of/b/,
+/d/,and /g/-contexts therefore isalready approximating that ofadults.
+Linking these findings, weseehints forthehypothesis that thediverging roles oftheinter-
+vocalic consonant inchildren's and adults' V-to-V coarticulation isbased intheir gestural
+organization. AsOÈhman [9]and Fowler &Brancazio [18], argued, vocalic gestures may be
+phased relatively invariantly with each other while theconsonantal gesture occurs asatempo-
+rally limited event during thebroad vocalic movements. Given that young German children
+were reported tofocus onstressed syllables [70] and that duetotheir acoustic and prosodic
+properties vowels seem tohave aspecial status inanutterance, functioning asattractors and
+being very prominent forchildren [71], articulatory gestures relating toV2(the stressed full
+vowel inourstimuli) might behardest toinhibit forchildren and therefore show especially
+broad overlap with preceding gestures. Any subtle effect oftheintervocalic consonant's resis-
+tance might therefore not(only) beconcealed byahigh variability butbyanunderlying out-
+standingly high prominence ofvowels inchild speech. Incontrast totheidea ofconsonant-
+mediated V-to-V effects inadult speech, V-to-V coarticulation inchildren would therefore be
+interpreted asapure coproduction ofV1and V2because ofthegreater gestural overlap.
+Accordingly, while theV-to-V coarticulation degree invelar contexts isespecially high pre-
+sumably because ofthestop /g/mediating coarticulation, thiscontext does notpromote stron-
+gercoarticulation than theothers inyoung children's speech. The strong coproduction ofV1
+and V2itself, results inapproximately thesame coarticulation degree inallcontexts.
+Another factor possibly influencing thematuration ofcoarticulatory processes during
+childhood istheanatomical development ofthevocal tract. While itiswell known that physio-
+logical characteristics canaffect articulation (e.g. [72,73]), evaluating theprecise impact of
+those anatomical changes ondevelopmental differences inlingual coarticulation remains an
+empirical challenge. Toovercome difficulties inanatomical measurements ofthevocal tract or
+thetongue, thegrowing research onarticulatory modelling may provide better estimates (e.g.,
+[74,75]).
+Limitations and perspectives
+Investigating lingual coarticulation inthefirst years oflifehasbecome increasingly significant
+fortheearly detection ofspoken language deviancies. However, collecting quantitative tongue
+data from young children isnotexempt ofmethodological challenges (e.g., limited attention
+span, intolerance toinvasive methods and toolong data collection sessions). Inthisstudy asin
+previous research, afewcompromises were therefore necessary tomeet ourresearch goals.
+First, weused acustomized probe holder designed tonotimpede natural jawmovements
+and collect data that approximate natural speech conditions more faithfully than ifwehad
+used ahelmet (e.g., [32]). Weemployed three strategies toprevent head movement artefacts:
+1)theSOLLAR recording platform included acarseat with seatbelts; 2)abright starwasposi-
+tioned infront ofthechild asavisual fixation point; 3)oneoftheexperimenters satinfront of
+thechild tomaintain visual contact and monitor thechild's position. Finally, post-recording
+examination using video data wasconducted todiscard data inwhich children moved.
+Second, following uponprevious research (e.g.,[7,37]), thisstudy employed measure-
+ments ofthehighest point onthetongue body toassess variation inthegestural organization
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 16/21
+ofV-to-V coarticulation. While theapproach touseasingle point measure iscertainly conve-
+nient fortheinvestigation oflarge samples, itisnotoptimal forfine-grained distinctions
+between thesubparts ofthetongue (e.g., tongue root) asinstudies considering thefulltongue
+contour (e.g., [21]). However, itisimportant toacknowledge that thereliability ofthelatter
+approach highly depends onthequality ofthetongue imaging atthetwo ends ofthetongue
+contour (cf.[37] foramore detailed discussion). Inprevious studies themeasure employed
+here hasprovided meaningful results astodevelopmental differences incoarticulatory over-
+lap(e.g., [7,26,37]). Most acoustic studies used measurements ofF2asanestimate oftheton-
+gueposition along theantero-posterior dimension and theresulting cavities (e.g., adults: [9±
+13], children: [4,35,38±42]). The highest point onthetongue body isthemost salient for
+vowel constriction and therefore provides amore direct access tothose parameters. Future
+studies oflingual coarticulation willgain indesigning methodologies that integrate measure-
+ments offixed point parameters and ofthefulltongue contour. With such acombinatorial
+approach, itwillbepossible tounveil subtle developmental differences incoarticulatory pat-
+terning, due forinstance todiscrepancies incoordinative control ofthetongue's functional
+subparts.
+Finally, wearewell aware that assessing vocalic anticipation viasingle time point analyses is
+notoptimal because themethod does notfully capture coarticulation dynamics (e.g., [76]).
+The optimization ofanalytical approaches assessing change over time toultrasound research
+willbenecessary tounveil thecomplexity ofgestural dynamics (e.g., [77]).
+Conclusion
+This study wasthefirst which addressed thematuration oflingual long-distance coarticulatory
+processes inacross-sectional investigation offiveagecohorts using articulatory measure-
+ments. Taken together, ourfindings provide evidence forchildren toexhibit stronger vocalic
+anticipation than adults suggesting amaturational decrease ofgestural overlap with age.
+Across theperiod from 3.5to7years ofage, nogeneral, butaconsonant context-specific
+decrease ofvocalic anticipation wasfound, which isasign ofnon-uniform maturation ofges-
+tural organization possibly driven bydifferences inarticulatory complexity. The tremendous
+disparity incoarticulation degree between theoldest children investigated and theadults indi-
+cates that thedevelopment ofadult-like gestural organization continues during latechildhood.
+Our study therefore highlights theimportance ofinvestigations ofolder children's and adoles-
+cents' speech touncover factors that might lead toacompression ofarticulatory gestures,
+hence anadult-like lower gestural overlap.
+Supporting information
+S1Table. Summary ofthenumber ofanalyzed trials perconsonant context peragecohort.
+Cohort abbreviations areC3±3-year-old children, C4±4-year-old children, C5±5-year-old chil-
+dren, C7±7-year-old children, and AÐadults.
+(DOCX)
+S2Table. Model output forthevowel's effect onschwa inevery consonant context foreach
+cohort. Cohort abbreviations areC3±3-year-old children, C4±4-year-old children, C5±5-year-
+oldchildren, C7±7-year-old children, and AÐadults.
+(DOCX)
+S1Fig. Ultrasound data. Raw ultrasound image ofa5-year-old boy's tongue (CM5_005) at
+thetemporal midpoint ofthearticulation ofan[e]ontheleftand thesemi-automatically
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 17/21
+labeled surface contour ontopofthesame frame ontheright side. The tipofthetongue isto
+theleftinboth images.
+(DOCX)
+S1Dataset. Measures ofthehorizontal position ofthehighest point onthetongue dorsum.
+Column description: SUBJECTÐParticipan tID(Cohort abbreviation, FÐfemale, MÐmale, T
+(in7-year-olds only: typically developing)), BLOCKÐNumber ofblock theword wasrecorded
+in,TRIALÐtrial number, WORDÐstimulus word, CONSONANT1 ±C1in/aɪnə C1VC 2ə/,
+CONSONANT2 ±C2in/aɪnə C1VC 2ə/,VOWELÐV in/aɪnə C1VC 2ə/,CV_PAIRÐC 1V
+in/aɪnə C1VC 2ə/,PEAKX_a1_50 ±horizontal position ofthehighest point onthetongue dor-
+sum atthetemporal midpoint ofəin/aɪnə/, PEAKX_V50Ðhorizontal position ofthehighest
+point onthetongue dorsum atthetemporal midpoint ofVin/aɪnə C1VC 2ə/,COHORTÐ
+Cohort abbreviation (AÐadults, C3±3-year-old children, C4±4-year-old children, C5±5-year-
+oldchildren, G1±7-year-old (`grade one') children).
+(CSV)
+Acknowledgmen ts
+Our gratitude toMark Tiede and JanRies fortheir assistance indeveloping thedata recording
+and analysis platform, totheBabyLab atUniversity ofPotsdam (inparticular toBarbara HoÈhle
+and Tom Fritzsche) forhelping uswith participants' recruitment, and theteam atLaboratory
+forOral Language Acquisition (LOLA) involved indata recording and processing. Further-
+more, wearethankful toCarol Fowler and Louis Goldstein forvaluable feedback and discus-
+sions aswell astoMartijn Wieling and Dzhuma Abakarova fortheir insights regarding
+statistical analyses. Finally, wethank alltheparticipants, adults and children, without whom
+thisresearch would have never been possible.
+Author Contributions
+Conceptualization: Aude Noiray.
+Formal analysis: Elina Rubertus.
+Funding acquisition: Aude Noiray.
+Investigation: Elina Rubertus, Aude Noiray.
+Methodology: Elina Rubertus, Aude Noiray.
+Project administration: Aude Noiray.
+Resources: Aude Noiray.
+Supervision: Aude Noiray.
+Writing ±original draft: Elina Rubertus.
+Writing ±review &editing: Aude Noiray.
+References
+1. Hardcastle WJ, Hewlett N.Coarticula tion: Theory, data andtechniques .Cambridge :Cambridge Uni-
+versity Press; 2006.
+2. Recasen sD.Coarticula torypatterns anddegrees ofcoarticula toryresistance inCatalan CV
+sequences. Lang Speech. 1985; 28(2): 97±114 .
+3. Magen HS.The extent ofvowel-to-v owel coarticula tioninEnglish. JPhon. 1997; 25(2): 187±205.
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 18/21
+4. Nittrouer S,Studdert-K ennedy M,Neely ST.How children learn toorganiz etheir speech gestures: Fur-
+ther evidence from fricative- vowel syllables. JSpeech ,Lang Hear Res. 1996; 39(2): 379±89.
+5. Sussman HM, Duder C,Dalston E,Cacciatore A.Anacoustic analysis ofthedevelopme ntofCVcoarti-
+culation: Acase study. JSpeech, Lang Hear Res. 1999; 42(5): 1080±96 .
+6. Gibson T,Ohde RN. F2locus equations: Phonetic descriptor sofcoarticula tionin17-to22-mon th-old
+children. JSpeech, Lang Hear Res. 2007; 50(1): 97±108.
+7. Noiray A,MeÂnard L,Iskarous K.The developme ntofmotor synergies inchildren: Ultrasound and
+acoustic measurem ents. JAcoust Soc Am. 2013; 133(1): 444±52. https://doi.or g/10.112 1/1.4763983
+PMID: 232979 16
+8. Zharkova N.Voiceless alveolar stop coarticula tionintypically develop ing5-year-old sand13-year-ol ds.
+Clin Lingui stPhon. 2017 Sep 2;31(7±9): 503±13 .https://doi.or g/10.108 0/02699206.20 16.1268 209
+PMID: 280855 09
+9. OÈhman SEG. Coarticula tioninVCV utterances: Spectrograp hicmeasurem ents. JAcoust Soc Am.
+1966; 39(1): 151±68. PMID: 5904529
+10. Fowler CA.Produc tionandperception ofcoarticula tionamong stressed andunstressed vowels. J
+Speech, Lang Hear Res. 1981; 24:127±39.
+11. Recasen sD.Anacoustic analysis ofV-to-C andV-to-V: Coarticula toryeffects inCatalan andSpanish
+VCV sequences .JPhon. 1987; 15:299±312.
+12. Beddor PS,Harnsber gerJD,Lindemann S.Langua ge-specific patterns ofvowel-to-v owel coarticula -
+tion: Acoustic structures andtheir perceptual correlates .JPhon. 2002; 30(4): 591±62 7.
+13. Modarres iG,Sussm anHM, Lindblom B,Burlingam eE.Anacoustic analysis ofthebidirec tionality of
+coarticula tioninVCV utteran ces. JPhon. 2004; 32(3): 291±312.
+14. OÈhman SEG. Numerical model ofcoarticula tion. JAcoust Soc Am. 1967; 41:310±20. PMID: 6040806
+15. Browman CP,Goldstein L.ªTargetles sºschwa: Anarticulat oryanalysis. Pap LabPhonol IIGestur e,
+segment, prosody. 1992; 26±56.
+16. Recasen sD.Vowel-to-vow elcoarticula tioninCatalan VCV sequences. JAcoust Soc Am. 1984; 76(6):
+1624±35. PMID: 6520300
+17. Butcher A,Weiher E.Anelectropalatog raphic investigat ionofcoarticulat ioninVCV sequences. JPhon.
+1976; 4(1): 59±74.
+18. Fowler CA,Branca zioL.Coarticula tionresistance ofAmerican English consonants anditseffects on
+transconson antal vowel-to-vo welcoarticula tion. Lang Speech .2000; 43(1): 1±41.
+19. Manuel SY.The roleofcontrast inlimiting vowel-to-vo welcoarticula tionindifferent languages .JAcoust
+Soc Am. 1990; 88(3): 1286±98. PMID: 2229663
+20. Lindblom B.Spectrograp hicstudy ofvowel reductio n.JAcoust Soc Am. 1963; 35(11): 1773±81.
+21. Recasen sD,Rodrõ Âguez C.Astudy oncoarticula toryresistance andaggressive ness forfront lingual
+consonants andvowels using ultrasou nd.JPhon. 2016; 59:58±75.
+22. Recasen sD.V-to-C coarticula tioninCatalan VCV sequences: Anarticula toryandacoustical study. J
+Phon. 1984; 12(1): 61±73.
+23. Bladon RAW, Al-Bamern iA.Coarticula tionResistan ceinEnglish /l/.JPhon. 1976; 4(2): 137±50.
+24. Recasen sD,Pallarès MD, Fontdevila J.Amodel oflingual coarticulat ionbased onarticulat orycon-
+straints. JAcoust Soc Am. 1997; 102(1): 544±61.
+25. Sussman HM, Hoem ekeKA,McCaffre yHA.Locus equatio nsasanindex ofcoarticula tionforplace of
+articulation distinctions inchildren. JSpeech ,Lang Hear Res. 1992; 35(4): 769±81.
+26. Iskarous K,Fowler CA,Whalen DH. Locus equations areanacoustic expression ofarticulat orsynergy.
+JAcoust Soc Am. 2010; 128(4): 2021±32 .https://doi.or g/10.1121/ 1.3479538 PMID: 209683 73
+27. Ladefoged P,Johnson K.Acourse inphonetics. Nelson Educatio n;2014.
+28. Farnetani E,Recase nsD.Coarticula tionmodels inrecent speech producti ontheories. Coarticula tion
+Theory, data Tech. 1999; 31±65.
+29. Keating PA.The window model ofcoarticula tion: articula toryevidence. UCLA Work Pap Phonetics .
+1988; 69:3±29.
+30. Whalen DH. Coarticula tionislargely planned. JPhon. 1990; 18:3±35.
+31. Fowler CA,Saltzman E.Coordin ation andcoarticula tioninspeech production. Lang Speech. 1993;
+36(2±3): 171±95.
+32. Zharkova N,Hewlett N,Hardcastle WJ. Anultrasound study oflingual coarticula tionin/sV/ syllables
+produced byadults andtypically developing children. JIntPhon Assoc. 2012; 42(2): 193±20 8.
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 19/21
+33. Katz WF, Kripke C,Tallal P.Anticipa torycoarticula tioninthespeech ofadults andyoung children:
+Acoustic, perceptu al,andvideo data. JSpeech ,Lang Hear Res. 1991; 34(6): 1222±32.
+34. Kent RD. The segmental organization ofspeech. In:MacNeilage P,editor. The production ofspeech.
+New York: Springer; 1983. p.57±89.
+35. Nijland L,Maassen B,Van derMeulen S,Gabree ÈlsF,Kraaimaat FW, Schreuder R.Coarticula tionpat-
+terns inchildren with develop mental apraxia ofspeech. Clin Linguist Phon. 2002; 16(6): 461±83. PMID:
+12469451
+36. Nittrouer S,Studdert-K ennedy M,McGowan RS.The emergen ceofphonetic segments: Evidence from
+thespectral structure offricative-vo welsyllables spoken bychildren andadults. JSpeech, Lang Hear
+Res. 1989; 32(1): 120±32 .
+37. Noiray A,Abakarova D,Rubertus E,KruÈgerS,Tiede M.How dochildren organiz etheir speech inthe
+firstyears oflife? Insight from ultrasou ndimaging. JSpeech, Lang Hear Res. 2018; Inpress.
+38. Repp BH.Some observatio nsonthedevelop ment ofanticipatory coarticulation. JAcoust Soc Am.
+1986; 79(5): 1616±9. PMID: 3711460
+39. Hodge MM. Acomparison ofspectral temporal measures across speaker age: Implications foran
+acoustic character ization ofspeech maturatio n.PhD Thesis, University ofWisconsin-M adison; 1989.
+40. Nittrouer S.The emergenc eofmature gestural patterns isnotuniform: Evidence from anacoustic
+study. JSpeech ,Lang Hear Res. 1993; 36(5): 959±72.
+41. Goodell EW, Studdert-K ennedy M.Acoustic evidence forthedevelopme ntofgestural coordin ation in
+thespeech of2-year-old s:Alongitudinal study. JSpeech ,Lang Hear Res. 1993; 36(4): 707±27.
+42. Boucher KR.Patterns ofanticipatory coarticula tioninadults andtypically develop ingchildren. Brigham
+Young University -Provo; 2007.
+43. MeÂnard L,Noiray A.The developme ntoflingual gestures inspeech: Experimen talapproach tolan-
+guage develop ment. Faits delangues .2011; 37:189±20 2.PMID: 25383006
+44. Song JY,Demu thK,Shattuck-Hufn agel S,MeÂnard L.The effects ofcoarticula tionandmorphologic al
+complexity ontheproduction ofEnglish coda clusters: Acoustic andarticulatory evidence from 2-year-
+olds andadults using ultrasou nd.JPhon. 2013; 41(3±4): 281±95.
+45. Barbier G,Perrier P,MeÂnard L,Payan Y,Tiede M,Perkell J.Speech planning asanindex ofspeech
+motor control maturity. In:14th Annua lConferen ceoftheInternational Speech Commun ication Associ-
+ation (Intersp eech 2013). 2013. p.1278±82.
+46. Noiray A,Ries J,Tiede M.Sonograph ic&Optical Linguo-Lab ialArticul ation Recording system (SOL-
+LAR). In:Proceedings ofUltrafest VII,Hong Kong. 2015. p.8±9.
+47. MATLAB .MATLAB andStatistics Toolbox Release, The MathWorks ,Inc., Nattick, Massach usetts,
+United States. 2016.
+48. Noiray A,Cathiard M-A, MeÂnard L,Abry C.Test ofthemovem entexpansion model: Anticipa toryvowel
+lipprotrusion andconstriction inFrench andEnglish speakers. JAcoust Soc Am. 2011; 129(1): 340±9.
+https://doi.or g/10.112 1/1.3518452 PMID: 21303015
+49. Boersma P,Weenink D.Praat: Doing phonetics bycompute r(Version 6.0.20) [Compu terprogram].
+http://www .praat.org/. 2016.
+50. Kisler T,Schiel F,Sloetjes H.Signal processing viaweb services: The usecase WebMAUS. Talk pre-
+sented atDigital Huma nities Conferen ce.Hambu rg,Germa ny;2012.
+51. RCore Team. (2015). R:Alangua geandenvironm entforstatistical computing. RFoundation forSta-
+tistical Computing. Vienna, Austria .URL http://www .R-project.o rg/.
+52. Bates D,MaÈchler M,Bolker B,Walker S.Fitting linear mixed-effe ctsmodels using lme4. Preprint.
+arXiv:1406. 5823. Cited 17April 2018. 2014;
+53. Bates D,Kliegl R,Vasishth S,Baayen H.Parsimonious mixed models; 2015. Preprint.
+arXiv:1506. 04967. Cited 17April 2018. 2015;
+54. Hothorn T,Bretz F,Westfall P.Simultaneous inference ingeneral parametric models. Biometrical J.
+2008; 50(3): 346±63.
+55. Westfall PH.Multiple testing ofgeneral contrasts using logical constraints andcorrelations .JAmStat
+Assoc. 1997; 92(437 ):299±30 6.
+56. Recasen sD,Fontdevila J,Pallarès MD. Velarization degree andcoarticula toryresistance for/I/inCata-
+lanandGerman. JPhon. 1995; 23(1±2): 37±52.
+57. McLeod S,Van Doorn J,Reed VA.Normal acquisition ofconsonant clusters. AmJSpeech-Lang uage
+Pathol. 2001; 10(2): 99±110 .
+58. Smit AB,Hand L,Freilinger JJ,Bernthal JE,Bird A.The Iowa articulat ionnorms project andits
+Nebraska replicat ion.JSpeech Hear Disord. 1990; 55(4): 779±98. PMID: 2232757
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 20/21
+59. Cole J,Linebaugh G,Munson C,McMurray B.Unma sking theacoustic effects ofvowel-to-vo welcoarti-
+culation: Astatistical modeling approa ch.JPhon. 2010; 38(2): 167±84. https://doi.or g/10.101 6/j.wocn.
+2009.08. 004PMID: 21173864
+60. Abakarov aD,Iskarous K,Noiray A.Quantif ication ofcoarticula tionresistance inGerman with ultra-
+sound. In:Stem-, Spraak -enTaalpathologi e:7thInterna tional Conferen ceonSpeech Motor Control
+Groninge n.2017. p.42.
+61. Bjorklund DF,Harnishfeg erKK.The resource sconstruct incognitive develop ment: Diverse sources of
+evidence andatheory ofinefficient inhibition. Dev Rev. 1990; 10(1): 48±71.
+62. Tilsen S.Adynamic almodel ofhierarchic alselection andcoordination inspeech planning. PLoS One.
+2013; 8(4): e62800. https:/ /doi.org/10.13 71/journal.p one.006 2800 PMID: 236381 47
+63. Noiray A,Cathiard M-A, Abry C,MeÂnard L.Liprounding anticipato rycontrol: Crosslingui stically lawful
+andontogene tically attuned. Speech MotControl New Dev Basic Appl Res. 2010; 153.
+64. Smith A,Zelaznik HN. Development offunctional synergies forspeech motor coordination inchildhoo d
+andadolescen ce.Dev Psychobiol .2004; 45(1): 22±33. https://doi. org/10.1002/d ev.20009 PMID:
+15229873
+65. Zharkova N,Hewlett N,Hardcastle WJ. Coarticula tionasanindicator ofspeech motor control develop-
+ment inchildren: Anultrasound study. Motor Control. 2011; 15(1): 118±40. PMID: 213395 17
+66. Green JR,Moore CA,Reilly KJ.The sequentia ldevelopme ntofjawandlipcontrol forspeech. J
+Speech, Lang Hear Res. 2002; 45(1): 66±79.
+67. Terband H,Maassen B,Guenthe rFH,Brumbe rgJ.Computation alneural modelin gofspeech motor
+control inchildhoo dapraxia ofspeech (CAS). JSpeech, Lang Hear Res. 2009; 52(6): 1595±609.
+68. Edwards J,Beckma nME, Munson B.The interacti onbetween vocabular ysize andphonotact icproba-
+bility effects onchildren's producti onaccuracy andfluency innonword repetition. Jspeech, Lang Hear
+Res. 2004; 47(2): 421±36 .
+69. Nicholson H,Munson B,Reidy P,Edward sJ.Effects ofageandvocabular ysize onproduction accu-
+racy andacoustic differentiation ofyoung children's sibilant fricatives. In:Proceedings oftheInterna-
+tional Congress onPhone ticSciences. 2015.
+70. HoÈhleB,Bijeljac-Ba bicR,Herold B,Weissenbor nJ,Nazzi T.Langua gespecific prosodic preferenc es
+during thefirsthalfyear oflife:Evidence from Germa nandFrench infants. Infant Behav Dev. 2009; 32
+(3):262±74. https://doi.o rg/10.1016/j.in fbeh.200 9.03.004 PMID: 19427039
+71. Cutler A,Mehler J.The periodicity bias. JPhon. 1993; 21:101±8.
+72. Vorperian HK,Kent RD, Lindstrom MJ,Kalina CM, Gentry LR,Yandell BS.Development ofvocal tract
+length during early childhoo d:Amagnetic resonanc eimaging study. JAcoust Soc Am. 2005; 117(1):
+338±50. PMID: 15704426
+73. Vorperian HK,Wang S,Chung MK, Schimek EM, Durtschi RB,Kent RD, etal.Anatomic develop ment
+oftheoralandpharyng ealportions ofthevocal tract: Animaging study. JAcoust Soc Am. 2009; 125(3):
+1666±78. https:// doi.org/10.11 21/1.307 5589 PMID: 19275324
+74. Story BH.Aparametric model ofthevocal tract area function forvowel andconsonant simulation .J
+Acoust Soc Am. 2005; 117(5): 3231±54. PMID: 15957790
+75. MeÂnard L,Schwartz J-L,BoeÈL-J.Role ofvocal tract morpho logy inspeech develop ment: Percep tual
+targets andsensorimoto rmaps forsynthesized French vowels from birth toadulthood. JSpeech, Lang
+Hear Res. 2004; 47(5): 1059±80.
+76. Scobbie JM,Lawson E,Stuart -Smith J.Back tofront: asocially-stra tified ultrasound tongue imaging
+study ofScottish English/u .RivdiLinguist JLinguist Spec Issue" Articul Tech sociophon eticRes. 2012;
+24(1): 103±48.
+77. Winter B,Wieling M.How toanalyze linguisti cchange using mixed models, Growth Curve Analysis and
+Generalize dAdditive Modelin g.JLang Evol. 2016; 1(1): 7±18.
+The developme ntofvowel-to-vo welanticipato rycoarticula tion
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.02035 62 September 14,2018 21/21

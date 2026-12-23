@@ -1,0 +1,61 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0330622  August 29, 2025 1 / 22
+ 
+ OPEN ACCESS
+Citation: Držík D, Kelebercová L (2025) Back-
+translation effects on static and contextual word 
+embeddings for topic classification embedding 
+in classification tasks. PLoS One 20(8): 
+e0330622. https://doi.org/10.1371/journal.
+pone.0330622
+Editor: Shady Elbassuoni, American University 
+of Beirut, LEBANON
+Received:  May 23, 2025
+Accepted:  August 5, 2025
+Published: August 29, 2025
+Copyright:  © 2025 Držík, Kelebercová . This is 
+an open access article distributed under the 
+terms of the Creative Commons Attribution 
+License , which permits unrestricted use, 
+distribution, and reproduction in any medium, 
+provided the original author and source are 
+credited.
+Data availability statement : The datasets and 
+codes used and analyzed during the current 
+study are publicly available on Figshare at: 
+https://doi.org/10.6084/m9.figshare.27156099 .
+Funding: This work was supported by the 
+Slovak Research and Development Agency RESEARCH ARTICLE
+Back-translation effects on static and contextual 
+word embeddings for topic classification 
+embedding in classification tasks
+Dávid Držík☯, Lívia Kelebercová☯*
+Department of Informatics, Faculty of Natural Science and Informatics, Constantine the Philosopher 
+University in Nitra, Nitra, Slovakia 
+☯ These authors contributed equally to this work.
+* lkelebercova@ukf.sk
+Abstract 
+This study investigates the impact of back-translation on topic classification, compar -
+ing its effects on static word vector representations (FastText) and contextual word 
+embeddings (RoBERTa). Our objective was to determine whether back-translation 
+improves classification performance across both types of embeddings. In exper -
+iments involving Logistic Regression, Support Vector Machine (SVM), Random 
+Forest, and RNN-LSTM classifiers, we evaluated original datasets against those 
+augmented with back-translated data in six languages. The results demonstrated that 
+back-translation consistently enhanced the performance of classifiers using static 
+word embeddings, with the F1-score increasing by up to 1.36% for Logistic Regres -
+sion and 1.58% for SVM. Random Forest saw improvements of up to 2.80%, and 
+RNN-LSTM by up to 1.46%; however, these gains were smaller in most languages 
+and did not reach statistical significance. In contrast, the effect of back-translation 
+on contextual embeddings from the RoBERTa model was negligible: no language 
+showed a statistically significant F1-score improvement. Despite this, RoBERTa still 
+delivered the highest absolute performance, suggesting that advanced contextual 
+models are less reliant on external data augmentation techniques. These findings 
+indicate that back-translation is especially beneficial for classification tasks in low- 
+resource languages when using static word embeddings, but its utility is limited for 
+modern context-aware models.
+Introduction
+Text Data augmentation includes techniques used to increase the amount of data by 
+adding modified copies of already existing data or newly created synthetic data [ 1]. 
+In natural language processing (NLP) tasks, various text augmentation techniques 
+are used for small datasets or unbalanced datasets to improve model performance. 
+Augmentation of datasets is useful in the case of low-resource languages, where 

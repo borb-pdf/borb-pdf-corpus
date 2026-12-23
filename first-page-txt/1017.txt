@@ -1,0 +1,39 @@
+RESEARCH ARTICLE
+An Efficient Correction Algorithm for
+Eliminating Image Misalignment Effects onCo-Phasing Measurement Accuracy forSegmented Active Optics Systems
+Dan Yue1,2*, Shuyan Xu1, Haitao Nie1,2, Zongyang Wang1
+1Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun,
+China, 2University of Chinese Academy of Sciences, Beijing, China
+*danzik3@126.com
+Abstract
+The misalignment between recorded in-focus and out-of-focus images using the Phase
+Diversity (PD) algorithm leads to a dramatic decline in wavefront detection accuracy andimage recovery quality for segmented active optics systems. This paper demonstrates thetheoretical relationship between the image misalignment and tip-tilt terms in Zernike polyno-mials of the wavefront phase for the first time, and an efficient two-step alignment correctionalgorithm is proposed to eliminate these misalignment effects. This algorithm processes aspatial 2-D cross-correlation of the misaligned images, revising the offset to 1 or 2 pixelsand narrowing the search range for alignment. Then, it eliminates the need for subpixel finealignment to achieve adaptive correction by adding additional tip-tilt terms to the OpticalTransfer Function (OTF) of the out-of-focus channel. The experimental results demonstratethe feasibility and validity of the proposed correction algorithm to improve the measurementaccuracy during the co-phasing of segmented mirrors. With this alignment correction, thereconstructed wavefront is more accurate, and the recovered image is of higher quality.
+Introduction
+Segmented active optics (SAO) systems can meet the demands of next-generation space tele-
+scopes being lighter, larger and foldable [ 1]. A segmented primary mirror stitches serial arrays
+of sub-mirrors together to reach the optimal capabilities of a monolithic mirror. This type of
+space telescope can be folded for launch and deploy autonomously after reaching orbit [ 2].
+However, high-quality images equivalent to those of a monolithic mirror can only be achievedif co-phasing of the segmented mirrors occurs. Co-phasing of segmented mirrors removes the
+relative piston aberrations between segments and the tip-tilt aberrations of each segment, mak-
+ing it the one of the core technologies for the practical application of segmented telescopes.
+Many methods have been proposed for the co-phasing segmented mirrors to obtain nearly
+diffraction-limited performance from the total aperture, such as the Mach-Zehnder Interfer-
+ometer Sensing [ 3–4], modified Shack-Hartmann Wavefront Sensing (WFS) [ 5–6], the
+PLOS ONE | DOI:10.1371/journal.pone.0148872 March 2, 2016 1/1 3
+OPEN ACCESS
+Citation: Yue D, Xu S, Nie H, Wang Z (2016) An
+Efficient Correction Algorithm for Eliminating ImageMisalignment Effects on Co-Phasing MeasurementAccuracy for Segmented Active Optics Systems.PLoS ONE 11(3): e0148872. doi:10.1371/journal.pone.0148872
+Editor: Feng Shao, Ningbo University, CHINA
+Received: May 10, 2015
+Accepted: January 23, 2016
+Published: March 2, 2016
+Copyright: © 2016 Yue et al. This is an open access
+article distributed under the terms of the Creative
+Commons Attribution License , which permits
+unrestricted use, distribution, and reproduction in anymedium, provided the original author and source arecredited.
+Data Availability Statement: All relevant data are
+within the paper.
+Funding: This work was supported by National
+Natural Science Funds of China, Grant No.61205143, http://www.ciomp.cas.cn/ .
+Competing Interests: The authors have declared
+that no competing interests exist.

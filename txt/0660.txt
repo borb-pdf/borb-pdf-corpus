@@ -1,0 +1,67 @@
+113 STAT. 17 PUBLIC LAW 106±9ÐAPR. 5, 1999
+Public Law 106±9
+106th Congress
+An Act
+To amend section 20 of the Small Business Act and make technical corrections
+in title III of the Small Business Investment Act.
+Be it enacted by the Senate and House of Representatives of
+the United States of America in Congress assembled ,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the ``Small Business Investment
+Improvement Act of 1999''.
+SEC. 2. SBIC PROGRAM.
+(a) I NGENERAL .ÐSection 308(i)(2) of the Small Business Invest-
+ment Act of 1958 (15 U.S.C. 687(i)(2)) is amended by adding atthe end the following: ``In this paragraph, the term `interest'includes only the maximum mandatory sum, expressed in dollarsor as a percentage rate, that is payable with respect to the businessloan amount received by the small business concern, and doesnot include the value, if any, of contingent obligations, includingwarrants, royalty, or conversion rights, granting the small businessinvestment company an ownership interest in the equity orincreased future revenue of the small business concern receivingthe business loan.''.
+(b) F
+UNDING LEVELS .ÐSection 20 of the Small Business Act
+(15 U.S.C. 631 note) is amendedÐ
+(1) in subsection (d)(1)(C)(i), by striking ``$800,000,000'' and
+inserting ``$1,200,000,000''; and
+(2) in subsection (e)(1)(C)(i), by striking ``$900,000,000'' and
+inserting ``$1,500,000,000''.(c) D
+EFINITIONS .Ð
+(1) S MALL BUSINESS CONCERN .ÐSection 103(5) of the Small
+Business Investment Act of 1958 (15 U.S.C. 662(5)) isamendedÐ
+(A) by redesignating subparagraphs (A) through (C)
+as clauses (i) through (iii), and indenting appropriately;
+(B) in clause (iii), as redesignated, by adding ``and''
+at the end;
+(C) by striking ``purposes of this Act, an investment''
+and inserting the following: ``purposes of this ActÐ
+``(A) an investment''; and(D) by adding at the end the following:``(B) in determining whether a business concern satis-
+fies net income standards established pursuant to section3(a)(2) of the Small Business Act, if the business concernis not required by law to pay Federal income taxes atthe enterprise level, but is required to pass income throughLoans.15 USC 661 note.Small Business
+InvestmentImprovement Actof 1999.Apr. 5, 1999
+[H.R. 68]
+113 STAT. 18 PUBLIC LAW 106±9ÐAPR. 5, 1999
+to the shareholders, partners, beneficiaries, or other equi-
+table owners of the business concern, the net income ofthe business concern shall be determined by allowing adeduction in an amount equal to the sum ofÐ
+``(i) if the business concern is not required by law
+to pay State (and local, if any) income taxes at theenterprise level, the net income (determined withoutregard to this subparagraph), multiplied by the mar-ginal State income tax rate (or by the combined Stateand local income tax rates, as applicable) that wouldhave applied if the business concern were a corpora-tion; and
+``(ii) the net income (so determined) less any deduc-
+tion for State (and local) income taxes calculated underclause (i), multiplied by the marginal Federal incometax rate that would have applied if the business con-cern were a corporation;''.
+(2) S
+MALLER ENTERPRISE .ÐSection 103(12)(A)(ii) of the
+Small Business Investment Act of 1958 (15 U.S.C.662(12)(A)(ii)) is amended by inserting before the semicolonat the end the following: ``except that, for purposes of thisclause, if the business concern is not required by law to payFederal income taxes at the enterprise level, but is requiredto pass income through to the shareholders, partners, bene-ficiaries, or other equitable owners of the business concern,the net income of the business concern shall be determinedby allowing a deduction in an amount equal to the sum ofÐ
+``(I) if the business concern is not required
+by law to pay State (and local, if any) incometaxes at the enterprise level, the net income (deter-mined without regard to this clause), multipliedby the marginal State income tax rate (or by thecombined State and local income tax rates, asapplicable) that would have applied if the businessconcern were a corporation; and
+``(II) the net income (so determined) less any
+deduction for State (and local) income taxes cal-culated under subclause (I), multiplied by the mar-ginal Federal income tax rate that would haveapplied if the business concern were a corporation''.
+(d) T
+ECHNICAL CORRECTIONS .Ð
+(1) R EPEAL .ÐSection 303(g) of the Small Business Invest-
+ment Act of 1958 (15 U.S.C. 683(g)) is amended by strikingparagraph (13).
+(2) I
+SSUANCE OF GUARANTEES AND TRUST CERTIFICATES .Ð
+Section 320 of the Small Business Investment Act of 1958(15 U.S.C. 687m) is amended by striking ``6'' and inserting``12''.
+(3) E
+LIMINATION OF TABLE OF CONTENTS .ÐSection 101 of
+the Small Business Investment Act of 1958 (15 U.S.C. 661note) is amended to read as follows:
+113 STAT. 19 PUBLIC LAW 106±9ÐAPR. 5, 1999
+LEGISLATIVE HISTORYÐH.R. 68 (S. 364):
+HOUSE REPORTS: No. 106±1 (Comm. on Small Business).
+SENATE REPORTS: No. 106±6 accompanying S. 364 (Comm. on Small Business).CONGRESSIONAL RECORD, Vol. 145 (1999):
+Feb. 2, considered and passed House.Mar. 22, considered and passed Senate, amended, in lieu ofS. 364.Mar. 23, House concurred in Senate amendment.
+ﬁ``SEC. 101. SHORT TITLE.
+``This Act may be cited as the `Small Business Investment
+Act of 1958'.''.
+Approved April 5, 1999.

@@ -1,0 +1,71 @@
+RESEA RCH ARTICL E
+Systematic Influence ofPerceived Grasp
+Shape onSpeech Production
+Lari Vainio1*,Aleksi Rantala1,Mikko Tiainen1,Kaisa Tiippana1,Naeem Komeilipoor1,
+Martti Vainio1,2
+1Institute ofBehavio uralSciences, Division ofCognitive andNeuropsy chology, University ofHelsink i,
+Helsink i,Finland, 2Institute ofBehaviou ralSciences, Phone ticsandSpeech Synthesis Research Group,
+University ofHelsinki, Helsink i,Finland
+*lari.vainio@ helsinki.fi
+Abstract
+Previous research hasshown thatprecision andpower gripperformance isconsistently
+influenced bysimultaneous articulation. Forexample, power gripresponses areperformed
+relatively fastwith theopen-back vowel [a],whereas precision gripresponses areperformed
+relatively fastwith theclose-front vowel [i].Inthepresent study, theparticipants were pre-
+sented with apicture ofahand shaped totheprecision orpower grip. They were required to
+pronounce speech sounds according tothefront/above perspective ofthehand. The results
+showed thatnotonly thegripperformance isaffected bysimultaneously pronouncing the
+speech sound butalso theproduction ofspeech sound canbeaffected byviewing animage
+ofagrip. The precision gripstimulus triggered relatively rapid production ofthefront-close
+vowel [i].Incontrast, theeffect related tothepower gripstimulus was mostly linked tothe
+vertical dimension ofthepronounced vowel since thisstimulus triggered relatively rapid pro-
+duction oftheback-open vowel [a]andback-mid-open vowel [o]while production ofthe
+back-close vowel [u]was notinfluenced byit.The factthatproduction ofthedorsal conso-
+nant [k]orcoronal consonant [t]were notinfluenced bythese stimuli suggests thattheeffect
+was notassociated with arelative front-back tongue shape ofthearticulation intheabsence
+ofchanges inanyvertical articulatory components. These findings provide evidence foran
+intimate interaction between certain articulatory gestures andgriptypes, suggesting thatan
+overlapping visuomotor network operates forplanning articulatory gestures andgrasp
+actions.
+Introduction
+The present study uses behavioural techniques toinvestigate interaction between processes
+that plan articulatory gestures and hand movements. Given that body parts aresomatotopi-
+cally represented intheprimary motor cortex [1],atthefirst glance, thisresearch topic might
+appear toberather surprising. However, itisalso known that themotor representations ofone
+body part canbeinvolved inplanning and executing actions with another body part. Inpartic-
+ular, thishasbeen shown tobethecase inrelation tohand and mouth actions [2,3]. Forexam-
+ple,magnetoencephalography (MEG) evidence have shown increased activation inthehand
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 1/18a1111111111
+a1111111111
+a1111111111
+a1111111111
+a1111111111
+OPEN ACCESS
+Citation: Vainio L,Rantala A,Tiainen M,Tiippana
+K,Komeilipoor N,Vainio M(2017) Systemat ic
+Influence ofPerceived Grasp Shape onSpeech
+Productio n.PLoS ONE12(1): e0170221.
+doi:10.137 1/journal.pone .0170221
+Editor: Niels O.Schiller, Leiden University,
+NETHERLA NDS
+Received: June 3,2016
+Accepted: January 1,2017
+Published: January 19,2017
+Copyright: ©2017 Vainio etal.Thisisanopen
+access article distributed under theterms ofthe
+Creative Commons Attribution License, which
+permits unrestricte duse,distribu tion,and
+reproduction inanymedium, provided theoriginal
+author andsource arecredited.
+Data Availabilit yStatement: Allrelevant dataare
+within thepaper anditsSupport ingInformation
+files.
+Funding: Theresearch leading tothese results has
+received funding from theAcademy ofFinland
+(http://ww w.aka.fi/fi/a katemia/stn/ )under grant
+agreement numbers 1265610, received byMV.
+Thefunders hadnoroleinstudy design, data
+collection andanalysis ,decision topublish, or
+preparation ofthemanuscript.
+Competing Interests :Theauthors have declared
+thatnocompeting interests exist.

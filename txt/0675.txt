@@ -1,0 +1,667 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 1 / 17
+ 
+ OPEN ACCESS
+Citation: Wall C, McMeekin P, Hetherington 
+V, Morris R, Vitorio R, Walker R, et al. (2026) 
+Retraining gait in Parkinson's Disease via a 
+personalised app: A study protocol. PLoS One 
+21(4): e0346508. https://doi.org/10.1371/
+journal.pone.0346508
+Editor: Anne E. Martin, Pennsylvania State 
+University Main Campus: The Pennsylvania 
+State University - University Park Campus, 
+UNITED STATES OF AMERICA
+Received:  May 6, 2025
+Accepted:  March 17, 2026
+Published: April 15, 2026
+Copyright:  © 2026 Wall et al . This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : n/a.
+Funding: This research is co-funded by 
+(i) a grant from the National Institute of 
+Health Research (NIHR) Applied Research 
+Collaboration (ARC) North East and North STUDY PROTOCOL
+Retraining gait in Parkinson’s Disease via a 
+personalised app: A study protocol
+Conor Wall1, Peter McMeekin2, Victoria Hetherington3, Rosie Morris4, Rodrigo Vitorio4, 
+Richard Walker5, Alan Godfrey1*
+1 School of Computer Science, Northumbria University, Newcastle upon Tyne, United Kingdom, 2 School 
+of Healthcare and Nursing Sciences, Northumbria University, Newcastle Upon Tyne, United Kingdom, 
+3 Cumbria Northumberland Tyne and Wear NHS Foundation Trust, Newcastle upon Tyne, United 
+Kingdom, 4 School of Sport, Exercise and Rehabilitation, Northumbria University, Newcastle upon Tyne, 
+United Kingdom, 5 Northumbria Healthcare NHS Foundation Trust, North Shields, United Kingdom 
+* alan.godfrey@northumbria.ac.uk
+Abstract 
+Parkinson’s disease (PD) is a progressive neurological disorder that often leads to 
+gait impairments and an increased risk of falls, negatively impacting quality of life. 
+Inertial-based wearables have extended gait evaluation beyond clinical settings, 
+but their technical integration and general accessibility hinder widespread adoption. 
+Smartphones, equipped with inertial sensors, present a scalable approach for gait 
+assessment and retraining/rehabilitation. Auditory cueing, specifically music, has 
+shown promise to retrain gait, yet its use and uptake is often limited by a lack of per -
+sonalisation. This paper outlines an exploratory and experimental protocol to evaluate 
+CuePD, a smartphone application/app that delivers near real-time gait assessment 
+and personalised auditory cues (including music) for gait retraining in people with 
+PD (PwPD). The protocol characterises beneficial and non-beneficial responses to 
+different cueing strategies and presents separate analysis for the technical validation 
+and gait response outcomes to reduce interpretive ambiguity between measurement 
+performance and behavioural effects. Specifically, the protocol presents: 1) validation 
+of CuePD’s spatio-temporal gait characteristics in a controlled laboratory setting; 2) 
+process to understand the usefulness of various auditory cues (metronome beats, 
+instrumental music, and vocal music) to improve gait stability (i.e., increase gait 
+speed and stride length while reducing gait variability); 3) evaluation of acceptance 
+and preference of PwPD for personalised music cues; and 4) relationship between 
+PwPD's musicality and their ability to adhere to auditory cues. Findings from the 
+study will inform the suitability of gait retraining via smartphone-based app technol -
+ogy, personalised to the individual. Personalisation (gait characteristics and music) 
+may potentially encourage long-term engagement for gait retraining which could 
+lead to reduce falls and improved quality of life for PwPD. By explicitly accounting 
+for individual variability, this protocol aims to clarify for whom and under what condi -
+tions auditory cueing is appropriate. Future work should systematically evaluate this 
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 2 / 17approach as responses to auditory and/or music-based cueing in PwPD are hetero -
+geneous with possible neutral or adverse effects, e.g., cognitive overload or exacer -
+bation of freezing. This trial is registered at ClinicalTrials.gov ( NCT06941779 ).
+Introduction
+People with a neurological disorder have a heightened fall risk [ 1] which can increase 
+morbidity and mortality rates [ 2]. Increased fall risk often equates to a decline in 
+an individual's confidence to perform routine everyday tasks, which increases the 
+likelihood of future falls, perpetuating a cycle of apprehension and susceptibility 
+[3,4]. That leads to many individuals struggling to actively participate in communi -
+ties, diminishing their quality of life [ 5,6]. Parkinson's disease (PD) is a progressive 
+neurological disorder and has the fastest-growing incidence rate, with prevalence 
+projected to double over the next 30 years, with 10 million people with PD (PwPD) 
+living worldwide [ 7,8]. PD adversely impacts mobility and increases fall risk through 
+gait disturbances, with increased stride-to-stride variability being directly related to 
+an increased fall rate [ 9]. Over 60% of PwPD encounter at least one fall annually, of 
+which 39% report recurrent falls, varying from 4.7 to 67.6 falls/person/year, with an 
+average of 20.8 falls overall [ 10]. To reduce fall risk, rehabilitation is administered 
+through walking/gait retraining stemming from a gait assessment in a laboratory/lab 
+or clinic [ 11,12].
+Traditional gait assessment to inform retraining stems from a visual analysis of 
+an individual's overall gait pattern, where tacit expertise can help to identify subtle 
+gait disturbances [ 13]. However, visual observation alone is subjective and creates 
+inconsistencies between assessors [ 14] as well as within and across assessments 
+[15]. Although lab-based technologies (e.g., instrumented walkways) enable higher- 
+resolution data capture to provide more objective insights [ 16,17], they are expensive 
+and limited to bespoke settings which prohibits widespread use [ 18]. Accordingly, 
+delivery of care and related services to those with increased fall risk is restricted [ 19]. 
+There is a need to decentralise care by adopting pervasive and scalable technologies 
+for assessment and retraining where wearable inertial measurement units (IMUs) 
+have been suggested [ 20,21] as they have demonstrated effectiveness in quanti -
+fying gait characteristics [ 22–27]. Regardless, wearable IMU systems may still be 
+described as expensive and technically cumbersome, limiting widespread availability 
+[28]. To enable cost-effective and widespread use, contemporary smartphones (rou -
+tinely equipped with inertial sensors) are a scalable and practical alternative [ 29,30].
+Although smartphones may be equipped with inertial sensors, they also host a 
+plethora of other technologies which could be harnessed within a gait retraining 
+paradigm. For example, smartphones are readily equipped with wireless commu -
+nication capabilities, cameras, high-resolution displays, and speakers. The latter is 
+key to deliver retraining via auditory cueing, an effective method for achieving signif -
+icant gait improvements [ 31,32], compared to alternatives such as treadmill therapy 
+[33–36]. Auditory cueing typically utilises the rhythmic beat of a metronome to assist Cumbria (NENC), and (ii) by the Faculty of 
+Environment and Engineering at Northumbria 
+University. The funders had no role in study 
+design, data collection and analysis, decision to 
+publish, or preparation of the manuscript.
+Competing interests: The authors have 
+declared that no competing interests exist.
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 3 / 17individuals in maintaining a steady walking pace [ 37]. Nevertheless, users often find metronomes to be monotonous and 
+tedious, leading to a lack of long-term engagement [ 38–40]. Alternatively, music cueing offers a more engaging experi -
+ence, while also exhibiting a positive influence on gait within PwPD [ 41–43]. However, the routine uptake of music cueing 
+can be limited by a lack of personalisation, where an individual’s condition and music preferences are not considered, 
+potentially leading to suboptimal engagement and efficacy [ 44]. Therefore, the development of personalised cueing in 
+PwPD to better retrain gait via a scalable smartphone-based gait assessment is necessary to help reduce fall risk [ 45–47].
+This protocol outlines the methodology for examining CuePD, a smartphone application/app that provides near real-
+time gait assessment to deliver personalised auditory cues for gait retraining in PwPD. It primarily focuses on determining 
+gait improvements from increases in stride length, gait speed, cadence and reductions in gait variability. Secondly, it will 
+determine the validity of the app’s robustness in PwPD, measuring clinically relevant gait characteristics including mean, 
+variability, and asymmetry across temporal, spatial, and spatiotemporal characteristics. Equally, this protocol also aims 
+to assess usability and relationship between a PwPD musicality, i.e., their knowledge, training, and interest in music, and 
+their ability to adhere to auditory cues.
+Therefore, the primary objectives of this protocol are to (i) validate gait characteristics from CuePD and (ii) evaluate the 
+effects of personalised auditory cues (metronome beats, instrumental music, and vocal music) to retrain and improve gait 
+in a lab, i.e., increase gait speed, cadence and stride length while reducing gait variability. Our secondary objectives are 
+to assess recruited PwPD and their (a) acceptance and preference of personalised music cues compared to traditional 
+metronome cueing while (b) understanding their ability to adhere to cues due to their musicality.
+Materials and methods
+Study design
+This is a crossover interventional design study conducted in a controlled gait laboratory setting. It aims to assess and val -
+idate participants’ responses to different auditory cues, such as metronome beats, instrumental music, and vocal music, 
+while walking under controlled conditions. The lab environment allows for precise measurements of gait characteristics, 
+providing detailed insights into the use of personalised auditory cues in regulating the gait of PwPD. As this is a study 
+protocol, no data have been included, and it conforms to PLOS data policy.
+Ethical approval
+An ethics application (Ref: 3231) was submitted to Northumbria University research internal ethics committee and 
+approved (06-03-2023). The study received NHS research ethics committee approval (REC, Ref: 24/PR/0684) via the 
+Integrated Research Application System (IRAS, Ref: 327241) and a Health Research Authority (HRA) letter of approval, 
+25 July 2024. The authors confirm that all ongoing and related trials for this intervention are/will be registered. This trial 
+was listed on the ClinicalTrials.gov registry with study ID NCT06941779 on 24 April 2025. The trial team was unaware 
+of the requirement to register prior to participant recruitment and completed registration as soon as this oversight was 
+recognised.
+Participants
+Sixty (60) PwPD will be recruited for this study, with no specific criteria for recruitment regarding gender or sex.
+Recruitment
+Participants will be recruited through the Dementias & Neurodegenerative Diseases Research Network (DeNDRoN) 
+Research Case Register, which includes PwPD with confirmed diagnoses interested in local research. Additionally, 
+participants may be identified through the movement disorders clinics within Northumbria Healthcare NHS Foundation 
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 4 / 17Trust. Interested participants will be provided with a REC approved Participant Information Sheet. Recruitment opened in 
+September 2024 and will terminate in December 2025 where results are expected in February 2026. Before participating 
+in the study, written, informed consent will be obtained from all participants. Table 1  outlines the inclusion and exclusion 
+criteria for the study. No hearing inclusion criterion (e.g., whisper test) is included because the intervention (CuePD) 
+delivers adjustable-volume rhythmic cues via headphones/speakers, enabling participants with mild hearing impairment to 
+perceive and respond to the beat. Excluding such individuals would unnecessarily limit recruitment and reduce generalis -
+ability, while the ability to perceive speech at 2 m is not directly relevant to rhythm entrainment for gait training.
+Equipment
+The equipment used in this study includes a (i) smartphone with the CuePD app installed, (ii) reference IMU wearable, 
+(iii) a pair of wireless headphones and (iv) a belt attachment with phone holder. The placement and orientation of these 
+devices are illustrated in Fig 1 .
+Reference standard. The reference for this study is Opal ( https://clario.com/solutions/precision-motion-for-
+research/ ) which interfaces with Mobility Lab, a validated commercially available system that enables comprehensive 
+gait assessment [ 22]. It allows for the wireless synchronisation of up to six IMUs (Opal V1), which incorporate tri-axial 
+accelerometers (range:  ±  16g and  ±  200g), gyroscopes (range:  ±  2000°/s), and magnetometers (range:  ±  8 Gauss). 
+During each walking task, a single Opal IMU (26g, 50 × 40 × 14 mm), sampling data at 128 Hertz/Hz, will be attached to the 
+talus joint of each foot of the participant. Reference standard data will be used to validate CuePD’s temporal, spatial, and 
+spatiotemporal gait characteristics (inc. asymmetry and variation) in PwPD to ensure primary outcomes are robust.
+Smartphone and CuePD. CuePD will be installed on an Apple iPhone XS (177g, 143.6 × 70.9 × 7.7 mm), which has 
+embedded tri-axial accelerometer and gyroscope inertial sensors, sampling data at ±8 g and 100 Hz. The smartphone will 
+be securely attached to the participants’ lower back at the 5th lumbar vertebra (L5) using a belt strap and phone holder. 
+The app, built in React Native with JavaScript, uses the API ‘react-native-sensors’ to capture tri-axial accelerometer data 
+at a frequency of 100 Hz, providing high-resolution motion data. It includes a countdown for data recording, initiated by 
+a user prompt, and after each one-minute session, it transmits the data to a Python server on Azure through a RESTful 
+API using HTTP POST requests. This server, deployed on an Azure virtual machine running Ubuntu 20.04, utilises Flask 
+to handle incoming requests and process the gait characteristics using NumPy [ 48], SciPy [ 49], and PyWavelets [ 50] 
+libraries for signal processing. The processed data is stored in a PostgreSQL database hosted on Azure, ensuring reliable 
+data management and retrieval. The server then sends the calculated gait characteristics back to the phone through the 
+same RESTful API.
+All audio files for each cueing mechanism are stored as. MP3 files and hosted on Azure Blob Storage, ensuring scal -
+ability and durability. When the user initiates cueing on the app, the server retrieves the audio files and estimates the beat 
+Table 1 . Study inclusion and exclusion criteria.
+Inclusion criteria Exclusion criteria
+• Aged ≥50 years
+• Able to walk unaided.
+• Diagnosis of idiopathic PD, as defined by the UK Brain Bank criteria.
+•  Score ≥21/30 on Montreal Cognitive Assessment (MoCA) which is used 
+to classify non-demented PD (PD dementia is < 21/30).• Non-English speakers
+•  History of stroke, traumatic brain injury or other neurological disorders 
+(other than PD)
+•  Acute lower back or lower extremity pain, peripheral neuropathy, and 
+musculoskeletal disorders that would affect tasks.
+•  Unstable medical condition including cardio-vascular instability in the 
+past 6 months
+•  Unable to comply with the testing protocol or currently participating in 
+another interfering research project
+https://doi.org/10.1371/journal.pone.0346508.t001
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 5 / 17per minute (BPM) of the audio file using Librosa, an audio signal analysis library in Python [ 51]. The server then adjusts 
+the tempo of the audio using the FFmpeg Python library, which provides a reliable time-stretching algorithm [ 52]. This 
+adjustment aligns the music's beats-per-minute with the user's steps-per-minute (SPM) plus an additional 10%, which has 
+been found effective in promoting longer strides, increasing gait speed, and reducing variability [ 53–59]. The processed 
+audio file is then re-encoded as. MP3, saved back to the Azure Blob Storage and then sent to CuePD for playback. All 
+participants will wear headphones, cleaned between participants, and comfortably placed on their head over their ears to 
+listen to cueing modalities. For more details on CuePD, read here [ 60–62].
+Data collection
+All testing will be conducted at the Clinical Gait Laboratory, Coach Lane Campus, Northumbria University, Newcastle 
+upon Tyne. Fig 2  outlines the SPIRIT schedule of enrolment, interventions and assessments. Upon attending the gait lab 
+Fig 1 . Equipment Configuration for the Study.  This figure displays the setup of the smartphone device with CuePD installed, reference IMU wear -
+ables, a pair of wireless headphones, a belt, and a phone holder as used in the experiments.
+https://doi.org/10.1371/journal.pone.0346508.g001
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 6 / 17
+Fig 2 . SPIRIT schedule of enrolment, interventions, and assessments.  *Order of cued walks are allocated at enrolment.
+https://doi.org/10.1371/journal.pone.0346508.g002
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 7 / 17informed written consent procedures will be undertaken, and then participants will be required to answer questionnaires 
+as follows (with i to vii pre and viii to ix post-gait tasks):
+(i) Montreal Cognitive Assessment (MoCA) : Administered as a screening tool to exclude those with cognitive impair -
+ment with <21 being a cut-off point for PwPD. The MoCA will be used as a standardised neuropsychological test 
+acknowledged as a valid and efficient tool for the rapid screening of global cognitive dysfunction [ 63]. It is used to 
+examine diverse cognitive domains including attention and concentration, executive functions, memory, language, 
+visuo-constructional skills, conceptual thinking, calculations, and orientation.
+(ii) Participant Demographics:  (a) Height and weight, (b) age, (c) ethnicity, (d) duration of PD diagnosis.
+(iii) Education level : (a) pre/post-high school, (b) college or (c) university
+(iv) Physical activity levels : To concisely capture physical activity across a range of habitual tasks, two questionnaires 
+will be used: (i) a physical activity questionnaire for the elderly with a reference period of 1-year was used to under -
+stand functional household (e.g., cleaning) and community-based activities (e.g., shopping [ 64]), and (ii) the Interna -
+tional Physical Activity Questionnaire Short Form (IPAQ-SF), to assess the types of intensity of physical activity and 
+sitting time to estimate total physical activity in MET-min/week and time spent sitting [ 65].
+(v) Falls history : Falls incidence, cause, location and consequences in the previous 12-months will be assessed by a 
+questionnaire based on recommendations [ 66,67], that leads with the question “In the past year, have you had any 
+fall including a slip or trip in which you lost your balance and landed on the floor or ground or lower level?” [ 68].
+(vi) Falls Efficacy Scale – International Version (FES-I) : Used to measure fear of falling in the PwPD [ 68]. This short, 
+validated measure will assess fear of falling during both basic and demanding activities (physical and social) using a 
+scale from 1 (Not at all concerned) to 4 (Very concerned) across 16 scenarios.
+(vii) MDS-Unified Parkinson's Disease Rating Scale (MDS-UPDRS) : Commonly employed to evaluate both motor and 
+non-motor symptoms associated with PD [ 69]. This scale consists of four main sections, each targeting a specific 
+area of evaluation. The first part examines non-motor experiences that occur during daily living, while the second 
+part assesses motor experiences during daily living. The third part evaluates motor examination, while the fourth part 
+focuses on assessing complications related to therapy. To determine the severity of the symptoms, the UPDRS is 
+scored based on a total of 195 points, where higher scores suggest increasing levels of disability.
+After completion of all walks, participants will complete:
+(viii) Goldsmiths Musical Sophistication Index (Gold-MSI) : A 39-item (scored from 1 to 7) self-report designed to 
+assess musicality across five subscales: active engagement (AE), perceptual abilities (PA), musical training (MT), 
+singing abilities (SA), and emotional response (ER) to music [ 70]. This tool evaluates and provides the detailed 
+extent and nature of musical experiences and skills, but also provides a broader score on musicality, General Music 
+Sophistication (GMS), ranging from 32 to 126. For this study, the scale will be used to assess if there was a relation -
+ship between an individual’s general music sophistication and their adherence to the beat of the music cues. Further -
+more, the relationship between an individual’s subscale results and beat adherence will also be assessed.
+(ix) System Usability Scale (SUS):  This will evaluate perceptions of the app’s usability, complexity, and overall sat -
+isfaction [ 71]. The SUS produces a composite score that ranges from 0 to 100, calculated by first adjusting the 
+responses from a set of ten questions. For odd-numbered questions, the process involves subtracting one from each 
+score, whereas for even-numbered questions, the score is subtracted from five, resulting in adjusted values that fall 
+between 0 and 4. These adjusted values are subsequently summed together, and the total is multiplied by 2.5 to 
+derive the final SUS score, with higher scores reflecting superior usability.
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 8 / 17(x) Cueing preference:  Lastly, participants are asked a question to determine preferred cueing modality, “Which cueing 
+do you prefer, was it metronome, instrumental music or vocal music?”
+Walking/gait tasks. Participants will choose from a selection of music tracks that span genres including pop, rock, 
+R&B, and country. All walks will be 1-minute in duration in a continuous 25m loop, including two 8.5m straight segments 
+and two 4m turns, Fig 3 . Walk #1 will be at the participant’s natural walking pace to calculate a baseline cadence, i.e., a 
+walk with no cueing (NC). Walks #2, #4, and #6 will be cued, with external auditory stimuli (BPM set at +10% of baseline 
+cadence) which are metronome (Me), instrumental music (IM), and vocal music (VM). Participants will be assigned to 
+one of three counterbalanced cue sequences for Walks #2, #4, and #6. For example, the first participant enrolled to the 
+study follows Sequence 1, the second follows Sequence 2, the third follows Sequence 3, and the fourth cycles back to 
+Sequence 1, etc.
+Following Walks #2 and #4, a two-part washout (WO1 and WO2) will be implemented to minimise any potential 
+carryover effects from the previous auditory cue. Part 1 (of WO1 and WO2) will involve participants sitting and counting 
+backwards in their heads from 30 to 0 in increments of 1 to disengage any psychological responses triggered by the 
+cueing modality [ 72]. Part 2 (of WO1 and WO2) will consist of a 1-minute walk at the participant’s natural pace, to further 
+reset their gait but also to assess whether any carryover effect remains before the next cue begins. This approach 
+ensures each cue’s effects are evaluated independently of preceding sequences:
+• Sequence 1–20 participants: NC, Me, WO1, IM, WO2, and VM.
+• Sequence 2–20 participants: NC, IM, WO1, VM, WO2, and Me.
+• Sequence 3–20 participants: NC, VM, WO1, Me, WO2, and IM.
+Accordingly, the complete sequence consists of ( Fig 4 ):
+(i) Baseline walk (walk #1):
+a. The participant navigates a 25m flat surface loop at a natural/self-selected pace for 1-minute. Baseline cadence is 
+determined.
+(ii) Cued walks (walks #2, #4, and #6 cue sequence varies by participant, as above)
+b. Walk #2:
+Fig 3 . 25m walking loop consisting of two straight and two curve sections.
+https://doi.org/10.1371/journal.pone.0346508.g003
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 9 / 17i The participant navigates the same 25m loop while allocated to a sequence (above) set at +10% of their baseline 
+cadence (walk #1).
+ii Instructions to the participant: Walk to the beat of the cue.
+iii WO1 (Part 1: sitting and counting backwards followed by Part 2: 1-minute walk at self-selected pace)
+c. Walk #4:
+iv The participant navigates the same 25m loop while allocated to a sequence (above) set at +10% of the baseline 
+cadence.
+v Instructions to the participant: Walk to the beat of the cue.
+vi WO2 (Part 1: sitting and counting backwards followed by Part 2: 1-minute walk at self-selected pace)
+d. Walk #6:
+vii The participant navigates the same 25m loop while allocated to a sequence (above) set at +10% of baseline cadence.
+viii Instructions to the participant: Walk to the beat of the cue.
+Outcome measures
+Validation of gait characteristics. This assesses the validity of CuePD to quantify PwPD gait characteristics against 
+an established gold/reference-standard wearable (Opal). Gait characteristics include the mean, variability and asymmetry 
+Fig 4 . A diagrammatic representation of the study sequence.
+https://doi.org/10.1371/journal.pone.0346508.g004
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 10 / 17of temporal, spatial, and spatiotemporal characteristics (i.e., step time, stride time, stance time, swing time, stride length). 
+Establishing the validity of CuePD in measuring gait characteristics is essential to accurately detect changes before and 
+after cueing and to precisely tailor the administered cues to each individual’s physiological condition.
+Impact of cueing. This examines the ability of different personalised auditory cues to modify/retrain gait in PwPD. By 
+comparing the effects of metronome beats, instrumental music, and vocal music on gait speed, stride-time variability, and 
+stride length, this outcome seeks to identify which auditory cues most effectively enhance gait stability and performance. 
+Coefficient of variance of stride–time (CVstride–time) will be calculated as the standardised measure of the dispersion of 
+stride times. This provides a more reliable measure of stride-time variability and has shown to be a significant indicator 
+of gait instability and an independent predictor of fall risk among older adults and PwPD, underscoring its importance in 
+clinical and rehabilitative settings [ 73]. Measuring changes in gait will be key to assessing CuePD as a gait retraining tool.
+Acceptance and preference. This focuses on understanding how PwPD accept and prefer personalised music cues 
+over metronome cues for gait retraining. It involves gathering subjective feedback on the likeability, engagement, and 
+perceived effectiveness of the music cues, especially in contrast with the metronome cues. Preference of musical cues 
+will influence long-term adherence to a cueing intervention. This also includes investigating which cue is found to be the 
+easiest to adhere to, as well as the results from the SUS questionnaire.
+Adherence to cues and musicality. Adherence will be treated both as a continuous variable (percentage change 
+in cadence from baseline) and as a binary variable for group comparisons. The primary binary adherence definition is: 
+adherent = ≥5% increase in cadence from baseline; non-adherent = < 5%. Mann–Whitney U tests will compare Gold-MSI 
+between adherent and non-adherent participants. Participants with missing baseline or intervention-based cadence (e.g., 
+wishing to withdraw or technology failure) will be excluded from binary adherence analyses and numbers excluded will be 
+reported.
+Sample size. Sample size calculations were based on detecting changes in gait speed using a within-subject design. 
+Assuming a standardised response mean (SRM) of 0.5 (moderate effect size) for gait speed, a two-sided significance 
+level ( α) of 0.01, and 90% power, approximately 54 participants would be required to detect a statistically significant 
+change in gait speed for a single comparison (e.g., cued vs. non-cued walking). When accounting for the three cueing 
+conditions and the associated adjustment for multiple (three) comparisons, we applied a Bonferroni correction resulting 
+in an adjusted alpha of α (0.01/3 = 0.0033). That requirement increases sample size to approx. 55 participants. However, 
+to allow for an anticipated attrition rate of up to 10%, we plan to recruit 60 participants in total. This sample size ensures 
+adequate power to detect moderate cueing effects on gait speed, accommodates potential dropouts, and provides 
+balanced representation across randomisation sequences.
+Justification Summary. A total sample size of 60 PwPD ensures robust and reliable results for both detecting 
+significant changes in gait parameters and assessing the reliability of gait measurements across different auditory cues 
+when compared to the reference standard.
+Statistical analysis
+For the first primary objective, all gait characteristics derived from CuePD and reference will be compared using ICC2,1 
+(absolute agreement), a two-way random-effects model for single measures that evaluate the absolute agreement 
+between raters. The level of agreement will be interpreted as: < 0.5 shows poor agreement, 0.5–0.75 moderate, 0.75–0.9 
+good and 0.9–1.0 excellent. PCC’s will be calculated to measure the linear correlation between the two sets of results. 
+Correlation coefficients will be interpreted as follows: zero (0), weak (±0.1 to ±0.3), moderate (±0.4 to ±0.6), strong (±0.7 
+to ±0.9), and excellent/perfect (+1 or −1).
+The median, mean, standard deviation (SD), minimum/min, maximum/max, and standardised response mean (SRM) 
+of cadence, stride length, gait speed and CVstride-time will be calculated. These descriptive statistics will provide context for 
+interpreting changes and help to clarify the magnitude and consistency of cueing effects. SRM allows for assessment of 
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 11 / 17responsiveness and comparison of results to other studies. The SRM will be interpreted as: > 0.8 large positive response, 
+0.5–0.8 moderate responsiveness, and <0.5 low responsiveness where positive values imply an improvement for 
+cadence, gait speed and stride length but negative is an improvement for CVstride-time, i.e., reduces variability.
+To evaluate the cueing modality adherence, the percentage change in cadence from the baseline walk to each cueing 
+modality will be calculated for each participant. The most effective cueing modality will be identified as the one producing 
+a change closest to 10%.
+Model assumptions will be formally checked, where residual normality and normality of gait characteristics within each 
+cue condition will be assessed using the Shapiro-Wilk test, and sphericity with Mauchly’s test. The Greenhouse-Geisser 
+correction will be applied if sphericity is violated.
+A two-way mixed ANOVA will be used to assesses the effects of cueing modality and walk order on outcomes, i.e., 
+cadence, gait speed, stride length, and CVstride-time. Comparable to the referenced PD study, cueing modality will be modelled 
+as a within-subject factor, while walk order as a between-subject factor to account for potential sequence effects. For each 
+outcome, within-participant changes from baseline will be calculated using cue-specific difference scores. To account for dif -
+ferences in scale and statistical distribution among the outcomes, change scores will be computed using Equations (30) -(31):
+• Percentage change of gait speed and stride length from baseline, calculated as:
+ %∆=Cue Value–Baseline Value
+Baseline Value×100 (30)
+• In contrast, CVstride–time , a dimensionless ratio-based variable that may have a skewed distribution, change will be com -
+puted using the natural log-ratio of cue value to baseline:
+ ∆log= log(
+Cue Value+ ∈)
+–log(
+Baseline Value+ ∈)
+ (31)
+where 𝜖 is a small constant to avoid the logarithm of zero. This transformation was chosen as CVstride–time  is a 
+ ratio-based measure that can be highly skewed and exhibit unequal variances across conditions. Applying the log trans -
+formation to change scores helps to normalise the distribution and stabilise the variance, thereby supporting more reliable 
+statistical comparisons of cueing effects on CVstride–time  in this within-subjects design. Post-hoc comparisons between 
+cueing modalities will be conducted using paired t-tests, with Bonferroni correction applied to account for multiple compar -
+isons. Effect sizes will be reported using Cohen’s d.
+If assumptions for normality are not met, a Friedman test will be used to assess within-subject differences across 
+cueing conditions. Post-hoc Wilcoxon signed-rank tests, with Bonferroni correction, will be conducted only if the Friedman 
+test is statistically significant. For between-subject effects (e.g., walk order), where normality assumptions are violated, the 
+Kruskal–Wallis test will be used to assess group-level differences between walk-order groups. Interaction effects between 
+cueing and walk order will be explored non-parametrically by conducting separate Friedman tests within each walk order 
+group. Effect sizes for non-parametric tests will be calculated using the rank-biserial correlation coefficient, r = Z/√
+N, pro-
+viding a measure of the magnitude of the effects observed.
+For the three primary comparisons, we will control the familywise error rate using a Bonferroni adjustment. Given three 
+cueing modalities, statistical significance ( p) will be evaluated at a two-sided α = 0.01/3 = 0.0033. Effect sizes (i.e., SRM) 
+and 95% confidence intervals will also be reported. Secondary and exploratory analyses (e.g., comparing cueing modal -
+ities to one another, examining washout effects, assessing stride-to-stride variability) will not be subject to multiplicity 
+correction. For these analyses, a two-sided p-value of 0.05 will be considered statistically significant across all parametric 
+and nonparametric tests.
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 12 / 17To assess whether the first cue produced short-term residual effects, we will calculate changes in gait outcomes from 
+baseline to each cued walk and from each cued walk to its subsequent washout walk (WO1 and WO2). For each cue 
+exposure, a carryover score will be calculated as the difference between the change induced by the cue and the change 
+observed during the corresponding washout period, reflecting retained cue effects. The approach enables an evaluation 
+of carryover effects after each cued walk separately, thereby capturing any cumulative or progressive retention of cueing 
+effects. Group differences based on initial cue type (i.e., counterbalanced sequence) will be evaluated using one-way 
+ANOVA or the Kruskal–Wallis test, depending on normality assumptions [ 74–80].
+To evaluate the relationship between musical sophistication and response to cueing, two sets of analyses will be con -
+ducted using Gold-MSI subscale scores. Assumption checks, including the Shapiro-Wilk test and Q-Q plot inspections, 
+will be used to assess the distribution of change scores prior to both analyses. First, the association between Gold-MSI 
+scores and cue adherence (defined as the absolute deviation from a + 10% target increase in cadence) will be assessed 
+using Spearman’s rank correlation coefficient, with Bonferroni correction for multiple comparisons across subscales. Sec -
+ond, associations between Gold-MSI scores and gait outcome improvements (percentage change in gait speed and stride 
+length, and log-ratio change in CVstride–time ) will also be tested using Spearman’s correlation, with Bonferroni correction.
+Data management and availability
+The study adheres to the General Data Protection Regulation (GDPR) and the Data Protection Act 2018, which mandate that 
+data be de-identified as soon as reasonably possible. All data collected in this study will be anonymised, with each participant 
+assigned a unique study code. Personal information will be securely stored in locked filing cabinets at the principal investiga -
+tors (AG) office at Northumbria University and will only be accessible to the research staff directly involved in the study. Data 
+will be entered into an electronic database using the unique study codes and securely stored on a password-protected com -
+puter. Any significant protocol changes during the study will be reported to the trial registry. The de-identified participant data 
+that support the findings of this study will be available from the Northumbria University Research Ethics Committee. Access 
+requires approval from the Committee and a signed data-sharing agreement. Requests should be sent to the corresponding 
+author, AG (alan.godfrey@northumbria.ac.uk), who will coordinate requests with the Committee.. The findings will be shared 
+through academic outputs, including national and international conferences and publications.
+Discussion
+The protocol outlined for the validation and exploration of CuePD, a proposed approach to scale assessment and retrain -
+ing in gait rehabilitation for PwPD. It adopts a novel approach by integrating personalised auditory cues through pervasive 
+smartphone technology. This method diverges significantly from traditional rehabilitation strategies by emphasising a 
+user-centric approach to enhance engagement and encourage long-term use in PwPD.
+Clinical validation
+Previous CuePD studies have established validity within non-clinical cohorts [ 61,62] but this protocol aims to establish the 
+validity of temporal, spatial, and spatiotemporal gait characteristics in PwPD compared to an established gold/  
+reference-standard wearable. Establishing robust validity is essential to ensure reliable measurements, which are criti -
+cal for the effective administration of targeted and personalised cueing interventions that often lead to more significant 
+improvements in gait [ 81,82].
+Primary objectives: Validity and evaluating the effects of personalised auditory cues on gait
+The impact each personalised auditory cue has on participants’ stride length, gait speed, and CVstride–time  are a signifi -
+cant exploratory interest. These metrics, in particular CVstride–time , where a decrease is known to reduce the risk of fall -
+ing, have indicated variable effects among PwPD in other cueing-related studies, particularly where music cueing is not 
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 13 / 17personalised [ 9,44,73]. The findings from this study will establish a baseline understanding of their (i) validity (from an 
+app and smartphone worn on the lower back) and (ii) whether personalised cues can consistently reduce stride variability 
+across a broader range of participants.
+Observed gait responses will be interpreted in the context of sequence-conditional effects (cue order, exposure, and 
+adaptation over time), and not as definitive evidence of causal superiority of one cueing condition over another. Analyses 
+of gait variability and asymmetry will be interpreted cautiously, as these measures typically exhibit greater dispersion and 
+may be underpowered (as sample size of based on gait speed). Emphasis will be placed on estimating effect sizes and 
+examining consistency of responses across conditions, rather than on formal hypothesis testing.
+Exploratory objectives: preference, usability, and musicality
+Exploratory objectives of the protocol also focus on the user experience and the clinical efficacy of the personalised audi -
+tory cues provided by CuePD. A significant part of this exploration involves understanding the preferences of PwPD for 
+engaging with personalised music cues during routine walking exercises, compared to traditional metronome cues which 
+are often perceived as monotonous and less engaging. This preference for music could play a crucial role in enhancing 
+patient engagement and adherence to the rehabilitation process. Finally, the study explores how well patients’ musicality 
+correlates with their ability to synchronise with the auditory cues. If no relationship is found, this would indicate that the 
+success of music cueing-based interventions does not depend on a patient's inherent musical skills, potentially broaden -
+ing the applicability of such treatments to a wider demographic of PwPD.
+Usability and practical implications
+Usability is a critical aspect of this protocol, as the practical application of CuePD depends on its potential ease of inte -
+gration into daily routines and the overall acceptance of the methods proposed by PwPD. This feedback will be evaluated 
+using the SUS questionnaire, to substantiate that utilising a smartphone-based system to provide gait analysis and reha -
+bilitation could be a more appealing and effective option, presenting it as a viable and accessible alternative to traditional 
+methods.
+Potential limitations and future considerations
+This study will be conducted in a controlled laboratory setting, which allows for precision in measuring gait characteristics. 
+However, the lab environment may not fully replicate real-world conditions, where environmental variables and day-to-day 
+changes in motor symptoms may influence gait. Equally, the short testing duration in the lab does not provide clarity on 
+long-term adherence in daily life. Moreover, although the study will use two sources for recruiting participants, there may 
+be some bias introduced due to the use of the DeNDRoN case register as some participants may be more likely to be 
+already motivated to take part in research, may have higher education or health literacy.
+Future studies will consider validating CuePD in home and/or community-based settings to assess its feasibility and 
+effectiveness outside of the lab. Accordingly, examining CuePD beyond the lab will provide insights to long-term adher -
+ence. Additionally, the study focuses on PwPD who can walk unaided, which may limit the generalisability of the findings 
+to those with more advanced PD and/or those prone to episodes of freezing. Expanding future research to include these 
+populations will be important to ensure CuePD’s broad applicability.
+Conclusion
+The CuePD protocol will provide evidence for the validity and usability of a smartphone based approach to gait rehabilita -
+tion in PwPD. Its primary objectives are to validate and evaluate the effects of personalised auditory cues on gait charac -
+teristics, establishing a rigorous framework for assessing changes in gait speed, stride length, and stride time variability. 
+This study will also validate the accuracy of the CuePD system in assessing detailed gait characteristics. CuePD may 
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 14 / 17offer a potentially more effective, engaging, and accessible alternative to traditional gait rehabilitation methods. This could 
+significantly enhance the quality of life for PwPD, encouraging more consistent and long-term engagement in rehabilitation 
+activities.
+Author contributions
+Conceptualization:  Conor Wall, Alan Godfrey.
+Funding acquisition:  Peter McMeekin, Alan Godfrey.
+Investigation:  Conor Wall, Rosie Morris, Rodrigo Vitorio, Richard Walker, Alan Godfrey.
+Methodology:  Conor Wall, Victoria Hetherington, Rodrigo Vitorio, Richard Walker, Alan Godfrey.
+Project administration:  Alan Godfrey.
+Resources:  Conor Wall, Victoria Hetherington, Rosie Morris, Rodrigo Vitorio, Richard Walker, Alan Godfrey.
+Software:  Conor Wall.
+Supervision:  Peter McMeekin, Richard Walker, Alan Godfrey.
+Writing – original draft:  Conor Wall.
+Writing – review & editing:  Peter McMeekin, Victoria Hetherington, Rosie Morris, Rodrigo Vitorio, Richard Walker, Alan 
+Godfrey.
+References
+ 1. Feigin VL, Nichols E, Alam T, Bannick MS, Beghi E, Blake N, et al. Global, regional, and national burden of neurological disorders, 
+1990–2016: a systematic analysis for the Global Burden of Disease Study 2016. Lancet Neurol. 2019;18:459–80. https://doi.org/10.1016/
+S1474-4422(18)30499-X
+ 2. Vaishya R, Vaish A. Falls in Older Adults are Serious. Indian J Orthop. 2020;54(1):69–74. https://doi.org/10.1007/s43465-019-00037-x  PMID: 
+32257019
+ 3. Landers MR, Oscar S, Sasaoka J, Vaughn K. Balance Confidence and Fear of Falling Avoidance Behavior Are Most Predictive of Falling in Older 
+Adults: Prospective Analysis. Phys Ther. 2016;96(4):433–42. https://doi.org/10.2522/ptj.20150184  PMID: 26294679
+ 4. Landers MR, Jacobson KM, Matsunami NE, McCarl HE, Regis MT, Longhurst JK. A vicious cycle of fear of falling avoidance behavior in Parkin -
+son’s disease: A path analysis. Clin Park Relat Disord. 2021;4:100089. https://doi.org/10.1016/j.prdoa.2021.100089  PMID: 34316667
+ 5. Manini TM. Mobility decline in old age: a time to intervene. Exerc Sport Sci Rev. 2013;41(1):2. https://doi.org/10.1097/JES.0b013e318279fdc5  
+PMID: 23262463
+ 6. Kuopio AM, Marttila RJ, Helenius H, Toivonen M, Rinne UK. The quality of life in Parkinson’s disease. Mov Disord. 2000;15(2):216–23. https://doi.
+org/10.1002/1531-8257(200003)15:2<216::aid-mds1003>3.0.co;2-#  PMID: 10752569
+ 7. Dorsey ER, Elbaz A, Nichols E, Abbasi N, Abd-Allah F, Abdelalim A, et al. Global, regional, and national burden of Parkinson’s disease, 
+1990–2016: a systematic analysis for the Global Burden of Disease Study 2016. Lancet Neurol. 2018;17:939–53. https://doi.org/10.1016/
+S1474-4422(18)30295-3
+ 8. Tolosa E, Garrido A, Scholz SW, Poewe W. Challenges in the diagnosis of Parkinson’s disease. Lancet Neurol. 2021;20(5):385–97. https://doi.
+org/10.1016/S1474-4422(21)00030-2  PMID: 33894193
+ 9. Hausdorff JM, Cudkowicz ME, Firtion R, Wei JY, Goldberger AL. Gait variability and basal ganglia disorders: stride-to-stride variations of gait cycle 
+timing in Parkinson’s disease and Huntington’s disease. Mov Disord. 1998;13(3):428–37. https://doi.org/10.1002/mds.870130310  PMID: 9613733
+ 10. Allen NE, Schwarzel AK, Canning CG. Recurrent falls in Parkinson’s disease: a systematic review. Parkinsons Dis. 2013;2013:906274. https://doi.
+org/10.1155/2013/906274  PMID: 23533953
+ 11. Yitayeh A, Teshome A. The effectiveness of physiotherapy treatment on balance dysfunction and postural instability in persons with Parkinson’s 
+disease: a systematic review and meta-analysis. BMC Sports Sci Med Rehabil. 2016;8:17. https://doi.org/10.1186/s13102-016-0042-0  PMID: 
+27274396
+ 12. Redecker C, Bilsing A, Csoti I, Fogel W, Ebersbach G, Hauptmann B, et al. Physiotherapy in Parkinson’s disease patients: Recommendations for 
+clinical practice. Basal Ganglia. 2014;4(1):35–8. https://doi.org/10.1016/j.baga.2014.03.001
+ 13. Toro B, Nester C, Farren P. A review of observational gait assessment in clinical practice. Physiother Theor Pr. 2003;19(3):137–49. https://doi.
+org/10.1080/09593980307964
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 15 / 17 14. Kawamura CM, de Morais Filho MC, Barreto MM, de Paula Asa SK, Juliano Y, Novo NF. Comparison between visual and three-dimensional gait 
+analysis in patients with spastic diplegic cerebral palsy. Gait Posture. 2007;25(1):18–24. https://doi.org/10.1016/j.gaitpost.2005.12.005  PMID: 
+16431106
+ 15. Brennan P, Silman A. Statistical methods for assessing observer variability in clinical measures. BMJ. 1992;304(6840):1491–4. https://doi.
+org/10.1136/bmj.304.6840.1491  PMID: 1611375
+ 16. Muro-de-la-Herran A, Garcia-Zapirain B, Mendez-Zorrilla A. Gait analysis methods: an overview of wearable and non-wearable systems, highlight -
+ing clinical applications. Sensors (Basel). 2014;14(2):3362–94. https://doi.org/10.3390/s140203362  PMID: 24556672
+ 17. McDonough AL, Batavia M, Chen FC, Kwon S, Ziai J. The validity and reliability of the GAITRite system’s measurements: A preliminary evaluation. 
+Arch Phys Med Rehabil. 2001;82(3):419–25. https://doi.org/10.1053/apmr.2001.19778  PMID: 11245768
+ 18. Salarian A, Russmann H, Vingerhoets FJG, Dehollain C, Blanc Y, Burkhard PR, et al. Gait assessment in Parkinson’s disease: toward an ambula -
+tory system for long-term monitoring. IEEE Trans Biomed Eng. 2004;51(8):1434–43. https://doi.org/10.1109/TBME.2004.827933  PMID: 15311830
+ 19. Read J, Cable S, Löfqvist C, Iwarsson S, Bartl G, Schrag A. Experiences of health services and unmet care needs of people with late-stage Parkin -
+son’s in England: A qualitative study. PLoS One. 2019;14(12):e0226916. https://doi.org/10.1371/journal.pone.0226916  PMID: 31887175
+ 20. Zhou L, Fischer E, Tunca C, Brahms CM, Ersoy C, Granacher U, et al. How We Found Our IMU: Guidelines to IMU Selection and a Comparison of 
+Seven IMUs for Pervasive Healthcare Applications. Sensors (Basel). 2020;20(15):4090. https://doi.org/10.3390/s20154090  PMID: 32707987
+ 21. Celik Y, Stuart S, Woo WL, Godfrey A. Gait analysis in neurological populations: Progression in the use of wearables. Med Eng Phys. 2021;87:9–
+29. https://doi.org/10.1016/j.medengphy.2020.11.005  PMID: 33461679
+ 22. Morris R, Stuart S, McBarron G, Fino PC, Mancini M, Curtze C. Validity of Mobility Lab (version 2) for gait assessment in young adults, older adults 
+and Parkinson’s disease. Physiol Meas. 2019;40(9):095003. https://doi.org/10.1088/1361-6579/ab4023  PMID: 31470423
+ 23. Wang L, Sun Y, Li Q, Liu T, Yi J. Two Shank-Mounted IMUs-Based Gait Analysis and Classification for Neurological Disease Patients. IEEE Robot 
+Autom Lett. 2020;5:1970–6. https://doi.org/10.1109/LRA.2020.2970656
+ 24. Del Din S, Godfrey A, Rochester L. Validation of an Accelerometer to Quantify a Comprehensive Battery of Gait Characteristics in Healthy Older 
+Adults and Parkinson’s Disease: Toward Clinical and at Home Use. IEEE J Biomed Health Inform. 2016;20(3):838–47. https://doi.org/10.1109/
+JBHI.2015.2419317  PMID: 25850097
+ 25. Piriyakulkit S, Hirata Y, Ozawa H. Real-time gait event recognition for wearable assistive device using an IMU on thigh. In: 2017 IEEE International 
+Conference on Cyborg and Bionic Systems (CBS). 2017. p. 314–8.
+ 26. Zhao H, Wang Z, Qiu S, Shen Y, Wang J. IMU-based gait analysis for rehabilitation assessment of patients with gait disorders. In: 2017 4th Interna -
+tional Conference on Systems and Informatics (ICSAI). 2017. p. 622–6.
+ 27. Niswander W, Kontson K. Evaluating the Impact of IMU Sensor Location and Walking Task on Accuracy of Gait Event Detection Algorithms. Sen -
+sors (Basel). 2021;21(12):3989. https://doi.org/10.3390/s21123989  PMID: 34207781
+ 28. Díaz S, Stephenson JB, Labrador MA. Use of Wearable Sensor Technology in Gait, Balance, and Range of Motion Analysis. Appl Sci. 
+2019;10(1):234. https://doi.org/10.3390/app10010234
+ 29. Shahar RT, Agmon M. Gait Analysis Using Accelerometry Data from a Single Smartphone: Agreement and Consistency between a Smartphone 
+Application and Gold-Standard Gait Analysis System. Sensors (Basel). 2021;21(22):7497. https://doi.org/10.3390/s21227497  PMID: 34833576
+ 30. Su D, Liu Z, Jiang X, Zhang F, Yu W, Ma H. Simple smartphone-based assessment of gait characteristics in Parkinson disease: validation study. 
+JMIR Mhealth Uhealth. 2021;9:e25451. https://doi.org/10.2196/25451
+ 31. Lim I, van Wegen E, de Goede C, Deutekom M, Nieuwboer A, Willems A, et al. Effects of external rhythmical cueing on gait in patients with Parkin -
+son’s disease: a systematic review. Clin Rehabil. 2005;19(7):695–713. https://doi.org/10.1191/0269215505cr906oa  PMID: 16250189
+ 32. Spaulding SJ, Barber B, Colby M, Cormack B, Mick T, Jenkins ME. Cueing and gait improvement among people with Parkinson’s disease: a 
+meta-analysis. Arch Phys Med Rehabil. 2013;94(3):562–70. https://doi.org/10.1016/j.apmr.2012.10.026  PMID: 23127307
+ 33. Nascimento LR, de Oliveira CQ, Ada L, Michaelsen SM, Teixeira-Salmela LF. Walking training with cueing of cadence improves walking speed 
+and stride length after stroke more than walking training alone: a systematic review. J Physiother. 2015;61(1):10–5. https://doi.org/10.1016/j.
+jphys.2014.11.015  PMID: 25529836
+ 34. Cassimatis C, Liu KPY, Fahey P, Bissett M. The effectiveness of external sensory cues in improving functional performance in individuals with Par -
+kinson’s disease: a systematic review with meta-analysis. Int J Rehabil Res. 2016;39(3):211–8. https://doi.org/10.1097/MRR.0000000000000171  
+PMID: 27119224
+ 35. Muthukrishnan N, Abbas JJ, Shill HA, Krishnamurthi N. Cueing Paradigms to Improve Gait and Posture in Parkinson’s Disease: A Narrative 
+Review. Sensors (Basel). 2019;19(24):5468. https://doi.org/10.3390/s19245468  PMID: 31835870
+ 36. Ghai S, Ghai I, Schmitz G, Effenberg AO. Effect of rhythmic auditory cueing on parkinsonian gait: A systematic review and meta-analysis. Sci Rep. 
+2018;8(1):506. https://doi.org/10.1038/s41598-017-16232-5  PMID: 29323122
+ 37. Sweeney D, Quinlan LR, Browne P, Richardson M, Meskell P, ÓLaighin G. A Technological Review of Wearable Cueing Devices Addressing Freez -
+ing of Gait in Parkinson’s Disease. Sensors (Basel). 2019;19(6):1277. https://doi.org/10.3390/s19061277  PMID: 30871253
+ 38. Rose D, Ott L, Guérin SMR, Annett LE, Lovatt P, Delevoye-Turrell YN. A general procedure to measure the pacing of body movements timed to 
+music and metronome in younger and older adults. Sci Rep. 2021;11(1):3264. https://doi.org/10.1038/s41598-021-82283-4  PMID: 33547366
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 16 / 17 39. Fiorente N, Calabrò RS. Music in Parkinson’s Disease Rehabilitation: Are We Heading in the Right Direction? Innov Clin Neurosci. 2023;20(4–
+6):11–3. PMID: 37387705
+ 40. Dotov DG, Cochen de Cock V, Geny C, Ihalainen P, Moens B, Leman M, et al. The role of interaction and predictability in the spontaneous entrain -
+ment of movement. J Exp Psychol Gen. 2019;148(6):1041–57. https://doi.org/10.1037/xge0000609  PMID: 31180717
+ 41. Seebacher B, Kuisma R, Glynn A, Berger T. Rhythmic cued motor imagery and walking in people with multiple sclerosis: a randomised controlled 
+feasibility study. Pilot Feasibility Stud. 2015;1:25. https://doi.org/10.1186/s40814-015-0021-3  PMID: 27965804
+ 42. Bella SD, Benoit C-E, Farrugia N, Schwartze M, Kotz SA. Effects of musically cued gait training in Parkinson’s disease: beyond a motor benefit. 
+Ann N Y Acad Sci. 2015;1337:77–85. https://doi.org/10.1111/nyas.12651  PMID: 25773620
+ 43. Benoit C-E, Dalla Bella S, Farrugia N, Obrig H, Mainka S, Kotz SA. Musically cued gait-training improves both perceptual and motor timing in Par -
+kinson’s disease. Front Hum Neurosci. 2014;8:494. https://doi.org/10.3389/fnhum.2014.00494  PMID: 25071522
+ 44. Bella SD, Dotov D, Bardy B, de Cock VC. Individualization of music-based rhythmic auditory cueing in Parkinson’s disease: rhythmic auditory 
+cueing in Parkinson’s disease. Ann NY Acad Sci. 2018;1423:308–17. https://doi.org/10.1111/nyas.13859
+ 45. Ellis RJ, Ng YS, Zhu S, Tan DM, Anderson B, Schlaug G, et al. A Validated Smartphone-Based Assessment of Gait and Gait Variability in Parkin -
+son’s Disease. PLoS One. 2015;10(10):e0141694. https://doi.org/10.1371/journal.pone.0141694  PMID: 26517720
+ 46. Clavijo-Buendía S, Molina-Rueda F, Martín-Casas P, Ortega-Bastidas P, Monge-Pereira E, Laguarta-Val S, et al. Construct validity and test-retest 
+reliability of a free mobile application for spatio-temporal gait analysis in Parkinson’s disease patients. Gait Posture. 2020;79:86–91. https://doi.
+org/10.1016/j.gaitpost.2020.04.004  PMID: 32361658
+ 47. Tang ST, Tai CH, Yang CY, Lin JH. Feasibility of smartphone-based gait assessment for Parkinson’s disease. J Med Biol Eng. 2020;40:582–91. 
+https://doi.org/10.1007/s40846-020-00551-6
+ 48. Oliphant TE. Guide to numpy. Trelgol Publishing USA. 2006. Available: https://ecs.wgtn.ac.nz/foswiki/pub/Support/ManualPagesAndDocumenta -
+tion/numpybook.pdf
+ 49. Virtanen P, Gommers R, Oliphant TE, Haberland M, Reddy T, Cournapeau D, et al. SciPy 1.0: fundamental algorithms for scientific computing in 
+Python. Nat Methods. 2020;17(3):261–72. https://doi.org/10.1038/s41592-019-0686-2  PMID: 32015543
+ 50. Lee G, Gommers R, Waselewski F, Wohlfahrt K, O’Leary A. PyWavelets: A Python package for wavelet analysis. JOSS. 2019;4:1237. https://doi.
+org/10.21105/joss.01237
+ 51. McFee B, Raffel C, Liang D, Ellis DP, McVicar M, Battenberg E, et al. Librosa: Audio and music signal analysis in python. SciPy. 2015;:18–24.
+ 52. Tomar S. Converting video formats with FFmpeg. Linux J. 2006;2006:10.
+ 53. Dotov DG, Bayard S, Cochen de Cock V, Geny C, Driss V, Garrigue G, et al. Biologically-variable rhythmic auditory cues are superior to isochro -
+nous cues in fostering natural gait variability in Parkinson’s disease. Gait Posture. 2017;51:64–9. https://doi.org/10.1016/j.gaitpost.2016.09.020  
+PMID: 27710836
+ 54. Lohnes CA, Earhart GM. The impact of attentional, auditory, and combined cues on walking during single and cognitive dual tasks in Parkinson 
+disease. Gait Posture. 2011;33(3):478–83. https://doi.org/10.1016/j.gaitpost.2010.12.029  PMID: 21273075
+ 55. Yu L, Zhang Q, Hu C, Huang Q, Ye M, Li D. Effects of different frequencies of rhythmic auditory cueing on the stride length, cadence, and gait 
+speed in healthy young females. J Phys Ther Sci. 2015;27(2):485–7. https://doi.org/10.1589/jpts.27.485  PMID: 25729197
+ 56. Arias P, Cudeiro J. Effects of rhythmic sensory stimulation (auditory, visual) on gait in Parkinson’s disease patients. Exp Brain Res. 
+2008;186(4):589–601. https://doi.org/10.1007/s00221-007-1263-y  PMID: 18214453
+ 57. Hausdorff JM, Lowenthal J, Herman T, Gruendlinger L, Peretz C, Giladi N. Rhythmic auditory stimulation modulates gait variability in Parkinson’s 
+disease: Effects of RAS on gait variability in PD. Eur J Neurosci. 2007;26:2369–75. https://doi.org/10.1111/j.1460-9568.2007.05810.x
+ 58. Willems AM, Nieuwboer A, Chavret F, Desloovere K, Dom R, Rochester L, et al. The use of rhythmic auditory cues to influence gait in patients 
+with Parkinson’s disease, the differential effect for freezers and non-freezers, an explorative study. Disabil Rehabil. 2006;28(11):721–8. https://doi.
+org/10.1080/09638280500386569  PMID: 16809215
+ 59. McIntosh GC, Brown SH, Rice RR, Thaut MH. Rhythmic auditory-motor facilitation of gait patterns in patients with Parkinson’s disease. J Neurol 
+Neurosurg Psychiatry. 1997;62(1):22–6. https://doi.org/10.1136/jnnp.62.1.22  PMID: 9010395
+ 60. Wall C, Young F, McMeekin P, Hetherington V, Walker R, Morris R, et al. CuePD: An IoT Approach for Enhancing Gait Rehabilitation in Older Adults 
+Through Personalized Music Cueing. IEEE Sens Lett. 2024;8(10):1–4. https://doi.org/10.1109/lsens.2024.3456855
+ 61. Wall C, Young F, Moore J, McMeekin P, Walker R, Godfrey A. A proposed pervasive smartphone application for personalised gait rehabilitation. In: 
+2023 IEEE 19th International Conference on Body Sensor Networks (BSN). 2023. p. 1–4.
+ 62. Wall C, McMeekin P, Walker R, Godfrey A. Gait retraining to reduce falls: an experimental study toward scalable and personalised use in the home. 
+Lancet. 2023;402 Suppl 1:S92. https://doi.org/10.1016/S0140-6736(23)02088-3  PMID: 37997139
+ 63. Nasreddine ZS, Phillips NA, Bédirian V, Charbonneau S, Whitehead V, Collin I, et al. The Montreal Cognitive Assessment, MoCA: a brief screening 
+tool for mild cognitive impairment. J Am Geriatr Soc. 2005;53(4):695–9. https://doi.org/10.1111/j.1532-5415.2005.53221.x  PMID: 15817019
+ 64. Voorrips LE, Ravelli AC, Dongelmans PC, Deurenberg P, Van Staveren WA. A physical activity questionnaire for the elderly. Med Sci Sports Exerc. 
+1991;23(8):974–9. https://doi.org/10.1249/00005768-199108000-00015  PMID: 1956274
+
+PLOS One | https://doi.org/10.1371/journal.pone.0346508  April 15, 2026 17 / 17 65. Craig CL, Marshall AL, Sjöström M, Bauman AE, Booth ML, Ainsworth BE, et al. International physical activity questionnaire: 12-country reliability 
+and validity. Med Sci Sports Exerc. 2003;35(8):1381–95. https://doi.org/10.1249/01.MSS.0000078924.61453.FB  PMID: 12900694
+ 66. Lamb SE, Jørstad-Stein EC, Hauer K, Becker C. Development of a Common Outcome Data Set for Fall Injury Prevention Trials: The Prevention of 
+Falls Network Europe Consensus. J Am Geriatr Soc. 2005;53:1618–22. https://doi.org/10.1111/j.1532-5415.2005.53455.x
+ 67. Lord SR, Sherrington C, Menz HB, Close JCT. Falls in older people: risk factors and strategies for prevention. 2nd ed. Cambridge: Cambridge 
+University Press; 2007. https://doi.org/10.1017/CBO9780511722233
+ 68. Yardley L, Beyer N, Hauer K, Kempen G, Piot-Ziegler C, Todd C. Development and initial validation of the Falls Efficacy Scale-International (FES-
+I). Age Ageing. 2005;34(6):614–9. https://doi.org/10.1093/ageing/afi196  PMID: 16267188
+ 69. Movement Disorder Society Task Force on Rating Scales for Parkinson’s Disease. The Unified Parkinson’s Disease Rating Scale (UPDRS): status 
+and recommendations. Mov Disord. 2003;18(7):738–50. https://doi.org/10.1002/mds.10473  PMID: 12815652
+ 70. Müllensiefen D, Gingras B, Musil J, Stewart L. The musicality of non-musicians: an index for assessing musical sophistication in the general popu -
+lation. PLoS One. 2014;9(2):e89642. https://doi.org/10.1371/journal.pone.0089642  PMID: 24586929
+ 71. Brooke J. SUS: a retrospective. J Usability Stud. 2013;8:29–40.
+ 72. Park KS, Hass CJ, Patel B, Janelle CM. Musical pleasure beneficially alters stride and arm swing amplitude during rhythmically-cued walking in 
+people with Parkinson’s disease. Hum Mov Sci. 2020;74:102718. https://doi.org/10.1016/j.humov.2020.102718  PMID: 33232856
+ 73. Hausdorff JM. Gait dynamics in Parkinson’s disease: common and distinct behavior among stride length, gait variability, and fractal-like scaling. 
+Chaos. 2009;19(2):026113. https://doi.org/10.1063/1.3147408  PMID: 19566273
+ 74. Shrout PE, Fleiss JL. Intraclass correlations: uses in assessing rater reliability. Psychol Bull. 1979;86(2):420–8. https://doi.org/10.1037//0033-
+2909.86.2.420  PMID: 18839484
+ 75. Koo TK, Li MY. A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research. J Chiropr Med. 2016;15(2):155–
+63. https://doi.org/10.1016/j.jcm.2016.02.012  PMID: 27330520
+ 76. Pearson K. VII. Mathematical contributions to the theory of evolution.—III. Regression, heredity, and panmixia. Phil Trans R Soc Lond A. 
+1896;(187):253–318. https://doi.org/10.1098/rsta.1896.0007
+ 77. Schober P, Boer C, Schwarte LA. Correlation Coefficients: Appropriate Use and Interpretation. Anesth Analg. 2018;126(5):1763–8. https://doi.
+org/10.1213/ANE.0000000000002864  PMID: 29481436
+ 78. Shapiro SS, Wilk MB. An Analysis of Variance Test for Normality (Complete Samples). Biometrika. 1965;52(3/4):591. https://doi.
+org/10.2307/2333709
+ 79. Wilcoxon F. Individual comparisons by ranking methods. Biom Bullet. 1945;1:80–3. https://doi.org/10.2307/3001968
+ 80. Cornett KMD, Menezes MP, Bray P, Shy RR, Moroni I, Pagliano E, et al. Refining clinical trial inclusion criteria to optimize the standardized 
+response mean of the CMTPedS. Ann Clin Transl Neurol. 2020;7(9):1713–5. https://doi.org/10.1002/acn3.51145  PMID: 32762141
+ 81. Harrison EC, Horin AP, Myers PS, Rawson KS, Earhart GM. Changes in Parkinsonian gait kinematics with self-generated and externally-generated 
+cues: a comparison of responders and non-responders. Somatosens Mot Res. 2020;37(1):37–44. https://doi.org/10.1080/08990220.2020.1713740  
+PMID: 31986952
+ 82. Morris ME, Martin CL, Schenkman ML. Striding out with Parkinson disease: evidence-based physical therapy for gait disorders. Phys Ther. 
+2010;90(2):280–8. https://doi.org/10.2522/ptj.20090091  PMID: 20022998

@@ -1,0 +1,314 @@
+RESEARCH ARTICLE
+Psychometric Properties of the Pain Numeric
+Rating Scale When Applied to Multiple BodyRegions among Professional Musicians
+Mikhail Saltychev1☯¤*, Heidi Vastamäki2☯, Ryan Mattie3☯, Zachary McCormick4☯,
+Martti Vastamäki2☯, Katri Laimi1☯
+1Department of Physical and Rehabilitation Medicine, Turku University Hospital, Turku, Finland, and
+University of Turku, Turku, Finland, 2Orton Research Institute, Orton Foundation, Helsinki, Finland,
+3Department of Orthopedic Surgery, Physical Medicine and Rehabilitation, Stanford University Hospital &
+Clinics, Stanford, California, United States of America, 4The Rehabilitation Institute of Chicago/
+Northwestern McGaw Medical Center, Department of Physical Medicine and Rehabilitation, Chicago, Illinois,
+United States of America
+☯These authors contributed equally to this work.
+¤Current address: Department of Physical and Rehabilitation Medicine, Turku University Hospital, Turku,
+Finland
+*mikhail.saltychev@gmail.com
+Abstract
+Background
+Despite the broad popularity of a numeric rating scale (NRS) its psychometric properties are
+not well known. The objective was to determine if there is any difference in the discriminationability of the NRS when used for measuring pain severity separately in different body regions.
+Methods
+Cross-sectional survey study of 630 professional musicians. Item Response Theory (IRT)was used to define the psychometric properties of the NRS.
+Results
+The discrimination ability of the pain NRS was dependent on the body area to which it was
+applied. The discrimination was low 0.5 (95% CI 0.4. to 0.7) for the hand region and perfect
+for the shoulder and upper part of the neck –3.2 (95% CI 1.2 to 5.2) and 10.5 (95% CI 10.0 to
+10.9), respectively. Both shoulder and neck NRSs showed a great shift towards higher levelsof pain severity meaning that the ability of the NRS to discriminate low levels of pain is poor.NRS scores obtained from all other regions did not demonstrate any discrimination ability.
+Conclusions
+The pain NRS might have different psychometric properties depending on the body area towhich it is applied. Overall, the modest discrimination ability of the pain NRS implies that itshould be used in screening questionnaires with some reservations.
+PLOS ONE | DOI:10.1371/journal.pone.0161874 September 7, 2016 1/9a11111
+OPEN ACCESS
+Citation: Saltychev M, Vastamäki H, Mattie R,
+McCormick Z, Vastamäki M, Laimi K (2016)Psychometric Properties of the Pain Numeric RatingScale When Applied to Multiple Body Regions amongProfessional Musicians. PLoS ONE 11(9): e0161874.doi:10.1371/journal.pone.0161874
+Editor: Pietro Cipresso, IRCCS Istituto Auxologico
+Italiano, ITALY
+Received: April 12, 2016
+Accepted: August 12, 2016
+Published: September 7, 2016
+Copyright: © 2016 Saltychev et al. This is an open
+access article distributed under the terms of theCreative Commons Attribution License , which permits
+unrestricted use, distribution, and reproduction in anymedium, provided the original author and source arecredited.
+Data Availability Statement: All relevant data are
+within the paper and its Supporting Information files.
+Funding: This work was supported by Finnish Social
+Insurance Institution, grant 9752.
+Competing Interests: The authors have declared
+that no competing interests exist.
+Introduction
+The numeric rating scale (NRS) and visual analogue scale (VAS) are common measurement
+tools that are found in numerous pain surveys [ 1]. They have been used in populations with
+elevated levels of chronic or acute pain, as well as among generally healthy individuals. WhileVAS scoring is based on a continuous scale, the NRS is a typical Likert-type scale based on dis-
+crete responses. Usually, the NRS is a horizontal line with 11 marks on it –from 0 to 10 –where,
+measuring pain severity, 0 indicates “no pain ”and 10 indicates “the worst possible pain ”.
+Despite the popularity of this scale, only a modest number of validation studies have been
+performed on the topic. Previously, the pain NRS has been found to be a reliable scale in terms
+of inter- or intra-rater repeatability and its ability to detect change [ 2–4]. Only a few research
+teams have used modern psychometric methods like Rasch analysis or item response theory(IRT) to investigate the validity of the pain NRS. By using Rasch analysis, Kersten et al. and
+Thomee et al. questioned the validity of psychometric abilities of pain VAS [ 5,6]. Both of them
+concluded that the pain VAS does not behave linearly and its responsiveness varies along thetrait of pain. Few studies used the more sophisticated method of IRT, which has been used to
+develop new or calibrate existing NRS-based tests [ 7–9].
+As such, it is unclear if the pain NRS measures what it is supposed to measure, and its psy-
+chometric properties are not well known. In lieu of the non-linearity of the NRS demonstrated
+by previous research, the ability of the NRS to distinguish people with more pain from those
+with less pain is unknown. Is the NRS especially informative when applied to populations con-sisting of individuals with substantial pain severity, or does it more effectively differentiate peo-ple at the lower end of the scale? This knowledge may be important when developing
+questionnaires for populations with low as well as elevated risk of reporting pain.
+The objective of the present study was to determine if there is any difference in the discrimi-
+nation ability of the NRS when used to measure pain severity separately in different body
+regions.
+Methods
+The Ethical Committee of Orton Research Institute has approved the human protocol for thisanonymous questionnaire survey.
+A broad questionnaire was sent by mail to 1550 orchestra musicians and students. The
+questionnaire contained, among others, questions on demographics, health behavior, job satis-
+faction, health status, and intensity of playing music. Job status was defined as studying, work-
+ing, or retired. Age was defined in full years at the time of response. Intensity of playing wasdefined as amount of training or performing hours per week. Work years were defined in full
+years at the time of response. Perceived general health was defined as a score on an 11-point
+NRS from ‘0’–‘the worst possible health ’to‘10’–‘the best possible health compared to the best
+level during a lifetime ’. Perceived work ability was defined as a score on an 11-point NRS from
+‘0’–‘working is impossible ’to‘10’–‘the best work ability compared to the best level during a life-
+time ’. Data on pain severity during the last week was obtained using 11-point NRSs (0 to 10)
+regarding seven body regions: back, neck 1, neck 2, shoulder, hand, face, and jaw. The ‘overall
+pain ’was calculated as a maximum score on any of these seven NRSs.
+In the Finnish language, there is no a specific term for the entire neck area. Instead, one
+word ( “niska ”) describes the back neck area between the base of the skull and the seventh cervi-
+cal vertebra, and another word ( “hartia ”) describes the upper part of the trapezius muscle. In
+this study, the term ‘neck-A ’was used to describe the superior and the term ‘neck-B ’–the area
+of trapezius muscle, respectively.
+Discrimination Ability of Multiple NRS
+PLOS ONE | DOI:10.1371/journal.pone.0161874 September 7, 2016 2/9
+Difficulty and discrimination of the pain NRS (Item Response Theory
+Analysis)
+IRT is a modern complex statistical technique that can determine the difficulty and discrimina-
+tion ability of a test [ 10,11]. In the case of the pain NRS, ‘difficulty ’refers to the level of pain
+experienced that is needed to achieve a 0.5 probability of reporting a particular score. The diffi-culty shows the probability that a patient with a certain pain level will choose a corresponding
+NRS value that accurately represents this pain level. In an ideal situation, patients who experi-
+ence an average pain level (in this particular population) should have a 0.5 probability ofreporting the average NRS response of 5 points. First, the average level of a pain in the wholestudy population was estimated. Then, the level of pain experienced by each participant was
+compared to the average level of pain observed in the entire sample.
+In turn, ‘discrimination ’defines how well the pain NRS distinguishes individuals who expe-
+rience more pain from those who experience less pain. In this study, discrimination of 0.01 to
+0.24 was considered 'none' (a totally level regression curve), 0.25 to 0.64 was considered 'low',
+0.65 to 1.34 was considered 'moderate', 1.35 to 1.69 was considered 'high', and a discrimination>1.7 was considered 'perfect' (a regression curve approaching a vertical line)[ 10]. In the case of
+“a perfect test ”, the steepest interval should correspond to the patients who experience the aver-
+age severity of pain in the population.
+IRT is invariant (sample independent), which means that one large enough sample reliably
+describes the entire study population and there is no need for additional sampling. It is impor-
+tant to recognize, though, that as information increases (information being the total number ofpain scores sampled), the precision with which a score can be estimated increases as well,resulting in a decrease in standard error. It is generally accepted that a sample size of more
+than 500 is sufficient to analyze using IRT.
+An IRT test characteristic curve is a representation of the probabilities associated with
+endorsement of each response to an item. Using the test characteristic curve, a test information
+function can be developed to characterize the amount of precision with which an item can esti-
+mate the pain level of a participant, and can be used to calculate a value for the informationprovided by each item. These values can then be summed across all items to form a curve that
+graphically shows the precision levels for an item set relative to pain levels for the sample
+analyzed.
+Statistical analysis
+The normally distributed data were presented as means and standard deviations. The abnor-mally distributed data were presented as medians along with interquartile ranges (IQR) and
+ranges. The rating scale model (RSM) of item response theory was used. After fitting the model
+with the maximum amount of iterations set at 100, both parameters –difficulty and discrimina-
+tion –were calculated. Results were reported along with 95% confidence intervals (95% CI) and
+two-tailed p-values (considering values /C200.05 to be statistically significant). The test character-
+istic curve and the test information function were presented graphically. All analyses were per-
+formed using Stata/IC Statistical Software: Release 14. College Station (StataCorp LP, TX,USA).
+Results
+The data were available for 630 professional musicians (response rate 41%). Sixty-two percent
+were working, 32% were studying, and 6% were retired ( Table 1 ). Forty percent were playing
+violin or viola ( Table 2 ). The median work history was 14 (range 0 to 48, IQR 5 to 25) years
+Discrimination Ability of Multiple NRS
+PLOS ONE | DOI:10.1371/journal.pone.0161874 September 7, 2016 3/9
+and the average duration of training or performing was 29.1 (SD 9.0, range 0 to 60) hours per
+week. The average body mass index was 23.7 (SD 3.5, range 16.6 to 39.7) kg/m2. The perceived
+general health and work ability were generally “good ”with medians 8 and 9 out of 10 points,
+respectively.
+Most of respondents experienced only mild pain ( Table 1 ) with the median score varying
+from 0 to 2 on the pain NRS. The median severity of overall pain in any region was 3 (range 0to 10, IQR 1 to 6, n = 625) on the pain NRS. The distribution of pain NRS scores is presented
+inTable 3 .
+Discrimination and difficulty results for all eight NRSs are shown in Table 4 . The discrimi-
+nation ability of the pain NRS was low 0.5 (95% CI 0.4. to 0.7) for the hand region and perfectfor the neck-A and shoulder regions –3.2 (95% CI 1.2 to 5.2) and 10.5 (95% CI 10.0 to 10.9),
+respectively. Both shoulder and neck-A NRSs showed a large shift towards higher levels of pain
+severity ( Fig 1 ). This shift can also be seen in Fig 2 , which indicates that the most information
+(inverse standard error) obtainable from the NRSs may be found at the higher levels of painTable 1. Basic characteristics of the sample.
+Characteristics N Median Min Max IQRa
+Age (years) 626 36 15 79 26 46
+Work history (years) 605 14 0 48 5 25
+Perceived general health (points 0 –10) 630 8 1 10 7 9
+Perceived work ability (points 0 –10) 627 9 0 10 7 9
+Pain (points 0 –10)
+Back 619 1 0 9 0 3
+Neck-A 617 1 0 9 0 4
+Neck-B 619 2 0 9 0 4
+Shoulder 620 0 0 10 0 2
+Hand 618 1 0 10 0 3
+Face 603 0 0 9 0 0
+Jaw 604 0 0 9 0 0
+aInterquartile range
+doi:10.1371/journal.pone.0161874.t001
+Table 2. Distribution of sample by musical instruments.
+Musical instrument Freq. %
+Violin 187 30
+Viola 58 9
+Cello 54 9French horn 47 8
+Double bass 41 7
+Flute 37 6
+Clarinet 28 4
+Trumpet 26 4
+Piano 26 4
+Oboe 25 4
+Bassoon 23 4
+Percussion 22 4
+Others 49 22
+Total 623 100
+doi:10.1371/journal.pone.0161874.t002
+Discrimination Ability of Multiple NRS
+PLOS ONE | DOI:10.1371/journal.pone.0161874 September 7, 2016 4/9
+severity. NRS scores obtained from all other regions did not demonstrate any discrimination
+ability.
+Discussion
+The results of this cross-sectional study of 630 professional musicians showed that the ability
+of pain NRS to differentiate people with more severe pain from those with lesser pain was good
+for the back region of the neck (excluding the trapezius muscle) and shoulder only. In bothregions, NRS demonstrated a substantial shift towards higher levels of pain severity, meaningthat the ability of NRS to distinguish between different levels of pain was inaccurate among
+musicians with milder pain. NRS scores obtained from all other body regions did not demon-
+strate any significant discrimination ability.
+This was the first study to investigate the psychometric abilities of the pain NRS as a screen-
+ing tool for assessing the severity of pain perceived in different body regions. This was also the
+first investigation on the discrimination ability of the pain NRS using IRT. The main limitationTable 3. Distribution of responses on pain numeric rating scales (NRS).
+NRS score Perceived
+work abilityBack pain Neck-A Neck-B Shoulder Hand Face Jaw
+Freq. % Freq. % Freq. % Freq. % Freq. % Freq. % Freq. % Freq. %
+0 8 1 300 48 228 37 201 32 347 56 286 46 527 87 493 82
+1 5 1 7 71 29 01 58 71 46 91 19 51 53 8 6 5 5 9
+2 9 1 6 01 08 21 38 91 45 4 9 6 21 01 3 2 2 0 3
+3 9 1 56 9 55 9 63 10 34 5 51 8 9 1 9 1
+4 7 1 27 4 34 6 47 8 23 4 24 4 1 0 5 1
+5 18 3 31 5 55 9 39 6 25 4 29 5 8 1 14 2
+6 26 4 31 5 27 4 30 5 15 2 30 5 3 1 3 1
+7 80 13 15 2 24 4 23 4 25 4 19 3 2 0 1 0
+8 135 22 16 3 17 3 34 5 16 3 16 3 1 0 3 1
+9 1 9 8 3 2 615161 1 1 2511010
+10 132 21 none – none – none – 1 0 1 0 none – none –
+Total 627 100 619 100 617 100 619 100 620 100 618 100 603 100 604 100
+doi:10.1371/journal.pone.0161874.t003
+Table 4. Discrimination and difficulty of pain numeric rating scales used in the sample.
+Back pain Neck-A Neck-B Shoulder Hand Face Jaw Pain overall
+Ca95% CI Ca95% CI Ca95% CI Ca95% CI Ca95% CI Ca95% CI Ca95% CI Ca95% CI
+Sample size 619 617 619 620 618 603 604 625
+Discrimination 0.16 0.14 0.18 3.2 1.2 5.2 0.1 -3.3 3.6 10.5 10.0 10.9 0.5 0.4 0.7 0.2 -2.9 3.2 0.1 -3.8 4.0 0.2 0.2 0.2
+Difﬁculty
+1 vs 0 8.4 6.3 10.4 -0.2 -0.3 0.0 5.6 -139.9 151.0 0.5 0.5 0.6 1.7 1.0 2.3 16.5 -297.0 329.9 17.3 -508.9 543.4 -0.2 -1.6 1.32 vs 1 9.9 8.0 11.8 -0.1 -0.3 0.1 5.3 -138.6 149.1 1.2 1.1 1.3 2.5 1.6 3.3 23.3 -414.9 461.5 25.3 -739.8 790.5 -1.0 -2.5 0.53 vs 2 8.9 5.5 12.3 0.3 0.1 0.5 8.0 -195.2 211.1 1.5 1.4 1.6 2.3 1.3 3.3 19.1 -332.2 370.4 23.8 -686.7 734.3 0.3 -1.8 2.44 vs 3 13.2 8.8 17.5 0.6 0.3 0.8 7.7 -184.1 199.5 1.6 1.5 1.7 3.6 2.3 4.9 30.7 -536.5 597.8 22.2 -634.1 678.6 1.5 -0.7 3.7
+5 vs 4 7.9 4.4 11.3 0.5 0.3 0.8 7.1 -164.4 178.6 1.7 1.6 1.8 2.1 1.0 3.2 4.1 -51.1 59.3 9.7 -255.1 274.4 -1.7 -4.1 0.7
+6 vs 5 8.9 5.1 12.6 1.2 0.9 1.4 7.8 -174.0 189.6 1.9 1.8 2.1 2.6 1.4 3.8 23.4 -393.2 440.0 30.0 -848.1 908.1 2.4 0.2 4.57 vs 6 13.6 9.5 17.7 1.3 1.0 1.5 7.9 -172.1 187.9 2.0 1.8 2.2 3.8 2.5 5.1 19.9 -325.6 365.5 26.6 -742.1 795.4 -0.6 -3.1 1.98 vs 7 8.7 3.4 14.1 1.7 1.4 2.0 3.5 -64.0 71.0 2.3 2.1 2.5 3.5 2.0 4.9 21.9 -355.7 399.5 9.5 -229.0 248.0 0.9 -1.5 3.39 vs 8 15.4 9.6 21.3 2.4 1.9 2.9 18.4 -403.5 440.2 2.7 2.3 3.0 5.5 3.4 7.7 17.7 -275.0 310.4 26.9 -735.2 789.0 4.6 1.9 7.3
+10 vs 9 n/a
+bn/abn/abn/abn/abn/abn/abn/abn/a 3.4 2.4 4.4 6.6 1.7 11.5 n/abn/abn/abn/abn/abn/ab13.0 4.7 21.3
+aDiscrimination or dif ﬁculty coef ﬁcients
+bnot applicable
+doi:10.1371/journal.pone.0161874.t004
+Discrimination Ability of Multiple NRS
+PLOS ONE | DOI:10.1371/journal.pone.0161874 September 7, 2016 5/9
+of this study is the lack of generalizability of the results. The study sample did not represent the
+general population but, instead, a cohort with a specific profession –professional musicians.
+Good general health and low levels of pain observed in the studied sample may affect the gener-
+alizability as well, even though this is unlikely due to the specific invariant nature of IRT. Thisstudy was conducted in a Finnish population and there are known cultural differences in the
+report and outward expression of pain.
+Fig 1. Test characteristic curves of pain numeric rating scales for different body areas. Y-axis –
+Expected score of numeric rating scale; X-axis –Level of pain perceived by the respondents. (a) Back, (b)
+Hand, (c) Neck-A, (d) Face, (e) Neck-B, (f) Jaw, (g) Shoulder, (h) Overall pain in back, neck, shoulder, hand,
+face, and jaw.
+doi:10.1371/journal.pone.0161874.g001
+Discrimination Ability of Multiple NRS
+PLOS ONE | DOI:10.1371/journal.pone.0161874 September 7, 2016 6/9
+Our results are consistent with previous reports suggesting that the relationship between the
+severity of pain and NRS score may not be linear [ 5,6]. In addition, a study by Milojevic et al.
+suggested that the pain VAS (a continuous alternative of NRS) may fail when screening for
+severe pain[ 12]. We could not confirm previously apprised usefulness of the NRS in the accu-
+rate assessment of pain severity in routine clinical practice[ 13]. An exact comparison between
+our results and previous reports is not possible, as the discrimination ability of the NRS has not
+previously been studied using IRT. Previous studies have suggested that psychometric proper-ties of the NRS may vary when applied to patients with different levels of cognitive or motor
+functioning [ 4,14,15]. The differences between the psychometric abilities of NRS when
+applied to pain in different body parts have not been described and the reasons for this findingare unknown. Professional musicians may perceive painful sensations in some particular bodyregions as “more important ”than elsewhere due to specific profession-related demands. For
+example, a violin player may perceive back pain less restrictive then pain in the shoulder or
+neck –the regions under especially great stress when playing. As a result, the NRS response may
+be less accurate for back region and more precise for a shoulder.
+Further research should address the psychometric abilities of the NRS when measuring pain
+severity in other body regions, the ability of the NRS to assess changes or persistence in painover time, and the differences in these psychometric properties between populations with
+severe and insignificant pain. We suggest that these results to be taken into consideration when
+developing new pain questionnaires or when using existing surveys in clinical practice. Whileit has been established that the minimal clinically significant difference in pain varies by body
+region, the present results additionally suggest that this difference may vary along the NRS
+scale and it should be investigated in more detail.
+Conclusions
+The present study suggests that the pain NRS may have different psychometric propertiesdepending on the body area to which it is applied and depending on the intensity of painreported. Overall, the modest discrimination ability of the pain NRS implies that it can be used
+in screening questionnaires with some reservations with regard to the population assessed.
+Supporting Information
+S1 File. Data underlying the findings described.
+(XLSX)
+Fig 2. Test information curve of numeric rating scales when applied to pain in neck-1 (left image), neck-2 (middle image),
+and shoulder (right image). Y-axis –Amount of information (inverse standard error) obtainable from a test; X-axis –Level of pain
+perceived by the respondents.
+doi:10.1371/journal.pone.0161874.g002
+Discrimination Ability of Multiple NRS
+PLOS ONE | DOI:10.1371/journal.pone.0161874 September 7, 2016 7/9
+Author Contributions
+Conceptualization: MS HV RM ZM MV KL.
+Data curation: MS HV MV.
+Formal analysis: MS.
+Funding acquisition: MV.
+Investigation: MS HV RM ZM MV KL.
+Methodology: HV RM ZM MV KL.
+Project administration: MS MV KL.
+Resources: HV MV.
+Software: MS.
+Supervision: MV KL.
+Validation: MS HV MV KL.
+Visualization: MS HV RM ZM MV KL.
+Writing –original draft: MS.
+Writing –review & editing: MS HV RM ZM MV KL.
+References
+1. Phillips PP, Phillips JJ, Aaron B. Survey Basics. Alexandria, VA, USA: ASTD Press; 2013.
+2. Bijur PE, Silver W, Gallagher EJ. Reliability of the visual analog scale for measurement of acute pain.
+Acad Emerg Med. 2001; 8(12):1153 –7. PMID: 11733293 .
+3. Boonstra AM, Schiphorst Preuper HR, Reneman MF, Posthumus JB, Stewart RE. Reliability and valid-
+ity of the visual analogue scale for disability in patients with chronic musculoskeletal pain. Int J Rehabil
+Res. 2008; 31(2):165 –9. doi: 10.1097/MRR.0b013e3282fc0f93 PMID: 18467932 .
+4. Hawker GA, Mian S, Kendzerska T, French M. Measures of adult pain: Visual Analog Scale for Pain
+(VAS Pain), Numeric Rating Scale for Pain (NRS Pain), McGill Pain Questionnaire (MPQ), Short-Form
+McGill Pain Questionnaire (SF-MPQ), Chronic Pain Grade Scale (CPGS), Short Form-36 Bodily Pain
+Scale (SF-36 BPS), and Measure of Intermittent and Constant Osteoarthritis Pain (ICOAP). Arthritis
+Care Res (Hoboken). 2011; 63 Suppl 11:S240 –52. doi: 10.1002/acr.20543 PMID: 22588748 .
+5. Kersten P, White PJ, Tennant A. Is the pain visual analogue scale linear and responsive to change? An
+exploration using Rasch analysis. PLoS One. 2014; 9(6):e99485. doi: 10.1371/journal.pone.0099485
+PMID: 24921952 ; PubMed Central PMCID: PMCPMC4055724.
+6. Thomee R, Grimby G, Wright BD, Linacre JM. Rasch analysis of Visual Analog Scale measurements
+before and after treatment of Patellofemoral Pain Syndrome in women. Scand J Rehabil Med. 1995; 27
+(3):145 –51. PMID: 8602476 .
+7. Becker J, Schwartz C, Saris-Baglama RN, Kosinski M, Bjorner JB. Using Item Response Theory (IRT)
+for Developing and Evaluating the Pain Impact Questionnaire (PIQ-6 ™). Pain Medicine. 2007; 8:S129 –
+S44. doi: 10.1111/j.1526-4637.2007.00377.x
+8. Edelen MO, Saliba D. Correspondence of verbal descriptor and numeric rating scales for pain intensity:
+an item response theory calibration. The journals of gerontology Series A, Biological sciences and med-
+ical sciences. 2010; 65(7):778 –85. doi: 10.1093/gerona/glp215 PMID: 20106962 .
+9. K S, Schroeder J, Cook A, Roberts D, Clark B, Parker B. Psychometric Item Response Theory (IRT)
+analysis of the Pain Intensity Numerical Rating Scale (PI-NRS): Scale reduction and relationships withpersonality (860) Journal of Pain. 2007; 8(4, Supplement):S66. http://dx.doi.org/10.1016/j.jpain.2007.
+02.268 .
+10. Baker FB. The Basics of Item Response Theory. USA: ERIC Clearinghouse on Assessment and Eval-
+uation; 2001.
+Discrimination Ability of Multiple NRS
+PLOS ONE | DOI:10.1371/journal.pone.0161874 September 7, 2016 8/9
+11. Yu CH. A Simple Guide to the Item Response Theory (IRT) and Rasch Modeling 2013. Available from:
+www.creative-wisdom.com/computer/sas/IRT.pdf .
+12. Milojevic KG, Cantineau JP, Ruiz R, Coudert B, Bataille S, Boutot F, et al. Can severe acute pain
+escape visual analog scale screening in the ED? Am J Emerg Med. 2004; 22(3):238 –41. PMID:
+15138974 .
+13. Breivik H, Borchgrevink PC, Allen SM, Rosseland LA, Romundstad L, Hals EK, et al. Assessment of
+pain. Br J Anaesth. 2008; 101(1):17 –24. doi: 10.1093/bja/aen103 PMID: 18487245 .
+14. Jensen MP, Karoly P, Braver S. The measurement of clinical pain intensity: a comparison of six meth-
+ods. Pain. 1986; 27(1):117 –26. PMID: 3785962 .
+15. Kremer E, Atkinson JH, Ignelzi RJ. Measurement of pain: patient preference does not confound pain
+measurement. Pain. 1981; 10(2):241 –8. PMID: 7267140 .
+Discrimination Ability of Multiple NRS
+PLOS ONE | DOI:10.1371/journal.pone.0161874 September 7, 2016 9/9

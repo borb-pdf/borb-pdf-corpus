@@ -1,0 +1,104 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 9.5 Draft  Ok to Print
+AH XSL/XML Fileid: … rm-1120-s)/2025/a/xml/cycle02/source (Init. & Date) _______
+Page 1 of 13  8:32 - 15-Oct-2025
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+2025
+Shareholder’s Instructions 
+for Schedule K -3
+(Form 1120 -S)
+Shareholder’s Share of Income, Deductions, Credits, etc. —International
+(For Shareholder’s Use Only)
+Section references are to the Internal Revenue Code unless 
+otherwise noted.
+Future Developments
+For the latest information about developments related to 
+Schedule K-3 (Form 1120-S) and the Shareholder’s 
+Instructions for Schedule K-3 (Form 1120-S), such as 
+legislation enacted after they were published, go to IRS.gov/
+Form1120S .
+General Instructions
+The Shareholder’s Instructions for Schedule K-1 (Form 
+1120-S) generally apply to the Schedule K-3, including the 
+instructions under Inconsistent T reatment of Items and 
+Errors . These instructions provide additional instructions with 
+respect to Schedule K-3 for tax years beginning in 2025.
+Purpose of Schedule K-3
+Schedule K-3 (Form 1120-S) is an extension of Schedule K-1 
+(Form 1120-S) and is generally used to report to 
+shareholders their shares of the items reported on 
+Schedule K-2. Y ou must include this information on your tax 
+or information returns, if applicable. See separate parts for 
+specific instructions. Y ou only need to use the schedules that 
+are applicable to you.
+See Purpose of Schedule K-1 , Inconsistent T reatment of 
+Items , and Errors  in the Shareholder’s Instructions for the 
+Schedule K-1 (Form 1120-S) for instructions that are equally 
+applicable with respect to the Schedule K-3. The S 
+corporation reported items based on the information known 
+to it, and the actual treatment of the items with respect to the 
+shareholder may differ if any assumptions made by the S 
+corporation are incorrect (such as ownership threshold levels 
+and relatedness determinations). In such cases, the 
+shareholder must treat the items according to the 
+shareholder’s actual facts and, if appropriate, file a Form 
+8082, Notice of Inconsistent T reatment or Administrative 
+Adjustment Request (AAR), to identify and explain the 
+inconsistency.
+S corporations with no or limited foreign activity. An S 
+corporation with no foreign source income, no assets 
+generating foreign source income, and no foreign taxes paid 
+or accrued may be reporting information to you on 
+Schedule K-3. For example, if you claim a credit for foreign 
+taxes paid and/or accrued separately from your S corporation 
+interest, you may need certain information from the S 
+corporation to complete Form 1116, Foreign T ax Credit.How To Use Schedule K-3
+Reporting currency. All amounts are reported in U.S. 
+dollars except where otherwise specified.
+References to other forms. References in these 
+instructions to Form 1040, U.S. Individual Income T ax Return, 
+are intended, if applicable, to include Form 1040-SR, U.S. 
+T ax Return for Seniors, as well as other tax returns for other 
+shareholders such as Form 1041, U.S. Income T ax Return for 
+Estates and T rusts.
+Uses of the parts of Schedule K-3, in general. The 
+following are brief descriptions of each part of Schedule K-3. 
+Detailed information is provided under Specific Instructions, 
+later.
+Part I. Used to determine any international tax items not 
+reported elsewhere on Schedule K-3 (Form 1120-S).
+Part II. Used to determine your share of S corporation 
+income and loss by source and separate category of income 
+for purposes of the foreign tax credit limitation. Shareholders 
+will use the information to figure a foreign tax credit on Form 
+1116 or Form 1118, Foreign T ax Credit—Corporations.
+Part III. Used to determine the allocation and 
+apportionment of research and experimental (R&E) expense 
+and interest expense for purposes of the foreign tax credit 
+limitation. Also use this part to determine your share of the S 
+corporation’s creditable foreign taxes paid or accrued. 
+Shareholders will use the information to figure a foreign tax 
+credit on Form 1116.
+Part IV. Used in combination with other information known 
+to you, such as information reported on Schedule P (Form 
+5471), Previously T axed Earnings and Profits of U.S. 
+Shareholder of Certain Foreign Corporations, to determine 
+your share of distributions by foreign corporations to the S 
+corporation that are attributable to previously taxed earnings 
+and profits (PTEP) in your annual PTEP accounts with 
+respect to the foreign corporations (which are excluded from 
+your gross income) or non-previously taxed earnings and 
+profits (E&P), and the amount of foreign currency gain or loss 
+on the PTEP that you are required to recognize under section 
+986(c). Use the information to figure and report the dividends 
+and foreign currency gain or loss on Form 1040.
+Part V. Used to determine your income inclusions under 
+sections 951(a) and 951A if you are a U.S. shareholder of any 
+of the listed controlled foreign corporations (CFCs). 
+Shareholders will use the information to complete Form 8992, 
+U.S. Shareholder Calculation of Global Intangible Low-T axed 
+Income (GILTI), and Form 1040 with respect to subpart F 
+income inclusions, section 951(a)(1)(B) inclusions, and 
+section 951A inclusions.
+Instructions for Schedule K-3 (Form 1120-S) (2025)  Catalog Number 74752V
+Oct 15, 2025 Department of the T reasury  Internal Revenue Service   www.irs.gov

@@ -1,0 +1,68 @@
+RESEA RCH ARTICL E
+Unzipping Zipf's law
+Sander Lestrade*
+Centre forLanguage Studies, Radboud University, Nijmegen, The Netherlan ds
+*s.lestrade@ let.ru.nl
+Abstract
+Inspite ofdecades oftheorizing, theorigins ofZipf's lawremain elusive. Ipropose thataZip-
+fiandistribution straightforwardly follows from theinteraction ofsyntax (word classes differ-
+inginclass size) andsemantics (words having tobesufficiently specific tobedistinctive and
+sufficiently general tobereusable). These factors areindependently motivated andwell-
+established ingredients ofanatural-language system. Using acomputatio nalmodel, itis
+shown thatneither ofthese ingredients suffices toproduce aZipfian distribution onitsown
+andthattheresults deviate from theZipfian ideal only inthesame way asnatural language
+itself does.
+Introduction
+George Kingsley Zipf (1902-1950) famously observed that thefrequency ofoccurrence of
+words isneither uniformly nornormally distributed, butinversely related totheir frequency
+rank instead [1].That is,using atextdependent parameter C,thefrequency ofwordicorre-
+sponds tothedivision ofCbytherank position ofi:
+frequecyaiC=rkcZi 1
+The corresponding pidfikctiboriMuoiDc isgiven ontheApanel ofFig1.Itismore com-
+monly presented indouble-log space (panel B)inwhich itforms thestraight linethat ischar-
+acteristic forpower laws [2].Zipf's lawisaspecial type ofpower law, however, namely onein
+which theslope ofthislineinaplot with equal axes is±45Ê; adefining, butoften overlooked
+characteristic. Onpanel C,anatural-language distribution isshown forcomparison (viz. Mel-
+ville'shDMaPiyZ). Ascanbeseen, natural language seems tobehave according toZipf's law
+indeed.
+Zipf's empirical observation oftherelation between thefrequency ofoccurrence ofaword
+and itsfrequency rank probably isªthe most well-known statement ofquantitative linguisticsº
+[3].First observed inlinguistics, thedistribution wassoon recognized inother disciplines too.
+Infact, Zipfian distributions areclaimed tobeªabout asprevalent insocial sciences asGauss-
+iandistributions areinthenatural sciences [...],which implies that Zipf's Law captures avery
+fundamental regularity intheuniverse surrounding human beingsº [4].Ascould beexpected
+then, there isavast literature onZipfian distributions. Butasseveral reviews conclude, inspite
+oftheamount ofwork onZipf's law, nosatisfactory account hasbeen given and itsorigins still
+remain controversial (cf.[5±7]). Forexample, Piantadosi notes that ªessentially allofthework
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01819 87 August 9,2017 1/13a1111111111
+a1111111111
+a1111111111
+a1111111111
+a1111111111
+OPEN ACCESS
+Citation: Lestrade S(2017) Unzipping Zipf's law.
+PLoS ONE12(8): e0181987. https://doi.o rg/
+10.1371/ journal.pone. 0181987
+Editor: Zhiqiang Cai,TheUnivers ityofMemphis,
+UNITED STATES
+Received: June 13,2016
+Accepted: July11,2017
+Published: August 9,2017
+Copyright: ©2017 Sander Lestrade. Thisisan
+open access article distributed under theterms of
+theCreative Commons Attributio nLicense, which
+permits unrestricte duse,distribu tion,and
+reproduction inanymedium, provided theoriginal
+author andsource arecredited.
+Data Availabilit yStatement: Data areavailable
+from http://ww w.nltk.org/nltk _data/ (Brown), http://
+wordnet.pr inceton.edu/ (WordNet ),http://corpus .
+nytud.hu/mn sz/index_en g.html (HNC), tst-cent rale.
+org(CGN), gutenberg.org (Melville's Moby Dick).
+Funding: Thiswork wassupported byNetherlands
+Organisation forScientifi cResearch (nwo.nl) grant
+275-78-00 1forSL.Thefunders hadnorolein
+study design, datacollection andanalysis, decision
+topublish, orpreparation ofthemanuscript.
+Competing interests :Theauthor hasdeclared that
+nocompeting interests exist.

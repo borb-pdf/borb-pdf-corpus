@@ -1,0 +1,61 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0346533  May 5, 2026 1 / 16
+ 
+ OPEN ACCESS
+Citation: Egbowon OE, Çiftçi D, Adeshola I 
+(2026) Exploring obscenity in Nigerian Afro-
+pop music: A sociocultural analysis of Yoruba 
+youth and social norms. PLoS One 21(5): 
+e0346533. https://doi.org/10.1371/journal.
+pone.0346533
+Editor: István Tarrósy, University of Pecs 
+Faculty of Humanities: Pecsi Tudomanyegyetem 
+Bolcseszettudomanyi Kar, HUNGARY
+Received:  May 23, 2025
+Accepted:  March 19, 2026
+Published: May 5, 2026
+Copyright:  © 2026 Egbowon et al . This is an 
+open access article distributed under the terms 
+of the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : The data under -
+lying the results presented in the study are 
+available from https://figshare.com/articles/
+dataset/DataSet/29069237 .
+Funding: The author(s) received no specific 
+funding for this work.RESEARCH ARTICLE
+Exploring obscenity in Nigerian Afro-pop music: 
+A sociocultural analysis of Yoruba youth and 
+social norms
+Oluwatobi Emmanuel Egbowon1*, Dilan Çiftçi1, Ibrahim Adeshola2,3
+1 Faculty of Communication and Media Studies, Cyprus International University, North Cyprus, 
+Turkey, 2 Department of Computer Engineering, Faculty of Engineering, Final International University, 
+North Cyprus, Turkey, 3 UNEC Research Center of Digital Economics, Azerbaijan State University of 
+Economics, Baku, Azerbaijan 
+* emmaegbowon@gmail.com
+Abstract 
+Nigerian Afro-pop music is a popular genre that significantly influences Nigerian soci -
+ety and beyond. While Afro-pop promotes Nigerian culture globally, critics argue that 
+its explicit lyrics and provocative music videos negatively impact young individuals, 
+promoting materialism, sexual promiscuity, and drug use. This research focuses on 
+the cultural implications of “vulgar” Afro-pop music among Yoruba youth in Nigeria. 
+The study employs a quantitative analysis of 295 responses to explore the respon -
+dents’ perspectives on offensive content in Nigerian Afro-pop music. The findings 
+highlight music’s potential positive and destructive influences on youth and empha -
+size the need for regulatory bodies to scrutinize music content before distribution.
+1 Introduction
+The ability of music to convey meaning, arouse emotions and influence individuals 
+has been a long-standing phenomenon [ 1]. It is an incontrovertible truth that, aside 
+from Nollywood, one of the primary cultural commodities emanating from Nigeria 
+presently is music, specifically the genre known as Hip Hop [ 2]. In Nigeria’s musi -
+cal context, Afro-pop has emerged as a prominent genre, especially among the 
+youth [ 3]. However, there is an area that requires examination, such as the impact 
+of Afro-pop Nigerian music lyrics on individuals’ values, specifically in relation to 
+negative influence, vulgarity and morality. The Yoruba ethnic group in Nigeria is 
+renowned for its rich cultural heritage, which encompasses various traditions, values, 
+and moral beliefs, Yoruba culture encompasses a set of stringent rules, norms, and 
+mores that dictate the expected behavioural patterns of individuals [ 4] within this 
+sociocultural context, the lyrical content of Afro-pop Nigerian music may impact the 
+existing cultural framework and potentially shape individuals’ values and behaviour. 
+Hence, understanding the dynamics of music’s impact on cultural values within this 

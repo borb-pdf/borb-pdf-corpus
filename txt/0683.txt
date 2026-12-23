@@ -1,0 +1,2613 @@
+Legal Aid Act 1988
+CHAPTER 34
+LONDONHER MAJESTY'S STATIONERY OFFICE
+
+
+Legal Aid Act 1988 
+CHAPTER 34 
+ARRANGEMENT OF SECTIONS 
+PART I 
+PRELIMINARY 
+Section 
+1. Purpose of this Act. 
+2. Interpretation. 
+PART II 
+LEGAL AID BOARD AND LEGAL AID 
+3. The Legal Aid Board. 
+4. Powers of the Board. 
+5. Duties of the Board. 
+6. Board to have separate legal aid fund. 
+7. Accounts and audit. 
+PART III 
+ADVICE AND ASSISTANCE 
+8. Scope of this Part. 
+9. Availability of, and payment for, advice and assistance. 
+10. Financial limit on prospective cost of advice or assistance. 
+11. Payment for advice or assistance otherwise than through legally 
+assisted person's contribution. 
+12. Limit on costs against person receiving assistance by way of 
+representation. 
+13. Costs of successful unassisted parties. 
+PART IV 
+CIVIL LEGAL AID 
+14. Scope of this Part. 
+15. Availability of, and payment for, representation under this Part. 
+16. Reimbursement of Board by contributions and out of costs or 
+property recovered. 
+
+c.34 LegalAidAct 1988 
+Section 
+17. Limit on costs against assisted party. 
+18. Costs of successful unassisted parties. 
+PART V 
+CRIMINAL LEGAL AID 
+19. Scope of this Part. 
+20. Competent authorities to grant representation under this Part. 
+21. Availability of representation under this Part. 
+22. Criteria for grant of representation for trial proceedings. 
+23. Reimbursement of public funds by contributions. 
+24. Contribution orders: supplementary. 
+25. Payment of costs of representation under this Part. 
+26. Payment for advice or assistance where representation under this 
+Part is subsequently granted. 
+PART VI 
+LEGAL AID IN SPECIAL CASES 
+Care proceedings 
+27. Representation in care proceedings: scope and competent 
+authorities. 
+28. Care proceedings: availability. 
+Contempt proceedings 
+29. Representation in contempt proceedings. 
+Supplementary 
+30. Supplementary. 
+PART VII 
+GENERAL AND SUPPLEMENTARY 
+31. Act not generally to affect position of legal representatives or 
+other parties. 
+32. Selection and assignment of legal representatives. 
+33. Legal aid complaints against barristers and their exclusion from 
+legal aid work. 
+34. Regulations. 
+35. Advisory Committee. 
+36. Orders and regulations: general. 
+37. Laying of Board's annual reports before Parliament. 
+38. Restriction of disclosure of information. 
+39. Proceedings for misrepresentation etc. 
+40. Adaptation of rights of indemnity in cases of advice, assistance or 
+representation in civil proceedings. 
+
+LegalAidAct 1988 c.34 iii 
+Section 
+41. Application to Crown. 
+42. Finance. 
+43. Definitions. 
+PART VIII 
+MISCELLANEOUS 
+Scottish provisions 
+44. Scottish provisions. 
+Supplementary 
+45. Amendments, repeals and transitional provisions. 
+46. Amendments of Legal Aid Act 1974 pending repeal. 
+47. Short title, commencement and extent. 
+SCHEDULES: 
+Schedule 1—Legal Aid Board. 
+Schedule 2—Civil proceedings: Scope of Part IV 
+Representation. 
+Schedule 3—Criminal proceedings: Enforcement of 
+Contribution Orders. 
+Schedule 4—Amendments of Legal Aid (Scotland) Act 1986. 
+Schedule 5—Minor and Consequential Amendments. 
+Schedule 6—Repeals. 
+Schedule 7—Transition. 
+Schedule 8—Transitory Amendments of Legal Aid Act 1974. 
+
+
+ELIZABETH II c. 34 
+Legal Aid Act 1988 
+1988 CHAPTER 34 
+An Act to make new provision for the administration of, and to 
+revise the law relating to, legal aid, advice and assistance. 
+[29th July 1988] 
+B E IT ENACTED by the Queen's most Excellent Majesty, by and with 
+the advice and consent of the Lords Spiritual and Temporal, and 
+Commons, in this present Parliament assembled, and by the 
+authority of the same, as follows:— 
+PART I 
+PRELIMINARY 
+1. The purpose of this Act is to establish a framework for the 
+provision under Parts II, III, IV, V and VI of advice, assistance and 
+representation which is publicly funded with a view to helping persons 
+who might otherwise be unable to obtain advice, assistance or 
+representation on account of their means. 
+2.—(l) This section has effect for the interpretation of this Act. 
+(2) "Advice" means oral or written advice on the application of 
+English law to any particular circumstances that have arisen in relation to 
+the person seeking the advice and as to the steps which that person might 
+appropriately take having regard to the application of English law to 
+those circumstances. 
+(3) "Assistance" means assistance in taking any of the steps which a 
+person might take, including steps with respect to proceedings, having 
+regard to the application of English law to any particular circumstances 
+that have arisen in relation to him, whether by taking such steps on his 
+behalf (including assistance by way of representation) or by assisting him 
+in taking them on his own behalf. Purpose of this 
+Act. 
+Interpretation. 
+
+2 c. 34 Legal Aid Act 1988 
+I (4) "Representation" means representation for the purposes of 
+proceedings and it includes— 
+(a) all such assistance as is usually given by a solicitor or counsel in 
+the steps preliminary or incidental to any proceedings; 
+(b) all such assistance as is usually so given in civil proceedings in 
+arriving at or giving effect to a compromise to avoid or bring to 
+an end any proceedings; and 
+(c) in the case of criminal proceedings, advice and assistance as to 
+any appeal; 
+and related expressions have corresponding meanings. 
+(5) Regulations may specify what is, or is not, to be included in advice 
+or assistance of any description, or representation for the purposes of 
+proceedings of any description, to which any Part or provision of a Part 
+of this Act applies and the regulations may provide for the inclusion, in 
+prescribed circumstances, of advice or assistance given otherwise than 
+under this Act. 
+(6) Advice, assistance and representation under this Act, except when 
+made available under Part II, is only by persons who are solicitors or 
+barristers, but in the case of Part II, may be by other persons. 
+(7) In any particular case, advice, assistance and representation under 
+this Act, except when made available under Part II, shall be by solicitor 
+and, so far as necessary counsel; but regulations may prescribe the 
+circumstances in which representation is to be by counsel only or by 
+solicitor only and regulate representation by more than one counsel. 
+(8) The Lord Chancellor may, if it appears to him to be necessary to 
+do so for the purpose of fulfilling any obligation imposed on the United 
+Kingdom or Her Majesty's Government in the United Kingdom by any 
+international agreement, by order direct that such advice or assistance 
+relating to the application of other laws than English law as is specified in 
+the order shall be advice or assistance for any of the purposes of this Act. 
+(9) For the purposes of the application of subsection (8) above in the 
+case of an obligation to provide for the transmission to other countries 
+of applications for legal aid under their laws, the reference to advice or 
+assistance relating to the application of other laws includes a reference to 
+advice or assistance for the purposes of making and transmitting such an 
+application. 
+(10) In this Act "person" does not include a body of persons corporate 
+or unincorporate which is not concerned in a representative, fiduciary or 
+official capacity so as to authorise advice, assistance or representation to 
+be granted to such a body. 
+(11) In this Act "legally assisted person" means any person who 
+receives, under this Act, advice, assistance or representation and, in 
+relation to proceedings, any reference to an assisted party or an 
+unassisted party is to be construed accordingly. 
+PART II 
+LEGAL AID BOARD AND LEGAL AID 
+The Legal Aid 3.—(1) There shall be established a body to be known as the Legal Aid 
+Board. Board (in this Act referred to as "the Board"). 
+
+LegalAidAct 1988 c.34 3 
+(2) Subject to subsections (3) and (4) below, the Board shall have the PART II 
+general function of securing that advice, assistance and representation are 
+available in accordance with this Act and of administering this Act. 
+(3) Subsection (2) above does not confer on the Board any functions 
+with respect to the grant of representation under Part VI for the purposes 
+of proceedings for contempt. 
+(4) Subsection (2) above does not confer on the Board any of the 
+following functions unless the Lord Chancellor so directs by order and 
+then only to the extent specified in the order. 
+The functions referred to are— 
+(a) determination of the costs of representation under Part IV; 
+(b) functions as respects representation under Part V other than 
+determination of the costs of representation for the purposes of 
+proceedings in magistrates' courts; 
+(c) functions as respects representation under Part VI for the 
+purposes of care proceedings other than proceedings on an 
+appeal from the decision of a juvenile court to the High Court; 
+(d) determination of the financial resources of persons for the 
+purposes of this Act. 
+(5) Subject to subsection (6) below, the Board shall consist of no fewer 
+than 11 and no more than 17 members appointed by the Lord Chancellor; 
+and the Lord Chancellor shall appoint one of the members to be 
+chairman. 
+(6) The Lord Chancellor may, by order, substitute, for the number for 
+the time being specified in subsection (5) above as the maximum or 
+minimum membership of the Board, such other number as he thinks 
+appropriate. 
+(7) The Board shall include at least two solicitors appointed after 
+consultation with the Law Society. 
+(8) The Lord Chancellor shall consult the General Council of the Bar 
+with a view to the inclusion on the Board of at least two barristers. 
+(9) In appointing persons to be members of the Board the Lord 
+Chancellor shall have regard to the desirability of securing that the Board 
+includes persons having expertise in or knowledge of— 
+(a) the provision of legal services; 
+(b) the work of the courts and social conditions; and 
+(c) management. 
+(10) Schedule 1 to this Act shall have effect with respect to the Board. 
+4.—(l) Subject to the provisions of this Act, the Board may do Powers of the 
+anything— Board. 
+(a) which it considers necessary or desirable to provide or secure the 
+provision of advice, assistance and representation under this 
+Act; or 
+
+4 c.34 LegalAidAct 1988 
+PART II (b) which is calculated to facilitate or is incidental or conducive to 
+the discharge of its functions; 
+and advice, assistance and representation may be provided in different 
+ways in different areas in England and Wales and in different ways in 
+different fields of law. 
+(2) Without prejudice to the generality of subsection (1) above, the 
+Board shall have power— 
+(a) to enter into any contract including, subject to subsection (7) 
+below, any contract to acquire or dispose of land; 
+(b) to make grants (with or without conditions, including conditions 
+as to repayment); 
+(c) to make loans; 
+(d) to invest money; 
+(e) to promote or assist in the promotion of publicity relating to the 
+functions of the Board; 
+(f) to undertake any inquiry or investigation which the Board 
+considers necessary or expedient in relation to the discharge of 
+its functions; and 
+(g) to give the Lord Chancellor such advice as it may consider 
+appropriate in relation to the provision of advice, assistance and 
+representation under this Act. 
+(3) Subsection (1) above does not confer on the Board power to 
+borrow money or to acquire and hold shares in bodies corporate or take 
+part in forming bodies corporate. 
+(4) The powers to provide advice, assistance or representation under 
+this Part and to secure its provision under this Part by means of contracts 
+with, or grants or loans to, other persons or bodies— 
+(a) shall not be exercisable unless the Lord Chancellor so directs and 
+then only to the extent specified in the direction; and 
+(b) if exercisable, shall be exercised in accordance with any 
+directions given by him. 
+(5) The power to secure the provision of representation under Part IV 
+by means of contracts with other persons shall only be exercisable in the 
+classes of case prescribed in regulations. 
+(6) Advice, assistance and representation provided by the Board under 
+this Part may be granted with or without limitations and may be 
+amended, withdrawn or revoked. 
+(7) The power under subsection (2) above to enter into contracts to 
+acquire or dispose of land shall not be exercised without the approval in 
+writing of the Lord Chancellor. 
+(8) The Board may, from time to time, prepare and submit to the Lord 
+Chancellor proposals for the assumption by it of any functions in relation 
+to the provision of advice, assistance or representation under this Act. 
+Duties of the 5.—(1) The Board shall, from time to time, publish information as to 
+Board. the discharge of its functions in relation to advice, assistance and 
+representation including the forms and procedures and other matters 
+connected therewith. 
+
+LegalAidAct 1988 c.34 5 
+(2) The Board shall, from time to time, furnish to the Lord Chancellor PART II 
+such information as he may require relating to its property and to the 
+discharge or proposed discharge of its functions. 
+(3) It shall be the duty of the Board to provide to the Lord Chancellor, 
+as soon as possible after 31st March in each year, a report on the 
+discharge of its functions during the preceding twelve months. 
+(4) The Board shall deal in any report under subsection (3) above with 
+such matters as the Lord Chancellor may from time to time direct. 
+(5) The Board shall have regard, in discharging its functions, to such 
+guidance as may from time to time be given by the Lord Chancellor. 
+(6) Guidance under subsection (5) above shall not relate to the 
+consideration or disposal, in particular cases, of— 
+(a) applications for advice, assistance or representation; 
+(b) supplementary or incidental applications or requests to the 
+Board in connection with any case where advice, assistance or 
+representation has been made available. 
+(7) For the purposes of subsection (2) above the Board shall permit 
+any person authorised by the Lord Chancellor for the purpose to inspect 
+and make copies of any accounts or documents of the Board and shall 
+furnish such explanations of them as that person or the Lord Chancellor 
+may require. 
+6.—(l) The Board shall establish and maintain a separate legal aid fund. Board to have 
+separate legal aid 
+(2) Subject to regulations, there shall be paid out of the fund— fund. 
+(a) such sums as are, by virtue of any provision of or made under 
+this Act, due from the Board in respect of remuneration and 
+expenses properly incurred in connection with the provision, 
+under this Act, of advice, assistance or representation; 
+(b) costs awarded to any unassisted party under section 13 or 18; 
+(c) any part of a contribution repayable by the Board under section 
+16(4) or 23(7); and 
+(d) such other payments for the purposes of this Act as the Lord 
+Chancellor may, with the concurrence of the Treasury, 
+determine. 
+(3) Subject to regulations, there shall be paid into the fund— 
+(a) any contribution payable to the Board by any person in respect 
+of advice, assistance or representation under this Act; 
+(b) any sum awarded under an order of a court or agreement as to 
+costs in any proceedings in favour of any legally assisted party 
+which is payable to the Board; 
+(c) any sum which is to be paid out of property recovered or 
+preserved for any legally assisted party to any proceedings; 
+(d) any sum in respect of the costs of an unassisted party awarded 
+under section 13 or 18 which is repaid to the Board under that 
+section; 
+(e) the sums to be paid by the Lord Chancellor in pursuance of 
+section 42(l)(a); and 
+
+6 c.34 LegalAidAct 1988 
+PART II (1) such other receipts of the Board as the Lord Chancellor may, 
+with the concurrence of the Treasury, determine. 
+Accounts and 7.—( 1) The Board shall keep separate accounts with respect to— 
+audit. (a) its legal aid fund; and 
+(b) the receipts and expenditure of the Board which do not relate to 
+that fund; 
+and shall prepare in respect of each financial year a statement of accounts. 
+(2) The accounts shall be kept and the statement of accounts shall be 
+prepared in such form as the Lord Chancellor may, with the approval of 
+the Treasury, direct. 
+(3) The accounts shall be audited by persons to be appointed in respect 
+of each financial year by the Lord Chancellor in accordance with a scheme 
+of audit approved by him, and the auditors shall be furnished by the 
+Board with copies of the statement and shall prepare a report to the Lord 
+Chancellor on the accounts and statement. 
+(4) No person shall be qualified to be appointed auditor under 
+subsection (3) above unless he is— 
+(a) a member of a body of accountants established in the United 
+Kingdom and for the time being recognised for the purposes of 
+1985 c. 6. section 389(1)(a) of the Companies Act 1985; 
+(b) authorised by the Secretary of State under section 389(1 )(b) of 
+that Act to be appointed auditor of a company; or 
+(c) a member of the Chartered Institute of Public Finance and 
+Accountancy; 
+but a firm may be so appointed if each of its members is qualified to be so 
+appointed. 
+(5) Upon completion of the audit of the accounts, the auditors shall 
+send to the Lord Chancellor a copy of the statement of accounts and of 
+their report, and the Lord Chancellor shall send a copy of the statement 
+and of the report to the Comptroller and Auditor General. 
+(6) The Lord Chancellor and the Comptroller and Auditor General 
+may inspect the accounts and any records relating to them. 
+(7) The Lord Chancellor shall lay before each House of Parliament a 
+copy of every statement of accounts and report of the auditors sent to him 
+under subsection (5) above. 
+(8) In this section "financial year" means the period beginning with the 
+day on which the Board is established and ending with 31st March next 
+following and each subsequent period of 12 months ending with 31st 
+March in each year. 
+PART III 
+ADVICE AND ASSISTANCE 
+Scope of this Part. 8.—( 1) Subject to the provisions of this section, this Part applies to any 
+advice or assistance and advice and assistance under this Part shall be 
+available to any person subject to and in accordance with the provisions 
+of this section and sections 9, 10 and 11. 
+
+LegalAidAct 1988 c.34 7 
+(2) This Part only applies to assistance by way of representation if, and PART III 
+to the extent that, regulations so provide; and regulations may make such 
+provision in relation to representation for the purposes of any 
+proceedings before a court or tribunal or at a statutory inquiry. 
+(3) Advice or assistance of all descriptions or advice or assistance of 
+any prescribed description is excluded from this Part, or is so excluded as 
+regards any area, if regulations so provide; and if regulations provide for 
+all descriptions to be excluded as regards all areas then, so long as the 
+regulations so provide, this Part (other than this subsection) shall not 
+have effect. 
+(4) Advice or assistance of any prescribed description is restricted to its 
+provision to prescribed descriptions of persons if regulations so provide. 
+(5) This Part does not apply to advice or assistance given to a person 
+in connection with proceedings before a court or tribunal or at a statutory 
+inquiry at a time when he is being represented in those proceedings under 
+any other Part of this Act. 
+9.—(l) Advice and assistance to which this Part applies shall be Availability of, 
+available to any person whose financial resources are such as, under and payment for, 
+regulations, make him eligible for advice or assistance under this Part. advice and 
+assistance. 
+(2) If regulations so provide, advice or assistance to which this Part 
+applies shall be available, in prescribed circumstances and subject to any 
+prescribed conditions, to persons without reference to their financial 
+resources. 
+(3) Subject to any prescribed exceptions, assistance by way of 
+representation under this Part shall not be given without the approval of 
+the Board. 
+(4) Approval under subsection (3) above may be given with or without 
+limitations and may be amended, withdrawn or revoked. 
+(5) Except as provided by subsection (6) or (7) below, the legally 
+assisted person shall not be required to pay to his solicitor any charge or 
+fee. 
+(6) Except as provided by subsection (7) below, a legally assisted 
+person shall, if his financial resources are such as, under regulations, 
+make him liable to make a contribution, be liable to pay to his solicitor, 
+in respect of the advice or assistance, charges or fees of such amount as is 
+determined or fixed by or under the regulations. 
+(7) A legally assisted person to whom advice or assistance is made 
+available by virtue of regulations under subsection (2) above shall, in 
+circumstances prescribed by the regulations and, if the regulations apply 
+only to persons of a prescribed description, he is a person of that 
+description, be liable to pay to his solicitor, in respect of the advice or 
+assistance, a fee of such amount as is fixed by or under the regulations (in 
+lieu of a contribution under subsection (6) above). 
+1O.—(l) Where at any time (whether before or after the advice or Financial limit on 
+assistance has begun to be given) it appears to a solicitor that the cost of prospective cost of 
+giving advice or assistance to a person under this Part is likely to exceed advice or 
+the prescribed limit— assistance. 
+(a) the solicitor shall determine to what extent that advice or 
+assistance can be given without exceeding that limit; and 
+
+8 c. 34 Legal Aid Act 1988 
+PART III (b) shall not give it (nor, as the case may be, instruct counsel to give 
+it) so as to exceed that limit except with the approval of the 
+Board. 
+(2) Approval under subsection (l)(b) above may be given with or 
+without limitations and may be amended, withdrawn or revoked. 
+(3) For the purposes of this section the cost of giving advice or 
+assistance shall be taken to consist of such of the following as are 
+applicable in the circumstances, namely— 
+(a) any disbursements, that is to say, expenses (including fees 
+payable to counsel) which may be incurred by the solicitor or his 
+finn in, or in connection with, the giving of the advice or 
+assistance; and 
+(b) any charges or fees (other than charges for disbursements) which 
+would be properly chargeable by the solicitor or his firm in 
+respect of the advice or assistance. 
+Payment for 1 1.—( 1) This section applies to any charges or fees which, apart from 
+advice or section 9, would be properly chargeable in respect of advice or assistance 
+assistance given under this Part, in so far as those charges or fees are not payable by otherwise than the legally assisted person in accordance with that section. through legally 
+assisted (2) Except in so far as regulations otherwise provide charges or fees to contribution. . . . which this section applies shall constitute a first charge for the benefit of 
+the solicitor— 
+(a) on any costs which are payable to the legally assisted person by 
+any other person in respect of the matter in connection with 
+which the advice or assistance is given, and 
+(b) on any property which is recovered or preserved for the legally 
+assisted person in connection with that matter. 
+(3) In so far as the charge created by subsection (2) above in respect of 
+any charges or fees to which this section applies is insufficient to meet 
+them, the deficiency shall, subject to subsection (5) below, be payable to 
+the solicitor by the Board. 
+(4) For the purposes of subsection (2) above, it is immaterial, in the 
+case of costs, whether the costs are payable by virtue ofajudgment, order 
+of a court or otherwise and, in the case of property, what its nature is and 
+where it is situated and the property within the charge includes the legally 
+assisted person's rights under any compromise or settlement arrived at to 
+avoid proceedings or bring them to an end. 
+(5) For the purpose of determining what charges or fees would be 
+properly chargeable, and whether there is a deficiency to be paid by the 
+Board, charges or fees in respect of advice or assistance under this Part 
+shall, in prescribed circumstances, be determined in such manner as may 
+be prescribed. 
+Limit on costs 12.—(l) Where a person receives any assistance by way of 
+against person representation in any proceedings before a court or tribunal or at a 
+receiving statutory inquiry, then, except in so far as regulations otherwise provide, 
+assistance by way his liability by virtue of an order for costs made against him with respect of representation, to the proceedings shall not exceed the amount (if any) which is a 
+
+LegalAidAct 1988 c.34 9 
+reasonable one for him to pay having regard to all the circumstances, PART III 
+including the financial resources of all the parties and their conduct in 
+connection with the dispute. 
+(2) Regulations shall make provision as to the court, tribunal or 
+person by whom that amount is to be determined and the extent to which 
+any determination of that amount is to be final. 
+(3) None of the following, namely, a legally assisted person's dwelling. 
+house, clothes, household furniture and the tools and implements of his 
+trade shall— 
+(a) be taken into account in assessing his financial resources for the 
+purposes of this section, or 
+(b) be subject to execution or any corresponding process in any part 
+of the United Kingdom to enforce the order, 
+except so far as regulations may prescribe. 
+13.—(l) This section applies to proceedings in which a person who Costs of successful 
+receives assistance by way of representation is a party and which are unassisted parties. 
+finally decided in favour of an unassisted party. 
+(2) In any proceedings to which this section applies the court by which 
+the proceedings are so decided may, subject to subsections (3) and (4) 
+below, make an order for the payment by the Board to the unassisted 
+party of the whole or any part of the costs incurred by him in the 
+proceedings. 
+(3) Before making an order under this section, the court shall consider 
+what order for costs should be made against the assisted party and for 
+determining his liability in respect of such costs. 
+(4) An order under this section in respect of any costs may only be 
+made if— 
+(a) an order for costs would be made in the proceedings apart from 
+this Act; 
+(b) as respects the costs incurred in a court of first instance, those 
+proceedings were instituted by the assisted party and the court 
+is satisfied that the unassisted party will suffer severe financial 
+hardship unless the order is made; and 
+(c) in any case, the court is satisfied that it is just and equitable in all 
+the circumstances of the case that provision for the costs should 
+be made out of public funds. 
+(5) Without prejudice to any other provision restricting appeals from 
+any court, no appeal shall lie against an order under this section, or 
+against a refusal to make such an order, except on a point of law. 
+(6) In this section "costs" means costs as between party and party, and 
+includes the costs of applying for an order under this section; and where 
+a party begins to receive the assistance after the proceedings have been 
+instituted, or ceases to receive the assistance before they are finally 
+decided or otherwise receives the assistance in connection with part only 
+of the proceedings, the reference in subsection (2) above to the costs 
+incurred by the unassisted party in the proceedings shall be construed as 
+a reference to so much of those costs as is attributable to that part. 
+
+10 c. 34 LegalAid Ad 1988 
+PART 111 (7) For the purposes of this section proceedings shall be treated as 
+finally decided in favour of the unassisted party— 
+(a) if no appeal lies against the decision in his favour; 
+(b) if an appeal lies against the decision with leave, and the time 
+limited for applications for leave expires without leave being 
+granted; or 
+(c) if leave to appeal against the decision is granted or is not 
+required, and no appeal is brought within the time limited for 
+appeal; 
+and where an appeal against the decision is brought out of time the court 
+by which the appeal (or any further appeal in those proceedings) is 
+determined may make an order for the repayment by the unassisted party 
+to the Board of the whole or any part of any sum previously paid to him 
+under this section in respect of those proceedings. 
+(8) Where a court decides any proceedings in favour of the unassisted 
+party and an appeal lies (with or without leave) against that decision, the 
+court may, if it thinks fit, make or refuse to make an order under this 
+section forthwith, but if an order is made forthwith it shall not take 
+effect— 
+(a) where leave to appeal is required, unless the time limited for 
+applications for leave to appeal expires without leave being 
+granted; 
+(b) where leave to appeal is granted or is not required, unless the 
+time limited for appeal expires without an appeal being 
+brought. 
+(9) For the purposes of this section "court" includes a tribunal. 
+PART IV 
+CIVIL LEGAL AID 
+Scope of this Part. 14.—(1) This Part applies to such proceedings before courts or 
+tribunals or at statutory inquiries in England and Wales as— 
+(a) are proceedings of a description for the time being specified in 
+Part I of Schedule 2 to this Act, except proceedings for the time 
+being specified in Part II of that Schedule, and 
+(b) are not proceedings for which representation may be granted 
+under Part V. 
+and representation under this Part shall be available to any person subject 
+to and in accordance with sections 15 and 16. 
+(2) Subject to subsection (3) below, Schedule 2 may be varied by 
+regulations so as to extend or restrict the categories of proceedings for the 
+purposes of which representation is available under this Part, by reference 
+to the court, tribunal or statutory inquiry, to the issues involved, to the 
+capacity in which the person seeking representation is concerned or 
+otherwise. 
+(3) Regulations under subsection (2) above may not have the effect of 
+adding any proceedings before any court or tribunal or at any statutory 
+inquiry before or at which persons have no right, and are not normally 
+allowed, to be represented by counsel or a solicitor. 
+
+LegalAidAci 1988 c.34 11 
+(4) Regulations under subsection (2) above which extend the PART IV 
+categories of proceedings for the purposes of which representation is 
+available under this Part shall not be made without the consent of the 
+Treasury. 
+15.—(l) Subject to subsections (2) and (3) below, representation under Availability of, 
+this Part for the purposes of proceedings to which this Part applies shall, and payment for, 
+be available to any person whose financial resources are such as, under representation 
+regulations, make him eligible for representation under this Part. under this Part. 
+(2) A person shall not be granted representation for the purposes of 
+any proceedings unless he satisfies the Board that he has reasonable 
+grounds for taking, defending or being a party to the proceedings. 
+(3) A person may be refused representation for the purposes of any 
+proceedings if, in the particular circumstances of the case it appears to the 
+Board— 
+(a) unreasonable that he should be granted representation under 
+this Part, or 
+(b) more appropriate that he should be given assistance by way of 
+representation under Part III; 
+and regulations may prescribe the criteria for determining any questions 
+arising under paragraph (b) above. 
+(4) Representation under this Part may be granted by the Board with 
+or without limitations and may be amended, withdrawn or revoked. 
+(5) Where the case is one in which the Board has power to secure the 
+provision of representation under this Part by means of contracts with 
+other persons, the grant of representation under this Part may be limited 
+under subsection (4) above as regards the persons who may represent the 
+legally assisted person to representation only in pursuance of a contract 
+made with the Board. 
+(6) Except in so far as he is required under section 16 to make a 
+contribution, a legally assisted person shall not be required to make any 
+payment in respect of representation under this Part and it shall be for the 
+Board to pay his solicitor for acting for him and to pay any fees of counsel 
+for so acting. 
+(7) The Board's obligation under subsection (6) above is— 
+(a) in the case of representation provided in pursuance of a contract 
+between the Board and the legally assisted person's solicitor, to 
+make such payments as are due under the contract; and 
+(b) in the case of representation provided otherwise than in 
+pursuance of such a contract, to make such payments as are 
+authorised by regulations. 
+(8) Nothing in subsection (6) above affects the duty of the solicitor to 
+pay in the first instance expenses incurred in connection with the 
+proceedings that would ordinarily be paid in the first instance by a 
+person's solicitor. 
+
+12 c.34 LegalAidAct 1988 
+PART IV 16.—(1) A legally assisted person shall, if his financial resources are 
+Reimbursement of such as, under regulations, make him liable to make such a contribution, 
+Board by pay to the Board a contribution in respect of the costs of his being 
+contributions and represented under this Part. out of costs or 
+property (2) The contribution to be required of him by the Board shall be recovered. . determined by the Board in accordance with the regulations and may take 
+the form of periodical payments or one or more capital sums or both. 
+(3) The contribution required of a person may, in the case of periodical 
+payments, be made payable by reference to the period during which he is 
+represented under this Part or any shorter period and, in the case of a 
+capital sum, be made payable by instalments. 
+(4) If the total contribution made by a person in respect of any 
+proceedings exceeds the net liability of the Board on his account, the 
+excess shall be repaid to him. 
+(5) Any sums recovered by virtue of an order or agreement for costs 
+made in favour of a legally assisted person with respect to the proceedings 
+shall be paid to the Board. 
+(6) Except so far as regulations otherwise provide— 
+(a) any sums remaining unpaid on account of a person's 
+contribution in respect of the sums payable by the Board in 
+respect of any proceedings, and 
+(b) a sum equal to any deficiency by reason of his total contribution 
+being less than the net liability of the Board on his account, 
+shall be a first charge for the benefit of the Board on any property which 
+is recovered or preserved for him in the proceedings. 
+(7) For the purposes of subsection (6) above it is immaterial what the 
+nature of the property is and where it is situated and the property within 
+the charge includes the rights of a person under any compromise or 
+settlement arrived at to avoid the proceedings or bring them to an end and 
+any sums recovered by virtue of an order for costs made in his favour in 
+the proceedings (not being sums payable to the Board under subsection 
+(5) above). 
+(8) The charge created by subsection (6) above on any damages or 
+costs shall not prevent a court allowing them to be set off against other 
+damages or costs in any case where a solicitor's lien for costs would not 
+prevent it. 
+(9) In this section references to the net liability of the Board on a legally 
+assisted person's account in relation to any proceedings are references to 
+the aggregate amount of— 
+(a) the sums paid or payable by the Board on his account in respect 
+of those proceedings to any solicitor or counsel, and 
+(b) any sums so paid or payable for any advice or assistance under 
+Part III in connection with those proceedings or any matter to 
+which those proceedings relate, 
+being sums not recouped by the Board by sums which are recoverable by 
+virtue of an order or agreement for costs made in his favour with respect 
+to those proceedings or by virtue of any right of his to be indemnified 
+against expenses incurred by him in connection with those proceedings. 
+
+Legal Aid Act 1988 c.34 13 
+(10) Where a legally assisted person has been represented in any PART IV 
+proceedings in pursuance of a contract made with the Board on terms 
+which do not differentiate between the remuneration for his and other 
+cases, the reference in subsection (9)(a) above to the sums paid or payable 
+by the Board on his account in respect of the proceedings shall be 
+construed as a reference to such part of the remuneration payable under 
+the contract as may be specified in writing by the Board. 
+17.—( 1) The liability of a legally assisted party under an order for costs Limit on costs 
+made against him with respect to any proceedings shall not exceed the against assisted 
+amount (if any) which is a reasonable one for him to pay having regard to party. 
+all the circumstances, including the financial resources of all the parties 
+and their conduct in connection with the dispute. 
+(2) Regulations shall make provision as to the court, tribunal or 
+person by whom that amount is to be determined and the extent to which 
+any determination of that amount is to be final. 
+(3) None of the following, namely, a legally assisted person's dwelling 
+house, clothes, household furniture and the tools and implements of his 
+trade shall— 
+(a) be taken into account in assessing his financial resources for the 
+purposes of this section, or 
+(b) be subject to execution or any corresponding process in any part 
+of the United Kingdom to enforce the order, 
+except so far as regulations may prescribe. 
+18.—(1) This section applies to proceedings to which a legally assisted Costs of successful 
+person is a party and which are finally decided in favour of an unassisted unassisted parties. 
+party. 
+(2) In any proceedings to which this section applies the court by which 
+the proceedings were so decided may, subject to subsections (3) and (4) 
+below, make an order for the payment by the Board to the unassisted 
+party of the whole or any part of the costs incurred by him in the 
+proceedings. 
+(3) Before making an order under this section, the court shall consider 
+what order for costs should be made against the assisted party and for 
+determining his liability in respect of such costs. 
+(4) An order under this section in respect of any costs may only be 
+made if— 
+(a) an order for costs would be made in the proceedings apart from 
+this Act; 
+(b) as respects the costs incurred in a court of first instance, those 
+proceedings were instituted by the assisted party and the court 
+is satisfied that the unassisted party will suffer severe financial 
+hardship unless the order is made; and 
+(c) in any case, the court is satisfied that it is just and equitable in all 
+the circumstances of the case that provision for the costs should 
+be made out of public funds. 
+(5) Without prejudice to any other provision restricting appeals from 
+any court, no appeal shall lie against an order under this section, or 
+against a refusal to make such an order, except on a point of law. 
+
+14 c.34 Legal AidAct 1988 
+PART IV (6) In this section "costs" means costs as between party and party, and 
+includes the costs of applying for an order under this section; and where 
+a party begins to receive representation after the proceedings have been 
+instituted, or ceases to receive representation before they are finally 
+decided or otherwise receives representation in connection with part only 
+of the proceedings, the reference in subsection (2) above to the costs 
+incurred by the unassisted party in the proceedings shall be construed as 
+a reference to so much of those costs as is attributable to that part. 
+• (7) For the purposes of this section proceedings shall be treated as 
+finally decided in favour of the unassisted party— 
+(a) if no appeal lies against the decision in his favour; 
+(b) if an appeal lies against the decision with leave, and the time 
+limited for applications for leave expires without leave being 
+granted; or 
+(c) if leave to appeal against the decision is granted or is not 
+required, and no appeal is brought within the time limited for 
+appeal; 
+and where an appeal against the decision is brought out of time the court 
+by which the appeal (or any further appeal in those proceedings) is 
+determined may make an order for the repayment by the unassisted party 
+to the Board of the whole or any part of any sum previously paid to him 
+under this section in respect of those proceedings. 
+(8) Where a court decides any proceedings in favour of the unassisted 
+party and an appeal lies (with or without leave) against that decision, the 
+court may, if it thinks fit, make or refuse to make an order under this 
+section forthwith, but if an order is made forthwith it shall not take 
+effect— 
+(a) where leave to appeal is required, unless the time limited for 
+applications for leave to appeal expires without leave being 
+granted; 
+(b) where leave to appeal is granted or is not required, unless the 
+time limited for appeal expires without an appeal being 
+brought. 
+(9) For the purposes of this section "court" includes a tribunal. 
+PART V 
+CRIMINAL LEGAL AID 
+Scope of this Part. 19.—(l) This Part applies to criminal proceedings before any of the 
+following— 
+(a) a magistrates' court; 
+(b) the Crown Court; 
+(c) the criminal division of the Court of Appeal or the Courts- 
+Martial Appeal Court; and 
+(d) the House of Lords in the exercise of its jurisdiction in relation 
+to appeals from either of those courts; 
+and representation under this Part shall be available to any person subject 
+to and in accordance with sections 21, 22, 23, 24 and 25. 
+
+LegalAidAct 1988 c.34 15 
+(2) Representation under this Part for the purposes of the proceedings PART V 
+before any court extends to any proceedings preliminary or incidental to 
+the proceedings, including bail proceedings, whether before that or 
+another court. 
+(3) Representation under this Part for the purposes of the proceedings 
+before a magistrates' court extends to any proceedings before a juvenile 
+court or other magistrates' court to which the case is remitted. 
+(4) In subsection (2) above in its application to bail proceedings, 
+"court" has the same meaning as in the Bail Act 1976, but that subsection 1976 c. 63. 
+does not extend representation to bail proceedings before a judge of the 
+High Court exercising the jurisdiction of that Court. 
+(5) In this Part— 
+"competent authority" is to be construed in accordance with section 
+20; 
+"Court of Appeal" means the criminal division of that Court; 
+"criminal proceedings" includes proceedings for dealing with an 
+offender for an offence or in respect of a sentence or as a fugitive 
+offender and also includes proceedings instituted under section 
+115 of the Magistrates' Courts Act 1980 (binding over) in 1980 c. 43. 
+respect of an actual or apprehended breach of the peace or other 
+misbehaviour and proceedings for dealing with a person for a 
+failure to comply with a condition of a recognizance to keep the 
+peace or be of good behaviour; 
+"proceedings for dealing with an offender as a fugitive offender" 
+means proceedings before a metropolitan stipendiary 
+magistrate under section 9 of the Extradition Act 1870, section 1870 c. 52. 
+7 of the Fugitive Offenders Act 1967 or section 6 of the Criminal 1967 c. 68. 
+Justice Act 1988; and 1988 c. 33. 
+"remitted", in relation to a juvenile court, means remitted under 
+section 56(1) of the Children and Young Persons Act 1933; 1933 c. 12. 
+and any reference, in relation to representation for the purposes of any 
+proceedings, to the proceedings before a court includes a reference to any 
+proceedings to which representation under this Part extends by virtue of 
+subsection (2) or (3) above. 
+20.—(1) Subject to any provision made by virtue of subsection (10) Competent 
+below, the following courts are competent to grant representation under authorities to 
+this Part for the purposes of the following proceedings, on an application grant 
+made for the purpose. representation 
+under this Part. 
+(2) The court before which any proceedings take place, or are to take 
+place, is always competent as respects those proceedings, except that this 
+does not apply to the House of Lords; and, in the case of the Court of 
+Appeal and the Courts-Martial Appeal Court, the reference to 
+proceedings which are to take place includes proceedings which may take 
+place if notice of appeal is given or an application for leave to appeal is 
+made. 
+(3) The Court of Appeal or, as the case may be, the Courts-Martial 
+Appeal Court is also competent as respects proceedings on appeal from 
+decisions of theirs to the House of Lords. 
+
+16 c. 34 Legal Aid Act 1988 
+PART V (4) The magistrates' court— 
+(a) which commits a person for trial or sentence or to be dealt with 
+in respect of a sentence, 
+(b) which has been given a notice of transfer under section 4 of the 
+1987 c. 38. Criminal Justice Act 1987 (transfer of serious fraud cases), or 
+(c) from which a person appeals against his conviction or sentence, 
+is also competent as respects the proceedings before the Crown Court. 
+(5) The magistrates' court inquiring into an offence as examining 
+justices is also competent, before it decides whether or not to commit the 
+person for trial, as respects any proceedings before the Crown Court on 
+his trial. 
+(6) The Crown Court is also competent as respects applications for 
+leave to appeal and proceedings on any appeal to the Court of Appeal 
+1987 c. 38. under section 9(11) of the Criminal Justice Act 1987 (appeals against 
+orders or rulings at preparatory hearings). 
+1968 c. 19. (7) On ordering a retrial under section 7 of the Criminal Appeal Act 
+1968 (new trials ordered by Court of Appeal or House of Lords on fresh 
+evidence) the court ordering the retrial is also competent as respects the 
+proceedings before the Crown Court. 
+(8) Any magistrates' court to which, in accordance with regulations, a 
+person applies for representation when he has been arrested for an offence 
+but has not appeared or been brought before a court is competent as 
+respects the proceedings in relation to the offence in any magistrates' 
+court. 
+(9) In the event of the Lord Chancellor making an order under section 
+3(4) as respects the function of granting representation under this Part for 
+the purposes of proceedings before any court, the Board shall be 
+competent as respects those proceedings, on an application made for the 
+purpose. 
+(10) An order under section 3(4) may make provision restricting or 
+excluding the competence of any court mentioned in any of subsections 
+(2) to (8) above and may contain such transitional provisions as appear to 
+the Lord Chancellor necessary or expedient. 
+Availability of 21.—(1) Representation under this Part for the purposes of any 
+representation criminal proceedings shall be available in accordance with this section to 
+under this Part. the accused or convicted person but shall not be available to the 
+prosecution except in the case of an appeal to the Crown Court against 
+conviction or sentence, for the purpose of enabling an individual who is 
+not acting in an official capacity to resist the appeal. 
+(2) Subject to subsection (5) below, representation may be granted 
+where it appears to the competent authority to be desirable to do so in 
+the interests of justice; and section 22 applies for the interpretation of this 
+subsection in relation to the proceedings to which that section applies. 
+(3) Subject to subsection (5) below, representation must be granted— 
+(a) where a person is committed for trial on a charge of murder, for 
+his trial; 
+(b) where the prosecutor appeals or applies for leave to appeal to the 
+House of Lords, for the proceedings on the appeal; 
+
+LegalAid Act 1988 c.34 17 
+(c) where a person charged with an offence before a magistrates' PART V 
+court— 
+(i) is brought before the court in pursuance of a remand in 
+custody when he may be again remanded or committed in 
+custody, and 
+(ii) is not, but wishes to be, legally represented before the 
+court (not having been legally represented when he was so 
+remanded), 
+for so much of the proceedings as relates to the grant of bail; and 
+(d) where a person— 
+(i) is to be sentenced or otherwise dealt with for an offence 
+by a magistrates' court or the Crown Court, and 
+(ii) is to be kept in custody to enable enquiries or a report 
+to be made to assist the court, 
+for the proceedings on sentencing or otherwise dealing with 
+him. 
+(4) Subject to any provision made under section 3(4) by virtue of 
+section 20(10), in a case falling within subsection (3)(a) above, it shall be 
+for the magistrates' court which commits the person for trial, and not for 
+the Crown Court, to make the grant of representation for his trial. 
+(5) Representation shall not be granted to any person unless it appears 
+to the competent authority that his financial resources are such as, under 
+regulations, make him eligible for representation under this Part. 
+(6) Before making a determination for the purposes of subsection (5) 
+above in the case of any person, the competent authority shall, except in 
+prescribed cases, require a statement of his financial resources in the 
+prescribed form to be furnished to the authority. 
+(7) Where a doubt arises whether representation under this Part 
+should be granted to any person, the doubt shall be resolved in that 
+person's favour. 
+(8) Where an application for representation for the purposes of an 
+appeal to the Court of Appeal or the Courts-Martial Appeal Court is 
+made to a competent authority before the giving of notice of appeal or the 
+making of an application for leave to appeal, the authority may, in the 
+first instance, exercise its power to grant representation by making a grant 
+consisting of advice on the question whether there appear to be 
+reasonable grounds of appeal and assistance in the preparation of an 
+application for leave to appeal or in the giving of a notice of appeal. 
+(9) Representation granted by a competent authority may be amended 
+or withdrawn, whether by that or another authority competent to grant 
+representation under this Part. 
+(10) Regulations may provide for an appeal to lie to a specified court 
+or body against any refusal by a magistrates' court to grant 
+representation under this Part and for that other court or body to make 
+any grant of representation that could have been made by the magistrates' 
+court. 
+
+18 c. 34 Legal Aid Act 1988 
+PART V (11) Subsection (3) above shall have effect in its application to a person 
+who has not attained the age of eighteen as if the references in paragraphs 
+(c) and (d) to remand in custody and to being remanded or kept in custody 
+1969 c. 54. included references to being committed under section 23 of the Children 
+and Young Persons Act 1969 to the care of a local authority or a remand 
+centre. 
+Criteria for grant 22.—( 1) This section applies to proceedings by way of a trial by or 
+of representation before a magistrates' court or the Crown Court or on an appeal to the 
+for trial Crown Court against a person's conviction. proceedings. 
+(2) The factors to be taken into account by a competent authority in 
+determining whether it is in the interests of justice that representation be 
+granted for the purposes of proceedings to which this section applies to 
+an accused shall include the following— 
+(a) the offence is such that if proved it is likely that the court would 
+impose a sentence which would deprive the accused of his liberty 
+or lead to loss of his livelihood or serious damage to his 
+reputation; 
+(b) the determination of the case may involve consideration of a 
+substantial question of law; 
+(c) the accused may be unable to understand the proceedings or to 
+state his own case because of his inadequate knowledge of 
+English, mental illness or other mental or, physical disability; 
+(d) the nature of the defence is such as to involve the tracing and 
+interviewing of witnesses or expert cross-examination of a 
+witness for the prosecution; 
+(e) it is in the interests of someone other than the accused that the 
+accused be represented. 
+(3) The Lord Chancellor may, by order, vary the factors listed in 
+subsection (2) above by amending factors in the list or by adding new 
+factors to the list. 
+Reimbursement of 23.—( 1) Where representation under this Part is granted to any person 
+public funds by whose financial resources are such as, under regulations, make him liable 
+contributions, to make a contribution, the competent authority shall order him to pay 
+a contribution in respect of the costs of his being represented under this 
+Part. 
+(2) Where the legally assisted person has not attained the age of 
+sixteen, the competent authority may, instead of or in addition to 
+ordering him to make a contribution, order any person— 
+(a) who is an appropriate contributor in relation to him, and 
+(b) whose financial resources are such as, under regulations, make 
+him liable to make a contribution, 
+to pay a contribution in respect of the costs of the representation granted 
+to the legally assisted person. 
+(3) Regulations may authorise the making of a contribution order 
+under subsection (1) or (2) above after the grant of representation in 
+prescribed circumstances. 
+
+LegalAidAct 1988 c.34 19 
+(4) The amount of the contribution to be required under subsection (1) PART V 
+or (2) above by the competent authority shall be such as is determined in 
+accordance with the regulations. 
+(5) A legally assisted person or appropriate contributor may be 
+required to make his contribution in one sum or by instalments as may be 
+prescribed. 
+(6) Regulations may provide that no contribution order shall be made 
+in connection with a grant of representation under this Part for the 
+purposes of proceedings in the Crown Court, the Court of Appeal or the 
+House of Lords in a case where a contribution order was made in 
+connection with a grant of such representation to the person in question 
+in respect of proceedings in a lower court. 
+(7) Subject to subsection (8) below, if the total contribution made in 
+respect of the costs of representing any person under this Part exceeds 
+those costs, the excess shall be repaid— 
+(a) where the contribution was made by one person only, to him; 
+and 
+(b) where the contribution was made by two or more persons, to 
+them in proportion to the amounts contributed by them. 
+(8) Where a contribution has been made in respect of the costs of 
+representing any person under this Part in any proceedings and an order 
+for costs is made in favour of that person in respect of those proceedings, 
+then, where sums due under the order for costs are paid to the Board or 
+the Lord Chancellor under section 20(2) of the Prosecution of Offences 1985 c. 23. 
+Act 1985 (recovery regulations)— 
+(a) if the costs of the representation do not exceed the sums so paid, 
+subsection (7) above shall not apply and the contribution shall 
+be repaid; 
+(b) if the costs of the representation do exceed the sums so paid, 
+subsection (7) above shall apply as if the costs of the 
+representation were equal to the excess. 
+(9) References in subsection (8) above to the costs of representation 
+include any charge or fee treated as part of those costs by section 26(2). 
+(10) In this Part— 
+"appropriate contributor", means a person of a description 
+prescribed under section 34(2)(c); and 
+"contribution order" means an order under subsection (I) or (2) 
+above. 
+24.—( 1) Where a competent authority grants representation under this Contribution 
+Part and in connection with the grant makes a contribution order under orders: 
+which any sum is required to be paid on the making of the order, it may supplementary. 
+direct that the grant of representation shall not take effect until that sum 
+is paid. 
+(2) Where a legally assisted person fails to pay any relevant 
+contribution when it is due, the court in which the proceedings for the 
+purposes of which he has been granted representation are being heard 
+may, subject to subsection (3) below, revoke the grant. 
+
+20 c.34 Legal AidAct 1988 
+PART V (3) A court shall not exercise the power conferred by subsection (2) 
+above unless, after affording the legally assisted person an opportunity of making representations in such manner as may be prescribed, it is 
+satisfied— 
+(a) that he was able to pay the relevant contribution when it was due; 
+and 
+(b) that he is able to pay the whole or part of it but has failed or 
+refused to do so. 
+(4) In subsection (2) above "relevant contribution", in relation to a 
+legally assisted person, means any sum— 
+(a) which he is required to pay by a contribution order made in 
+connection with the grant to him of representation under this 
+Part, and 
+(b) which falls due after the making of the order and before the 
+conclusion of the proceedings for the purposes of which he has 
+been granted such representation. 
+(5) Regulations with respect to contribution orders may— 
+(a) provide for their variation or revocation in prescribed 
+circumstances; 
+(b) provide for their making in default of the prescribed evidence of 
+a person's financial resources; 
+(c) regulate their making after the grant of representation; 
+(d) authorise the remission or authorise or require the repayment in 
+prescribed circumstances of sums due or paid under such 
+orders; and 
+(e) prescribe the court or body by which any function under the 
+regulations is to be exercisable. 
+(6) Schedule 3 to this Act shall have effect with respect to the 
+enforcement of contribution orders. 
+Payment of costs 25.—( 1) Where representation under this Part has been granted to any of representation person the costs of representing him shall be paid— under this Part. 
+(a) by the Lord Chancellor, or 
+(b) by the Board, 
+as the Lord Chancellor may direct. 
+(2) Subject to regulations, the costs of representing any person under 
+this Part shall include sums on account of the fees payable to his counsel 
+or solicitor and disbursements reasonably incurred by his solicitor for or 
+in connection with his representation. 
+(3) The costs required by this section to be paid in respect of 
+representing him shall not include any sum in respect of allowances to 
+witnesses attending to give evidence in the proceedings for the purposes 
+of which he is represented in any case where such allowances are payable 
+under any other enactment. 
+
+Legal Aid Act 1988 c. 34 21 
+26.—( 1) This section has effect where— PART V 
+(a) advice or assistance under Part III is given to a person in respect for 
+of any matter which is or becomes the subject of criminal assistance where 
+proceedings against him; and representation 
+(b) he is subsequently granted representation under this Part for the under this Part is 
+purposes of those proceedings. subsequently 
+(2) If the solicitor acting for the person under the grant of 
+representation is the same as the solicitor who gave him the advice or 
+assistance, any charge or fee in respect of the advice or assistance which, 
+apart from this section, would fall to be secured, recovered or paid as 
+provided by section 11 shall instead be paid under section 25 as if it were 
+part of the costs of the representation. 
+(3) If a contribution order is made in connection with the grant of 
+representation under this Part to him— 
+(a) any sum which he is required by virtue of 9(6) or (7) to 
+pay in respect of the advice or assistance (whether or not already 
+paid) shall be credited against the contribution to be made by 
+him under the contribution order; and 
+(b) section 25 shall have effect in a case to which subsection (2) 
+above applies as if the charges and fees properly chargeable in 
+respect of the advice or assistance were part of the costs of the 
+representation under this Part and as if any such sum as is 
+mentioned in paragraph (a) above which he has paid were part 
+of the contribution made under the contribution order. 
+PART VI 
+LEGAL AID IN SPECIAL CASES 
+Care proceedings 
+27.—(l) This sectiOn and section 28 apply, subject to subsection (2) Representation in 
+below, to the following proceedings (referred to as "care proceedings"), care proceedings: 
+that is to say— scope and 
+competent 
+(a) proceedings under section 1 of the 1969 Act or under section 21 A authorities. 
+of the 1980 Act (care proceedings); 
+(b) proceedings under section 15 or 21 of the 1969 Act (variation and 
+discharge of supervision or care orders); 
+(c) proceedings under section 2(12), 3(8), 16(8) or 21(4) of the 1969 
+Act or section 21A of the 1980 Act (appeals in such 
+proceedings); 
+(d) proceedings under section 3 of the Children and Young Persons 1963 c. 37. 
+Act 1963 (application by parent or guardian for an order 
+directing a local authority to take proceedings under section 1 
+of the 1969 Act); 
+(e) proceedings under section 3, 5 or 67(2) of the 1980 Act 
+(proceedings in connection with resolutions by local authorities 
+with respect to the assumption of parental rights and duties); 
+and 
+(f) proceedings under Part 1 A of the 1980 Act (access orders); 
+and representation for the purposes of care proceedings to which this 
+section applies shall be available to any person subject to and in 
+accordance with section 28. 
+
+22 c.34 Legal AidAct 1988 
+PART VI (2) Subsection (1) above may be varied by regulations so as to restrict 
+the categories of proceedings for the purposes of which representation is 
+available under this section and section 28. 
+(3) Representation for the purposes of care proceedings before a 
+juvenile court extends to the proceedings before any juvenile court to 
+which the case is remitted. 
+(4) Subject to any provision made by virtue of subsection (6) below, 
+the authorities competent, on an application made for the purpose, to 
+grant representation for the purposes of care proceedings are— 
+(a) as respects proceedings before a juvenile court, the court; 
+(b) as respects appeals from decisions of juvenile courts to the 
+Crown Court, the Crown Court or the juvenile court from 
+which the appeal is brought; 
+(c) as respects appeals from decisions of juvenile courts to the High 
+Court, the Board; 
+(d) as respects proceedings before a justice of the peace under section 
+1 2E of the 1980 Act (applications for emergency orders), the 
+justice of the peace. 
+(5) In the event of the Lord Chancellor making an order under section 
+3(4) as respects the function of granting representation for the purposes 
+of any care proceedings, the Board shall be competent as respects those 
+proceedings, on an application made for the purpose. 
+(6) An order under section 3(4) may make provision restricting or excluding the competence of any authority mentioned in subsection (4) 
+above and may contain such transitional provisions as appear to the Lord 
+Chancellor necessary or expedient. 
+(7) In this section and section 28— 
+1969 c. 54. "the 1969 Act" means the Children and Young Persons Act 1969; 
+1980 c. 5. "the 1980 Act" means the Child Care Act 1980; and 
+"remitted" in relation to a juvenile court, means remitted under 
+section 2(11) of the 1969 Act. 
+Care proceedings: 28.—( I) Representation for the purposes of care proceedings to which 
+availability, this section applies shall be available to any person, other than a local 
+authority, who is a party to the proceedings. 
+(2) Subject to subsection (4) below, representation may be granted 
+where it appears to the competent authority to be desirable to do so in the interests of justice. 
+(3) Subject to subsection (4) below, representation must be granted 
+where a child— 
+(a) is brought before a juvenile court under section 21A of the 1980 
+Act, and 
+(b) is not legally represented before the court but wishes to be. 
+(4) Representation shall not be granted to any person unless it appears to the competent authority that his financial resources are such as, under 
+regulations, make him eligible for representation. 
+(5) Where a doubt arises whether representation should be granted to any person, the doubt shall be resolved in that person's favour. 
+
+Legal Aid Act 1988 c.34 23 
+(6) Representation granted by a competent author.ity may be amended PART VI 
+or withdrawn, whether by that or another authority competent to grant 
+representation. 
+(7) Regulations may provide for an appeal to lie to a specified court or 
+body against any refusal by a juvenile court to grant representation for 
+the purposes of care proceedings and for that other court or body to make 
+any grant of representation that could have been made by the juvenile 
+court. 
+Contempt proceedings 
+29.—( I) This section applies to any proceedings where a person is liable Representation in 
+to be committed or fined— contempt 
+proceedings. 
+(a) by a magistrates' court under section 12 of the Contempt of 1981 49. 
+Court Act 1981; 
+(b) by a county court under section 14, 92 or 118 of the County 1984c. 28. 
+Courts Act 1984; 
+(c) by any superior court for contempt in the face of that or any 
+other court; 
+and in this Act "proceedings for contempt" means so much of any 
+proceedings as relates to dealing with a person as mentioned in paragraph 
+(a), (b) or (c) above. 
+(2) In any proceedings for contempt against a person the court may 
+order that he be granted representation under this section for the 
+purposes of the proceedings if it appears to the court to be desirable to do 
+so in the interests of justice. 
+(3) In this section, "superior court" means the Court of Appeal, the 
+High Court, the Crown Court, the Courts-Martial Appeal Court, the 
+Restrictive Practices Court, the Employment Appeal Tribunal and any 
+other court exercising in relation to its proceedings powers equivalent to 
+those of the High Court, and includes the House of Lords in the exercise 
+of its jurisdiction in relation to appeals from courts in England and Wales. 
+Supplementary 
+30.—(1) In Part V, the following provisions— Supplementary. 
+(a) sections 23 and 24 together with Schedule 3, and 
+(b) section 25, 
+shall apply for the purposes of representation in care proceedings to 
+which sections 27 and 28 apply as they apply for the purposes of 
+representation under that Part in criminal proceedings with the 
+modification mentioned below. 
+(2) The modification referred to above is the substitution for 
+paragraphs 9(b) and 1O(2)(b) of Schedule 3 of the following sub- 
+paragraph— 
+"(b) references to the proceedings for the purposes of 
+which a grant of representation has been made include, 
+where the proceedings result in the giving of a direction 
+under section 2(11) of the Children and Young Persons 1969 c. 54. 
+Act 1969 (duty in care proceedings to direct that the 
+infant be brought before a juvenile court acting for the 
+
+24 c.34 LegalAidAct 1988 
+PART VI area in which he resides), the proceedings before the court 
+before which the legally assisted person is brought in 
+pursuance of the direction." 
+(3) In Part V, section 25 shall apply for the purposes of representation 
+in proceedings for contempt as it applies for the purposes of 
+representation under that Part in criminal proceedings. 
+PART VII 
+GENERAL AND SUPPLEMENTARY 
+Act not generally 31.—(l) Except as expressly provided by this Act or regulations under 
+to affect position it— 
+or (a) the fact that the services of counsel or a solicitor are given under 
+other parties. this Act shall not affect the relationship between or rights of 
+counsel, solicitor and client or any privilege arising out of such 
+relationship; and 
+(b) the rights conferred by this Act on a person receiving advice, 
+assistance or representation under it shall not affect the rights or 
+liabilities of other parties to the proceedings or the principles on 
+which the discretion of any court or tribunal is normally 
+exercised. 
+(2) Without prejudice to the generality of subsection (1 )(b) above, for 
+the purpose of determining the costs of a legally assisted person in 
+pursuance of an order for costs or an agreement for costs in his favour 
+1985 c. 23. (other than an order under Part II of the Prosecution of Offences Act 
+1985) the services of his solicitor and counsel shall be treated as having 
+been provided otherwise than under this Act and his solicitor shall be 
+treated as having paid counsel's fees. 
+(3) A person who provides advice, assistance or representation under 
+this Act shall not take any payment in respect of the advice, assistance or 
+representation except such payment as is made by the Board or 
+authorised by, or by regulations under, this Act. 
+(4) The revocation under this Act of a grant (or, in the case of Part III, 
+of approval for a grant) of advice, assistance or representation to a legally 
+assisted person shall not affect the right of any legal representative of his, 
+arising otherwise than under a contract, to remuneration for work done 
+before the date of the revocation. 
+Selection and 32.—( 1) Subject to the provisions of this section, a person entitled to 
+assignment of receive advice or assistance or representation may select— 
+(a) the solicitor to advise or assist or act for him, and 
+(b) if the case requires counsel, his counsel, 
+from among the solicitors and counsel willing to provide advice, 
+assistance or representation under this Act. 
+(2) Where the Board limits a grant of representation under Part IV to 
+representation in pursuance of a contract made by the Board, it may, as 
+it thinks fit, assign to the legally assisted person a solicitor or a solicitor 
+and counsel or direct that he may only select a solicitor from among those 
+with whom such a contract subsists. 
+
+LegalAidAct 1988 c.34 25 
+(3) A person's right to select his solicitor or counsel is subject, in the PART VII 
+case of representation under Part V. to regulations under subsection (8) 
+below. 
+(4) Subsection (I) above does not confer any right of selection in 
+relation to proceedings under section 29 for the purposes of proceedings 
+for contempt. 
+(5) Where a court grants representation to a person for the purposes of 
+proceedings for contempt, it may assign to him for the purposes of the 
+proceedings any counsel or solicitor who is within the precincts of the 
+court at the time. 
+(6) The selection by or assignment to a person of solicitor or counsel 
+shall not prejudice the law and practice relating to the conduct of 
+proceedings by a solicitor or counsel or the circumstances in which a 
+solicitor or counsel may refuse or give up a case or entrust it to another. 
+(7) Regulations may provide that the right conferred by subsection (1) 
+above shall be exercisable only in relation to solicitors who are for the 
+time being members of a prescribed panel. 
+(8) Regulations may provide as respects representation under Part V 
+that subsection (1) above shall not apply in cases of any prescribed 
+description and that in any such case a prescribed authority shall assign 
+solicitor or counsel or solicitor and counsel in accordance with 
+regulations under section 2(7) to the person entitled to receive such 
+representation. 
+(9) No solicitor or counsel who is for the time being excluded from 
+legal aid work under section 47(2) of the Solicitors Act 1974 (powers of 1974 c. 47. 
+Solicitors Disciplinary Tribunal) or section 42 of the Administration of 1985 c. 61. 
+Justice Act 1985 (exclusion of barristers from legal aid work) may be 
+selected or assigned under this section. 
+(10) Notwithstanding subsection (1) above, a solicitor who has been 
+selected to act for a person under that subsection may himself select to act 
+for that person, as the solicitor's agent, any other solicitor who is not for 
+the time being excluded from selection. 
+33. The following sections shall be substituted for sections 41 and 42 of Legal aid 
+the Administration of Justice Act 1985— complaints against 
+"Application to 41 .—( 1) The disciplinary provisions applicable to 
+legal aid barristers shall apply to legal aid complaints relating to from legal aid 
+complaints 
+. the conduct of barristers as they apply to other work. 
+against barristers 
+of disciplinary complaints about their conduct. 
+provisions. 
+(2) Subject to any exclusion or restriction made by 
+those provisions, any disciplinary tribunal which hears a 
+legal aid complaint relating to the conduct of a barrister 
+may, if it thinks fit and whether or not it makes any other 
+order, order that any fees— 
+(a) otherwise payable in connection with his services 
+under or in accordance with the Legal Aid Act 
+1988, or 
+
+26 c.34 Lega!AidAct 1988 
+PART VII (b) otherwise chargeable in connection with his 
+services in respect of advice or assistance made 
+available under Part III of that Act, 
+shall be reduced or cancelled. 
+(3) Accordingly, in so far as any of sections 9, 11, 15(6) 
+and (7) and 25(2) of the Legal Aid Act 1988 (which relate 
+to remuneration for legal aid work) has effect in relation 
+to any fees reduced or cancelled by an order under 
+subsection (2) above, it shall so have effect subject to the 
+provisions of that order. 
+(4) An appeal shall lie in the case of an order under 
+subsection (2) above in the same manner as an appeal 
+would lie in the case of any other order of such a tribunal. 
+(5) The reference in subsection (2) above to a 
+disciplinary tribunal is a reference to a tribunal acting 
+under the disciplinary provisions applicable to barristers 
+and it includes a reference to a member exercising any 
+functions of the tribunal delegated to him. 
+Exclusion of 42.—( 1) Subject to any exclusion or restriction made by 
+barristers from the disciplinary provisions applicable to barristers, where 
+legal aid work. a disciplinary tribunal hears a charge of professional 
+misconduct or breach of professional standards against a 
+barrister, it may order that he shall be excluded from legal 
+aid work, either temporarily or for a specified period, if 
+it determines that there is good reason for the exclusion 
+arising out of— 
+(a) his conduct in connection with any such services 
+as are mentioned in section 40(1), or 
+(b) his professional conduct generally. 
+(2) Subsection (4) of section 41 shall apply to an order 
+under subsection (1) as it applies to an order under 
+subsection (2) of that section. 
+(3) The disciplinary provisions applicable to barristers 
+shall include provision enabling a barrister who has been 
+excluded from legal aid work under this section to apply 
+for an order terminating his exclusion from such work. 
+(4) In this section— 
+(a) the reference to a disciplinary tribunal shall be 
+construed in accordance with section 41(5); and 
+(b) references to a person being excluded from legal 
+aid work are references to his being excluded 
+from those who may be selected or assigned 
+under section 32 of the Legal Aid Act 1988." 
+Regulations. 34.—(l) The Lord Chancellor may make such regulations as appear to 
+him necessary or desirable for giving effect to this Act or for preventing 
+abuses of it. 
+
+LegalAidAct 1988 c.34 27 
+(2) Without prejudice to the generality of subsection (1) above, any PART VII 
+such regulations may— 
+(a) make provision as to the matters which are or are not to be 
+treated as distinct matters for the purposes of advice or 
+assistance under Part III, as to the proceedings which are or are 
+not to be treated as distinct proceedings for the purposes of 
+representation under Part IV, and as to the apportionment of 
+sums recoverable or recovered by virtue of any order for costs 
+made generally with respect to matters or proceedings treated as 
+distinct; 
+(b) regulate the procedure of any court or tribunal in relation to 
+advice, assistance or representation under this Act or orders for 
+costs made thereunder and authorise the delegation (subject to 
+appeal) or the exercise of their functions by members, officers or 
+other courts or the judges or members of other courts; 
+(c) regulate the availability of advice, assistance or representation 
+(other than for the purposes of proceedings for contempt) and 
+the making of contributions towards its provision by reference 
+to the financial resources or, in prescribed cases, the aggregate 
+financial resources, of persons and provide for the courts, 
+persons or bodies who are to detennine the financial resources 
+of persons and the persons who are to be required or permitted 
+to furnish information for those purposes; 
+(d) provide for the cases in which a person may be refused advice, 
+assistance or representation or have the grant of it withdrawn 
+or revoked by reason of his conduct when seeking or receiving 
+advice, assistance or representation (whether in the same or a 
+different matter); 
+(e) make provision for the remuneration and payment of the 
+expenses of solicitors and counsel and for the courts, persons or 
+bodies by whom, and the manner in which, any determinations 
+which may be required for those purposes are to be made, 
+reviewed or appealed; 
+(f) make provision for the recovery of sums due to the Board and for 
+making effective the charge created by this Act on property 
+recovered or preserved for a legally assisted person and 
+regulating the release or postponement of the enforcement of 
+any charge (however created) in favour of the Board. 
+(3) Regulations may also modify this Act for the purposes of its 
+application to prescribed descriptions of persons or in prescribed 
+circumstances. 
+(4) Without prejudice to subsection (3) above, regulations may also 
+modify this Act for the purposes of its application— 
+(a) in cases where its modification appears to the Lord Chancellor 
+necessary for the purpose of fulfilling any obligation imposed 
+on the United Kingdom or Her Majesty's Government in the 
+United Kingdom by any international agreement; or 
+(b) in relation to proceedings for securing the recognition or 
+enforcement in England and Wales of judgments given outside 
+the United Kingdom for whose recognition or enforcement in 
+the United Kingdom provision is made by any international 
+agreement. 
+
+28 c.34 LegalAidAct 1988 
+PART VII (5) Regulations made for the purposes mentioned in subsection (2)(b) 
+above may include provisions— 
+(a) as to the determination of costs incurred in connection with 
+proceedings not actually begun; and 
+(b) as to the cases in which and extent to which a person receiving 
+advice, assistance or representation may be required to give 
+security for costs, and the manner in which it may be so given. 
+(6) Regulations made for the purposes mentioned in subsection (2)(c) 
+above may provide that the income or capital of a person in receipt of 
+prescribed social security benefits is to be taken as not exceeding a 
+prescribed amount. 
+(7) Regulations made for the purposes mentioned in subsection (2)(e) 
+above may include provisions— 
+(a) imposing conditions for the allowance of remuneration and 
+expenses; 
+(b) attaching financial penalties in the event of appeals or reviews of 
+determinations being unsuccessful; 
+(c) authorising the making of interim payments of remuneration or 
+in respect of expenses. 
+(8) Regulations made for the purposes mentioned in subsection (2)(f) 
+above may include provisions— 
+(a) for the enforcement for the benefit of the Board of an order or 
+agreement for costs made in favour of a legally assisted person; 
+(b) for making a solicitor's right to payment by the Board wholly or 
+partly dependent on his performance of the duties imposed on 
+him by regulations made for the purposes of that paragraph; 
+and 
+(c) requiring interest to be charged at a prescribed rate in 
+circumstances where enforcement of a charge in favour of the 
+Board is postponed. 
+(9) The Lord Chancellor, in making regulations for the purposes 
+mentioned in subsection (2)(e) above as respects any description of legal 
+aid work, shall have regard, among the matters which are relevant, to— 
+(a) the time and skill which it requires; 
+(b) the general level of fee income arising from it; 
+(c) the general level of expenses of barristers and solicitors which is 
+attributable to it; 
+(d) the number and general level of competence of barristers and 
+solicitors undertaking it; 
+(e) the effect of the regulations on the handling of the work; and 
+(f) the cost to public funds of any provision made by the regulations. 
+(10) Before making regulations for the purposes mentioned in 
+subsection 12)(e) above, the Lord Chancellor shall consult the General 
+Council of the Bar and the Law Society. 
+(11) Regulations under this Act may make different provision for 
+different descriptions of advice, assistance or representation, for different 
+cases or classes of case, for different areas or for other different 
+circumstances and for different descriptions of persons. 
+
+LegalAidAct 1988 c.34 29 
+(12) Before making regulations as to the procedure of any court or PART VII 
+tribunal, the Lord Chancellor shall so far as practicable consult any rule 
+committee or similar body by whom or on whose advice rules of 
+procedure for the court or tribunal may be made apart from this provision 
+or whose consent or concurrence is required to any such rules so made. 
+(13) No regulations shall be made under this section which include 
+provision for the purposes mentioned in subsection (2)(c) or (e) above 
+except with the consent of the Treasury. 
+(14) In subsection (6) above "social security benefits" means any 
+benefit provided under section 20(1) of the Social Security Act 1986 1986 c. 50. 
+(income-related benefits). 
+35.-—( 1) The existing advisory committee shall continue in being to Advisory 
+advise the Lord Chancellor on such questions relating to the provision of Committee. 
+advice, assistance or representation under this Act as he may from time to 
+time refer to them and to make recommendations or furnish comments to 
+him on such matters as they consider appropriate. 
+(2) Appointments to the committee by the Lord Chancellor, whether 
+by way of replacing existing members or making additional 
+appointments, shall be made so as to secure that the committee is 
+constituted of persons having knowledge of the work of the courts and 
+social conditions. 
+(3) The Lord Chancellor may pay to the members of the advisory 
+committee such travelling and other allowances as he may, with the 
+consent of the Treasury, determine; and any expenses of the Lord 
+Chancellor under this subsection shall be defrayed out of money provided 
+by Parliament. 
+(4) It shall be the duty of the advisory committee to provide to the Lord 
+Chancellor, as soon as possible after 31St March in each year, a report 
+containing any advice, recommendations or comments of theirs on 
+questions or matters arising during the preceding twelve months. 
+(5) The Lord Chancellor shall lay before each House of Parliament a 
+copy of the annual report of the committee made to him under subsection 
+(4) above. 
+(6) The Lord Chancellor may, by order dissolve the advisory 
+committee on such day as is specified in the order and on that day this 
+section shall cease to have effect except as regards the defrayal out of 
+money provided by Parliament of the allowances falling to be paid 
+thereafter under subsection (3) above. 
+(7) In this section "the existing advisory committee" means the 
+advisory committee in existence under section 21 of the Legal Aid Act 1974 c. 4. 
+1974 at the passing of this Act. 
+36.—( 1) Any power under this Act to make an order or regulations Orders and 
+shall be exercisable by statutory instrument. regulations: 
+general. 
+(2) As respects orders under this Act other than orders under section 
+47— 
+(a) except in the case of an order under section 3(4) and 35(6), any 
+instrument containing the order shall be subject to annulment 
+in pursuance of a resolution of either House of Parliament; 
+
+30 c.34 Legal AidAct 1988 
+PART VII (b) in the case of an order under section 3(4) or 35(6), no such order 
+shall be made unless a draft of it has been laid before and 
+approved by resolution of each House of Parliament. 
+(3) As respects regulations under this Act— 
+(a) except in the case of regulations under section 8, 14(2) and 32(7), 
+any instrument containing the regulations shall be subject to 
+annulment in pursuance of a resolution of either House of 
+Parliament; 
+(b) in the case of regulations under section 8, 14(2) or 32(7), no such 
+regulations shall be made unless a draft of them has been laid 
+before and approved by resolution of each House of 
+Parliament. 
+Laying of Board's 37. The Lord Chancellor shall lay before each House of Parliament a 
+annual reports copy of the annual report of the Board made to him under section 5(3). 
+before Parliament. 
+Restriction of 38.—( 1) Subject to the following provisions of this section, no 
+disclosure of information furnished for the purposes of this Act to the Board or any 
+information, court or other person or body of persons upon whom functions are 
+imposed or conferred by regulations and so furnished in connection with 
+the case of a person seeking or receiving advice, assistance or 
+representation shall be disclosed otherwise than— 
+(a) for the purpose of enabling or assisting the Lord Chancellor to 
+perform his functions under or in relation to this Act, 
+(b) for the purpose of enabling the Board to discharge its functions 
+under this Act, 
+(c) for the purpose of facilitating the proper performance by any 
+court, tribunal or other person or body of persons of functions 
+under this Act, 
+(d) with a view to the institution of, or otherwise for the purposes of, 
+any criminal proceedings for an offence under this Act, 
+(e) in connection with any other proceedings under this Act, or 
+(1) for the purpose of facilitating the proper performance by any 
+tribunal of disciplinary functions as regards barristers or 
+solicitors. 
+(2) This section does not apply to information in the form of a 
+summary or collection of information so framed as not to enable 
+information relating to any particular person to be ascertained from it. 
+(3) Subsection (1) above shall not prevent the disclosure of 
+information for any purpose with the consent of the person in connection 
+with whose case it was furnished and, where he did not furnish it himself, 
+with that of the person or body of persons who did. 
+(4) A person who, in contravention of this section, discloses any 
+information furnished to the Board or any court or other person or body 
+of persons for the purposes of this Act shall be liable on summary 
+conviction to a fine not exceeding level 4 on the standard scale. 
+(5) Proceedings for an offence under this section shall not be brought 
+without the written consent of the Attorney General. 
+
+LegalAidAct 1988 c. 34 31 
+(6) For the avoidance of doubt it is hereby declared that information PART VII 
+furnished to counsel or a solicitor as such by or on behalf of a person 
+seeking or receiving advice, assistance or representation under this Act is 
+not information furnished to the Board or a person upon whom functions 
+are imposed or conferred as mentioned in subsection (1) above. 
+39.—(1) If any person seeking or receiving advice, assistance or Proceedings for 
+representation under this Act— misrepresentation 
+• (a) intentionally fails to comply with regulations as to the etc. 
+information to be furnished by him, or 
+(b) in furnishing any information required by regulations 
+knowingly makes any false statement or false representation, 
+he shall be liable on summary conviction to a fine not exceeding level 4 
+on the standard scale or to imprisonment for a term not exceeding three 
+months or to both. 
+(2) Notwithstanding anything in the Magistrates' Courts Act 1980, 1980 c. 43. 
+proceedings in respect of an offence under subsection (1) above may be 
+brought at any time within the period of six months beginning with the 
+date on which evidence sufficient in the opinion of the prosecutor to 
+justify a prosecution comes to his knowledge. 
+(3) Nothing in subsection (2) above shall authorise the commencement 
+of proceedings for an offence at a time more than two years after the date 
+on which the offence was committed. 
+(4) A county court shall have jurisdiction to hear and determine any 
+action brought by the Board to recover the loss sustained by it on account 
+of its legal aid fund by reason of— 
+(a) the failure of a person seeking or receiving advice, assistance or 
+representation to comply with regulations as to the information 
+to be furnished by him, or 
+(b) a false statement or false representation made by such a person 
+in furnishing information for the purposes of this Act, 
+notwithstanding that the claim in the action is for a greater amount than 
+that which for the time being is the county court limit for the purposes of 
+section 15 of the County Courts Act 1984. 1984c. 28. 
+40.—(1) This section shall have effect for the purpose of adapting in Adaptation of 
+relation to Parts III and IV any right (however and whenever created or rights of 
+arising) which a person may have to be indemnified against expenses indemnity in cases 
+incurred by him. of advice, 
+assistance or 
+(2) In determining for the purposes of any such right the representation in 
+reasonableness of any expenses, the possibility of avoiding them or part civil proceedings. 
+of them by taking advantage of Part III or Part IV shall be disregarded. 
+(3) Where a person having any such right to be indemnified against 
+expenses incurred in connection with any proceedings receives in 
+connection with those proceedings advice, assistance or representation 
+then (without prejudice to the effect of the indemnity in relation to his 
+contribution, if any, under section 9 or 16) the right shall enure also for 
+the benefit of the Board as if any expenses incurred by the Board on his 
+account in connection with the advice, assistance or representation had 
+been incurred by him. 
+
+32 c.34 Legal AidAct 1988 
+PART VII (4) Where a person's right to be indemnified enures for the benefit of 
+the Board under subsection (3) above in a case where he has been 
+represented in pursuance of a contract made with the Board on terms 
+which do not differentiate between the remuneration for his and other 
+cases, the reference in that subsection to any expenses incurred by the 
+Board on his account shall be construed as a reference to such part of the 
+remuneration payable under the contract as may be specified in writing 
+by the Board. 
+(5) Where— 
+(a) a person's right to be indemnified against expenses incurred in 
+connection with any proceedings arises by virtue of an 
+agreement and is subject to any express condition conferring on 
+those liable under it any right with respect to the bringing or 
+conduct of the proceedings, and 
+(b) those liable have been given a reasonable opportunity of 
+exercising the right so conferred and have not availed 
+themselves of the opportunity, 
+the right to be indemnified shall be treated for the purpose of subsection 
+(3) above as not being subject to that condition. 
+(6) Nothing in subsections (3) and (5) above shall be taken as depriving 
+any person or body of persons of the protection of any enactment or, 
+except as provided in subsection (5), as conferring any larger right to 
+recover money in respect of any expenses than the person receiving 
+advice, assistance or representation would have had if the expenses had 
+been incurred by him. 
+Application to 41. This Act binds the Crown. 
+Crown. 
+Finance. 42.—(l) The Lord Chancellor shall pay to the Board out of money 
+provided by Parliament— 
+(a) such sums as are required (after allowing for payments by the 
+Board into its legal aid fund under paragraphs (a), (b), (c), (d) 
+and (f) of section 6(3)) to meet the payments which, under 
+subsection (2) of that section, are to be paid by the Board out of 
+that fund; and 
+(b) such sums as he may, with the approval of the Treasury, 
+determine are required for the other expenditure of the Board. 
+(2) The Lord Chancellor may, with the approval of the Treasury— 
+(a) determine the manner in which and times at which the sums 
+referred to in subsection (1 )(a) above shall be paid to the Board; 
+and 
+(b) impose conditions on the payment of the sums referred to in 
+subsection (l)(b) above. 
+Definitions. 43. In this Act— 
+"advice", "assistance" and "representation" have the meanings 
+assigned to them by section 2(2), (3) and (4) respectively subject, 
+however, to the other provisions of that section; 
+"the Board" has the meaning assigned to it by section 3(1); 
+
+LegalAidAct 1988 c.34 33 
+"determination", in relation to the costs of advice or assistance or PART VII 
+representation for the purposes of proceedings, includes 
+taxation and assessment; 
+"financial resources", in relation to any person, includes any 
+valuable facility which is available to him; 
+"order for costs" includes any judgment, order, decree, award or 
+direction for the payment of the costs of one party to any 
+proceedings by another party, whether given or made in those 
+proceedings or not; 
+"prescribed" means prescribed by regulations made by the Lord 
+Chancellor under this Act; 
+"proceedings for contempt" has the meaning assigned to it by 
+section 29(1); 
+"regulations" means regulations made by the Lord Chancellor 
+under this Act; 
+"sentence", in relation to a person, includes any order made on his 
+conviction of an offence; 
+"solicitor" means solicitor of the Supreme Court; 
+"statutory inquiry" has the meaning assigned to it by section 19(1) 
+of the Tribunals and Inquiries Act 1971; and 1971 c. 62. 
+"tribunal" includes an arbitrator or umpire, however appointed, and 
+whether the arbitration takes place under a reference by consent 
+or otherwise. 
+PART VIII 
+MISCELLANEOUS 
+Scottish provisions 
+44. The Legal Aid (Scotland) Act 1986 shall have effect subject to the Scottish 
+amendments specified in Schedule 4 to this Act. provisions. 
+1986 c. 47. 
+Supplementary 
+45.—(1) The enactments specified in Schedule 5 to this Act shall have Amendments, 
+effect subject to the amendments there specified. repeals and 
+transitional 
+(2) Subject to subsection (4) below, the enactments specified in provisions. 
+Schedule 6 to this Act are repealed to the extent specified in the third 
+column of that Schedule. 
+(3) Where any enactment amended or repealed by subsection (1) or (2) 
+above extends to the United Kingdom or any part of it, the amendment 
+or repeal has a corresponding extent. 
+(4) Schedule 7 to this Act shall have effect for the purpose of making 
+the transitional and saving provisions set out there. 
+46. The Legal Aid Act 1974 shall have effect subject to the amendments Amendments of 
+specified in Schedule 8 to this Act. Legal Aid Act 
+1974 pending 
+repeal. 
+
+34 c.34 LegalAidAct 1988 
+PART VIII 
+Short title, 47.—( 1) This Act may be cited as the Legal Aid Act 1988. 
+commencement . 
+and extent. (2) Subject to subsections (3) and (4) below, this Act shall come into 
+force on such day as the Lord Chancellor appoints by order and different 
+days may be appointed for different provisions. 
+(3) Section 44 and Schedule 4 shall come into force on such day as the 5 
+Secretary of State appoints by order and different days may be appointed 
+for different provisions. 
+1974 c. 4. (4) Sections 35 (together with the repeal of section 21 of the Legal Aid 
+Act 1974) and 46 shall come into force on the date on which this Act is 
+passed. 10 
+(5) An order under subsection (2) or (3) above may contain such 
+transitional and saving provisions as appear to the Lord Chancellor or, 
+as the case may be, the Secretary of State necessary or expedient. 
+(6) This Act, with the exception of sections 12(3) and 17(3), section 44 
+and Schedule 4 and the amendments or repeals of the enactments referred 15 
+to in section 45(3), extends to England and Wales only and section 44 and 
+Schedule 4 extend to Scotland only. 
+
+LegalAidAct 1988 c.34 35 
+SCHEDULES 
+SCHEDULE I Section 3. 
+Ti-w LEGAL AID BOARD 
+Incorporation and Status 
+I. The Board shall be a body corporate. 
+2. The Board shall not be regarded as the servant or agent of the Crown or as 
+enjoying any status, immunity or privilege of the Crown; and the Board's 
+property shall not be regarded as property of, or held on behalf of, the Crown. 
+Tenure of Members 
+3. Subject to paragraphs 4 and 5 any member of the Board shall hold and 
+vacate office in accordance with the terms of his appointment, but a person shall 
+not be appointed a member of the Board for a period of more than 5 years. 
+4.—( 1) The chairman or a member may resign office by giving notice in writing 
+to the Lord Chancellor, and if the chairman ceases to be a member he shall cease 
+to be the chairman. 
+(2) A person who ceases to be the chairman or a member shall be eligible for 
+reappointment. 
+5. The Lord Chancellor may terminate the appointment of a member of the 
+Board if satisfied that— 
+(a) he has become bankrupt or made an arrangement with his creditors; 
+(b) he is unable to carry out his duties as a Board member by reason of 
+physical or mental illness; 
+(c) he has been absent from meetings of the Board for a period longer than 
+six consecutive months without the permission of the Board; or 
+(d) he is otherwise unable or unfit to discharge the functions of a member of 
+the Board. 
+Members' interests 
+6.—(l) Before appointing a person to be a member of the Board, the Lord 
+Chancellor shall satisfy himself that that person will have no such financial or 
+other interest as is likely to affect prejudicially the exercise or performance by him 
+of his functions as a member of the Board. 
+(2) The Lord Chancellor shall from time to time satisfy himself with respect to 
+every member of the Board that he has no such interest as is referred to in sub- 
+paragraph (1) above. 
+(3) Any person whom the Lord Chancellor proposes to appoint as, and who 
+has consented to be, a member of the Board, and any member of the Board, shall, 
+whenever requested by the Lord Chancellor to do so, supply him with such 
+information as the Lord Chancellor considers necessary for the performance by 
+the Lord Chancellor of his duties under this paragraph. 
+7.—(1) A member of the Board who is in any way directly or indirectly 
+interested in a contract made or proposed to be made by the Board shall disclose 
+the nature of his interest at a meeting of the Board; and the disclosure shall be 
+recorded in the minutes of the Board, and the member shall not take any part in 
+any deliberation or decision of the Board with respect to that contract. 
+
+36 c.34 Legal AidAct 1988 
+SCH. I (2) For the purposes of sub-paragraph (1) above, a general notice given at a 
+meeting of the Board by a member of the Board to the effect that he is a member 
+of a specified company or firm and is to be regarded as interested in any contract 
+which may, after the date of the notice, be made with the company or firm shall 
+be regarded as a sufficient disclosure of his interest in relation to any contract so 
+made. 
+(3) A member of the Board need not attend in person at a meeting of the 
+Board in order to make any disclosure which he is required to make under this 
+paragraph if he takes reasonable steps to secure that the disclosure is made by a 
+notice which is brought up and read out at the meeting. 
+Remuneration of members 
+8.—(l) The Board may— 
+(a) pay to its members such remuneration; and 
+(b) make provision for the payment of such pensions, allowances or 
+gratuities to or in respect of its members, 
+as the Lord Chancellor may, with the approval of the Treasury, determine. 
+(2) Where a person ceases to be a member of the Board otherwise than on the 
+expiry of his term of office, and it appears to the Lord Chancellor that there are 
+special circumstances which make it right for that person to receive 
+compensation, the Lord Chancellor may, with the consent of the Treasury, direct 
+the Board to make that person a payment of such amount as the Lord Chancellor 
+may, with the consent of the Treasury, determine. 
+Staff 
+9.—(l) The Board shall appoint a person to be the chief executive of the Board 
+who shall be responsible to the Board for the exercise of its functions, 
+(2) The Board may appoint such other employees as it thinks fit. 
+(3) The Board may only appoint a person to be its chief executive or the holder 
+of any other employment of a specified description after consultation with, and 
+subject to the approval of, the Lord Chancellor. 
+(4) The reference in sub-paragraph (3) above to employment of a specified 
+description is a reference to any employment for the time being specified by the 
+Lord Chancellor in a direction given for the purposes of that sub-paragraph. 
+(5) An appointment under this paragraph may be made on such terms and 
+conditions as the Board, with the approval of the Lord Chancellor and consent 
+of the Treasury, may determine. 
+I O.—( I) The Board shall make, in respect of such of its employees as, with the 
+approval of the Lord Chancellor and the consent of the Treasury, it may 
+determine such arrangements for providing pensions, allowances or gratuities, 
+including pensions, allowances or gratuities by way of compensation for loss of 
+employment, as it may determine. 
+(2) Arrangements under sub-paragraph (1) above may include the 
+establishment and administration, by the Board or otherwise, of one or more 
+pension schemes. 
+
+LegalAidAct 1988 c.34 37 
+(3) If an employee of the Board— ScH. I 
+(a) becomes a member of the Board; and 
+(b) was by reference to his employment by the Board a participant in a 
+pension scheme established and administered by it for the benefit of its 
+employees, 
+the Board may determine that his service as a member shall be treated for the 
+purposes of the scheme as service as an employee of the Board whether or not any 
+benefits are to be payable to or in respect of him by virtue of paragraph 8. 
+(4) Where the Board exercises the power conferred by sub-paragraph (3) 
+above, any discretion as to the benefits payable to or in respect of the member 
+concerned which the scheme confers on the Board shall be exercised only with the 
+approval of the Lord Chancellor and consent of the Treasury. 
+Proceedings 
+l1.—(l) Subject to anything in regulations, the Board may regulate its own 
+proceedings. 
+(2) The Board may make such arrangements as it considers appropriate for 
+the discharge of its functions, including the delegation of specified functions and 
+shall make such arrangements for the delegation of functions to committees and 
+persons as may be prescribed. 
+(3) Subject to anything in regulations, committees may be appointed and may 
+be dissolved by the Board, and may include, or consist entirely of, persons who 
+are not members of the Board. 
+(4) A committee shall act in accordance with such directions as the Board may 
+from time to time give, and the Board may provide for anything done by a 
+committee to have effect as if it had been done by the Board. 
+(5) The validity of any proceedings of the Board or of any committee 
+appointed by the Board shall not be affected by any vacancy among its members 
+or by any defect in the appointment of any member. 
+Instruments 
+l2.—(l) The fixing of the seal of the Board shall be authenticated by the 
+chairman or another member of the Board and by some other person authorised 
+either generally or specially by the Board to act for that purpose. 
+(2) A document purporting to be duly executed under the seal of the Board, or 
+to be signed on the Board's behalf, shall be received in evidence and, unless the 
+contrary is proved, be deemed to be so executed or signed. 
+Allowances 
+13. The Board may pay to the members of any committee such fees and 
+allowances as the Lord Chancellor may, with the consent of the Treasury, 
+determine. 
+SCHEDULE 2 Section 14. 
+CIVIL PROCEEDINGS: SCOPE OF PART IV REPRESENTATION 
+PART I 
+DESCRIPTION OF PROCEEDINGS 
+1. Proceedings in, or before any person to whom a case is referred in whole or 
+in part by, any of the following courts, namely— 
+(a) the House of Lords in the exercise of its jurisdiction in relation to 
+appeals from courts in England and Wales; 
+
+38 c.34 Legal AidAct 1988 
+SCH. 2 (b) the Court of Appeal; 
+(c) the High Court; 
+(d) any county court. 
+2. The following proceedings in a magistrates' court, namely— 
+(a) proceedings under the Guardianship of Minors Acts 1971 and 1973; 
+1948 c. 29. (b) proceedings under section 43 of the National Assistance Act 1948, 
+1950c. 37. section 22 of the Maintenance Orders Act 1950, section 4 of the 
+1958 c. 39. Maintenance Orders Act 1958, or section 18 of the Supplementary 
+1976 c. 71. Benefits Act 1976; 
+(c) proceedings in relation to an application for leave of the court to remove 
+1976 c. 36. a child from a person's custody under section 27 or 28 of the Adoption 
+Act 1976 or proceedings in which the making of an order under Part II 
+or section 29 or 55 of the Adoption Act 1976 is opposed by any party to 
+the proceedings; 
+1972 c. 18. (d) proceedings under Part I of the Maintenance Orders (Reciprocal 
+Enforcement) Act 1972 relating to a maintenance order made by a 
+court of a country outside the United Kingdom; 
+1975 c. 72. (e) proceedings under Part II of the Children Act 1975; 
+1978 c. 22. (f) proceedings for or in relation to an order under Part I of the Domestic 
+Proceedings and Magistrates' Courts Act 1978. 
+3. Proceedings in the Employment Appeal Tribunal. 
+4. Proceedings in the Lands Tribunal. 
+5. Proceedings before a Commons Commissioner appointed under section 
+1965 c. 64. 17(1) of the Commons Registration Act 1965. 
+1973 c. 41. 6. Proceedings in the Restrictive Practices Court under Part III of the Fair 
+Trading Act 1973, and any proceedings in that court in consequence of an order 
+made, or undertaking given to the court, under that Part of that Act. 
+PART II 
+EXCEPTED PROCEEDINGS 
+1. Proceedings wholly or partly in respect of defamation, but so that the 
+making of a counterclaim for defamation in proceedings for which 
+representation may be granted shall not of itself affect any right of the defendant 
+to the counterclaim to representation for the purposes of the proceedings and so 
+that representation may be granted to enable him to defend the counterclaim. 
+2. Relator actions. 
+3. Proceedings for the recovery of a penalty where the proceedings may be 
+taken by any person and the whole or part of the penalty is payable to the person 
+taking the proceedings. 
+1983 c. 2. 4. Election petitions under the Representation of the People Act 1983. 
+5. In a county court, proceedings for or consequent on the issue ofajudgment 
+summons and, in the case of a defendant, proceedings where the only question to 
+be brought before the court is as to the time and mode of payment by him of a 
+debt (including liquidated damages) and costs. 
+6. Proceedings incidental to any proceedings excepted by this Part of this 
+Schedule. 
+
+LegalAidAct 1988 c.34 39 
+SCHEDULE 3 Sections 24 and 
+CRIMINAL PROCEEDINGS: ENFORCEMENT OF CONTRIBUTION ORDERS 30. 
+PART I 
+ORDERS MADE BY A COURT 
+Collecting court 
+1. In this Part "collecting court", in relation to a contribution order, means a 
+magistrates' court specified in the order; and the court so specified shall be— 
+(a) in a case where the court making the order is itself a magistrates' court, 
+that court; 
+(b) in a case where the order is made on an appeal from a magistrates' court, 
+or in respect of a person who was committed (whether for trial or 
+otherwise by a magistrates' court) to the Crown Court, the court from 
+which the appeal is brought or, as the case may be, which committed 
+him; and 
+(c) in any other case, a magistrates' court nominated by the court making 
+the order. 
+Enforcement proceedings 
+2.—(l) Any sum required to be paid by a contribution order shall be 
+recoverable as if it had been adjudged to be paid by an order of the collecting 
+court, subject to and in accordance with the provisions of this paragraph. 
+(2) Sections 17 (not more than one committal for same arrears) and 18 (power 
+to review committal) of the Maintenance Orders Act 1958 shall apply as if a 1958 c. 39. 
+contribution order were a maintenance order. 
+(3) The collecting court may exercise, in relation to a contribution order, the 
+power conferred by section 75 of the Magistrates' Courts Act 1980 (power to 1980 c. 43. 
+dispense with immediate payment); and for the purposes of that section any 
+provisions made by the .authority which made the order as to time for payment, 
+or payment by instalments, shall be treated as made by the collecting court. 
+(4) The following provisions of the Magistrates' Courts Act 1980 shall apply 
+as if a contribution order were enforceable as an affiliation order— 
+section 80 (application of money found on defaulter to satisfy sum 
+adjudged); 
+section 93 (complaint for arrears); 
+section 94 (effect of committal on arrears); and 
+section 95 (power to remit arrears). 
+(5) Any costs awarded under section 64 of the Magistrates' Courts Act 1980 
+on the hearing of a complaint for the enforcement of a contribution order shall 
+be enforceable as a sum required to be paid by that order. 
+3.—(l) Without prejudice to paragraph 2, any sum required to be paid by a 
+contribution order shall be enforceable by the High Court or a county court as if 
+the sum were due to the clerk of the collecting court in pursuance of a judgment 
+or order of the High Court or county court, as the case may be. 
+(2) The clerk of the collecting court shall not take proceedings by virtue of this 
+paragraph unless authorised to do so by the court. 
+(3) This paragraph shall not authorise— 
+(a) the enforcement of a sum required to be paid by a contribution order by 
+issue of a writ of fieri facias or other process against goods or by 
+imprisonment or attachment of earnings; or 
+
+40 c.34 LegalAidAct 1988 
+SCH. 3 (b) the enforcement by a county court of payment of any sum exceeding the 
+amount which for the time being is the county court limit for the 
+1984 c. 28. purposes of section 15 of the County Courts Act 1984. 
+4.—(1) Any expenses incurred by the clerk of a magistrates' court in recovering 
+any sum required to be paid by a contribution order shall be treated for the 
+1979 c. 55. purposes of Part VI of the Justices of the Peace Act 1979 as expenses of the 
+magistrates' courts committee. 
+(2) Any sum paid to a clerk of a magistrates' court in or towards satisfaction 
+of a liability imposed by a contribution order shall be paid by him to the Lord 
+Chancellor and section 61(4) of the Justices of the Peace Act 1979 (regulations as 
+to accounts ofjustices' clerks) shall apply in relation to sums payable to the Lord 
+Chancellor under this sub-paragraph as it applies in relation to sums payable to 
+the Secretary of State under that section. 
+Transfer of enforcement proceedings to different court 
+5.—( 1) Where in relation to any contribution order it appears to the collecting 
+court that the person subject to it is residing in a petty sessions area other than 
+that for which the court acts, the court may make an order under this paragraph 
+("a transfer order") with respect to the contribution order specifying the other 
+petty sessions area. 
+(2) Where a court makes a transfer order in relation to any contribution 
+order— 
+(a) payment under the contribution order shall be enforceable in the petty 
+sessions area specified in the transfer order; and 
+(b) as from the date of the transfer order, a magistrates' court for that petty 
+sessions area shall be substituted for the court which made the transfer 
+order as the collecting court in relation to the contribution order. 
+Limitations on enforcement by proceedings 
+6. Any sum due under a contribution order shall not be recoverable, and 
+payment of any such sum shall not be enforced, under paragraph 2 or 3 until— 
+(a) the conclusion of the proceedings for the purposes of which the relevant 
+grant of representation was made; or 
+(b) if earlier, the revocation or withdrawal of the relevant grant of 
+representation. 
+7. Where a contribution order has been made in respect of a member of Her 
+Majesty's armed forces and the Secretary of State notifies the collecting court 
+that any sum payable under the order will be recovered by deductions from the 
+person's pay, the collecting court shall not enforce payment of any sum unless 
+and until the Secretary of State subsequently notifies it that the person is no 
+longer a member of those forces and that sum has not been fully recovered. 
+Power to defer enforcement proceedings 
+8. The collecting court may defer recovering any sum due under a contribution 
+order if— 
+(a) an appeal is pending in respect of the proceedings for the purposes of 
+which the relevant grant of representation was made; or 
+(b) the person granted representation has been ordered to be retried. 
+
+Legal AidAct 1988 c.34 41 
+Interpretation SCH. 3 
+9. In this Part— 
+(a) "relevant grant of representation", in relation to a contribution order, 
+means the grant of representation in connection with which the order 
+was made; and 
+(b) references to the proceedings for the purposes of which a grant of 
+representation has been made include, where the proceedings are 
+proceedings before a magistrates' court which result— 
+(i) in the legally assisted person being committed to the Crown 
+Court for trial or sentence, or 
+(ii) in his case being remitted to a juvenile court in pursuance of 
+section 56(1) of the Children and Young Persons Act 1933, 1933 c. 12. 
+the proceedings before the Crown Court or that juvenile court. 
+PART II 
+ORDERS MADE BY THE BOARD 
+Limitations on enforcement by proceedings 
+lO.—(l) Any sum due under a contribution order shall not be recoverable, and 
+payment of any such sum shall not be enforced until— 
+(a) the conclusion of the proceedings for the purposes of which the relevant 
+grant of representation was made; or 
+(b) if earlier, the revocation or withdrawal of the relevant grant of 
+representation. 
+(2) In this paragraph— 
+(a) "relevant grant of representation", in relation to a contribution order, 
+means the grant of representation in connection with which the order 
+was made; and 
+(b) the reference to the proceedings for the purposes of which the relevant 
+grant of representation was made includes, where the proceedings are 
+proceedings before a magistrates' court which result— 
+(i) in the legally assisted person being committed to the Crown 
+Court for trial or sentence, or 
+(ii) in his case being remitted to a juvenile court in pursuance of 
+section 56(1) of the Children and Young Persons Act 1933, 
+the proceedings before the Crown Court or that juvenile court. 
+11. Where a contribution order has been made in respect of a member of Her 
+Majesty's armed forces and the Secretary of State notifies the Board that any sum 
+payable under the order will be recovered by deductions from the person's pay, 
+the Board shall not enforce payment of any sum unless and until the Secretary of 
+State subsequently notifies it that the person is no longer a member of those 
+forces and that sum has not been fully recovered. 
+
+42 c.34 LegalAidAct 1988 
+Section 44. SCHEDULE 4 
+AMENDMENTS OF LEGAL AID (SCOTLAND) ACT 1986 (C. 47) 
+PART I 
+Direct payment offees and outlays by legally assisted person 
+1. In section 4(2) (payments out of the Scottish Legal Aid Fund)— 
+(a) in paragraph (a), after the word "due" there shall be inserted the words 
+"out of the Fund". 
+(b) in paragraph (c), the words "for the purposes of this Act" are repealed. 
+2. In section 16— 
+(a) subsection (1) is repealed; 
+(b) in subsection (2), the words "In this section and" are repealed. 
+3. In section 17 (contributions, etc.)— 
+(a) in subsection (1), for the words from "by the Board" to "the Fund" 
+there shall be substituted the words "to contribute to the fees and 
+outlays incurred by them (or on their behalf)"; 
+(b) subsections (3) to (8) are repealed; 
+(c) at the end there shall be added the following subsections— 
+"(9) Except insofar as regulations made under this section 
+otherwise provide— 
+(a) any award of expenses to a legally assisted person; and 
+(b) any property (wherever situated) recovered or preserved for 
+him in the proceedings for which he is legally assisted, 
+shall be paid initially to the Fund, to be applied towards— 
+(i) the fees and outlays incurred by or on behalf of the legally 
+assisted person in those proceedings; 
+(ii) recouping any sums paid out of the fund on his behalf in 
+respect of advice and assistance in relation to those 
+proceedings or to any matter to which those proceedings 
+relate. 
+(10) Where the solicitor acting for a legally assisted person is 
+employed by the Board for the purposes of Part V of this Act, 
+references in subsection (1) above and in section 33 of this Act to 
+"fees and outlays" include references to sums which would have been 
+payable to that solicitor had he not been so employed. 
+(II) Nothing in subsection (9) above shall prejudice the power of 
+the court to allow any damages or expenses to be set off. 
+(12) An account of expenses which— 
+(a) has been agreed between the board and the solicitor acting 
+for the legally assisted person; or 
+(b) has been taxed, 
+shall not be liable to taxation by an auditor of court in any 
+proceedings." 
+4. In section 32(a) (restriction on payment etc.), the words ", out of the Fund" 
+are repealed. 
+5. In section 33 (fees and outlays of solicitors and counsel) in subsection (1), 
+for the words from "out" to the end there shall be substituted the words— 
+"in respect of any fees or outlays properly incurred by him in so 
+acting— 
+(a) by the person concerned, to the extent to which a 
+contribution has been determined for him under section 17 
+of this Act; 
+
+LegalAidAct 1988 c.34 43 
+(b) to the extent that such fees and outlays exceed any such ScH. 4 
+contribution out of the Fund in accordance with section 
+4(2)(a) of this Act." 
+6. In section 36(2) (regulations), in paragraph (b) at end add— 
+"and the power to substitute different amounts for the amount 
+specified in section 10(2) of this Act includes power to substitute 
+different amounts in relation to different cases or classes of case". 
+PART II 
+Liability of legally assisted person for expenses to be assessed in all cases 
+7. In section 18 (expenses)— 
+(a) subsection (1) is repealed; 
+(b) in subsection (2), for the words "in proceedings to which this section 
+applies", there shall be substituted the words "in any proceedings". 
+8. In section 19(1) (expenses out of the Fund), for the words "to which this 
+section applies" there shall be substituted the words "to which a legally assisted 
+person is party and which are finally decided in favour of an unassisted party". 
+9. In section 20(1) (supplementary), for the words "sections 18 and" there shall 
+be substituted the word "section". 
+PART III 
+Board's property to be rateable 
+10. In Schedule 1, paragraph 2(4) is repealed. 
+SCHEDULE 5 Section 45. 
+MINOR AND CONSEQUENTIAL AMENDMENTS 
+Public Records Act 1958 (c. 51) 
+1. In Schedule 1 to the Public Records Act 1958 (definition of public records), 
+there shall be inserted at the end of Part I of the Table at the end of paragraph 3 
+the following entry— 
+"Lord Chancellor's Department. Legal Aid 
+Board." 
+Parliamentary Commissioner Act 1967 (c. 13) 
+2. In Schedule 2 to the Parliamentary Commissioner Act 1967 (which lists the 
+bodies subject to the jurisdiction of the Parliamentary Commissioner), there shall 
+be inserted (at the appropriate place in alphabetical order) the following entry— 
+"Legal Aid Board." 
+Attachment of Earnings Act 1971 (c. 32) 
+3. In section 25(1) of the Attachment of Earnings Act 1971, for the words "section 7 or 8(2) of the Legal Aid Act 1982" there shall be substituted the words 
+"section 23 of the Legal Aid Act 1988". 
+
+44 c.34 LegalAidAct 1988 
+SCH. 5 House of Commons A Ct 1975 (c. 24) 
+4. In Part III of Schedule 1 to the House of Commons Disqualification Act 
+1975 (other disqualifying offices), there shall be inserted (at the appropriate 
+places in alphabetical order) the following entries— 
+"Chairman of the Legal Aid Board." 
+"Member of the Legal Aid Board." 
+Northern Ireland Assembly Disqualification Act 1975 (c. 25) 
+5. In Part III of Schedule 1 to the Northern Ireland Assembly Disqualification 
+Act 1975 (other disqualifying offices), there shall be inserted (at the appropriate 
+places in alphabetical order) the following entries— 
+"Chairman of the Legal Aid Board." 
+"Member of the Legal Aid Board." 
+Sex Discrimination Act 1975 (c. 65) 
+6. In section 75(4) of the Sex Discrimination Act 1975— 
+(a) for the words "Legal Aid Act 1974" there shall be substituted the words 
+"Legal Aid Act 1988"; and 
+(b) for the words "any of those Acts for payment of any sum into the legal 
+aid fund" there shall be substituted the words "either of those Acts for 
+payment of any sum to the Legal Aid Board or into the Scottish Legal 
+Aid Fund". 
+Race Relations Act 1976 (c. 74) 
+7. In section 66(6) of the Race Relations Act 1976— 
+(a) for the words "Legal Aid Act 1974" there shall be substituted the words 
+"Legal Aid Act 1988"; and 
+(b) for the words "any of those Acts for payment of any sum into the legal 
+aid fund" there shall be substituted the words "either of those Acts for 
+payment of any sum to the Legal Aid Board or into the Scottish Legal 
+Aid Fund". 
+Child Care Act 1980 (c. 5) 
+8. In section 2lA of the Child Care Act 1980, after subsection (8), there shall 
+be inserted the following subsection— 
+"(9) In this section "legal aid" means representation for the purposes of 
+care proceedings under Part VI of the Legal Aid Act 1988." 
+Magistrates' Courts Act 1980 (c. 43) 
+9. In section 92(l)(b) of the Magistrates' Courts Act 1980, for the words 
+"section 7 or 8(2) of the Legal Aid Act 1982" there shall be substituted the words 
+"section 23 of the Legal Aid Act 1988". 
+Supreme Court Act 1981 (c. 54) 
+10. In section 47(7) of the Supreme Court Act 1981, for the words "legal aid 
+contribution order made under section 7 or 8(2) of the Legal Aid Act 1982" there 
+shall be substituted the words "contribution order made under section 23 of the 
+Legal Aid Act 1988". 
+Telecommunications Act 1984 (c. 12) 
+11. In section 52 of the Telecommunications Act 1984, the following 
+subsection shall be substituted for subsection (5)— 
+
+LegalAidAct 1988 c.34 45 
+"(5) A charge conferred by subsection (4) above is subject to— ScH. 5 
+(a) any charge under the Legal Aid Act 1988 and any provision of that 
+Act for payment of any sum to the Legal Aid Board; 
+(b) any charge or obligation for payment in priority to other debts 
+under the Legal Aid (Scotland) Act 1986 and any provision of 1986 c. 47. 
+that Act for payment of any sum into the Scottish Legal Aid 
+Fund; or 
+(c) any charge under the Legal Aid, Advice and Assistance(Northern S.I.198l/228 
+Ireland) Order 1981 and any provision of that Order for payment (N.I.8). 
+of any sum into the legal aid fund." 
+Prosecution of Offences Act 1985 (c. 23) 
+12. In section l9(2)(b) of the Prosecution of Offences Act 1985, the words 
+"(including any legal aid order)" shall be omitted and at the end of that 
+paragraph there shall be inserted the words "or any grant of representation for 
+the purposes of the proceedings which has been made under the Legal Aid Act 
+1988." 
+13. In section 20(2) of that Act, for the words "out of the legal aid fund or" 
+there shall be substituted the words "by the Legal Aid Board or out of". 
+14. In section 2 1(1) of that Act, for the definition of "legally assisted person" 
+there shall be substituted the following— 
+"legally assisted person', in relation to any proceedings, means a person to 
+whom representation under the Legal Aid Act 1988 has been granted 
+for the purposes of the proceedings;". 
+15. In section 21 of that Act, after subsection (4), there shall be inserted the 
+following subsection— 
+"(4A) Where one party to any proceedings is a legally assisted person 
+then— 
+(a) for the purposes of sections 16 and 17 of this Act, his costs shall be 
+taken not to include either the expenses incurred on his behalf by 
+the Legal Aid Board or the Lord Chancellor or, if he is liable to 
+make a contribution under section 23 of the Legal Aid Act 1988, 
+any sum paid or payable by way of contribution; and 
+(b) for the purposes of sections 18 and 19 of this Act, his costs shall be 
+taken to include the expenses incurred on his behalf by the Legal 
+Aid Board or the Lord Chancellor (without any deduction on 
+account of any contribution paid or payable under section 23 of 
+the Legal Aid Act 1988) but, if he is liable to make such a 
+contribution his costs shall be taken not to include any sum paid 
+or payable by way of contribution." 
+Child Abduction and Custody Act 1985 (c. 60) 
+16. In section 11 of the Child Abduction and Custody Act 1985, for the words 
+"Part I of the Legal Aid Act 1974" there shall be substituted the words "Part III 
+or IV of the Legal Aid Act 1988". 
+Administration of Justice Act 1985 (c. 61) 
+17. In section 40 of the Administration of Justice Act 1985 (preliminary 
+provisions concerning legal aid complaints), for the words from the beginning of 
+paragraph (a) to the end there shall be substituted the words "the provision for 
+any person of services under the Legal Aid Act 1988 including, in the case of a 
+solicitor, provision for any person of such services in the capacity of agent for 
+that person's solicitor." 
+
+46 c.34 LegalAidAct 1988 
+ScH. 5 18. In section 43 of that Act (jurisdiction and powers of Solicitors Disciplinary 
+Tribunal in relation to complaints against solicitors)— 
+(a) in subsection (3), for paragraphs (a), (b) and (c) there shall be substituted 
+the following— 
+"(a) otherwise payable under or in accordance with the Legal Aid Act 
+1988, or 
+(b) otherwise chargeable in respect of advice or assistance made 
+available under Part III of that Act;" and 
+(b) in subsection (4), for paragraphs (a) and (b) there shall be substituted 
+the words "any of sections 9, Il, 15(6) and (7) and 25(2) of, or any 
+provision made under, the Legal Aid Act 1988". 
+19. In section 44 of that Act— 
+(a) in subsection (3), in the inserted subsection (2A), for the words from the 
+beginning of paragraph (a) to the end there shall be substituted the 
+words— 
+"(a) his conduct, including conduct in the capacity of agent for 
+another solicitor, in connection with the provision for any person 
+of services under the Legal Aid Act 1988; or 
+(b) his professional conduct generally."; and 
+(b) in subsection (4), in the inserted subsection (6), for the words from 
+"each" to the end there shall be substituted the words "those who may 
+be selected or assigned for the purpose of providing for any person 
+services under the Legal Aid Act 1988." 
+Housing Act 1985 (c. 68) 
+20. In section 170(5) of the Housing Act 1985— 
+(a) for the words "Legal Aid Act 1974" there shall be substituted the words 
+"Legal Aid Act 1988"; and 
+(b) for the words "into the legal aid fund" there shall be substituted the 
+words "to the Legal Aid Board". 
+Family Law Act 1986 (c. 55) 
+21. Section 64 of the Family Law Act 1986 (family proceedings rules) shall 
+cease to have effect. 
+Criminal Justice Act 1987 (c. 38) 
+22. In section 4(1) of the Criminal Justice Act 1987, for the words "section 
+28(7A) of the Legal Aid Act 1974" there shall be substituted the words "section 
+20(4) of the Legal Aid Act 1988". 
+
+LegalAidAct 1988 c.34 47 
+SCHEDULE 6 
+REPEALS Section 45. 
+Chapter Short title Extent of repeal 
+The Criminal Justice 
+1967. 
+The Legal Aid Act 1974. 
+The Solicitors Act 1974. 
+The Children Act 1975. 
+The Adoption Act 1976. 
+The Bail Act 1976. 
+The Supplementary Benefits 
+Act 1976. 
+The Administration of 
+Justice Act 1977. 
+The Criminal Law Act 1977. 
+The Domestic Proceedings 
+and Magistrates' Courts 
+Act 1978. 
+The Legal Aid Act 1979. 
+The Justices of the Peace Act 
+1979. 
+Thà Child Care Act 1980. 
+The Social Security Act 
+1980. 
+The Magistrates' Courts Act 
+1980. 
+The Contempt of Court Act 
+1981. 
+The Health 
+Services 
+Security 
+Act 1983. 
+The Matrimonial and 
+Family Proceedings Act 
+1984. 
+The Police and Criminal 
+Evidence Act 1984. 
+The Prosecution of Offences The whole Act. 
+Section 75(d). 
+In Schedule 3, paragraph 10. 
+Section 65. 
+In Schedule 3, paragraph 82. 
+In Schedule 3, paragraph 18. 
+Section 11. 
+In Schedule 7, paragraphs 33 
+and 35. 
+In Schedule 1, Part I. 
+In Schedule 12, the entry 
+relating to the Legal Aid 
+Act 1974. 
+In Schedule 2, paragraphs 45 
+and 52. 
+The whole Act. 
+In Schedule 2, paragraph 27. 
+In Schedule 5, paragraph 36; 
+In Schedule 4, paragraph 9. 
+In Schedule 7, paragraphs 
+126 to 129. 
+Section 13. 
+In Schedule 2, Part I. 
+Section 40(1). 
+The whole Act. 
+Section 25(2). 
+Section 29(3). 
+Section 60(4). 
+In Schedule 1, paragraph 3. Act Section 90. 1967 c. 80. 
+1974 c. 4. 
+1974 c. 47. 
+1975 c. 72. 
+1976 c. 36. 
+1976 c. 63. 
+1976 c. 71. 
+1977 c. 38. 
+1977 c. 45. 
+1978 c. 22. 
+1979 c. 26. 
+1979 c. 55. 
+1980c. 5. 
+1980 c. 30. 
+1980 c. 43. 
+1981 c. 49. 
+1982 c. 27. 
+1982 c. 44. 
+1982 c. 48. 
+1983 c. 41. 
+1984 c. 42. 
+1984 c. 60. 
+1985 c. 23. The Civil Jurisdiction and 
+Judgments Act 1982. 
+The Legal Aid Act 1982. 
+The Criminal Justice Act 
+1982. 
+and Social 
+and Social 
+Adjudications 
+In Schedule 1, paragraph 18. 
+Section 59. 
+Section 16(8). 
+
+48 c.34 Legal AidAct 1988 
+The Administration of 
+Justice Act 1985. 
+The Children and Young 
+Persons (Amendment) 
+Act 1986. 
+The Legal Aid (Scotland) 
+Act 1986. 
+The Social Security Act 
+1986. 
+The Family Law Act 1986. 
+The Criminal Justice Act 
+1987. In section l9(2)(b), the 
+words "(including any 
+legal aid order)". 
+In section 21(1), the 
+definition of "legal aid 
+order". 
+Sections 45 and 46. 
+In Schedule 7, paragraphs 1 
+to 3. 
+Section 3(3). 
+In section 4(2)(c), the words 
+"for the purposes of this 
+Act". 
+In section 16, subsection (1) 
+and, in subsection (2), the 
+words "in this section 
+and". 
+In section 17, subsections (3) 
+to(8). 
+Section 18(1). 
+In section 32(a), the words 
+", out of the Fund". 
+In Schedule 1, paragraph 
+2(4). 
+In Schedule 10, paragraphs 
+46, 47 and 56. 
+Section 64. 
+In Schedule 2, paragraphs 7 
+and 8. 
+Section 45. 
+1974 c. 4. 1. In this Schedule— SCHEDULE 7 
+TRANSITION 
+Preliminary 
+1982c. 44. The Legal Aid Fund SCH. 6 Chapter Short title Extent of repeal 
+Act 1985. 
+1985 c. 61. 
+1986 c. 28. 
+1986 c. 47. 
+1986 c. 50. 
+1986 c. 55. 
+1987 c. 38. 
+"the 1974 Act" means the Legal Aid Act 1974; and 
+"the appointed day" means the day appointed by the Lord Chancellor 
+under section 47(2) of this Act for the coming into force of section 3(2) 
+thereof. 
+2.—(1) On the appointed day the legal aid fund ("the Old Fund") maintained 
+by the Law Society under section 17 of the 1974 Act shall be wound up. 
+(2) If, as at the appointed day, after taking account of all receipts and expenses 
+of the Law Society attributable to their functions under the 1974 Act and the 
+Legal Aid Act 1982 ("the 1982 Act"), there is in relation to the Old Fund any 
+surplus or deficit— 
+
+Legal Aid Act 1988 c. 34 49 
+(a) such surplus shall be paid by the Law Society to the Lord Chancellor; ScH. 7 
+and 
+(b) such deficit shall be made up by payment to the Law Society by the Lord 
+Chancellor of the amount of the deficit. 
+(3) Notwithstanding their repeal by this Act— 
+(a) sections 15(9) and 18 of the 1974 Act shall continue to have effect for the 
+purposes of requiring the Law Society to account for the Old Fund and 
+to report on the discharge of its functions under that Act up to the 
+appointed day; and 
+(b) section 17(5) of that Act shall continue to have effect for the purposes of 
+any determination as to the expenses or receipts of the Law Society; 
+and, if the appointed day falls on a day which is not the last day of the financial 
+year (for the purposes of the said section 18), references in those sections to the 
+financial year shall be construed as references to the period commencing on the 
+day immediately following the end of the last complete financial year and ending 
+with the appointed day. 
+(4) The Lord Chancellor shall pay to the Law Society such expenses incurred 
+after the appointed day in connection with their functions under sections 15(9) 
+and 18 of the 1974 Act as appear to him to be reasonable. 
+(5) Any payments received by the Lord Chancellor under sub-paragraph 
+(2)(a) above shall be paid by him into the legal aid fund established by the Board 
+under section 6. 
+(6) Any amount required to be paid by the Lord Chancellor under sub- 
+paragraph (2)(b) or (4) above shall be defrayed out of money provided by 
+Parliament. 
+Rights, obligations and property 
+3.—(l) Subject to paragraph 2, on the appointed day all rights, obligations and 
+property of the Law Society which are referable to its functions under the 1974 
+Act and the 1982 Act shall become rights, obligations and property of the Board. 
+(2) Any payments which are required to be made into or out of the Old Fund 
+in connection with legal aid or advice or assistance under the 1974 Act shall, on 
+and after the appointed day, be paid to or by the Board. 
+Transfer offunctions 
+4.—( 1) Any grant of legal aid under Part I of the 1974 Act which is in force 
+immediately before the appointed day shall, on and after the appointed day, have 
+effect as a grant by the Board of representation under Part IV of this Act. 
+(2) Any approval given in connection with the grant of legal aid or advice or 
+assistance under Part I of the 1974 Act which is in force immediately before the 
+appointed day shall, on and after the appointed day, have effect as an approval 
+by the Board in connection with the corresponding advice, assistance or 
+representation under Part III or IV of this Act. 
+(3) Anything which, immediately before the appointed day, is in the process 
+of being done by or in relation to the Law Society in connection with any function 
+which it has relating to legal aid or advice or assistance under Part I of the 1974 
+Act, may be continued, on and after the appointed day, by or in relation to the 
+Board. 
+
+50 c. 34 Legal Aid Act 1988 
+ScH. 7 Legal aid contribution orders 
+5. Notwithstanding their repeal by this Act, the provisions of the 1974 Act and 
+the 1982 Act with respect to legal aid contribution orders shall continue to have 
+effect in relation to any such order made in connection with a legal aid order 
+made by virtue of section 28(llA) of the 1974 Act (legal aid for proceedings for 
+contempt). 
+The Board: transfers of employment 
+6.—(1) The Board shall make, not later than such date as the Lord Chancellor 
+may determine, an offer of employment by the Board to such of the persons 
+employed immediately before that date by the Law Society for the purpose of 
+their functions under the 1974 Act as fall within such descriptions as the Lord 
+Chancellor designates for the purposes of this paragraph or are persons whom 
+the Board wishes to employ. 
+(2) The terms of the offer shall be such that they are, taken as a whole, not less 
+favourable to the person to whom the offer is made than the terms on which he is 
+employed on the date on which the offer is made. 
+(3) An offer made in pursuance of this paragraph shall not be revocable during 
+the period of 3 months commencing with the date on which it is made. 
+7.—(1) Where a person becomes an employee of the Board on acceptance of 
+an offer made under paragraph 6, then, for the purposes of the Employment 
+1978 c. 44. Protection (Consolidation) Act 1978, his period of employment with the Law 
+Society shall count as a period of employment by the Board, and the change of 
+employment shall not break the continuity of the period of employment. 
+(2) Where an offer is made under paragraph 6 to any person, none of the 
+agreed redundancy procedures applicable to employees of the Law Society shall 
+apply to him. 
+(3) Where a person employed by the Law Society ceases to be so employed— 
+(a) on becoming a member of the staff of the Board on accepting an offer 
+under paragraph 6, or 
+(b) having unreasonably refused such an offer, 
+Part VI of the Employment Protection (Consolidation) Act 1978 shall not apply 
+to him and he shall not be treated for the purposes of any scheme in force under 
+section 19 of the 1974 Act as having been retired on redundancy. 
+(4) Where a person to whom an offer under paragraph 6 has been made 
+continues in employment in the Law Society after having not unreasonably 
+refused that offer he shall be treated for all purposes as if no offer under 
+paragraph 6 had been made to him. 
+8.—(l) Any dispute as to whether an offer purporting to be made under 
+paragraph 6 complies with that paragraph shall be referred to and be determined 
+by an industrial tribunal. 
+(2) An industrial tribunal shall not consider a complaint referred to it under 
+sub-paragraph (1) above unless the complaint is presented to the tribunal before 
+the end of the period of 3 months beginning with the date of the offer of 
+employment or within such further period as the tribunal considers reasonable in 
+a case where it is satisfied that it was not reasonably practicable for the complaint 
+to be presented before the end of the period of 3 months. 
+(3) An appeal shall lie to the Employment Appeal Tribunal on a question of 
+law arising from the decision of, or in proceedings before, an industrial tribunal 
+under this paragraph. 
+(4) Except as mentioned in sub-paragraph (3) above, no appeal shall lie from 
+the decision of an industrial tribunal under this paragraph. 
+
+LegalAidAct 1988 c. 34 51 
+9.—(l) In the event of the Board assuming under section 3(4) any of the ScH. 7 
+functions specified in that subsection the Lord Chancellor shall by regulations 
+make such provision corresponding to paragraphs 6, 7 and 8 in respect of 
+employees to whom this paragraph applies as appears to him to be appropriate. 
+(2) This paragraph applies to persons employed— 
+(a) in the civil service of the State, or 
+(b) by a magistrates' courts committee, 
+and so employed wholly or mainly in connection with the functions referred to in 
+sub-paragraph (1) above. 
+Pensions 
+10. Any arrangements made by the Law Society under section 19 of the 1974 
+Act in respect of any pension shall be treated on and after the appointed day (so 
+far as may be necessary to preserve their effect) as having been made under 
+paragraph 10(2) of Schedule 1 to this Act, and any pension scheme administered 
+by the Law Society immediately before the appointed day shall be deemed to be 
+a pension scheme established and administered by the Board under that 
+paragraph and shall continue to be administered accordingly. 
+Representation in affiliation proceedings: transitory provision 
+11. Until the repeal of the Affiliation Proceedings Act 1957 by the Family Law 1957 c. 55. 
+Reform Act 1987 takes effect, Schedule 2 to this Act shall be taken to include 1987 c. 42. 
+proceedings in the Crown Court or a magistrates' court for or in relation to an 
+affiliation order within the meaning of the Affiliation Proceedings Act 1957. 
+SCHEDULE 8 Section 46. 
+TRANSITORY AMENDMENTS OF LEGAL AID ACT 1974 
+Preliminary 
+1. In this Schedule "the 1974 Act" means the Legal Aid Act 1974. 1974 c. 4. 
+Regulation of charges on property 
+2. In section 20(2)(e) of the 1974 Act (regulation of charge on property)— 
+(a) after the words "receiving advice or assistance or legal aid" there shall be 
+inserted the words "and regulating the release or postponement of the 
+enforcement of any charge (however created) for the benefit of the legal 
+aid fund"; and 
+(b) at the end there shall be inserted the words "; and 
+(iii) requiring interest to be charged at a prescribed rate in 
+circumstances where enforcement of a charge for the benefit of the 
+legal aid fund is postponed". 
+Remuneration 
+3. In section 39 of the 1974 Act, for subsection (3) (fair remuneration in 
+criminal and certain other legal aid cases) there shall be substituted the 
+following— 
+"(3) The Lord Chancellor, in making regulations under this section as to 
+the amounts payable to counsel or solicitors undertaking any description of 
+legal aid work under this Part of this Act, shall have regard, among the 
+matters which are relevant, to— 
+(a) the time and skill which it requires; 
+(b) the general level of fee income arising from it; 
+(c) the general level of expenses of barristers and solicitors which is 
+attributable to it; 
+
+52 c.34 LegalAidAct 1988 
+SCH. 8 (d) the number and general level of competence of barristers and 
+solicitors undertaking it; 
+(e) the effect of the regulations on the handling of the work; and 
+(f) the cost to public funds of any provision made by the 
+regulations.". 
+4.—(l) In Schedule 2 to the 1974 Act (remuneration in civil legal aid cases)— 
+(a) in paragraph 1(1), for the words "95 per cent. of the" there shall 
+be substituted the words "the full"; and 
+(b) in paragraph 2(1), for the words "95 per cent. of the" there shall 
+be substituted the words "the full". 
+(2) The amendments made by this paragraph have effect in relation to any 
+case in which the order or direction for taxation is made on or after the date on 
+which this Act is passed. 
+PRINTED IN ENGLAND BY J. A. DOLE 
+Controller and Chief Executive of Her Majesty's Stationery Office and 
+Queen's Printer of Acts of Parliament. 
+
+
+HMSO publications are available from:HMSO Publications Centre(Mail and telephone orders only)P0 Box 276, London SW8 5DTTelephone orders (01) 622 3316General enquiries (01) 211 5656HMSO Bookshops49 High Holborn, London WCIV 6HB (01) 211 5656 (Counter service only)258 Broad Street, Birmingham Bl 2HE (021) 643 3740
+-SoutheyHouse, 33 Wine Street, Bristol BS1 2BQ (0272) 2643069-21 Princess Street, Manchester M60 8AS (061) 834 720180 Chichester Street, Belfast BT1 4JY (0232) 23845171 Lothian Road, Edinburgh EH3 9AZ (031) 228 4181HMSO's Accredited Agents(see Yellow Pages)
+And throughgood booksellers
+ISBN0 10 5434884

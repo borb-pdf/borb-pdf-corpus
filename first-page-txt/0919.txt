@@ -1,0 +1,126 @@
+Userid: CPM Schema: instrx Leadpct: 100% Pt. size: 8.5 Draft  Ok to Print
+AH XSL/XML Fileid: … 941-(sp)/202603/a/xml/cycle03/source (Init. & Date) _______
+Página 1 de 18  12:16 - 12-Feb-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instrucciones para
+el Formulario 941
+(Rev. marzo de 2026)
+Declaración del Impuesto Federal TRIMESTRAL del Empleador
+Las secciones a las cuales se hace referencia abajo corresponden 
+al Código Federal de Impuestos Internos a menos que se indique de 
+otra manera.
+Acontecimientos Futuros
+Para obtener la información más reciente sobre los acontecimientos 
+relacionados con el Formulario 941 y sus instrucciones, como 
+legislación promulgada después de que dichos documentos se 
+hayan publicado, acceda a IRS.gov/Form941SP .
+Formularios, instrucciones y publicaciones en español. Para 
+descargar, ver o imprimir formularios, instrucciones y publicaciones 
+que están disponibles en español, acceda a IRS.gov/SpanishForms .
+Qué Hay de Nuevo
+Los impuestos del Seguro Social y del Medicare  para 2026. La 
+tasa de impuesto del Seguro Social sobre los salarios sujetos al 
+impuesto es el 6.2% para cada uno, el empleador y el empleado. La 
+base salarial para la retención del impuesto del Seguro Social es 
+$184,500.
+La tasa de impuesto del Medicare  es el 1.45% tanto para la parte 
+del empleado como la parte del empleador, la misma tasa que 
+correspondió para el año 2025. No hay límite sobre la cantidad de 
+salarios sujetos al impuesto del Medicare .
+Los impuestos del Seguro Social y del Medicare  se aplican a los 
+salarios de empleados domésticos a quienes usted les paga $3,000 
+o más en efectivo u otra forma de compensación equivalente para el 
+año 2026. Los impuestos del Seguro Social y del Medicare  se 
+aplican a los trabajadores electorales a quienes se les paga $2,500 
+o más en efectivo u otra forma equivalente de compensación para el 
+año 2026.
+Declarantes de declaraciones agregadas tienen que identifi-
+carse. Los declarantes de declaraciones agregadas tienen que 
+utilizar la nueva sección Sólo Declarantes de Declaraciones 
+Agregadas  en el Formulario 941 para identificar si están 
+presentando una declaración agregada como agente conforme a la 
+sección 3504, organización de empleadores profesionales 
+certificada ( CPEO ) u otro tercero. Para más información sobre estos 
+tipos de declarantes de declaraciones agregadas, vea Programa de 
+certificación para las organizaciones de empleadores profesionales 
+(PEO ) y Declarantes de Formularios 941 agregados , más adelante. 
+Para más información para completar esta nueva sección en el 
+Formulario 941, vea Sólo Declarantes de Declaraciones Agregadas , 
+más adelante.
+Depósito directo para el reembolso del Formulario 941 ya está 
+disponible. La Executive Order (EO) 14247  (Orden Ejecutiva 
+14247), Modernizing Payments to and From America’s Bank 
+Account  (Modernización de los pagos y de la Cuenta de Banco de 
+los Estados Unidos) promulgada el 25 de marzo de 2025, promueve 
+la eficiencia operacional al requerir la transición de los pagos 
+electrónicos para todos los desembolsos federales. 
+Respectivamente, el IRS ahora emitirá los reembolsos de impuestos 
+del Formulario 941 por depósito directo. El depósito directo es una 
+manera rápida, sencilla, segura y confiable para que le depositen su 
+reembolso automáticamente en su cuenta corriente o de ahorros. 
+En lugar de un reembolso por depósito directo, aún puede elegir 
+que la cantidad pagada en exceso del Formulario 941 se aplique a 
+su próxima declaración marcando el recuadro correspondiente en la 
+línea 15b. Para más información, vea las instrucciones para la línea 
+15b y Depósito Directo , más adelante.Realice pagos del saldo adeudado electrónicamente. La EO 
+14247  también promueve la eficiencia operacional al requerir la 
+transición de los pagos electrónicos para todos los pagos realizados 
+al gobierno federal. Por lo tanto, pague su saldo adeudado en el 
+Formulario 941 electrónicamente. Existen varias maneras fáciles, 
+seguras y confiables de pagar su saldo adeudado electrónicamente. 
+Para más información, vea las instrucciones para la línea 14 , más 
+adelante.
+Las transcripciones de la declaración del Formulario 941 aho-
+ra están disponibles electrónicamente. Ahora puede acceder a 
+la transcripción de su declaración del Formulario 941 para los años 
+tributarios 2023 y posteriores utilizando su cuenta de impuestos de 
+negocio del IRS. Para más información, acceda a IRS.gov/
+BusinessT ranscript . Para acceder a su cuenta de impuestos de 
+negocio del IRS, acceda a IRS.gov/BusinessAccount  y pulse sobre 
+Español.
+Retención sobre las propinas calificadas. Para los años 
+tributarios que comienzan después de 2024 y terminan antes de 
+2029, la Public Law 119-21  (Ley Pública 119-21), comúnmente 
+conocida como la One Big Beautiful Act  (Ley de la Bella y Enorme 
+Medida Legislativa) permite que los empleados y personas que 
+trabajan por cuenta propia puedan deducir hasta $25,000 de 
+propinas calificadas recibidas en ocupaciones que habitual y 
+regularmente recibían propinas en o antes del 31 de diciembre de 
+2024 en sus declaraciones de impuestos sobre los ingresos. Las 
+propinas calificadas son propinas en efectivo, las cuales incluyen 
+propinas voluntarias recibidas de los clientes en efectivo o cargadas 
+o, en el caso de los empleados, recibidas por medio de un acuerdo 
+de propinas compartidas. Los cargos por servicio obligatorios 
+añadidos a la cuenta no son propinas calificadas. Los empleadores 
+tienen que utilizar el Formulario W-4, Certificado de Retenciones del 
+Empleado, actualizado de un empleado si éste es presentado por el 
+empleado y los procedimientos de retención de impuestos federales 
+sobre los ingresos en la Publicación 15-T , Federal Income T ax 
+Withholding Methods  (Métodos de retención del impuesto federal 
+sobre los ingresos), para permitir que el empleado tome en cuenta 
+su deducción esperada y reciban más dinero en cada cheque de 
+paga en lugar de esperar hasta presentar su declaración de 
+impuestos sobre los ingresos para obtener el beneficio completo de 
+esta deducción. Las propinas generalmente aún están sujetas tanto 
+a la parte correspondiente al empleador como a la parte 
+correspondiente al empleado del impuesto del Seguro Social y del 
+impuesto del Medicare  si las propinas recibidas son de $20 o más 
+por mes.
+Los empleadores y otros pagadores tienen que presentar 
+declaraciones informativas (por ejemplo, los Formularios W-2, 
+1099-MISC y 1099-NEC) ante la Administración del Seguro Social 
+(SSA , por sus siglas en ingles) o el IRS, según corresponda, y 
+proporcionar los estados de cuenta a los destinatarios de propinas 
+que muestren las propinas en efectivo recibidas y el (los) T reasury 
+Tipped Occupation Code(s)  (Código(s) de oficio en propinas del 
+T esoro) del destinatario de propinas. Sin embargo, el IRS ha 
+provisto alivio transitorio a empleadores y pagadores para los 
+requisitos de declaración para el año tributario 2025. Para más 
+información, vea el Notice 2025-62  (Aviso 2025-62), que se 
+encuentra en la página 740 del Internal Revenue Bulletin 2025-48 
+(Boletín de Impuestos Internos 2025-48), disponible en IRS.gov/irb/
+2025-48_IRB#NOT -2025-62 .
+Retención sobre la paga por horas extras calificada. Para los 
+años tributarios que comienzan después de 2024 y terminan antes 
+Instructions for Form 941 (sp) (Rev. 3-2026)  Catalog Number 93513C
+Feb 12, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

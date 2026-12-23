@@ -1,0 +1,441 @@
+RESEARCH ARTICLE
+An Efficient Correction Algorithm for
+Eliminating Image Misalignment Effects onCo-Phasing Measurement Accuracy forSegmented Active Optics Systems
+Dan Yue1,2*, Shuyan Xu1, Haitao Nie1,2, Zongyang Wang1
+1Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences, Changchun,
+China, 2University of Chinese Academy of Sciences, Beijing, China
+*danzik3@126.com
+Abstract
+The misalignment between recorded in-focus and out-of-focus images using the Phase
+Diversity (PD) algorithm leads to a dramatic decline in wavefront detection accuracy andimage recovery quality for segmented active optics systems. This paper demonstrates thetheoretical relationship between the image misalignment and tip-tilt terms in Zernike polyno-mials of the wavefront phase for the first time, and an efficient two-step alignment correctionalgorithm is proposed to eliminate these misalignment effects. This algorithm processes aspatial 2-D cross-correlation of the misaligned images, revising the offset to 1 or 2 pixelsand narrowing the search range for alignment. Then, it eliminates the need for subpixel finealignment to achieve adaptive correction by adding additional tip-tilt terms to the OpticalTransfer Function (OTF) of the out-of-focus channel. The experimental results demonstratethe feasibility and validity of the proposed correction algorithm to improve the measurementaccuracy during the co-phasing of segmented mirrors. With this alignment correction, thereconstructed wavefront is more accurate, and the recovered image is of higher quality.
+Introduction
+Segmented active optics (SAO) systems can meet the demands of next-generation space tele-
+scopes being lighter, larger and foldable [ 1]. A segmented primary mirror stitches serial arrays
+of sub-mirrors together to reach the optimal capabilities of a monolithic mirror. This type of
+space telescope can be folded for launch and deploy autonomously after reaching orbit [ 2].
+However, high-quality images equivalent to those of a monolithic mirror can only be achievedif co-phasing of the segmented mirrors occurs. Co-phasing of segmented mirrors removes the
+relative piston aberrations between segments and the tip-tilt aberrations of each segment, mak-
+ing it the one of the core technologies for the practical application of segmented telescopes.
+Many methods have been proposed for the co-phasing segmented mirrors to obtain nearly
+diffraction-limited performance from the total aperture, such as the Mach-Zehnder Interfer-
+ometer Sensing [ 3–4], modified Shack-Hartmann Wavefront Sensing (WFS) [ 5–6], the
+PLOS ONE | DOI:10.1371/journal.pone.0148872 March 2, 2016 1/1 3
+OPEN ACCESS
+Citation: Yue D, Xu S, Nie H, Wang Z (2016) An
+Efficient Correction Algorithm for Eliminating ImageMisalignment Effects on Co-Phasing MeasurementAccuracy for Segmented Active Optics Systems.PLoS ONE 11(3): e0148872. doi:10.1371/journal.pone.0148872
+Editor: Feng Shao, Ningbo University, CHINA
+Received: May 10, 2015
+Accepted: January 23, 2016
+Published: March 2, 2016
+Copyright: © 2016 Yue et al. This is an open access
+article distributed under the terms of the Creative
+Commons Attribution License , which permits
+unrestricted use, distribution, and reproduction in anymedium, provided the original author and source arecredited.
+Data Availability Statement: All relevant data are
+within the paper.
+Funding: This work was supported by National
+Natural Science Funds of China, Grant No.61205143, http://www.ciomp.cas.cn/ .
+Competing Interests: The authors have declared
+that no competing interests exist.
+Curvature Sensing [ 7–8], the Pyramid Sensing [ 9–10], the Zernike Phase Contrast Sensing [ 11]
+and Phase Diversity WFS (PD WFS) [ 12–15]. PD WFS stands out in the development of tech-
+nologies for the co-phasing of SAO systems because traditional wavefront reconstruction usingmethods such as Shack-Hartmann WFS tend to break down at the mirror segment edges.Additionally, PD WFS does not require new instrumentation to be added to the already com-
+plex optical system and is sensitive to both relative piston and tip-tilt aberrations for continu-
+ous and discontinuous input of distorted wavefronts.
+The basic principle of the PD algorithm is the simultaneous acquisition of a pair of short-
+exposure images with a known out-of-focus distance to construct an iterative optimization
+model based on the maximum likelihood estimation theory. Then, the distorted wavefront isreconstructed, and the recovery of an unknown object in the field can be acquired according to
+the intensity distribution of the gained images. PD WFS requires not only the synchronous
+acquisition of images but also rigorous alignment of each image. Currently, many refinementapproaches of PD technique have been proposed, such as modifying the optimization algo-
+rithm to improve the accuracy and noise tolerance [ 16] or establishing a linear relationship
+between the detected images and unknown aberrations to improve the speed of the algorithm[17–18]. All these methods are based on utilizing at least two images, which are ideally without
+misalignment. When there are horizontal and/or vertical position offsets between a pair of in-
+focus-defocused images, the accuracy of wavefront sensing and the quality of the recovered
+image will suffer a very serious decline. The strict theoretical demonstration presented in thispaper will prove that this image misalignment error precisely corresponds to the tip-tilt aberra-
+tions of the wavefront phase. The co-phasing of segmented mirrors eliminates the piston and
+tip-tilt errors; thus, the strict alignment of the image pair is a compulsory step during the wave-front detection and the recovery of unknown objects based on PD algorithm for the SAO
+systems.
+This paper analyzes the reasons for the appearance of image misalignment errors and gives
+the strict theoretical proof of the corresponding relationship between these misalignmenterrors and tip-tilt aberrations in the Zernike polynomials of the wavefront phase. To eliminate
+the undesirable effects of image misalignment on the wavefront detection accuracy and the
+object image recovery quality, an efficient two-step alignment correction algorithm is proposedbased on the characteristics of PD WFS for SAO systems. This algorithm utilizes a spatial 2-D
+cross-correlation [ 19–21] of image pairs to process coarse alignment corrections and restricts
+the offset to 1 or 2 pixels, which narrows the search range for correction in the next step. Then,adaptive correction is realized without the need for subpixel fine alignment by adding addi-
+tional tip-tilt terms to the Optical Transfer Function (OTF) of the out-of-focus channel as
+alignment parameters. A comparison of the results of reconstructed wavefronts and recoveredobjects with and without alignment correction demonstrates the effectiveness and feasibility of
+the proposed algorithm and reveals that strict image alignment is indispensable in co-phasing
+of segmented mirrors to obtain nearly diffraction-limited performance.
+Materials and Methods
+Theory demonstration
+The basic theory of the PD algorithm demands acquiring multi-channel images of the same
+target simultaneously, including images recorded in the in-focus plane and in the out-of-focus
+plane. The adding channel contains only an out-of-focus aberration introduced by the knownout-of-focus amount without any other aberrations. There should not be any position offsets
+between the recorded images ideally. However, misalignment may occur when fixing the cam-
+era or the optical platform in the optical setup, leading to relative offsets in the image pair.
+Correction Algorithm to Eliminate Image Misalignment Effects
+PLOS ONE | DOI:10.1371/journal.pone.0148872 March 2, 2016 2/1 3
+Meanwhile, the CCD camera target surface is often larger than the object image; thus, the
+region of interest (ROI) of the in-focus and out-of-focus images must be intercepted respec-
+tively to reduce the amount of the subsequent work, which can also bring about misalignmentin the images.
+Without loss of generality, single frame images from two-channel are considered here. Con-
+sider the image i
+1recorded in the focus plane as a reference; then, the image ^i2collected in the
+out-of-focus plane has relative offsets, which are ΔuandΔvin the horizontal and vertical direc-
+tions, respectively, given by Eq ( 1):
+^i2¼i2ðuþDu;vþDvÞð 1Þ
+where i2is the ideal out-of-focus image without any misalignment errors. According to the
+Fourier transform properties, the formula above can be rewritten as Eq ( 2) in the frequency
+domain:
+^I2ðfu;fvÞ¼I2ðfu;fvÞej2pðfuDuþfvDvÞð2Þ
+By taking the frequency spectrum of the out-of-focus image with misalignment into the PD
+cost function, we obtain Eq ( 3):
+L½Ik;o;fej;Txj;Tyjg/C138 ¼X
+fu;fv2wjI1j2þj^I2j2/C0jI1S1/C3þ^I2S2/C3j2
+jS1j2þjS2j2þg"#
+ð3Þ
+where S1andS2are OTFs of the in-focus and out-of-focus channels, respectively. The misalign-
+ment error of images only affects the numerator of the third term, expanding it to Eq ( 4):
+jI1S1/C3þ^I2S2/C3j2¼jI1S1/C3þI2S2/C3ei2pðfuDuþfvDvÞj2¼jI1S1/C3þI2^S2/C3j2ð4Þ
+The purpose of the derivation above is to transfer the misalignment of images to the wave-
+front phase, thus allowing for a deeper analysis into the OTF of the out-of-focus channel. Eq(5) is obtained using the Fourier phase shift theorem:
+^S
+2¼S2e/C0i2pðfuDuþfvDvÞ¼Ifs2ðu;vÞge/C0i2pðfuDuþfvDvÞ¼Ifs2ðu/C0Du;v/C0DvÞg ð 5Þ
+Utilizing the relationships between the point spread function (PSF), the impulse response
+function and the generalized pupil function in incoherent imaging systems, Eqs ( 6) and ( 7) can
+be obtained as
+s2ðu/C0Du;v/C0DvÞ¼j h2ðu/C0Du;v/C0DvÞj2¼jI/C01fP2ðfu;fvÞe/C0i2pðfuDuþfvDvÞgj2ð6Þ
+^P2¼P2ðfu;fvÞe/C0i2pðfuDuþfvDvÞ¼P2ðfu;fvÞei½/C30ðr;yÞþ/C30dðr;yÞ/C02pðfuDuþfvDvÞ/C138ð7Þ
+where s2andh2are the PSF and impulse response function of the out-of-focus channel, respec-
+tively, ^P2and P 2are the generalized pupil function with and without misalignment errors,
+respectively, and ϕ(ρ,θ) and ϕd(ρ,θ) denote the co-phase aberrations and constant out-of-focus
+aberration, respectively. According to the transformation relationship between Cartesian and
+polar coordinates, a signi ﬁcant conclusion can be drawn here: the image misalignment errors
+precisely correspond to the tip-tilt terms in Zernike polynomials of the wavefront phase. Thus,through the derivation of the above formulas, image misalignment errors have been mapped to
+the wavefront aberration of the generalized pupil function, which is the sound theoretical foun-
+dation for the proposed correction algorithm.
+Correction Algorithm to Eliminate Image Misalignment Effects
+PLOS ONE | DOI:10.1371/journal.pone.0148872 March 2, 2016 3/1 3
+The image misalignment errors do not affect image quality, namely they have no influence
+on the 4th- or higher-order Zernike aberrations. However, in the co-phasing of SAO systems,
+the main aberrations to be removed are the relative piston aberrations between segments andthe tip-tilt aberrations of each segment. Thus, for the wavefront detection and image restora-tion of segmented telescopes based on the PD algorithm, the image pair between the in-focus
+and out-of-focus planes must be strictly aligned.
+Alignment correction algorithm
+The images collected in the in-focus and out-of-focus planes require alignment correction
+according to the theoretical analysis above. The image in the in-focus plane is typically set as a
+reference, and the out-of-focus image is aligned to the referenced one. However, the introduced
+out-of-focus aberrations and the unavoidable noise lead to inefficiency in conventional align-ment methods. Aimed at the specific features of SAO systems based on the PD algorithm and
+the theoretical relationship between misalignment and tip-tilt errors, a two-step alignment cor-
+rection method is proposed in this paper. First, a spatial 2-D cross-correlation of the in-focusand out-of-focus images is computed to locate a coarse alignment position to narrow the searchrange. Then, the remaining offsets in the vertical and horizontal directions after coarse align-
+ment are used as search parameters to realize adaptive correction based on the optimization
+process of solving the PD cost function without subpixel fine alignment.
+Coarse alignment correction. Many conventional alignment correction approaches can-
+not yield accurate results such as phase correlation [ 22] and cross-correlation in the frequency
+domain [ 23] due to the introduced out-of-focus aberrations and the presence of a cut-off fre-
+quency in the OTFs of the segmented optical system that results in 0 frequency spectrum
+points of degraded images. This paper processes a spatial 2-D cross-correlation directly to the
+pixel matrices of images in the in-focus and out-of-focus planes and then locates the positionof its maxima. There is a corresponding relationship between coordinate position and image
+offset [ 24–26].
+The spatial 2-D cross-correlation of a M×Nmatrix X and a P×Qmatrix H is a matrix C of
+sizeM+P−1b yN+Q−1 given by Eq ( 8):
+Cðk;lÞ¼X
+M/C01
+m¼0XN/C01
+n¼0Xðm;nÞ/C22Hðm/C0k;n/C0lÞð 8Þ
+where −(P−1)/C20k/C20M−1,−(Q−1)/C20l/C20N−1 and the bar over H denotes complex conjugation.
+Assume that matrix X is the template and ( xpeak ,ypeak ) is the coordinate position of peak
+point of C(k,l); then, the coarse number of offset pixels can be gained by Eq ( 9):
+rowshift¼xpeak /C0M
+column shift¼ypeak /C0Nð9Þ
+With coarse alignment correction, the misalignment between the image pair can be limited
+to 1 or 2 pixels, which narrows the search range for subsequent adaptive alignment correctionand improves the computation efficiency and accuracy.
+Adaptive alignment correction. After coarse alignment, there exists a 1- or 2-pixel offset
+between the in-focus and out-of-focus images; this offset still has a serious effect on the wave-
+front detection accuracy and image restoration quality. According to the theoretical proof,image misalignment errors can be mapped to the wavefront phase of the generalized pupil
+function corresponding to the tip-tilt terms in the Zernike polynomials. Therefore, here, addi-
+tional tip-tilt terms are added to the Zernike polynomials of original wavefront phase to match
+Correction Algorithm to Eliminate Image Misalignment Effects
+PLOS ONE | DOI:10.1371/journal.pone.0148872 March 2, 2016 4/1 3
+the offset between the image pair without requiring subpixel fine alignment. Adaptive correc-
+tion can be achieved by the optimization algorithm of solving the PD cost function.
+The cost function of segmented optics system b ased on the PD algorithm is expressed as Eq ( 10):
+L¼X
+fu;fv2wX
+kjIkj2/C0X
+kjIkSk/C3j2
+X
+kjSkj2þg2
+643
+75 ð10Þ
+where I1andI2represent the frequency spectra of in-foc u sa n do u t - o f - f o c u si m a g e sw i t hm i s a l i g n -
+ment errors, respectively. In the practical iteratio n process, the in-focus image is set as reference by
+default adding no tip-tilt terms. Then, the modi ﬁed OTFs with matching terms are given in Eq ( 11):
+S1¼I/C26/C12/C12/C12/C12I/C26XN
+n¼1pnðε;ZÞexpi2p
+lðEn/C3Z0þTxn/C3Z1þTyn/C3Z2Þ/C20/C21 /C27 /C12/C12/C12/C122/C27
+S2¼I(/C12/C12/C12/C12/C12I(
+XN
+n¼1pnðε;ZÞexp i2p
+lEn/C3Z0þTxn/C3Z1þTyn/C3Z2þDn/C3Z3
+þDTxn/C3Z1þDTyn/C3Z20
+@1
+A2
+43
+5)/C12/C12/C12/C12/C122)ð11Þ
+where nis the index of sub-aperture, Nis the total number of sub-mirrors, and Z0,Z1,Z2andZ3cor-
+respond to piston, tip, tilt and defocus aberra tions in Zernike polynomials, respectively. En,Txn,Tyn
+andDnare the corresponding Zernike polynomial coef ﬁcients of the nthsub-mirror, respectively.
+ΔTxnandΔTynare the additional tip-tilt matching terms. During each iteration of the search process,
+t h eO T F so ft h ei n - f o c u sa n do u t - o f - f o c u sc h a n n e l si nE q( 11) are used to compute the cost function
+to perform nonlinear constraints. Thus, the tip-t ilt errors introduced by th e misalignment between
+images can be eliminated automat ically by the PD optimization algorithm without the subpixel ﬁne
+alignment, and then, the real aberration coef ﬁcients are obtained.
+The OTFs used to recover the object image also need the additional matching tip-tilt terms
+to obtain the correct result. Taking the final searched coefficients of the actual aberrations andthe matching tip-tilt terms to Eq ( 11), the OTFs of the corresponding channels are obtained
+and the recovery of the object is achieved by Eq ( 12):
+O¼XK
+k¼1IkSk/C3
+XK
+k¼1jSkj2þgð12Þ
+The flowchart for the alignment correction method is shown in Fig 1 .
+Results
+In this section, the effectiveness and accuracy of the proposed alignment correction algorithm
+are demonstrated using several numerical simulations.
+The parameters of the optical system used in the simulation are as follows. The segmented
+primary mirror consists of 6 hexagon sub-mirrors; their construction and sequence are shown
+inFig 2 . The hexagon sub-mirror diameter is dand occupies 43×43 pixels in the pupil plane.
+The diameter of the primary mirror is D, and its corresponding pixels are 128×128. To satisfy
+Nyquist sample theory, the entire pupil plane is set to 256×256 pixels. The F#of the optical sys-
+tem is 8, the monochromatic wavelength is 570 nmand the out-of-focus distance is set to 400 λ.
+Correction Algorithm to Eliminate Image Misalignment Effects
+PLOS ONE | DOI:10.1371/journal.pone.0148872 March 2, 2016 5/1 3
+The 1st sub-mirror is set as the standard mirror; then, a set of random piston and tip-tilt
+errors listed in Table 1 are applied to all sub-apertures with co-phase errors restricted within
+±0.5λ. The resulting phase distribution of the distorted wavefront is shown in Fig 3 .
+First, consider that the object image only occupies part of CCD target surface; specifically,
+the object is located in the middle of the target surface and is distinct from the background.
+Panoramic images will be discussed later.
+Take the commonly used resolution test panel in laboratory shown in Fig 4(A) as an
+observed object; then, the in-focus image and out-of-focus image with misalignment errors
+obtained by the SAO simulation system are given by Fig 4(B) and 4(C) , respectively. The coarse
+aligned out-of-focus image is shown in Fig 4(D) , which limits the misalignment error within
+the range of 1 –2 pixels. Then, the adaptive alignment correction is processed by using the in-
+focus image in Fig 4(B) and coarse aligned out-of-focus image in Fig 4(D) to realize adaptive
+correction. This paper utilizes L-BFGS as a nonlinear optimization algorithm to solve the PD
+Fig 1. Flowchart of the proposed alignment correction algorithm.
+doi:10.1371/journal.pone.0148872.g001
+Fig 2. Construction of primary mirror and dimension of segmented sub-aperture.doi:10.1371/journal.pone.0148872.g002
+Table 1. A set of random co-phase errors for simulation.
+Index of sub-mirrors Piston/ λ Tip/λ Tilt/λ
+1 00 0
+2 0.33 0 0
+3 0.28 0 -0.26
+4 0.25 0.34 -0.13
+5 0.13 -0.38 0.24
+6 -0.39 0.35 -0.23
+doi:10.1371/journal.pone.0148872.t001
+Correction Algorithm to Eliminate Image Misalignment Effects
+PLOS ONE | DOI:10.1371/journal.pone.0148872 March 2, 2016 6/1 3
+cost function. The reconstructed wavefront aberration coefficients are listed in Table 2 . The
+reconstructed wavefront phase distribution, residual phase distribution and recovered object
+with alignment correction are shown in Fig 5(A), 5(B) and 5(C) , respectively. To show the con-
+trast effect, the experimental results without alignment correction are given in Fig 6 .Fig 6(A)
+and 6(B) show the reconstructed wavefront phase distribution and residual phase distribution,
+respectively. Fig 6(C) presents the recovered object without correction. The contrast experi-
+mental results show that without alignment correction, the reconstructed wavefront greatlydeviates from the actual wavefront; the recovered object image has lower contrast, more
+blurred edges and the same inclination trend with the misalignment errors.
+An actual image of lunar eclipse taken by a Maca telescope is used as another observed
+object for jointly estimating the wavefront and object image under the larger aberrations of the
+SAO simulation systems. The experimental results are shown in Fig 7 .
+Fig 3. Phase distribution of original distorted wavefront of the resolution test panel experiment.
+doi:10.1371/journal.pone.0148872.g003
+Fig 4. Relevant object images of the resolution test panel experiment.
+doi:10.1371/journal.pone.0148872.g004
+Table 2. Reconstructed wavefront aberration coefficients and residual errors.
+Index of sub-mirror Piston/ λ Tip/λ Tilt/λ
+pj0 pj Δpj txj0 txj Δtxj tyj0 tyj Δtyj
+1 00 0 00 0 00 0
+2 0.33 0.3300 0.0225 e-03 0 -0.0000 0.0342 e-03 0 -0.0001 0.1031 e-03
+3 0.28 0.2799 0.1422 e-03 0 -0.0000 0.0027 e-03 -0.26 -0.2600 0.0368 e-03
+4 0.25 0.2498 0.2404 e-03 0.34 0.3400 0.0256 e-03 -0.13 -0.1301 0.0646 e-03
+5 0.13 0.1298 0.2045 e-03 -0.38 -0.3800 0.0187 e-03 0.24 0.2399 0.0581 e-03
+6 -0.39 -0.3901 0.0917 e-03 0.35 0.3500 0.0393 e-03 -0.23 -0.2301 0.0792 e-03
+doi:10.1371/journal.pone.0148872.t002
+Correction Algorithm to Eliminate Image Misalignment Effects
+PLOS ONE | DOI:10.1371/journal.pone.0148872 March 2, 2016 7/1 3
+For panoramic images, a window function should be added to images before alignment cor-
+rection. The goal is to weaken the misalignment image edge, improve the alignment accuracy
+and suppress the Fourier cycle edge effect. The size and type of the chosen window functiondepends on the object image and the PSF. A modified 2-D Hanning window, shown in Fig 8 ,i s
+used in this paper for panoramic images and is added to the observed images. The experimental
+results of a satellite map of a military base are shown in Fig 9 . Another experiment using a sat-
+ellite map of an urban scene with dense texture is also tested to verify the alignment algorithm.
+The results are given by Fig 10 .
+To evaluate the wavefront detection accuracy and the image restoration quality, the follow-
+ing part presents the corresponding evaluation indicators:
+Fig 5. Experimental results of the resolution test panel with alignment correction.
+doi:10.1371/journal.pone.0148872.g005
+Fig 6. Experimental results of the resolution test panel without alignment correction.doi:10.1371/journal.pone.0148872.g006
+Fig 7. Experimental results of an actual image of the lunar eclipse.
+doi:10.1371/journal.pone.0148872.g007
+Correction Algorithm to Eliminate Image Misalignment Effects
+PLOS ONE | DOI:10.1371/journal.pone.0148872 March 2, 2016 8/1 3
+1. The root-mean-square-error ( RMSE ) for wavefront detection:
+RMSE ¼ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+XM
+i¼1XN
+j¼1ð/C30/C0/C300Þ2
+M/C2Nvuuuut
+ð13Þ
+where ϕ
+0is the simulated phase distribution needing to be measured and ϕis the recon-
+structed phase distribution by the PD algorithm. MandNdenote the sampling number. A
+smaller RMSE value indicates a higher wavefront detection accuracy.
+2.PVvalue: peak-to-valley value of the phase. A smaller PVvalue means a smaller residual
+error.
+Fig 8. Modified 2-D Hanning window.
+doi:10.1371/journal.pone.0148872.g008
+Fig 9. Experimental results of a satellite map of military base.
+doi:10.1371/journal.pone.0148872.g009
+Correction Algorithm to Eliminate Image Misalignment Effects
+PLOS ONE | DOI:10.1371/journal.pone.0148872 March 2, 2016 9/1 3
+3. Mean-square-error ( MSE ) for image restoration:
+MSE ¼XM
+i¼1XN
+j¼1½fði;jÞ/C0^fði;jÞ/C1382
+M/C2Nð14Þ
+where f(i,j) and ^fði;jÞrepresent the pixel values at point ( i,j) of the reference image and the
+image to be evaluated, respectively. MandNdenote the sampling number. A smaller MSE
+value indicates a better image quality.
+4. Similarity Measurement ( SM):
+SM¼XM
+i¼1XN
+j¼1fði;jÞ^fði;jÞ
+/C20XM
+i¼1XN
+j¼1f2ði;jÞXM
+i¼1XN
+j¼1^f2ði;jÞ/C211=2ð15Þ
+SMutilizes the similarity degree of the gray value of the two images to indirectly assess the
+Fig 10. Experimental results of a satellite map of urban scene.
+doi:10.1371/journal.pone.0148872.g010
+Table 3. Evaluation results of the wavefront detection accuracy and image restoration quality.
+Object Indicators Resolution test panel Lunar eclipse Military base Urban scene
+With
+correcti-onWithout
+correcti-onWith
+correcti-onWithout
+correcti-onWith
+correcti-onWithout
+correcti-onWith
+correcti-onWithout
+correcti-on
+Wave-front
+Detec-tionRMSE (λ) 6.1837e-05 0.0495 4.5327e-05 0.0554 3.5853e-05 0.0628 2.2918e-05 0.0754
+PV(λ) 4.6500e-04 0.7416 3.8451e-04 0.7584 3.5682e-04 0.8910 1.9000e-04 1.0352
+Image Resto-
+rationMSE 18.2009 35.1929 2.1157 37.3170 59.5289 176.3406 61.3926 144.3692
+SM 0.8942 0.6354 0.9859 0.7813 0.7968 0.4215 0.7965 0.3924
+doi:10.1371/journal.pone.0148872.t003
+Correction Algorithm to Eliminate Image Misalignment Effects
+PLOS ONE | DOI:10.1371/journal.pone.0148872 March 2, 2016 10 / 13
+image restoration effect. A value close to 1 indicates that the recovered image better approx-
+imates the original object, indicating that the image quality is better.
+The evaluation results of the wavefront detection accuracy and image restoration quality
+according to the defined indicators are listed in Table 3 .Table 3 shows that with alignment cor-
+rection, the RMSE andPVvalues of the residual phase are considerably smaller than those
+without correction and are within the acceptable range for SAO systems. For image restoration,
+theMSE value with alignment correction is smaller, indicating that the recovered image is of
+better quality. The SMvalue is close to 1, implying that the restored image has a higher similar-
+ity degree and lower deviation from the ideal image than that without correction.
+Discussion
+For the co-phasing of SAO systems, the main task is to eliminate piston and tip-tilt errors. The
+PD algorithm is typically used to detect the discontinuous wavefront; however, misalignmentof the images recorded in the in-focus and out-of-focus planes will lead to a serious decline ofthe wavefront detection accuracy and image restoration quality. To solve this problem, this
+paper rigorously demonstrated the theoretical relationship between image misalignment and
+the tip-tilt terms in the Zernike polynomials of the wavefront phase and then proposed an effi-cient two-step alignment correction algorithm. This algorithm processes a spatial 2-D cross-
+correlation to an image pair with misalignment errors to achieve a coarse alignment correction,
+which narrows the search range for subsequent correction. Then, additional tip-tilt terms areadded to the OTF of the out-of-focus channel as search parameters to realize adaptive correc-
+tion without the need for subpixel fine alignment. The experimental results of both the object
+image distinct from the background and panoramic image demonstrate the effectiveness andveracity of the proposed alignment correction algorithm, with the reconstructed wavefront
+being more accurately determined and the recovered image being closer to the ideal object,
+resulting in higher quality.
+Acknowledgments
+We would like to give special thanks to Prof. Shuyan Xu at the Chinese Academy of Science(CAS) for providing access to the CSA software.
+Author Contributions
+Conceived and designed the experiments: DY HTN ZYW. Performed the experiments: DYHTN. Analyzed the data: DY HTN ZYW. Contributed reagents/materials/analysis tools: DY
+SYX. Wrote the paper: DY HTN.
+References
+1. Lightsey P, Atkinson C, Clampin M, Feinberg L (2012) James Webb Space Telescope: large deploy-
+able cryogenic telescope in space. Optical Engineering 51(1), 011003:1 –19. doi: 10.1117/1.OE.51.1.
+011003
+2. Lillie C F, Dailey D, Polidan R (2010) Large aperture telescopes for launch with the Ares V launch vehi-
+cle. Acta Astronautica 66(3): 374 –381. doi: 10.1016/j.actaastro.2009.07.025
+3. Martinez L, Dohlen K, Yaitskova N, Dierickx P (2003) Mach Zender wavefront sensor for phasing of
+segmented telescopes. Astronomical Telescopes and Instrumentation. International Society for Opticsand Photonics: 564 –573. doi: 10.1117/12.458012
+4. Yaitskova N, Dohlen K, Dierickx P, Montoya L (2005) Mach –Zehnder interferometer for piston and tip –
+tilt sensing in segmented telescopes: theory and analytical treatment. JOSA A, 22(6): 1093 –1105. doi:
+10.1364/JOSAA.22.001093 PMID: 15984482
+Correction Algorithm to Eliminate Image Misalignment Effects
+PLOS ONE | DOI:10.1371/journal.pone.0148872 March 2, 2016 11 / 13
+5. Chanan G (1989) Design of the Keck Observatory alignment camera. OPTCON'88 Conferences-Appli-
+cations of Optical Engineering. International Society for Optics and Photonics 1989: 59 –71. doi: 10.
+1117/12.950971
+6. Chanan G, Ohara C, Troy M (2000) Phasing the mirror segments of the Keck telescopes II: the narrow-
+band phasing algorithm. Applied Optics 39(25): 4706 –4714. doi: 10.1364/AO.39.004706 PMID:
+18350062
+7. Orlov V, Cuevas S, Garfias F, Voitsekhovich V V, Sanchez L (2000) Co-phasing of segmented mirror
+telescopes with curvature sensing. Astronomical Telescopes and Instrumentation. International Society
+for Optics and Photonics: 540 –551. doi: 10.1117/12.393930
+8. Chanan G, Pintó A. (2004) Wavefront curvature sensing on highly segmented telescopes. Appl. Opt.
+16:3279~3286. doi: 10.1117/12.459856
+9. Esposito S, Devaney N, Pinna E, Tozzi A, Stefanini P (2003) Cophasing of segmented mirrors using
+the pyramid sensor. Optical Science and Technology, SPIE's 48th Annual Meeting. International Soci-
+ety for Optics and Photonics: 72 –78. doi: 10.1117/12.511507
+10. Esposito S, Pinna E, Puglisi A, Tozzi A, Stefanini P (2005) Pyramid sensor for segmented mirror align-
+ment. Optics letters, 30(19): 2572 –2574. doi: 10.1364/OL.30.002572 PMID: 16208903
+11. Surdej I, Yaitskova N, Gonte F. (2010) On-sky performance of the Zernike phase contrast sensor for
+the phasing of segmented telescopes. Applied optics, 49(21): 4052 –4062. doi: 10.1364/AO.49.004052
+PMID: 20648188
+12. Lofdahl M G, Kendrick R L, Harwit A, Mitchell K E, Duncan A (1998) Phase diversity experiment to mea-
+sure piston misalignment on the segmented primary mirror of the Keck II telescope. Astronomical Tele-
+scopes & Instrumentation. International Society for Optics and Photonics 3356:1190 –1201. doi: 10.
+1117/12.324519
+13. Paxman R, Fienup J (1988) Optical misalignment sensing and image reconstruction using phase diver-
+sity. JOSA A 5(6): 914 –923. doi: 10.1364/JOSAA.5.000914
+14. Li C, Zhang S (2012) Co-phasing of the segmented mirror based on the generalized phase diversity
+wavefront sensor. SPIE Astronomical Telescopes Instrumentation. International Society for Optics and
+Photonics: 84500B-84500B-6. doi: 10.1117/12.923645
+15. Meimon S, Delavaquerie E, Cassaing F, Fusco T, Mugnier L M, Michau V (2008) Phasing segmented
+telescopes with long-exposure phase diversity images. SPIE Astronomical Telescopes Instrumenta-
+tion. International Society for Optics and Photonics: 701214-701214-10. doi: 10.1117/12.787835
+16. Yue D, Xu S Y, Nie H T (2015) Co-phasing of the segmented mirror and image retrieval based on
+phase diversity using a modified algorithm. Applied Optics 54(26):7917 –7924. doi: 10.1364/AO.54.
+007917 PMID: 26368964
+17. Mocoeur I, Mugnier L M, Cassaing F (2009) Analytical solution to the phase-diversity problem for real-
+time wavefront sensing. Optics Letters 34(22): 3487 –3489. doi: 10.1364/OL.34.003487 PMID:
+19927186
+18. Smith C S, Marinica R, Verhaegen M (2013) Real-time wavefront reconstruction from intensity mea-
+surements. Adaptive Optics for the Extremely Large Telescopes (AO4ELT). doi: 10.12839/AO4ELT3.
+13243
+19. Guan T, He Y F, Duan L Y, Yu J Q (2014) Efficient BOF Generation and Compression for On-Device
+Mobile Visual Location Recognition. IEEE Multimedia 21(2): 32 –41. doi: 10.1109/MMUL.2013.31
+20. Gao Y, Wang M, Zha Z J, Shen J L, Li X L, Wu X D (2013) Visual-Textual Joint Relevance Learning for
+Tag-Based Social Image Search. IEEE Transactions on Image Processing 22(1): 363 –376. doi: 10.
+1109/TIP.2012.2202676 PMID: 22692911
+21. Ji R, Duan L Y, Chen J, Yao H, Yuan J, Rui Y, et al (2012) Location discriminative vocabulary coding for
+mobile landmark search. International Journal of Computer Vision 96 (3): 290 –314 doi: 10.1007/
+s11263-011-0472-9
+22. Foroosh H, Zerubia J B, Berthod M (2002) Extension of phase correlation to subpixel registration.
+Image Processing, IEEE Transactions on 11(3): 188 –200. doi: 10.1109/83.988953
+23. Guizar-Sicairos M, Thurman S T, Fienup J R (2008) Efficient subpixel image registration algorithms.
+Optics letters 33(2): 156 –158. doi: 10.1364/OL.33.000156 PMID: 18197224
+24. Guan T, He Y, Gao J, Yang J, Yu J (2013) On-Device Mobile Visual Location Recognition by Integrating
+Vision and Inertial Sensors. IEEE Transactions on Multimedia 15(7): 1688 –1699. doi: 10.1109/TMM.
+2013.2265674
+25. Wei B C, Guan T, Yu J Q (2014) Projected Residual Vector Quantization for ANN Search. IEEE Multi-
+media 21(3): 41 –51. doi: 10.1109/MMUL.2013.65
+Correction Algorithm to Eliminate Image Misalignment Effects
+PLOS ONE | DOI:10.1371/journal.pone.0148872 March 2, 2016 12 / 13
+26. Gao Y, Wang M, Tao D C, Ji R R, Dai Q H (2012) 3D Object Retrieval and Recognition with Hypergraph
+Analysis. IEEE Transactions on Image Processing 21(9): 4290 –4303. doi: 10.1109/TIP.2012.2199502
+PMID: 22614650
+Correction Algorithm to Eliminate Image Misalignment Effects
+PLOS ONE | DOI:10.1371/journal.pone.0148872 March 2, 2016 13 / 13

@@ -1,0 +1,36 @@
+134 STAT. 641 PUBLIC LAW 116–142—JUNE 5, 2020 
+Public Law 116–142 
+116th Congress 
+An Act 
+To amend the Small Business Act and the CARES Act to modify certain provisions 
+related to the forgiveness of loans under the paycheck protection program, to allow recipients of loan forgiveness under the paycheck protection program to defer payroll taxes, and for other purposes. 
+Be it enacted by the Senate and House of Representatives of 
+the United States of America in Congress assembled, 
+SECTION 1. SHORT TITLE. 
+This Act may be cited as the ‘‘Paycheck Protection Program 
+Flexibility Act of 2020’’. 
+SEC. 2. MATURITY FOR LOANS WITH REMAINING BALANCE AFTER 
+APPLICATION OF FORGIVENESS. 
+(a) I NGENERAL .—Section 7(a)(36)(K)(ii) of the Small Business 
+Act (15 U.S.C. 636(a)(36)) is amended by inserting ‘‘minimum matu-rity of 5 years and a’’ before ‘‘maximum maturity’’. 
+(b) E
+FFECTIVE DATE; APPLICABILITY .—The amendment made 
+by this section shall take effect on the date of the enactment of this Act and shall apply to any loan made pursuant to section 7(a)(36) of the Small Business Act (15 U.S.C. 636(a)(36)) on or after such date. Nothing in this Act, the CARES Act (Public Law 116–136), or the Paycheck Protection Program and Health Care Enhancement Act (Public Law 116–139) shall be construed to pro-hibit lenders and borrowers from mutually agreeing to modify the maturity terms of a covered loan described in subparagraph (K) of such section to conform with requirements of this section. 
+SEC. 3. AMENDMENTS TO PAYCHECK PROTECTION PROGRAM LOAN 
+FORGIVENESS. 
+(a) E XTENSION OF COVERED PERIOD .—Section 7(a)(36)(A)(iii) of 
+the Small Business Act (15 U.S.C. 636(a)(36)(A)(iii)) is amended by striking ‘‘June 30, 2020’’ and inserting ‘‘December 31, 2020’’. 
+(b) F
+ORGIVENESS .—Section 1106 of the CARES Act (Public Law 
+116–136) is amended— 
+(1) in subsection (a), by striking paragraph (3) and inserting 
+the following: 
+‘‘(3) the term ‘covered period’ means, subject to subsection 
+(l), the period beginning on the date of the origination of a covered loan and ending the earlier of— 
+‘‘(A) the date that is 24 weeks after such date of origi-
+nation; or 
+‘‘(B) December 31, 2020;’’; 
+(2) in subsection (d)— Definition. Ante, p. 297. Time periods. 15 USC 636 note. Paycheck 
+Protection Program Flexibility Act of 2020. 15 USC 631 note. June 5, 2020 
+[H.R. 7010] 
+VerDate Sep 11 2014 15:06 Jun 10, 2020 Jkt 099139 PO 00142 Frm 00001 Fmt 6580 Sfmt 6581 E:\PUBLAW\PUBL142.116 PUBL142dkrause on LAP5T8D0R2PROD with PUBLAWS

@@ -1,0 +1,62 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0334122  October 29, 2025 1 / 12
+ 
+ OPEN ACCESS
+Citation: Ciccia L, Espinosa-Lugo G, Garcia-
+Guzman G, Gasca-Pineda J, Velez P, Espinosa-
+Asuar L (2025) Feminization of the precarious 
+at the UNAM: Examining obstacles to gender 
+equality. PLoS One 20(10): e0334122. https://
+doi.org/10.1371/journal.pone.0334122
+Editor: Alejandro Botero Carvajal, Universidad 
+Santiago de Cali, COLOMBIA
+Received:  April 14, 2025
+Accepted:  September 9, 2025
+Published: October 29, 2025
+Peer Review History: PLOS recognizes the 
+benefits of transparency in the peer review 
+process; therefore, we enable the publication 
+of all of the content of peer review and 
+author responses alongside final, published 
+articles. The editorial history of this article is 
+available here: https://doi.org/10.1371/journal.
+pone.0334122
+Copyright:  © 2025 Ciccia et al . This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, RESEARCH ARTICLE
+Feminization of the precarious at the UNAM: 
+Examining obstacles to gender equality
+Lu Ciccia1*, Geraldine Espinosa-Lugo2, Graciela Garcia-Guzman3, Jaime Gasca-Pineda4, 
+Patricia Velez5, Laura Espinosa-Asuar4¤*
+1 Centro de Investigaciones y Estudios de Género, Universidad Nacional Autónoma de México, 
+México City, México, 2 Facultad de Filosofía y Letras, Universidad Nacional Autónoma de México, 
+México City, México, 3 Secretaría Técnica, Instituto de Ecología, Universidad Nacional Autónoma de 
+México, México City, México, 4 Departamento de Ecología Evolutiva, Instituto de Ecología, Universidad 
+Nacional Autónoma de México, México City, México, 5 Departamento de Botánica, Instituto de Biología, 
+Universidad Nacional Autónoma de México, México City, México 
+¤ Current address: Departamento de Microbiología Molecular, Instituto de Biotecnología, Universidad 
+Nacional Autónoma de México, Cuernavaca, Morelos, México
+* lu_ciccia@cieg.unam.mx  (LC); lauasuar@ecologia.unam.mx  (LEA)
+Abstract 
+The STEM workforce is marked by the persistent underrepresentation of women. 
+Herein, we seek a better understanding of this gender gap in different science disci -
+plines within Latin America. Specifically, we analyzed a case study: the professional 
+development of women in science research institutes of the National Autonomous 
+University of Mexico (UNAM). This interdisciplinary work analyzed quantitative and 
+qualitative data through an intersectional philosophical lens, employing specific ana -
+lytical tools drawn from feminist epistemology. We examined the interplay between 
+horizontal and vertical segregation, symbolic and structural obstacles, and economic 
+labor precariousness within the framework of gender norms. Shared trends in the 
+Global North were analyzed to understand the perpetuation of gender stereotypes 
+in the production of scientific knowledge. Additionally, we examined the relation -
+ship between the values embedded in gender norms and the cultural capital--here 
+defined as encompassing both economic status and social legitimacy--associated 
+with each discipline. Our findings indicate that, although women are underrepre -
+sented in pSTEM, they experience less vertical segregation than their counterparts in 
+STEM related to the Natural Sciences. This suggests that knowledge areas currently 
+associated with the highest cultural capital (pSTEM) may impose primarily symbolic 
+rather than structural barriers for women. By contrast, in fields characterized by less 
+masculine- coded values, women appear to face predominantly structural obsta -
+cles, as evidenced by the vertical segregation observed. These results contribute 
+to a deeper understanding of the gender biases that exclude women from STEM 
+disciplines.

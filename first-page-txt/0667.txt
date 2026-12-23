@@ -1,0 +1,109 @@
+Userid: CPM Schema: instrx Leadpct: 100% Pt. size: 9 Draft  Ok to Print
+AH XSL/XML Fileid: … -form-1065/2025/a/xml/cycle05/source (Init. & Date) _______
+Page 1 of 70  13:31 - 14-Jan-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+2025
+Instructions for Form 1065
+U.S. Return of Partnership Income
+Section references are to the Internal Revenue Code unless 
+otherwise noted.
+Future Developments
+For the latest information about developments related to Form 
+1065 and its instructions, such as legislation enacted after they 
+were published, go to IRS.gov/Form1065 .
+What’s New
+Electronic payments. The United States is transitioning from 
+the paper-based payments (including checks and money orders) 
+to and from the federal government to electronic payments, to 
+improve efficiency and prevent delays, risks of fraud, lost 
+payments, and theft.
+Making a payment. If there’s a balance due on line 31, go to 
+IRS.gov/Payments . See the instructions for line 31 , later, for 
+more details.
+Direct deposit. T o implement Executive Order 14247, we 
+have added direct deposit fields on lines 32b, 32c, and 32d. If 
+there’s an overpayment on line 32a, enter your direct deposit 
+information on lines 32b, 32c, and 32d.
+Domestic research or experimental expenditures. P .L. 
+119-21, commonly known as the One Big Beautiful Bill Act, 
+added section 174A, domestic research or experimental (R&E) 
+expenditures. Under section 174A, domestic R&E expenditures 
+paid or incurred in tax years beginning after 2024 are allowed as 
+current-year expense deductions. Alternatively, under section 
+174A(c), taxpayers may elect to charge the expenditures to a 
+capital account and amortize over a period of at least 60 months. 
+Certain small businesses may apply the provisions of section 
+174A retroactively. See Rev. Proc. 2025-28 for more information.
+Schedule B, question 19. Question 19 has been updated to 
+include payments received that are allocable to foreign partners.
+Schedules K and K-1, line 13, code X. P .L. 119-21 amended 
+section 181 to include qualified sound recording production 
+costs as an elective expense deduction. T axpayers can elect to 
+deduct certain costs of qualified sound recording productions 
+that commence in a tax year ending after July 4, 2025, and 
+before 2026. See Code X  under Line 13e , later, for more 
+information.
+Schedules K and K-1, line 19, distributions. Additional 
+codes have been activated and the instructions have been 
+updated to explain where to report different categories of 
+distributions. See Lines 19a and 19b , later, for more information.
+Schedules K and K-1, line 20, code AR. Line 20, code AR, 
+has been updated to notify partnerships that an employee 
+identification number (EIN) will be required after 2025 for IRA 
+partners receiving an unrelated business taxable income (UBTI) 
+allocation. See Code AR  under Line 20c , later, for more 
+information.
+Schedules K and K-1, line 20, code AZ. Code AZ was added 
+to report reimbursement of preformation expenditures. See Code 
+AZ under Line 20c , later.Schedules K and K-1, line 20, code ZZ. P .L. 119-21 added 
+section 1062, regarding the gain from the sale or exchange of 
+qualified farmland property to qualified farmers. For tax years 
+beginning after July 4, 2025, taxpayers can elect to pay the net 
+income tax attributable to the gain on the sale or exchange of 
+qualified farmland property in four equal installments. 
+Partnerships must provide partners adequate information and a 
+copy of the covenant needed to file Form 1062, Deferral of T ax 
+on Gain From the Sale or Exchange of Qualified Farmland 
+Property to Qualified Farmers, and its Schedule A to help 
+partners who make the section 1062 election. See Code ZZ 
+under Line 20c , later, for more information.
+Photographs of Missing Children
+The Internal Revenue Service is a proud partner with the 
+National Center for Missing & Exploited Children® (NCMEC) . 
+Photographs of missing children selected by the Center may 
+appear in instructions on pages that would otherwise be blank. 
+Y ou can help bring these children home by looking at the 
+photographs and calling 1-800-THE-LOST (1-800-843-5678) if 
+you recognize a child.
+How To Get Tax Help
+If you have questions about a tax issue; need help preparing 
+your tax return; or want to download free publications, forms, or 
+instructions, go to IRS.gov  to find resources that can help you 
+right away.
+Tax reform. T ax reform legislation impacting federal taxes, 
+credits, and deductions was enacted in P .L. 119-21, commonly 
+known as the One Big Beautiful Bill Act, on July 4, 2025. Go to 
+IRS.gov/OBBB  for more information and updates on how this 
+legislation affects your taxes.
+Online tax information in other languages. Y ou can find 
+information on IRS.gov/MyLanguage  if English isn’t your native 
+language.
+Over-the-Phone Interpreter (OPI) Service. The IRS serves 
+taxpayers with limited-English proficiency (LEP) by offering OPI 
+service. The OPI Service is available at T axpayer Assistance 
+Centers (TACs), most IRS offices, and every VITA/TCE tax return 
+site. The OPI Service is accessible in more than 300 languages.
+Accessibility Helpline available for taxpayers with disabili-
+ties. T axpayers who need information about accessibility 
+services can call 833-690-0598. The Accessibility Helpline can 
+answer questions related to current and future accessibility 
+products and services available in alternative media formats (for 
+example, braille-ready, large print, audio, etc.). The Accessibility 
+Helpline doesn’t have access to your IRS account. For help with 
+tax law, refunds, or account-related issues, go to IRS.gov/
+LetUsHelp .
+————————————————————————
+Below is a message to you from the T axpayer Advocate 
+Service, an independent organization established by Congress.
+Instructions for Form 1065 (2025)  Catalog Number 11392V
+Jan 14, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

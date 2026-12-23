@@ -1,0 +1,880 @@
+RESEA RCH ARTICL E
+Planning and production ofgrammatical and
+lexical verbs inmulti-word messages
+Violaine Michel Lange1,2*,Maria Messerschmidt1,Peter Harder3,Hartwig
+Roman Siebner2,4,Kasper Boye1
+1Department ofNordic Studie sandLinguisti cs,Copenhag enUnivers ity,Copenhag en,Denmark ,2Danish
+Researc hCentre forMagnetic Resonanc e,Copenhag enUniversity Hospit alHvidovre, Copenhag en,
+Denmark ,3Department ofEnglish ,Germanic andRomanc eStudies, Copenhag enUnivers ity,Copenhag en,
+Denmark ,4Department ofNeurolo gy,Copenhag enUniversity Hospital Bispebjerg, Copenhag en,Denm ark
+*msd879@ ku.dk
+Abstract
+Grammatical words represent thepart ofgrammar thatcanbemost directly contrasted with
+thelexicon. Aphasiological studies, linguistic theories andpsycholinguistic studies suggest
+thattheir processing isoperated atdifferent stages inspeech production. Models ofsen-
+tence production propose thatattheformulation stage, lexical words areprocessed atthe
+functional level while grammatical words areprocessed atalater positional level. Inthis
+study weconsider proposals made bylinguistic theories andpsycholinguistic models to
+derive twopredictions fortheprocessing ofgrammatical words compared tolexical words.
+First, based ontheassumption thatgrammatical words areless crucial forcommunication
+andtherefore paid less attention to,itispredicted thatthey show shorter articulation times
+and/or higher error rates than lexical words. Second, based ontheassumption thatgram-
+matical words differ from lexical words inbeing dependent onalexical host, itishypothe-
+sized thattheretrieval ofagrammatical word hastobeputonhold until itslexical host is
+available, anditispredicted thatthisisreflected inlonger reaction times (RTs) forgrammati-
+calcompared tolexical words. Weinvestigate dthese predictions bycomparing fully homon-
+ymous sentences with only adifference inverb status (grammatical vs.lexical) elicited bya
+specific context. Wemeasured RTs, duration andaccuracy rate. Nodifference induration
+was observed. Longer RTs andalower accuracy rate forgrammatical words were reported,
+successfully reflecting grammatical word properties asdefined bylinguistic theories and
+psycholinguistic models. Importantly, thisstudy provides insight intothespan ofencoding
+andgrammatic alencoding processes inspeech production.
+General introduction
+There islittle experimentally based knowledge onmulti-word production contrasting gram-
+matical words (e.g. articles and auxiliaries) and lexical words (e.g. adjectives and fullverbs).
+Existing models ofspeech production suggest that lexical elements areplanned prior togram-
+matical ones, butthese models areeither based onanalyses oferrors intextcorpora [1,2]or
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 1/19a1111111111
+a1111111111
+a1111111111
+a1111111111
+a1111111111
+OPEN ACCESS
+Citation: Michel Lange V,Messersc hmidt M,
+Harder P,Siebner HR,Boye K(2017) Planning and
+production ofgrammatic alandlexical verbs in
+multi-wor dmessages. PLoS ONE12(11):
+e0186685. https://d oi.org/10.1371/j ournal.
+pone.018668 5
+Editor: Etsuro Ito,Waseda University, JAPAN
+Received: June 13,2017
+Accepted: October 5,2017
+Published: November 1,2017
+Copyright: ©2017 Michel Lange etal.Thisisan
+open access article distributed under theterms of
+theCreative Commons Attributio nLicense, which
+permits unrestricte duse,distribu tion,and
+reproduction inanymedium, provided theoriginal
+author andsource arecredited.
+Data Availabilit yStatement: Allrelevant dataare
+within thepaper anditsSupport ingInformation
+files.
+Funding: Thisproject wassupporte dbythe
+University ofCopenhagen Excellenc eProgramm e
+forInterdiscipli naryResearc h(Project title:
+"PROGRAM" ±Information PROminenc eand
+GRAMmar inmind andbrain).
+Competing interests :Theauthors have declared
+thatnocompeting interests exist.
+onexperimental studies ofsingle-word production only [3,4]Additionally, many studies are
+based ondistinctions between ªfunctionº and ªcontent wordsº orbetween ªopen-º and
+ªclosed-class wordsº which arenotgrounded inlinguistic orpsycholinguistic theory, which is
+problematic from across-linguistic view. The factthat studies comparing thetwotypes of
+words areperformed with rather artificial designs and notproperly anchored theoretically
+makes itdifficult togeneralize models ofspeech production tospontaneous speech produc-
+tion. Inthisstudy, weaddress those methodological and theoretical issues and intend toshed
+light onthenature ofthedifference between grammatical and lexical words. Weinvestigate
+whether grammatical and lexical verbs areplanned and produced differently when fully
+controlled forpotential psycholinguistic confounds and produced inafairly natural context.
+Gaining insight into themechanisms underlying thetwotypes ofwords willhelp further inves-
+tigation ofsome ofthepredictions made bylinguistic and psycholinguistic models. The study
+wasdesigned totestspecific hypotheses that were derived from anovel usage-based theory of
+thegrammar-lexicon distinction [5].Predictions based onthistheory were tested inanexperi-
+ment where wecompared theproduction ofgrammatical verbs (auxiliaries) with lexical verbs
+(full verbs) inperfectly matched homonymous sentences. Reaction times (RTs), articulation
+duration oftheentire sentence and accuracy rates were measured. Differences between the
+production ofgrammatical and lexical verbs arediscussed inthecontext ofexisting linguistic
+and psycholinguistic models with anemphasis ontheory-based properties that distinguish
+grammatical from lexical words.
+Grammatical vs.lexical wordsÐTheoretic alchallenges
+The distinction between lexical and grammatical words draws onthedistinction between lexi-
+conand grammar from alinguistic perspective. Note that from thisperspective, thelexicon
+represents lexical words (like nouns, verbs, adverbs) which isnottobeconfused with theso-
+called mental lexicon from apsycholinguistic perspective which contains allwords (including
+grammatical ones). Grammar does notonly comprise grammatical words, butalso grammati-
+calmorphemes (affixes) and syntactic structures. From apsycholinguistic and experimental
+point ofview, however, grammatical words areofparticular interest asthey constitute the
+aspect ofgrammar that canmost directly becontrasted with thelexicon. Unlike affixes and
+syntactic structures, grammatical words share with lexical words theproperty ofbeing words.
+Inasense thedistinction between lexical and grammatical words meets atheoretical vacuum.
+The influential theory ofGenerative Grammar makes adistinction between lexicon and gram-
+mar [6],butwith itsfocus ongrammar ithaslittle tosayabout lexical words. Generative
+Grammar also haslittle tosayabout grammatical words because grammar isconceptionalised
+asrules rather than items. The resulting lack ofinterest inthedistinction between lexical and
+grammatical words isreflected inaninfluential theory ofthecognitive underpinnings ofthe
+lexicon-grammar distinction: Ullman [7]relates lexicon todeclarative memory and grammar
+toprocedural memory. Like Generative Grammar, UllmanÂs model focuses ontherules aspect
+ofgrammar; itremains agnostic when itcomes tothequestion whether grammatical words
+arestored indeclarative orinprocedural memory. Attheopposite pole ofthelandscape oflin-
+guistic theories, cognitive linguistics, especially Construction Grammar, downplays thedis-
+tinction between lexicon and grammar (see [8]:559forarecent statement). According to
+Construction Grammar, alllexical and grammatical aspects oflanguage aredealt with as
+items, and allitems aretaken tobestored inacommon ªconstructiconº. This means that in
+Construction Grammar there iseven lessroom forthedistinction between lexical and gram-
+matical words than inGenerative Grammar.
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 2/19
+Asaresult ofthis, thedistinction between lexical and grammatical words isoften defined
+independently oflinguistic theory interms ofdistinctions between ªfunction wordsº (words
+without content) and ªcontent wordsº (words with content) orbetween ªclosed-class wordsº
+(words which donotaccept anynew words intheir category) and ªopen-class wordsº (words
+which accept new words intheir category). Both these distinctions arehighly problematic. As
+forthefirst one, atense auxiliary likewill, apreposition likeofinthmwifmofyrfnimda and arti-
+cleslikethmclearly have acontent (`future', `possession', `definiteness' respectively). Infact, lex-
+icaland grammatical words may have similar contents, asinthecase ofhvum inyrfnimdahvbv
+h-bpvda andofinthmh-bpvdaofyrfnimda, both ofwhich express `possession'. Accordingly,
+theterms ªcontent wordsº and ªfunction wordsº areoften used simply asconvenient labels
+without reference toeither content orfunction, and defined interms ofthesecond distinction
+between open-class and closed class words [9].This second distinction ishowever noless
+problematic. What belongs toaclosed class inonelanguage may belong toanopen class in
+another one. Insome languages, forinstance, verbs belong toclosed classes [10]. Moreover,
+there areindications that atleast some closed classes areheterogeneous. Inaletter detection
+study, [11] found that prepositions clustered midway between grammatical words (comple-
+mentizers and determiners) ontheonehand, and lexical words (nouns, verbs, adjectives and
+adverbs) ontheother. Apossible account isthat while allprepositions belong toaªclosed
+classº, some areitems belonging tothefirst, grammatical group while others arelikeitems
+belonging tothesecond, lexical one. Studies with aphasic speakers also show that notallwords
+areaffected equally within their own category [12, 13]. Ifthemental lexicon could bedivided
+into twoclear-cut categories (content/function orclosed/open class words), then speech pat-
+tern ofaphasic speakers could easily bepredictable based onthissimple dichotomy. However,
+thisisnotthecase asagrammatic speakers, forexample, may stillproduce some ªclosed classº
+words. This pattern suggests that theproposed distinction might notbeasstraightforward asit
+seems.
+Inapsycholinguistic context, theproblem with theory-independent distinctions such as
+ªfunctionº vs.ªcontent wordsº orªopen-classº vs.ªclosed-class wordsº isthat noempirical
+predictions canbemade duetothelack ofatheoretical framework. Even ifempirical measure-
+ments revealed differences inlinguistic processing depending onthese theory-independent
+labels, itwould remain unclear what triggered such differences. Itisnotvery plausible, for
+instance, that psycholinguistic differences between elements aretriggered bytheir membership
+ofªopenº vs.ªclosed classesº ofwords, and there isalso arisk that thepre-theoretical labels
+bias ourunderstanding ofthedistinctions that areindeed psycholinguistically real. The lack of
+theoretical framework regarding thenature ofthedifference between grammatical and lexical
+word isimportant since webuild studies based onthose words inorder todevelop models of
+speech production. Butifthecontrasts weuseinthefirst place areinaccurate (some words are
+classified asbeing onetype when they might beclassified asbeing another), then themodels
+willcontain alotofnoise.
+Theoretical background andhypotheses
+The present study meets thetheoretical challenges discussed above byanchoring the
+distinction between lexical and grammatical words inanovel theory ofthegrammar-lexicon
+distinction [5]and byexploiting thistheory toderive grammar-specific and lexicon-specific
+hypotheses with respect tomulti-word language production. According tothistheory [5],
+grammatical items (morphemes, words, constructions) areancillary inrelation tolexical ones.
+This gives risetotwofundamental differences between grammatical and lexical items. The
+first difference involves discourse (orinformation) prominence. Grammatical items are
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 3/19
+conventionalized (=coded) and hence entrenched with secondary (orbackgrounded) status.
+Incontrast, lexical items have thepotential toexpress theprimary (orforegrounded) point of
+anutterance. This entails that they areentrenched with ahigher degree ofprominence than
+grammatical items. The second difference iscaused bystructural requirements. Grammatical
+items arenecessarily dependent (one cannot sayvorcmainisolation); Incontrast, atleast
+some lexical elements may beproduced orcomprehended inisolation (one cansayn-d! and
+stillconvey theintended meaning). Inother words, grammatical words have twodefining
+properties that distinguish them from lexical words: they always carry secondary information,
+and they arealldependent onother items. While distinct, these twoproperties areclosely
+related: secondary status inevitably presupposes co-occurrence ofahost with respect towhich
+anitem with secondary status canbesecondary [5].Weshall refer tothefirst property of
+grammar asthelowånoyidmdLm property and totheother oneastheamåmdamdLm property.
+These twoproperties give risetodifferent, butcompatible predictions concerning thebehav-
+iour ofgrammatical words inmulti-word language production.
+Low prominence ofgrammatical words and itsimplication forlanguage production.
+Given thelowånoyidmdLm property ofgrammar, itcanbepredicted that incases ofresource
+limitations, grammatical words areomitted toahigher degree than lexical ones. This predic-
+tion isconfirmed byinstances oftelegraphic speech phenomena inthecontext oftelegram
+writing (where space ortime resources aresparse) and possibly agrammatic aphasia (where
+cognitive resources may besparse; e.g.[14].
+Inthepresent study, theexperimental setting entailed non-restricted language production.
+Insuch asetting where resources arenotlimited, twodifferent predictions canbemade. First,
+alower amount ofarticulatory energy might beinvested ingrammatical than inlexical words.
+This may bereflected inthetendency forgrammatical items tobephonologically short. Sec-
+ond, grammatical words being lesscrucial forcommunicative purposes might beproduced
+lessaccurately asthey arepaid lessattention to.This might bereflected byalower accuracy
+rate forgrammatical words. Earlier studies have indeed shown alink between speech produc-
+tion errors and attention mechanisms [15,16]. Weshall refer tothese twopredictions asthe
+ånoyidmdLm hråothmbib. Note that thesecond ofthese predictions isshared with thedependence
+hypothesis (see below).
+Dependence ofgrammatical words and itsimplications forlanguage production. The
+amåmdamdLm property ofgrammatical words motivates atheory-based prediction regarding pre-
+articulatory planning. Since grammatical words differ from lexical words inbeing dependent
+onahost, itcanbehypothesized that theretrieval ofagrammatical word hastobeputonhold
+until itslexical host isavailable. The strongest version ofthishypothesis isthat thehost expres-
+sion hastobeboth selected and atleast partially retrieved: intermediate versions arepossible
+inwhich thenature ofthelexical host canbelessthan fully specified when thegrammatical
+element isproduced. Ineither case, thechoice ofagrammatical element cannot bemade inde-
+pendently ofthechoice ofitslexical host, requiring aªdetourº forgrammatical elements. Par-
+tialprocessing oftheir lexical host isneeded inorder forgrammatical words toberetrieved
+and encoded. Hence, itcanbehypothesized that theplanning ofgrammatical words iscom-
+pleted atalater stage than that ofthelexical hosts ofthegrammatical words athand.
+This prediction isinlinewith psycholinguistic empirically-based models according to
+which grammatical encoding takes place atalater stage than lexical encoding [1,2].These
+models, which arelargely based onthestudy ofspontaneous production errors, distinguish
+three levels oflanguage production: asemantic level, asentence level and amotor level. The
+sentence level, which isthelevel ofinterest tothisstudy, isfurther divided inafunctional and
+alater positional stage. Itissuggested that lexical words areretrieved atthefunctional stage,
+where they arespecified aslemmas, while grammatical words arespecified atthelater
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 4/19
+positional stage. The positional stage isalso thestage where thesentence frame isspecified and
+where thepreviously retrieved lexical words willbeplaced.
+Infact, thetheory sketched above provides atheoretical motivation forsuch models: the
+dependence ofgrammatical words onhosts motivates that they areplanned later than lexical
+words; lexical hosts presupposed bygrammatical words arenaturally planned before thegram-
+matical words that presuppose them. This motivation isuni-directional: later planning ismoti-
+vated bydependence, butdependence isnotmotivated bylater planning.
+Inawider perspective wesuggest that theamåmdamdLm ånoåmntr ofgrammatical words isa
+core reason why grammar iscognitively difficult toplan. This property prevents thespeaker
+from planning oneword atatime ifagrammatical word isinvolved inthemessage. Byvirtue
+ofthedependence property, grammatical words imply aretention mechanism which lexical
+words donot. Note that some lexical words aredependent, asinthecase ofadjectives that
+agree ingender and number with their head noun, butinthiscase thedependence relation is
+ofadifferent kind asitisnotaconsequence ofsecondary (backgrounded) status oftheadjec-
+tive. Itisthus adeviation from thepurely incremental pathway that isinmany other contexts
+thenatural null hypothesis. Based onthedependence property, then, aamåmdamdLm hråothmbib
+forlanguage production canbederived which covers twopredictions. First, itispredicted that
+theplanning ofgrammatical elements isassociated with longer reaction times ascompared to
+theplanning oflexical elements. Second, itispredicted that theplanning ofgrammatical items
+isassociated with alower accuracy rate. Note that thesecond ofthese predictions isshared
+with theprominence hypothesis (see above). The theory putforward in[4]does notonly moti-
+vate thetwopsycholinguistic predictions, butalso motivates asetofdiagnostic criteria fordis-
+tinguishing between lexical and grammatical items. Since only lexical items have thepotential
+toexpress themain point ofanutterance, only they canbesingled outasthemain point by
+means offocus markers orbybeing addressed insubsequent discourse. This entails that gram-
+matical items areitems that cannot individually befocalized oraddressed [5].Intheexperi-
+ment reported inthispaper, allgrammatical target items meet thecriteria ofnon-focusability
+and non-addressability, and alllexical target items meet theopposite criteria offocusability
+and addressability.
+Methodological challenges
+Inaddition tothetheoretical challenges pointed outabove, psycholinguistic studies contrast-
+inggrammatical and lexical words inlanguage production face additional methodological
+ones.
+Pinning down thecontrast empirically. The first methodological challenge isthat while
+grammatical words arethepart ofgrammar that lends itself most easily tocomparison with
+thelexicon, itisstillnotaneasy task tocontrast thetwokinds ofwords. Lexical and grammati-
+calwords tend tohave distinct distributions, and itisthus hard tofind contexts inwhich the
+words canbecontrasted. Forinstance, grammatical conjunctions cannot bereplaced bylexical
+words, and most lexical verbs differ from auxiliaries inthat only thelatter require aco-occur-
+ring verb form. Lexical and grammatical words canofcourse becontrasted inisolation. This
+wasdone inaseries ofexperiments initiated by[17], who found that open-class words were
+associated with shorter response times than closed-class words. Follow-up experiments how-
+ever, didnotreplicate thisfinding [18, 19,20,21]. One-word production lacks animportant
+property ofgrammatical words. Grammatical words donotexist inisolation, because, asdis-
+cussed above, they aredependent onhosts [5];seealso [9]ontheªlack ofindependent mean-
+ingº ofEnglish words such asthmandvnm). Inaccordance with this, [22] found that words that
+donotoccur inisolation areassociated with longer response times than words that do,when
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 5/19
+contrasted inisolation. Later studies ofitem access embedded lexical decision tasks insen-
+tences (presenting sentences oneword atatime) and found either nodifference between
+closed- and open-class words [23] ortheopposite difference ofBradley's [9].
+Disentangling psycholinguistic factors. The second methodological challenge isthat in
+English and other European languages that provide most ofthepsycholinguistic materials, the
+distinction under discussion here isbound upwith other differences, including differences
+pertaining toword length, frequency and anticipation orpredictability. Forinstance, gram-
+matical words aremost often more frequent and predictable than lexical ones. Such factors are
+known toaffect naming latencies [24], which hasbeen aclear confound inmany studies. Inan
+early study, [25] reported afrequency effect forlexical words which they failtoreport fortheir
+grammatical counterparts. The authors used thisfinding toclaim distinct routes forthetwo
+different item types. Later studies failed toreproduce thisfrequency effect, notonly beha-
+vioural studies [19] butalso several event related potential studies [26,27]. Similar issues have
+been reported forpredictability. Forinstance, Segalowitz &Lane (2000) found that ªnoreading
+time advantage forclosed-class words exists once Cloze value [reflecting anticipation] orlog
+frequency [reflecting word frequency] aretaken into accountº [9].Interestingly, durations of
+so-called function words and content words seem tobeaffected inadifferent way. Inlinewith
+theprominence hypothesis wesuggest, [28] reported shorter durations forfunction words
+compared tocontent words inconversational speech when frequency and predictability were
+controlled for.Additionally, content words presented shorter durations when more frequent
+while function words were notsoaffected. Wewilltherefore examine thefrequency and dura-
+tions measures ofgrammatical vs.lexical words inthecurrent study.
+Determining thescope ofplanning. Byinsisting that theinvestigation ofthecontrast
+between grammatical words and lexical words should notinvolve words produced inisolation,
+weaddathird challenge which iscentral toanystudy involving theproduction ofmore than
+oneword: thequestion ofplanning, and ofwhich incremental pattern drives thescope of
+encoding. Toputitdifferently: when producing several words, how many words (orlinguistic
+units) dospeakers plan inadvance and inwhich order arethese encoded and retrieved before
+and during articulation?
+Aswewillusereaction time measures oftheonset ofarticulation, weneed tomake sure
+that theword ofinterest (bearing thecontrast) hasbeen encoded before articulation initiates
+inorder tocapture apotential effect. Unfortunately, theliterature onhow much speakers plan
+before they speak presents diverging results. Recent studies suggest that thespan ofencoding
+before articulation isnotafixed unit and that itcanvary depending ondifferent factors [29,
+30,31], theauthors suggested that speakers strategically reduced their span ofencoding in
+order toperform more accurately inapicture naming task where speakers produced simple
+adjective noun phrases. Interestingly, while theprevious study focused onlexical words, differ-
+entplanning strategies have also been reported forgrammatical words. Forinstance, [32] sug-
+gested that ªfunction word repetition might stall speech sothat theplan forasubsequent
+content word canbecompletedº. Insofarastheir ªfunction wordsº overlap with grammatical
+words, thissuggests that grammatical words also play aregulating role inspeech planning and
+that when comparing contrasts with grammatical words and lexical words, different planning
+strategies arelikely tobeobserved. Most importantly forthepurpose ofthecurrent study, psy-
+cholinguistic models ofspeech production suggest that lexical elements areencoded and
+retrieved before grammatical elements [1].Ifweassume that grammatical words areretrieved
+atalater stage than lexical ones and thespan ofencoding does notgobeyond thefirst ortwo
+words ofamessage, RTmeasurements might notreflect apotential effect ofaword being in
+thesecond position. Ifwedoreport adifference, however, thisisstrong evidence that inthe
+current experiment, thespan ofencoding willcomprise atleast thefirst twowords ofthe
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 6/19
+message. Additionally, wewillanalyse duration measures. RTs and articulation durations as
+complementary dependent variables were successfully used by[33] toinvestigate hierarchical
+planning inlanguage production. Since duration measures might reflect planning mechanisms
+during articulation, thisstrategy should allow ustoinvestigate part oftheprominence hypoth-
+esiswhich predicts shorter durations and/or alower accuracy rate forgrammatical verbs.
+Experimental strategy and design. Inorder toovercome theabove mentioned chal-
+lenges, wecontrasted grammatical and lexical verbs which donotpresent such confounds. We
+contrasted grammatical vs.lexical verb pairs that areentirely homonymous, namely grammati-
+caland lexical variants oftheDanish verb formshvn(`has') andfgn(`gets'). While phonologi-
+cally identical, grammatical and lexical instances ofthese verb forms canbedistinguished
+based ontheir distributions (similarly towhat isthecase with variants ofEnglishhvum): the
+grammatical variants areauxiliaries that require a(possibly anaphorically represented) partici-
+ple,justlikeEnglishhvbinHibmhvbyibbmavLvll. Incontrast, thelexical variants aretransitive
+fullverbs that require a(possibly anaphorically represented) NPobject, asinthecase of
+EnglishhvbinHibmhvbvyibbmaLvll.
+Both grammatical and lexical instances ofhvnandfgncanberepeated bymeans ofthesame
+verb form. This isdifferent from English where lexicalhvum canberepeated bymeans ofdo
+(AhvumvaoD,vdaboaombbhm). Repetition bymeans ofthesame verb form isthebasis ofour
+design. Inorder tokeep predictability constant across conditions, thetarget words were elic-
+ited inacontext ofpartial repetition where they appeared inexactly thesame sentence frame
+and hence surrounded bythesame words across conditions. Participants were first presented
+with sentences likethose in(1)(with agrammatical target word) or(2)(with alexical target
+word).
+(1)Hibmhvn GRAMpn-DtmdLoyå-tmn. 'Lise hasused acomputer.'
+(2)Hibmhvn LEXmdpn-DtLoyå-tmn. 'Lise hasaused computer.'
+Each sentence formed astatement about aperson and wasfollowed byaquestion about a
+different person that theparticipant could reply to(3).
+(3)øuvaymakddm? 'What about Anne?'
+The replies elicited were ofthetype in(4)(grammatical) and (5)(lexical).
+(4)æmthvn GRAMh-doDbg. 'Sohasshe'.
+(5)æmthvn LEXh-doDbg. 'Sodoes she'.
+Asmentioned, these replies constitute partial repetitions inwhich thetarget words
+appeared inexactly thesame sentence frame and hence surrounded bythesame words across
+conditions (cp. (4)and (5)). The only difference between thetwoconditions isfound inthe
+reference ofamt(corresponding toEnglishbo).æmtisaDanish neuter pronoun, which inpar-
+tially repetitive sentences like(4)and (5)represents neither anobject (cf.thefactthatamtis
+neuter, while theobject in(1)and (2),mdLoyå-tmn 'acomputer', iscommon gender) northe
+complement part ofaVP(cf.thefactthatamtisneeded also inrepetition ofintransitive clauses:
+øvdløpmn,oDamtDønh-doDbg 'heisrunning, and soisshe'), butafullVP(including anyauxil-
+iaries) (see Discussion section formore details).
+Ifgrammatical elements aredependent onthepartial processing oftheir lexical host (in(4)
+represented byamt) before they canbefully processed themselves (the dependence hypothesis),
+they should take longer time toplan. Weshould therefore observe longer reaction times for
+grammatical elements relative tolexical elements when comparing twoperfectly matched sen-
+tences with only adifference instatus (grammatical vs.lexical). Additionally, ifgrammatical
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 7/19
+words have lowprominence compared tohighly prominent lexical words (prominence
+hypothesis), they should present alower processing cost (asreflected intheir durations) once
+their processing canbefully carried out, orpresent alower accuracy rate since they areless
+attended to.Even though thetwohypotheses pull inopposite directions, wesuggest that the
+dependence cost and prominence gain canbecaptured during different phases, respectively
+theplanning (early stages) and thearticulation (late stages) ofthemessage with theadditional
+information from theaccuracy rate.
+Methods
+Materials
+The design used isillustrated inFig1(see also description above). Itwasintended toapproxi-
+mate anatural communicative setting with question plus answer sequences.
+Thirty sentences were created foreach verb ineach condition (lexical/grammatical). The
+listofsentences canbeseen inS1file.Ten male and tenfemale names were used incontext
+sentences and questions invarying combinations, butalways with thesame gender forboth
+context sentence and question. 120filler sentences were constructed using twodifferent neu-
+tralverbs which didnotpresent avariant and added totheexperiment. Toensure responses
+could notbeplanned inadvance, complexity wasincreased byvarying thepolarity ofthe
+expected response. This wasachieved bycolor-coding thequestion inblue ororange toelicit
+either apositive (6)oranegative (7)response. Participants sawboth conditions ofeach item
+ineither apositive oranegative frame. Four lists were created tobalance which items were
+shown inapositive/negative frame, and which color wascoded aspositive/negative, across
+participants.
+(6)æmthvn GRAM /LEXh-doDbg. 'Sohas/does she.'
+(7)æmthvn GRAM /LEXh-dikkm. Shehasnot/does not.'
+Since thecontext sentences inthetwoconditions consisted ofexactly thesame words, the
+second condition presented totheparticipants may have been primed bythefirst. Tocontrol
+this, alllists were split intwo, sohalf theitems appeared oneach sublist inonecondition and
+ontheother sublist intheother condition. The order ofthese sublists wasbalanced across par-
+ticipants aswell. Foreach sublist theorder ofitems wasrandomised foreach participant. Each
+participant sawatotal of120stimuli (60grammatical and 60lexical) and 120filler trials. Filler
+Fig1.Trial example .Example ofonetrialinExperime nt1inwhich theverb form har(`has') iselicited either
+asalexical verb (fullverb) oragrammatic alverb (auxiliary), andthetwoverbs arecompared infully matched
+sentences (i.e.Detharlexical/gr ammatica lhunogså 'Sodoes/hasle xical/gramm atical she').
+https://d oi.org/10.1371/j ournal.pon e.0186685.g0 01
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 8/19
+trials consisted ofsentences that contained different constructions with oneofthetwoverbs:
+plium (`become') anduænm (`be'). These verbs arecomparable interm offrequency ofusewith
+hvnandfgninDanish. Moreover, theauxiliary uses areclearly grammatical, while thecopular
+uses arelessclearly grammatical. The filler trials thus approximate thegrammar-lexicon dis-
+tinction found inthetarget trials. Anoverview oftheoverall design canbeseen inFig2.
+Participants
+Twenty four Danish speaking undergraduate students (12females; mean age: 27years) volun-
+tarily took part intheexperiment. One participant wasremoved from theanalyses duetothe
+repeated useofaverbum vicarium inoneofthetwoconditions (e.g. useoftheverb ªgøreº
+instead oftheverb ªfårº).
+The study wasapproved bytheResearch Ethics committee attheFaculty ofHumanities,
+University ofCopenhagen.
+Procedure
+The experiment wasruninaquiet room onalaptop using Psychopy [34]. Prior totheexperi-
+mental task, participants were given instructions and completed apractice session offour trials
+with theexperimenter intheroom toensure thetask hadbeen understood. Atthebeginning
+ofeach trial, acontext sentence wasshown inthemiddle ofthescreen inblack font onagrey
+background. The sentence remained onthescreen until theparticipant clicked thespacebar.
+This wasfollowed immediately byaquestion ineither blue ororange font which wasdisplayed
+forthree seconds. Subjects were requested toprovide either anaffirmative oranegative
+Fig2.Design oftheexperiment .Each sequence starts with acontext sentence which allows fortheproper
+status (gramma tical orlexical) tobeelicited inthecoming response .The color (blue ororange) indicates
+whether theparticipan tshould answer positively ornegativel ytothequestion. The dotted arrows repres ent
+thethree types ofmeasures used fortheanalyses with firstself-paced measure upon reading thecontext
+sentence, then reaction time measures andeventuall yduration oftheentire messag e.
+https://d oi.org/10.1371/j ournal.pon e.0186685.g0 02
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 9/19
+response tothequestion based onthecolor ofthefont asquickly aspossible. Participants wore
+aheadset with amicrophone torecord theresponses.
+Recording oftheparticipants response began atquestion onset and lasted fiveseconds after
+which afixation cross appeared onthescreen foronesecond before thenext trial. The experi-
+ment took approximately 40minutes tocomplete including ashort break after thefirst 120
+trials.
+Analyses
+1.Estimate ofthereading andcomprehension time
+Inorder tomake sure that nopossible reading differences between thegrammatical context
+and thelexical context could account forapotential difference inthereaction times ordura-
+tion, wemeasured theestimate ofthereading and comprehension time bycollecting self-
+paced measures ofeliciting context sentences. Self-paced data wasacquired byPsychopy soft-
+ware [34] bypressing thespace bar. The condition (grammatical/lexical) wasincluded inalin-
+earmixed-effect model asfixed effect variable with participants and items asrandom effect
+variables. Wecalculated theerror degree offreedom bysubtracting thenumber ofconditions
+from thenumber ofobservations. Nodifference wasreported between thegrammatical con-
+text(2215 ms;Standard deviation (SD) 962) and thelexical one(1990 ms;SD974), p>1.This
+result suggests that noreading differences inthecontext sentences might account forpotential
+differences inreaction times ordurations.
+2.Polarity
+Participants sawalltrials forboth conditions (grammatical and lexical) buteach trial inone
+polarity only. Toavoid potential polarity effects, lists were counterbalanced across participants.
+Even though thepolarity wascontrolled for,weincluded itasafixed effect variable inthefinal
+model using theStep function from the`lmerTestº package [35] inR.The Step function per-
+forms automatic backward elimination ofalleffects oflinear mixed effect model. The purpose
+wastoseewhether adding polarity asafixed effect improved thefitofthemain model, butit
+didnot. Since apotential polarity effect (orinteraction with thepolarity) wasnotpart ofour
+main hypothesis and didnotimprove thefitofthemain model, weremoved itfrom thefinal
+model presented below.
+3.Verbs frequency
+Asnoexisting Danish database allows ustogetfrequency values forthetwodifferent forms of
+theverbs weuseinthisstudy, weextracted asample of500occurrences from alarge Danish
+reference corpus (KorpusDK1, DetDanske Sprog- ogLitteraturselskab, 2007) and calculated
+thedifferent occurrences forthegrammatical and lexical form ofeach verbs. Values on
+Table 1show that thegrammatical variant fortheverb ªharº ismore frequent than itslexical
+variant while thegrammatical variant fortheverb ªfårº islessfrequent than itslexical counter-
+part, butnofrequency effect isreported across conditions (p>1).
+4.Dependent variables
+Reaction times were defined asthetime elapsed between theonset ofthevisual presentation of
+thetarget question and theonset oftheresponse (articulation). They were hypothesized to
+reveal adifference inplanning before articulation duetotheretention ofthegrammatical
+word. The measurement ofnaming latencies wasoperated bymeans ofavoice key. Inorder to
+avoid anyvoice keyfailures when detecting theacoustic onset ofthetarget word, allresponses
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 10/19
+were systematically checked and corrected with speech analyser software (Praat [36]). Only
+correct responses were taken into account. Asmixed models were used forthedata analysis,
+wefollowed Baayen and Milin's [37] recommendation that only minimal data trimming be
+used. Only extreme outliers were discarded based onthevisual distribution ofthegroup,
+including correct trials only, thus preventing non-objective outlier removal. Reaction times
+above 2700 and below 200msfortheremaining correct responses were removed from the
+dataset (2% and 3%forthegrammatical and lexical condition respectively fortheverb ªharº
+and 2%and 2%fortheverb ªfårº). Durations supposedly reflected encoding differences caused
+byprominence differences between thegrammatical and lexical target word occurring during
+articulation. Durations were measured with speech analyser Software (Praat) from theacoustic
+onset ofthefirst word until theoffset ofthelastword ofthemessage. Each sound filewasman-
+ually segmented using visual cues from theoscillogram and auditive judgement. AsforRTs,
+only correct responses were considered. Durations above 2500 msand below 370mswere dis-
+carded which corresponded toonly three trials which allbelonged tothegrammatical condi-
+tion and theverb ªfårº.
+Accuracy rate were considered toberevealing oftwophenomena. First, itsupposedly
+reflects theattention attributed toeach element with lessattention being paid togrammatical/
+secondary elements (cf.theprominence hypothesis). Second, thefactthat grammatical ele-
+ments need tobeputonhold during thepartial processing oftheir lexical host, might also
+result toalower accuracy rate fortheproduction ofgrammatical versus lexical elements asit
+reflects amore complex process (cf.thedependence hypothesis). Aserrors were considered
+hesitations such asªuhº, ªumº oralong silence anywhere inthemessage (1.81% forthegram-
+matical (GRAM) and 1.67% forthelexical condition (LEX)), useofnames instead ofpronouns
+(1.88% forGRAM and 1.16% forLEX), useofthewrong polarity (2.03% forGRAM and 1.30%
+forLEX), useofaverbum vicarium instead ofthetarget verb (1.74% forGRAM and 1.30% for
+LEX), useofthewrong verb (0.36% forGRAM and 0.22% forLEX), noresponses (0.22% for
+GRAM and 0.43% forLEX), useofthewrong gender pronoun (0.07% forGRAM and 0.14%
+forLEX) and asingle tense error inthegrammatical condition. Atotal of8.2% oferrors was
+reported forGRAM and 6.2% forLEX. Allerror types were included intheanalysis.
+Anoverview ofallmeans forthethree measures canbeseen inTable 2while results from
+themixed models canbeseen inTable 3.Additionally, plots ofallmeans canbeseen inFig3
+and delta plot distributions ofallvariables canbeseen inFig4.
+Results
+Mean latencies and durations were fitted with linear regression mixed models [37, 38]intwo
+separate models (one fortheRTs and oneforthedurations). Allmodels included themain
+condition (grammatical/lexical) and theverb type (har/får) asfixed effect variables withTable 1.Frequency ofthedifferent verb asgrammatic aland lexical occur rences calculat edforasample of500occurrence sfrom theDanish refer-
+ence corpus (KORPUSD K).
+Gramma tical Lexical Unclassifiab le Total
+Har 332 158 10 500
+Får 54 372 74 500
+Average 193 265 42 500*
+Note: thetotal frequency oftheoccurrenc eoftheverb harwas of552.604 outof56mio. and thetotal frequency fortheverb fårwas of59.810 outof56mio.
+words.
+*http://ord net.dk/korpus dk
+https://do i.org/10.1371/j ournal.pone .0186685.t001
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 11/19
+participants and items asrandom effect variables. Accuracy rates were fitted with logit mixed-
+effects models [39] with thesame random- and fixed-effects factors. The condition (grammati-
+cal/lexical) wasincluded intheslopes ofallthree models butthen removed asitdidnot
+improve thefitting level ofthemodels.
+Aswepredicted, reaction times revealed longer latencies forthesentences containing a
+grammatical verb (994 ms) relative tothesentences with alexical verb (968 ms), t(2306) =
+-2.25, p<.026. Wedidnotreport aneffect oftheverb type noraninteraction oftheverb type
+with thecondition (ps>1). The accuracy rate waslower inthegrammatical condition (91.8%)
+relative tothelexical one(93.8%), z(2759) =2.08, p<0.03. Wealso report alower accuracy
+rate fortheverb ªfårº (91%) relative totheverb ªharº (94%) butnointeraction with thecondi-
+tion (p>1). Contrary toourhypothesis, durations didnotpresent anydifference across condi-
+tions (t<1). The durations oftheverbs only wasalso measured and analysed asaposthoc
+analysis butnodifference wasfound across conditions.
+Atthisstage oftheanalysis, itisnotpossible todisentangle whether thedifference inaccu-
+racy rate isreflecting thedependence property ortheprominence property ofgrammatical
+Table 3.Overview ofthemixed model results foreach type ofmeasure (RT, duration and accuracy
+rate) forthemain condition and theverb type (fårand har).
+RT tvalue pvalue
+Condition -2.25 0.026*
+Verb type -1.28 0.19
+Condition *Verb type 0.71 0.47
+Duration
+Condition 1.31 0.19
+Verb type -1.47 0.14
+Condition *Verb type -1.49 0.13
+zvalue pvalue
+Accurac yrate
+Condition 2.08 0.03*
+Verb type 3.58 0.001*
+Condition *Verb type 0.4 0.39
+The*symbol inthepvalue column represents statistica llysignifica ntvalues.
+https://d oi.org/10.1371/j ournal.pon e.0186685.t00 3Table 2.Overview ofthemeans and SDinbrackets foreach type ofmeasure (RTinms, duration in
+msand accuracy rate) forthemain condition and each verb type (fårand har).
+RT GRAM LEX Differen ce
+Får 998 (310) 970 (258) 28
+Har 990 (276) 967 (262) 23
+Total 994 (345) 968 (318) 26
+Duration
+Får 946 (121) 949 (118) -3
+Har 925 (122) 925 (115) 0
+Total 935 (268) 937 (260) -1
+Accurac yrate
+Får 90% 92% -2%
+Har 93% 96% -2%
+Total 92% 94% -2%
+https://d oi.org/10.1371/j ournal.pon e.0186685.t00 2
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 12/19
+words since both properties might have ledtoalower accuracy rate forthegrammatical condi-
+tion. Inother words, since both theprominence hypothesis and thedependence hypothesis
+predict lower production accuracy forgrammatical elements ascompared tolexical ones, our
+findings with respect toaccuracy support both hypotheses. Inorder todisentangle thetwopos-
+sible accounts, weexploited thefactthat duration differences arepredicted only bythepromi-
+nence hypothesis, while RTdifferences arepredicted only bythedependence hypothesis and
+compared thedistribution oftheaccuracy rate with thedistribution oftheRTand duration
+respectively. Wetherefore examined effect sizes asafunction ofresponse times bymeans of
+delta plot distributions forRTand duration. Asimilarity between accuracy and duration pat-
+terns would suggest that, justlikeduration differences, accuracy differences should be
+Fig3.Means. Means ofreaction stimes (A)inms,durations (B)inms,(and standard error ofthemean in
+millisecond s)andaccuracy inpercentag e(C)respectively fortheverbs ªfårº andªharº foreach condition
+(gramma tical andlexical).
+https://d oi.org/10.1371/j ournal.pon e.0186685.g0 03
+Fig4.Delta plots AandBdisplay theeffect size (y-axis) correspo nding tothesubtraction ofthemeans ofthe
+grammatic alcondition minus themeans ofthelexical condition .The effect size isplotted asafunction ofthe
+response latencies divided inquartiles (x-axis). The redlineindicates nodifferenc e,negative values indicate
+longer mean latencies forthegrammatical condition andpositive values indicate longer means forthelexical
+condition .Panel (C)represents therelation between speed andaccurac y:theaccuracy rate percondition (y-
+axis) isplotted against theresponse latencies divided inquartiles oftheresponse latency distribu tion(x-axis).
+https://d oi.org/10.1371/j ournal.pon e.0186685.g0 04
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 13/19
+accounted forinterms oftheprominence property ofgrammatical items. Incontrast, asimi-
+larity between accuracy and RTpatterns would suggest that, justlikeRTdifferences, accuracy
+differences should beaccounted forinterms ofthedependence property ofgrammatical
+items.
+The delta plot analyses restonexpectations that speakers present variation when planning
+speech, asaresult ofwhich theeffect ofgrammatical vs.lexical status may bemodulated by,
+forinstance, response time (which supposedly reflects planning strategies). Thus, weplotted
+theeffect ofeach main variable asafunction oftheresponse times divided into quartiles. Fig
+4Arepresents theeffect ofthemain condition (grammatical/lexical )asafunction ofthereac-
+tion times; Fig4B,themain effect asafunction ofthedurations; and Fig4Ctheaccuracy rate
+foreach condition asafunction oftheresponse times (note that 9trials which corresponded
+tonoanswer were removed from Fig4Casthey didnothave acorresponding RT). Ascanbe
+observed inallfour figures, theeffect predicted bythetheory seems tobebest represented by
+longer response times. Remarkably, theduration effect which wefailed toobserve (shorter
+latencies forthegrammatical responses) seems tofollow thepredicted pattern butonly forthe
+longest responses. The same observation isalso striking fortheaccuracy rate. Most interest-
+ingly, theaccuracy rate seems tofollow precisely thesame pattern asthereaction time distribu-
+tion. This suggests that, justliketheRTdifference between thegrammatical and lexical
+conditions, theaccuracy difference seems tobereflecting predictions made bythedependency
+property ofgrammatical elements. Based ontheobservation that theoverall effects seem tobe
+stronger ingeneral forlonger response times, wedecided tosplit thedata into short responses
+and long responses asbased ontheoverall speed oftheparticipants giving ashort group with
+anaverage of846msand along group with anaverage of1119 ms.This leftoneparticipant
+out(mean =1004ms) asweneeded anequal number ineach group. Wethen examined poten-
+tialinteractions between main effect and speed forallfour variables. None oftheinteractions
+reached significance (alltb<1).
+Discussion
+The purpose ofthisstudy was toinvestigate whether grammatical verbs and lexical verbs are
+planned and produced differently when otherwise fully controlled forpotential psycholin-
+guistic confounds. The contrasts elicited were minimal: i)grammatical and lexical words
+were homonymous ii)grammatical and lexical verbs were contrasted inidentical sentences.
+Importantly, grammatical and lexical verbs were contrasted inmulti-word sentences ina
+conversation-like setup. Where most models ofspeech production arebased onsingle words,
+thissetup allowed tomirror spontaneous speech production. Importantly, theselection of
+thegrammatical and lexical words that were tested was based ontheoretically motivated cri-
+teria [5],asopposed totheoretically unanchored distinctions between ªclosedº and ªopen-
+class wordsº orªfunctionº and ªcontent wordsº. Based onthetheory in[5],wetested two
+predictions:
+Low prominence prediction
+The first onewascalled thelowånoyidmdLm ånmaiLtiod. Wepredicted that thearticulation of
+grammatical words isshorter and/or lessaccurate than thearticulation oflexical words, as
+grammatical words, being secondary, arelesscrucial forcommunicative purposes. Wedo
+report alower accuracy rate forgrammatical elements which, wehypothesized, might have
+reflected thelowprominence hypothesis. Nevertheless, thefactthat thedistribution ofthe
+accuracy rate asafunction ofresponse time (Fig 4C)mirrors exactly thedistribution oftheRT
+asafunction ofresponse time (Fig 4A), suggests that thelower accuracy rate actually relates to
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 14/19
+thedependence feature more than totheprominence one. Interestingly, while speed-accuracy
+trade-off usually predicts alower accuracy rate forfastresponses, ourresults indicate that the
+longer speakers plan before articulation, themore errors they arelikely toproduce. Asimple
+explanation forthisobservation isbased ontheassumption that longer response times reflect
+more pre-articulatory planning: thelonger theresponse time, themore words planned prior to
+articulation and therefore themore room forerrors.
+The lowprominence prediction wasnotreflected inthedurations asexpected. Even though
+thedelta distribution oftheduration measure (Fig 4B)suggests atendency fordurations to
+decrease forgrammatical elements specifically forthelonger response times, wecould notpro-
+vide statistical support forthisclaim. Failure toobserve differences indurations might come
+from thefactthat thesame verbs were repeated allover again with toolittle variation inthe
+response. Contrary tous,[28] didreport shorter durations forfunction words compared to
+content words intheir study where they examined conversational speech with enough varia-
+tion inthematerial tocapture apotential duration difference. Allinall,wedidnotverify the
+prominence hypothesis asnodifference induration wasreported and thedistribution ofthe
+accuracy rate asafunction ofthereaction times highly suggests that theaccuracy rate relates
+tothedependence feature.
+Dependence prediction
+The dependence prediction wasderived both from thelinguistic theory byBoye and Harder
+(2012) and from speech production models [1,2].Asdescribed intheintroduction, existing
+sentence production models claim that grammatical and lexical words areprocessed atdiffer-
+entlevels and stages with theretrieval oflexical words atthefunctional stage followed bythe
+specification ofgrammatical words and insertion oflexical ones atthepositional stage. Simi-
+larly, thelinguistic theory by[5],predicts that theplanning ofgrammatical words iscompleted
+atalater stage than that ofthelexical hosts ofthegrammatical words athand, aspartial pro-
+cessing oftheir lexical host isneeded inorder forgrammatical word toberetrieved and
+encoded. Thus, while lexical words canbeprocessed inarather straightforward fashion, gram-
+matical words require that other (lexical) words beencoded, retrieved and inserted before they
+(grammatical words) canbespecified. Inourstudy, wecompared well matched sentences with
+adifference inverb status, onecondition involving grammatical verbs and theother lexical
+verbs. Based ontheabove-mentioned models and theory, wehypothesized that thesentences
+containing agrammatical verb require amore complex processing than thesentences contain-
+ingalexical one. Amore complex processing cantranslate into either longer naming latencies,
+ahigher error rate orboth.
+Inlinewith thedependence hypothesis, wereported longer naming latencies fortheplan-
+ning ofgrammatical verbs relative tolexical verbs. Interestingly, thisobservation cannot be
+accounted forasreflecting frequency differences asboth verb types investigated show longer
+RTs forthegrammatical condition despite having very different frequency distributions: inthe
+case ofhvn, thegrammatical variant ismore frequent than thelexical one, butinthecase offg,
+thegrammatical variant islessfrequent than thelexical one. This suggests that thecondition
+effect observed isdriven mostly byprocessing differences and notfrequency differences. These
+results areinlinewith earlier studies which didnotfind adifference infrequency effect
+between grammatical and lexical words [19, 26,27]. Moreover, thetwoverb types investigated
+showed different accuracy patterns with alower accuracy rate fortheverb typefgn(91%) rela-
+tivetotheverb typehvn(94%), which didnotaffect themain effect. Thus, theproduction of
+grammatical verb variants presents longer processing time than theproduction oflexical verb
+variants inspite ofthefactthat thetwoverb types investigated, hvnandfgn,differ both in
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 15/19
+terms offrequency patterns and difficulty ofuse. Asreported above, ourfindings with respect
+toaccuracy rate also seem tobeinlinewith thedependence hypothesis.
+PAst DIscourse LInking Hypothesis
+Itisimportant tonote that also adifferent account would predict longer reaction times for
+auxiliaries compared tolexical verbs. The PAst DIscourse LInking Hypothesis (PADILIH;
+[40]) would indeed predict acost ofencoding forverbs that relate toapast event. The gram-
+matical auxiliaryhvnhere relates toapast event: asaperfect auxiliary, itrelates toananterior
+event ofrelevance tothespeech situation. Incontrast, lexicalhvndoes notrelate toapast event
+butsimply toapresent event. Thus, inaccordance with thePADILIH, thelonger RTs for
+grammatical hvnrelative tolexicalhvnmight beduetothisdifference. However, thisalterna-
+tiveexplanation isnotavailable inthecase offgn,theother verb studied intheexperiment,
+because thegrammatical variant offgndoes notrelate toapast event. There isnoobvious dif-
+ference between thelexical and thegrammatical variants offgninterms oftemporal reference
+potential (which canbeeither present orfuture). Therefore, longer reaction times forthe
+grammatical variant offgncanbeexplained bythedependence hypothesis developed inthis
+paper, butnotbyalink toapast event. Taken together, ourresults support theassumption
+that theproperty ofbeing agrammatical word ismore determining than theword type assuch
+and that PADILIH alone cannot account forourresults.
+Asecond difference between thegrammatical andthelexical condition
+With predictability differences controlled forintheexperimental setting, and with frequency
+and time-reference differences effectively ruled out(see above), weseeonly onepossible alter-
+native way ofaccounting fortheRTand accuracy differences observed between thegrammati-
+caland lexical condition. Asdescribed earlier, matching ofthetwoconditions wasbased ona
+context ofpartial repetition inwhich pronouns anaphorically represent theVPs that distin-
+guish grammatical verb variants from lexical ones. Participants first read sentences likethose
+in(1)(grammatical condition) or(2)(lexical condition), then aquestion liketheonein(3),to
+which they answered using sentences likethose in(4)(grammatical condition) or(5)(lexical
+condition) (examples arerepeated here forconvenience).
+(1)Hibmhvn GRAMpn-DtmdLoyå-tmn. 'Lise hasused acomputer.'
+(2)Hibmhvn LEXmdpn-DtLoyå-tmn. 'Lise hasaused computer.'
+(3)øuvaymakddm? 'What about Anne?'
+(4)æmthvn GRAMh-doDbg. 'Sohasshe'.
+(5)æmthvn LEXh-doDbg. 'Sodoes she'.
+In(4),thepronoun (amt) represents theVP(including anyauxiliaries) in(1):hvn GRAMpn-Dt
+mdLoyå-tmn ('has used acomputer'); in(5),itrepresents theVPin(2):hvn LEXmdpn-DtLoyc
+å-tmn ('has aused computer'). The VPs in(4)and (5)contain thesame number ofwords and
+morphemes, butthere isadifference between them: theVPin(1),represented byamtin(4),
+consists ofanauxiliary, afullverb and anobject NPconsisting ofanindefinite article and a
+noun; theVPin(2)represented byamtin(5)consists ofafullverb and anobject NPconsisting
+ofanindefinite article, anoun and anattributive adjective. This represents an(inthecontext
+ofverb-based experiments) unavoidable possible confound. The difference between theana-
+phorically represented VPs might trigger theRTand accuracy differences observed. More
+specifically, itcannot beruled outthat itismore difficult (asreflected inRTand accuracy
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 16/19
+differences) toanaphorically represent theformer VPthan thelatter. There isnostraightfor-
+ward theoretical rationale forassuming this, however. Moreover, thedifference boils down to
+adifference which closely mirrors thedifference between grammatical and lexical elements
+that ourstudy wasdesigned toexamine: Inthegrammatical condition, the"extra" element in
+theVPisagrammatical element, i.e.theauxiliaryhvn GRAM ;inthelexical condition, the"extra"
+element intheVPisalexical element, i.e.anattributive adjective such aspn-Dt ('used') in(2).
+Limitations
+The nature orlocus oftheRTdifferences isdifficult topindown. Differences inRTs canbe
+theresult ofalonger process orofanadditional process. The current study does notallow us
+toprovide more information onwhether thelonger RTs forthegrammatical condition are
+theresults ofanadditional process oralonger process. Wewould liketoclaim that grammat-
+icalwords take longer toprocess because ofaretention phenomenon (where thelexical host
+hastobeatleast partially processed forthegrammatical word toberetrieved and processed)
+butalonger reaction time might simply reflect adifferent processing strategy. Forinstance,
+grammatical and lexical words might involve exactly thesame processing route, differing
+only interms oftiming, grammatical words needing more time than lexical ones due totheir
+secondary status. Differences interms ofrepresentation butnotprocessing route might
+indeed also lead toRTdifferences. This study cannot provide support forone specific
+scenario.
+Conclusion
+Taken together, theresults ofthisstudy clearly demonstrate differences between theplanning
+ofgrammatical and lexical verbs during speech production inanoptimally designed contrast.
+Longer RTs forthegrammatical condition aswell asalower accuracy rate suggest alater or
+more difficult planning forgrammatical verbs vs.lexical verbs inlinewith sentence production
+models. Interestingly, frequency differences didnotinfluence naming latencies which indi-
+cates that thestatus oftheverb (grammatical orlexical) plays amore significant role than fre-
+quency intheplanning ofmulti-word sentences. Further work onsimilar contrasts but
+different word types isneeded inorder toshed light onthegrammar/lexicon distinction not
+simply attheword level butalso rule level.
+Supporting information
+S1Fig. Material. Listofthethirty sentences created foreach verb ineach condition (lexical/
+grammatical).
+(DOCX)
+Author Contributions
+Conceptualization: Violaine Michel Lange, Maria Messerschmidt, Peter Harder, Hartwig
+Roman Siebner, Kasper Boye.
+Formal analysis: Violaine Michel Lange.
+Funding acquisition: Peter Harder, Hartwig Roman Siebner, Kasper Boye.
+Investigation: Violaine Michel Lange, Kasper Boye.
+Methodology: Violaine Michel Lange.
+Project administration: Kasper Boye.
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 17/19
+Resources: Kasper Boye.
+Software: Maria Messerschmidt.
+Supervision: Hartwig Roman Siebner, Kasper Boye.
+Writing ±original draft: Violaine Michel Lange.
+Writing ±review &editing: Maria Messerschmidt, Peter Harder, Hartwig Roman Siebner,
+Kasper Boye.
+References
+1. Garrett M.F.(1975). The analysis ofsentence producti on.InBower G.(Ed.), Psychology oflearning
+andmotivation (pp. 133±17 7).New York: Academic press
+2. Bock K.(1987). Aneffect oftheaccessibility ofword forms onsentence structures. Journal ofmemory
+andlanguage, 26(2), 119±13 7.
+3. Levelt W.J.M.(1989). Speaking: From intention toarticulation. Cambridge :The MIT Press.
+4. Levelt W.J.M.,Roelofs A.,&Meyer A.(1999). Atheory oflexical access inspeech production. Behav-
+ioral andBrain Sciences, 22(1), 1±38. PMID: 11301520
+5. Boye K.&Harder P.(2012). "Ausage-b ased theory ofgrammatical status andgrammatic alization".
+Language, 88.1. 1±44.
+6. Cook U.J. &Newson M.(2007). Chomsky 'suniversal grammar :Anintroduc tion. Oxford: Blackwell.
+7. Ullman M.T.(2001). The Declarative /Procedural Model ofLexicon andGramma r.Journal ofPsycholin-
+guistic Research, 30(1), 37±69. PMID: 11291183
+8. Trousdal eG.(2014). Ontherelations hipbetween grammatical ization andconstruction alization. Folia
+Linguistica ,48.2, 557±57 7.
+9. Segalow itzS.J.&Lane K.C.(2000). Lexical access offunction versus content words. Brain andLan-
+guage, 75,376±38 9.https://doi.or g/10.100 6/brln.2000.2 361PMID: 11112292
+10. Pawley, A.(2006). Where have alltheverbs gone? Remarks ontheorganisation oflanguages with
+small, closed verb classes. Paper presente datthe11th Binnen ialRice Univerity Linguistics Sympo-
+sium, 16±18 March 2006.
+11. Foucamber tD.,&Zuniga M.(2012). Effects ofgrammatical categori esonletter detection incontinuou s
+text. Journal ofpsycholingu istic research ,41(1), 33±49. https://doi.or g/10.100 7/s10936 -011-9175-1
+PMID: 219938 99
+12. Thompson C.K.,Shapiro L.P.,LiL.andSchendel L.(1994). Analysis ofverbs andverb argume nt
+structure: Amethod forquantification ofagrammati clanguage producti on.Clinical Aphasiology, 23,
+121±140.
+13. Bastiaan seR.(2013). Why referenc etothepast isdifficult foragrammat icspeakers. Clinical Linguistics
+andPhonetic s,27,244±26 3.https://doi.or g/10.3109 /02699206.201 2.75162 6PMID: 23339396
+14. Caplan D.,Michaud J.,&Hufford R.(2013). Dissociati onsandassociations ofperform ance insyntacti c
+comprehe nsion inaphasia andtheir implication sforthenature ofaphasic deficits. Brain andLanguage ,
+127(1),21±33. https://doi. org/10.1016/j .bandl.2 013.07.007 PMID: 240611 04
+15. Nozari N.,&Dell G.S.(2012). Feature migratio nintime: Reflect ionofselective attention onspeech
+errors. Journal ofExperi mental Psychology -Learning Memory andCognition ,38(4), 1084±1090.
+16. Nozari N.,&Thomps on-Schill S.L.(2013). More attention when speaking: does ithelp ordoes ithurt?
+Evidence from tDCS. Neuropsycholo gia, 51(13), 2770±2 780. https://doi.or g/10.101 6/j.
+neuropsy chologia.201 3.08.019 PMID: 240126 90
+17. Bradley, D.C.(1978). Computationa ldistinctions ofvocabulary type (Doctoral dissertatio n,Massach u-
+setts Institute ofTechnolo gy).
+18. Gordon B.,&Caramazz aA.(1982). Lexical decision foropen-and closed-cla sswords: Failure torepli-
+cate differential frequency sensitivity. Brain andLangua ge,15(1), 143±160. PMID: 618412 0
+19. Gordon B.,&Caramazz aA.(1985). Lexical access andfrequency sensitivity: Frequency saturation and
+open/close dclass equivale nce. Cognition ,21(2), 95±115. PMID: 4092418
+20. Matthei E.H.,&Kean M.L.(1989). Postacc essprocesses intheopen vs.closed class distinction. Brain
+andLanguage, 36(2), 163±18 0.PMID: 2920283
+21. Segui J.,Mehler J.,Frauenfelder U.,&Morton J.(1982). The word frequenc yeffect andlexical access.
+Neuropsyc hologia, 20(6), 615±627. PMID: 716258 5
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 18/19
+22. Taft M.(1990). Lexical processing offunctional lyconstraine dwords. Journal ofMemory andLanguage,
+29(2), 245±257.
+23. Schmaude rA.R.(1996). Ability tostand alone andprocessing ofopen-clas sandclosed-cla sswords:
+isolation versus context .Journal ofpsycholingu istic research ,25(4), 443±481. PMID: 881184 5
+24. Alario F-X., Ferrand L.,Laganaro M.,New B.,Frauen felder U.,&Segui J.(2004). Predictors ofpicture
+naming speed. Behavio rResearc hMethods, Instruments ,&Computers, 36,140±15 5.
+25. Bradley D.C.,Garrett M.F.,&Zurif E.B.(1980). Syntactic deficits inBroca' saphasia .Biological studies
+ofmental processes, 269±28 6.
+26. MuÈnteT.F.,Wieringa B.M.,Weyerts H.,Szentkuti A.,Matzke M.,&Johannes S.(2001). Differences in
+brain potentials toopen andclosed class words: class andfrequency effects. Neuropsyc hologia, 39(1),
+91±102. PMID: 11115658
+27. King J.W.,&Kutas M.(1995). Who DidWhat andWhen? Using Word- andClause-Le velERPs toMon-
+itorWorking Memo ryUsage inReading. Journal ofCognitive Neuroscienc e,7(3), 376±395. https://doi.
+org/10.1162/ jocn.1995.7 .3.376 PMID: 2396186 7
+28. BellA.,Brenier J.M.,Gregory M.,Girand C.,&Jurafsky D.(2009). Predictability effects ondurations of
+content andfunction words inconversat ional English. Journal ofMemory andLanguage, 60(1), 92±
+111.
+29. Wagner V.,Jesche niak J.D.,&Schrief ersH.(2010). Ontheflexibili tyofgrammatic aladvance planning
+during sentence production: Effects ofcognitive load onmultiple lexical access. Journal ofExperime ntal
+Psychology :Learning, Memory, andCognition ,36(2), 423. https://doi. org/10.1037/a 0018619 PMID:
+20192540
+30. Gillespie M.,&Pearlmutter N.J.(2011). Hierarchy andscope ofplanning insubject±v erbagreem ent
+production .Cognition, 118(3), 377±39 7.https://doi.or g/10.101 6/j.cognition .2010.10.008 PMID:
+21115177
+31. Lange V.M.,&Laganaro M.(2014). Inter-su bject variabi litymodulate sphonologic aladvance plannin g
+intheproducti onofadjective- noun phrases. Frontie rsinpsychology ,5,43.https://doi.or g/10.338 9/
+fpsyg.2014.0 0043 PMID: 24550866
+32. Howell P.,&Sackin S.(2001). Function word repetitions emerge when speakers areoperantly condi-
+tioned toreduce frequency ofsilent pauses. Journal ofpsycholingu istic research, 30(5), 457±474.
+PMID: 115294 22
+33. LeeE.K.,Brown- Schmidt S.,&Watson D.G.(2013). Ways oflooking ahead: Hierarchi calplanning in
+language producti on.Cognition ,129(3), 544±562. https://doi.or g/10.101 6/j.cogniti on.2013.08.00 7
+PMID: 240450 02
+34. Peirce J.W.(2007). PsychoPyÐp sychop hysics software inPython. Journal ofneuroscie ncemethods ,
+162(1), 8±13.
+35. Kuznetsova, A.,Brockhoff, P.B.,&Christensen, R.H.B.(2015). lmerTest: Tests inLinear Mixed
+Effects Models, 2015. URLhttp://CRA N.R-project.or g/package= lmerTest. Rpackage version, 2±0.
+36. Boersma P.(2001). Praat, asystem fordoing phonetics bycomputer. Glot International ,5:9/10, 341±
+345.
+37. Baayen R.H.andMilin P(2010) Analyzing reaction times. Internation alJournal ofPsychologi cal
+Research, 3.2,12±28.
+38. Baayen R.H.,Davidson D.J.,&Bates D.M.(2008). Mixed-effec tsmodelin gwith crossed random
+effects forsubjects anditems. Journal ofmemory andlangua ge,59(4), 390±412.
+39. Jaeger T.F.(2008). Categorica ldata analysis: Away from ANOVAs (transfo rmation ornot) andtowards
+logit mixed models. Journal ofmemory andlanguage, 59(4), 434±446. https://do i.org/10.1016 /j.jml.
+2007.11. 007PMID: 19884961
+40. Bastiaan seR.,Bamyaci E.,Hsu C.J.,LeeJ.,Duman T.Y.,&Thompson C.K.(2011). Time referenc e
+inagrammati caphasia :Across-ling uistic study. Journal ofNeurolinguis tics, 24(6), 652±67 3.https://
+doi.org/10.10 16/j.jneuroli ng.2011.07.00 1PMID: 26451073
+Integrating psycholingu istic andlinguisti capproaches
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01866 85 November 1,2017 19/19

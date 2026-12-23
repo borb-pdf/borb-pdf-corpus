@@ -1,0 +1,158 @@
+MSVD:PVJ
+III-4department ofcommerce
+national bureau ofstandards
+WASHINGTONLetter
+ircular
+THERMaLINSULATION
+June 9,1926.
+(Replaces LC-421).
+This letter circular ..hasbeen prepared toserve asa
+reply tonumerous requests forinformation onthermal in-
+sulation andallied subj.ects.Onaccount ofthelarge
+number ofsuch inquiries tobehandled, itisnecessary
+that ourreply tomost ofthem beintheform ofacircular
+covering thesubject inageneral wayandindicating how
+more detailed information maybeobtained Itisnotpos-
+sible ingeneral fortheBureau toquote data ormake cal-
+culations forspecific inquiries. Alist ofreferences is
+appended, andinthetext these references will bereferred
+tobynumber..
+Insulating Materials
+Many oftheinquiries received -areforthename of
+the ''best” insulating material orforrecommendations as
+tochoice among competing brands. insofarasananswer
+tosuch questions ispossible, itmaybefound inreference
+(1). itisnotpossible tosupply numerical data onthe
+conductivity ofindividual insulating materials, most of
+which aresold under trade names, andaresomewhat variable
+ininsulating andother properties.
+General information concerning insulation andinsu-
+lating materials, sufficient formost practical purposes
+ofcomparison, will befound inreference (1). This pub-
+lication contains data untheinsulating values ofanumber
+offairly well defined classes orgroups ofmaterials used
+forhouse andcold storage insulation, thedifferences be-
+tween various materials within each group being sosmall
+astobeoflittle practical importance.
+Data onthe.thermal conductivities ofindividual ma-
+terials ofvarious sorts will befound inreferences(2),
+(3), (4), (5)and(7). Reference (5)contains data on
+various loose fibrous materials packed tovarious densities.
+Reference (7)contains avery useful table ofinsulating
+values ofvarious building and'insulating materials in
+thicknesses commonly used orsold. Data onvarious combina-
+tions ofaluminum foil asinsulation will befound inrefer-
+ence(12).
+
+LC-471-2-
+Heat
+Losses from Buildings
+General information onthis subject, together with
+estimates ofprobable fuel savings resulting from theuse
+ofinsulation, weatherstripping, andstorm windows will
+befound inreference (1). Methods ofapplication ofin-
+sulation andadditional data oneconomies aregiven in
+references (6)and(7).
+Data onheat transfer through building walls and
+roofs, insulated anduninsulated, through windows with
+single ormultiple glazing, byairleakage, etc., arecom-
+piled inreference (2). Among theoriginal sources of
+such data, references (8)and (9)maybeconsulted.
+DomesticHeating plants
+TheBureau hasnopublications orspecial information
+ondomestic heating plants, boiler ratings, radiator rat-
+ings, etc. information onthis subject will befound in
+refer ence (2).
+Refrlgera tor-insulation
+Materials ofthesame character ashouse insulation
+areused forrefrigerator insulation. Abrief discussion
+ofthespecial precautions required ininstalling refriger-
+ator insulation isgiven inreference (1). Itshould be
+pointed outthat theinsulating value ofarefrigerator wall
+depends primarily onthethickness oftheinsulation, since
+theinsulating values perunit thickness ofthevarious
+materials used forthis purpose donotdiffer bylarge
+amounts. TheBureau hasnodefinite information regarding
+thekinds orthicknesses ofinsulation actually installed
+inthewalls ofthevarious commercial brands ofrefriger-
+ators ,
+Condensat ionofMoisture
+Prevention ofmoisture condensation (sweating or
+frosting) onwindows, between thepanes indouble glazed
+sash, andbetween thepanes inrefrigerated display cases,
+isthesubject ofalarge number ofinquiries. When the
+temperature ofasurface falls below thedewpoint of.the
+surrounding air, condensation ofmoisture takes place on
+thesurface, orifthetemperature bebelow freezing,
+frosting results. Condensation ontheinside ofwindow
+panes canbedecreased, andpossibly eliminated, byreduc-
+ingsources ofwater vapor within thebuilding, and/or
+providing greater ventilation totheoutside. Inspecial
+cases, such asclosed-off show windows, condensation may
+bereduced byheating such spaces, thereby increasing the
+
+LC-471 -3-
+temperature oftheglass surfaces.
+;,ith multiple glazing, condensation ontheinterior
+glass surface canbeeliminated byventilating theair
+spaces totheaironthecold side. Under ordinary condi-
+tions, asmall amount ofventilation issufficient, which
+does notdecrease theinsulating value oftheairspaces
+toanyappreciable extent. Itisimportant toseal the
+pane ofglass incontact with thewarm airoftheroom
+astightly aspossible. Theattempt toseal allpanes,
+while theoretically correct, isoften unsuccessful in
+preventing condensation. Inrefrigerated display cases,
+noattempt need bemade toseal anypane ofglass, except
+theoneincontact with theairintheroom. pith exterior
+multiple glazed sash, itisofcourse necessary toseal the
+external pane sothat rain cannot 'enter .Ventilation of
+theairspaces totheoutside canbeprovided inthis case
+bysmall holes soplaced that rain cannot enter.
+Steam Pipe andHigh Temperature Insulation
+TheBureau' haspublished nodata onthethermal con-
+ductivity ofinsulators, atsteam orhigher temperatures.
+References (2), (10) and (11)contain some data onthis sub-
+ject.
+References
+Government publications marked thus (*)arenotfor
+free distribution, butcanbeobtained from theSuperin-
+tendent ofLocuments, Government printing office, Washing-
+ton, D.C.,attheprices indicated (stamps notaccepted),
+yany ofthepublications listed below will befound in
+some ofthelarger libraries.1.
+*Thermal insulation ofbuildings, Cir. 3S0376 (1929),
+5jz(.
+2. Guide, published annually bythe n.m.Soc .Heating; and
+Ventilating Ungineers, 51L'adison avq.,HewYork,
+IT.Y. ,.,,5.00.
+3. Refrigerating data book, nm,Soc. Refrigerating Tngi-
+neers, 37pest 39th St., NewYork, 1.Y.,v3.50.
+4.Keat transmission ofinsulating materials,1922 Report
+(revised to1924) oftheInsulation Committee ofthe
+Am.Soc. Refrigerating Ungineers, ;2.00.
+
+LC-471 -4-
+5.
+*Mechanism ofheat 'flow infibrous materials, J.L.
+Finch, BSJ.Research 5,973(1930), RP243(out
+ofprint).6.
+*Rouse insulation, itseconomies andapplication,
+19th Report oftheRat. Com. onWood Utilization,
+Department ofCommerce, IQ^,7.
+*insulation onthefarm, 25th'Report oftheNat. Com.
+onWood Utilization, Department ofCommerce, 10j6.
+B„*Heat transfer through building walls,-M.S..Van
+Dusen and JRL.Finch, BSJ.Research,: 6>,493
+(1931)., RP291, 15^.9.
+Heat transmission through building materials, Bui. 8,
+Engineering Experiment Station, Univ. ofMinnesota.
+10. insulation ofsuperheated steam surfaces, R.H.Heilman,
+Trans, mi.Inst. Chemical Engineers*IS,Part 2,79
+(1924) .' '
+11. Heat insulating properties ofcommercial steam pipe
+coverings, L.3.McMillan, J.Am,Soq. Mechanical
+Engineers, 233,8(1916).
+12. Aluminum foil insulation, Letter Circular NBSLC-465,
+maybeobtained free, upon request, from 'the
+National Bureau ofStandards, Washington, D.C.

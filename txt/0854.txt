@@ -1,0 +1,770 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 1 / 19
+ 
+ OPEN ACCESS
+Citation: Yang D, Tao S (2026) Lexical variety 
+versus syntactic processing load in nineteenth-
+century children’s and adult literature. 
+PLoS One 21(11): e0363365. https://doi.
+org/10.1371/journal.pone.0363365
+Editor: Michael Flor, Educational Testing 
+Service: ETS, UNITED STATES OF AMERICA
+Received:  June 9, 2026
+Accepted:  November 7, 2026
+Published: November 24, 2026
+Copyright:  © 2026 Yang, Tao . This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : All data and 
+code underlying the findings are available 
+from Zenodo: https://doi.org/10.5281/zeno -
+do.23294601 . The record contains the source 
+texts, file checksums, metadata, preprocessing 
+logs, sentence-level parser output, the text-level 
+data table, the analysis scripts, statistical 
+outputs, figure source data and the software RESEARCH ARTICLE
+Lexical variety versus syntactic processing 
+load in nineteenth-century children’s and adult 
+literature
+Demei Yang1, Shilong Tao2*
+1 School of Foreign Languages, Sun Yat-sen University, Guangzhou, Guangdong, China,   2 School of 
+Foreign Languages, Hunan University, Changsha, Hunan, China 
+* taoshilong@hnu.edu.cn
+Abstract 
+Children’s literature, written by adults for young readers, is widely assumed to be 
+linguistically simpler than literature for adults, yet this assumption has rarely been 
+tested along separate dimensions of complexity. We compared lexical variety and 
+syntactic processing load in all 100 texts of two CLiC corpora: the 19th Century 
+Children’s Literature Corpus (ChiLit, 71 texts) and the 19th Century Reference Cor -
+pus (19C, 29 adult novels). Lexical variety was measured with the Moving-Average 
+Type-Token Ratio (MATTR) at window sizes from 50 to 1000 tokens, and syntactic 
+processing load with mean dependency distance (MDD). Mixed-effects models 
+treated author as a random effect and adjusted for publication year, and equivalence 
+tests asked whether the corpora differed negligibly in MDD. Adult fiction showed 
+greater lexical variety at broad windows ( W = 500: difference = 0.022, 95% CI [0.009, 
+0.035]; W = 1000: 0.027 [0.013, 0.042]) but not at a 50-token window (0.005 [−0.003, 
+0.013]), and the broad-window contrast survived control for text length. Mean MDD 
+was almost identical in the two corpora (2.63 vs. 2.64). Adjusted for publication 
+year, children’s fiction had marginally longer dependencies (adult minus children’s = 
+−0.09, 95% CI [−0.18, −0.01]), a difference that lay within a ± 0.20 equivalence bound 
+(p = 0.007) and largely reflected sentence length. Over the century, MDD fell in both 
+corpora, mainly because sentences grew shorter. Writers for children in this period 
+thus narrowed the range of their vocabulary without simplifying their syntax. The find -
+ings support a dimension-specific account of audience design and show that lexical 
+comparisons depend on the scale at which lexical variety is measured.
+1. Introduction
+Children’s literature is “literature that is usually written by adults, for children and 
+to children” [ 1]. Because it addresses readers whose language is still developing, 
+it is widely assumed to be simpler than literature for adults. Writers do shape their 
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 2 / 19language for the audience they have in mind, a process known in sociolinguistics 
+as audience design [ 2], but they need not adjust every part of it. Someone writing 
+for children might choose simpler words, shorter and less embedded sentences, 
+or both. For didactic reasons, they might also choose neither. This study asks how 
+nineteenth-century writers for children made that choice, by comparing children’s and 
+adult fiction on two separate dimensions of complexity: lexical variety and syntactic 
+processing load.
+Since it emerged as a field of study in its own right in the mid-twentieth century [ 3], 
+children’s literature has been defined by its orientation toward young readers, and 
+that orientation presumably requires some linguistic adaptation. How much adapta -
+tion, and of what kind, has rarely been measured.
+Early quantitative approaches to text difficulty relied on readability formulas. The 
+Flesch Reading Ease score [ 4] and its grade-level reformulation, the Flesch–Kin -
+caid Grade Level [ 5], combine average sentence length with average word length 
+in syllables, because each predicts how hard a text is to read. For prediction, the 
+combination is an advantage. For the question asked here it is a limitation, since a 
+single score cannot show whether a text is easier because of its words, its sentences 
+or both. Computational stylistics, from early authorship attribution [ 6] to Burrows’s 
+multivariate studies of Austen [ 7], has long shown how much can be learned by quan -
+tifying linguistic features separately, yet such dimension-specific measurement has 
+seldom been brought to the comparison of children’s and adult literature.
+We therefore measure the two dimensions separately. Lexical variety is indexed 
+by the Moving-Average Type-Token Ratio (MATTR), which removes the dependence 
+of the type-token ratio on text length [ 8]. Syntactic processing load is indexed by 
+mean dependency distance (MDD), the average linear distance between syntactically 
+related words, which reflects the memory cost of parsing [ 9]. The comparison draws 
+on the complete children’s and adult corpora of the CLiC resource [ 10], 71 children’s 
+books and 29 adult novels. Because several authors contribute more than one 
+book and the two collections differ in date, author and publication year are modeled 
+throughout. The literature review that follows motivates the research questions and 
+the hypothesis, which are stated in Section 2.4.
+2. Literature review
+The review first considers children’s literature as an audience-oriented register, then 
+the evidence on book language and language development that motivates a two-
+dimensional analysis, and finally the measures used to separate the two dimensions.
+2.1. The nature of children’s literature and text complexity
+Children’s literature aims to provide children with a window to understand the world 
+and explore complex concepts within a suitable context [ 11]. Its orientation toward 
+young readers shapes subject matter: themes that dominate adult fiction tend to give 
+way to animals, nature and family life, and corpus-stylistic work has begun to char -
+acterize the genre through such patterns [ 12]. Corpus comparisons of modern fiction 
+show, too, that children’s and adult fiction share many of their most frequent words, environment. A single script reproduces every 
+statistic reported in the paper.
+Funding: The author(s) received no specific 
+funding for this work.
+Competing interests: The authors have 
+declared that no competing interests exist.
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 3 / 19word sequences and grammatical categories, and differ chiefly in how these are used [ 13]. The genre is also historically 
+situated: its implied readers, its purposes and its conception of childhood have changed over time [ 14].
+Text complexity, in turn, has both lexical and syntactic sources. Baumann and Graves emphasized the part that vocab -
+ulary and sentence structure play in how readers understand a text [ 15–18], and McNamara et al. noted that the two inter -
+act, with word-level difficulties often compounded by the processing demands of complex sentences [ 19]. Yeboah-Banin et 
+al. accordingly define text complexity as “the significant occurrence of lexical and syntactic units with characteristics that 
+predispose them to difficulty, thereby making a text in which they occur hypothetically difficult for a given listener” [ 20]. The 
+definition treats complexity as relative to a reader and as having separable lexical and syntactic sources, the two premises 
+of the present comparison.
+2.2. Cognitive foundations and the didactic tension
+Understanding a narrative draws on linguistic, cognitive and social skills together [ 21,22], and adequate linguistic 
+competence, including lexical variety and syntactic complexity, is needed to follow a narrative framework [ 23]. 
+Children’s developing working memory and executive functions limit how well they can process long-distance syntactic 
+dependencies, a core component of complex sentences [ 24,25].
+It would nevertheless be a mistake to treat children’s literature as a scaled-down version of adult prose [ 13]. Corpus 
+studies of modern books for young children show that book language is lexically richer than typical child-directed speech: 
+picture books and children’s books contain more distinct and more rare words than speech addressed to children [ 26,27], 
+and the same holds for print addressed to Chinese-speaking children [ 28]. Picture-book text for very young, pre-reading 
+children also contains sentence types, such as passives and relative clauses, that are rare in child-directed speech 
+[29]. These studies concern modern books read aloud to young children, and they cannot tell us what older readers of 
+nineteenth-century fiction encountered. Children’s own writing, meanwhile, grows in both lexical and syntactic complexity 
+throughout the school years [ 30,31].
+More recent work has asked whether exposure to book language benefits children’s grammar. Caregivers’ speech 
+during shared book reading is grammatically richer than their speech during toy play, and the grammar of the book 
+itself shapes what they say [ 32]. Two meta-analyses report positive effects of shared reading interventions on children’s 
+language, with effect sizes that vary with the outcome measured, the age of the children and the design of the study 
+[33,34]. The evidence that books supply rich input is therefore clearer than the evidence that this input drives syntactic 
+development.
+Children’s literature thus stands between two demands: accessibility, so that a developing reader can follow the text, 
+and richness, so that the text extends the reader’s language. The two demands need not act on vocabulary and syntax in 
+the same way, which is why this study measures them separately.
+2.3. The evolution of complexity metrics
+Readability formulas rely on surface features such as average sentence and word length [ 4,5], and syntactic development 
+has often been tracked through the mean length of T-units [ 35–37]. These measures index length, and length captures the 
+processing demands of embedded clauses only indirectly. For vocabulary, the classic type-token ratio (TTR) falls as texts 
+grow longer, which makes comparisons between texts of different sizes unreliable [ 8].
+The Moving-Average Type-Token Ratio (MATTR) solves the length problem by computing TTR within a window that 
+slides through the text and averaging the results [ 8]. The window, however, defines what MATTR measures. It sets the 
+stretch of text over which repetition is counted, and published studies have used windows from 50 tokens [ 38] to 1000 
+tokens or more. Recent methodological work shows that MATTR values, and their relation to other lexical-diversity indi -
+ces, change with the window [ 39,40], and that lexical-diversity scores need samples of roughly 1,000 words or more to 
+become stable [ 41]. Window size is therefore best treated as a substantive parameter to be varied and reported.
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 4 / 19Mean dependency distance (MDD), derived from dependency grammar, measures the average linear distance between 
+syntactically related words [ 9]. Its cognitive motivation is straightforward: the further apart two related words are, the 
+longer the first must be held in memory before it can be integrated with the second [ 9,42]. Pressure to limit this cost is 
+thought to underlie Dependency Distance Minimization (DDM), the cross-linguistic tendency to keep dependencies short 
+[43]. MDD has been related to processing speed and second-language proficiency [ 44]. It separates fiction from news 
+writing [ 45], distinguishes the styles of literary translators [ 46], is sensitive to the working-memory decline seen in the dis -
+course of people with Alzheimer’s disease [ 47], and varies across academic disciplines [ 48]. It does not, however, capture 
+every aspect of syntax: subordination, clausal embedding and constructional diversity are distinct properties. We there -
+fore interpret MDD as an index of dependency-based syntactic processing load and reserve “syntactic complexity” for the 
+broader construct.
+2.4. The current study
+Two strands of this literature shape the design of the study. Work on children’s literature describes a register calibrated 
+for a developing audience that nonetheless exposes its readers to language richer than everyday speech [ 14,27,29]. 
+Developmental and corpus research shows that lexical and syntactic complexity can vary independently: in a large 
+corpus of children’s writing, lexical diversity and syntactic complexity loaded on distinct components [ 31]. Contemporary 
+developmental findings thus motivate measuring the two dimensions separately, but they cannot establish what 
+nineteenth-century writers assumed about their readers.
+Few studies have compared children’s and adult literature directly on separate lexical and syntactic measures. Much of 
+the earlier work relied on readability scores that merge the two, and fine-grained computational tools for separating them 
+have only recently become widespread [ 49]. The present study fills this gap for the nineteenth century, using the complete 
+ChiLit and 19C corpora.
+It addresses two research questions.
+RQ1. How do nineteenth-century children’s and adult literature differ in lexical variety, as measured by MATTR, and 
+does the difference depend on the window size at which MATTR is computed?
+RQ2. Do they differ in syntactic processing load, as measured by MDD, once repeated authors and publication date are 
+taken into account?
+The literature reviewed above supports a directional expectation for each dimension. For vocabulary, audience design 
+predicts that writers narrow their vocabulary for less experienced readers [ 2], and vocabulary has been the dimension 
+most visibly adjusted in texts for young readers [ 50]. For syntax, the evidence points the other way: modern children’s 
+and adult fiction share much of their grammatical profile [ 13], and books for children contain complex constructions far 
+more often than speech addressed to them [ 29,51]. We therefore hypothesized that children’s literature would show lower 
+lexical variety than adult literature but comparable syntactic processing load. Because a non-significant difference cannot 
+establish that two corpora are alike, the syntactic part of this hypothesis was tested for equivalence (Section 3.5). The 
+literature offers no basis for predicting the scale at which a lexical contrast should appear, so the role of window size was 
+examined without a prior expectation. Finally, since the supporting evidence comes from modern texts, the hypothesis is 
+tested on the nineteenth-century corpora rather than assumed for them.
+3. Materials and methods
+3.1. Data
+The study draws on two corpora from CLiC (Corpus Linguistics in Context), a resource developed at the Universities of 
+Birmingham and Nottingham for the corpus-linguistic study of literary texts [ 10]. The 19th Century Children’s Literature 
+Corpus (ChiLit) holds 71 books, and the 19th Century Reference Corpus (19C) holds 29 novels written for adult read -
+ers. We analyzed every text in both, so no title was chosen or excluded by the researchers. Table 1  summarizes the two 
+collections.
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 5 / 19As Table 1  shows, the two collections are built very differently. Children’s books are shorter and far more variable in 
+length, from Beatrix Potter’s tales of under 1,300 words to novels of almost 300,000, whereas the shortest adult novel 
+runs to some 25,000 words. Because the children’s corpus has more than twice as many texts, the two corpora end up of 
+similar total size. The source files and their bibliographic metadata were downloaded from the official CLiC corpora repos -
+itory on 7 September 2026, and each file was fixed with a SHA-256 checksum. S1 Table  lists every text with its metadata 
+and measures.
+In what follows, “children’s literature” refers to the texts in ChiLit and “adult literature” to those in 19C. Three features of 
+the collections bear on how the comparison should be read. First, ChiLit spans a wide range of implied readers: Potter’s 
+picture-book tales sit alongside school stories and adventure novels, such as Tom Brown’s School Days  and Treasure 
+Island , that found many adult readers. The corpora record no intended reader age, and we see no basis for assuming that 
+nineteenth-century writers and publishers shared modern developmental age categories. We therefore do not map the 
+children’s corpus onto an age band such as middle childhood. Our results are genre-level averages over a heterogeneous 
+readership. Second, 19C was compiled as a reference corpus for the study of Dickens. It consists of canonical novels by 
+authors such as Austen, the Brontës, Eliot, Gaskell, Hardy and Collins, several of whom contribute more than one book. 
+Third, the collections differ in date. ChiLit texts appeared between 1826 and 1911, with 15 published after 1899, whereas 
+19C texts appeared between 1813 and 1901. On average, the children’s books are 22 years younger. Author and publica -
+tion year therefore enter every inferential model (Section 3.5). Two authors, Robert Louis Stevenson and Oscar Wilde, are 
+represented in both corpora.
+3.2. Preprocessing
+A single deterministic script prepared all 100 files. It removed the corpus title and author lines and standalone structural 
+labels such as CHAPTER, BOOK, VOLUME and PREFACE, and left all prose, dialogue, letters and verse untouched. 
+Removed lines were replaced by blank lines, so raw and processed files keep the same line numbering. Across the 
+corpus, 2,888 structural lines were removed, and no text lost more than 1.4% of its characters. Every removal is logged 
+in the data repository. For dependency parsing only, plain-text presentation markers (_, ~ , *, | and +) were also stripped, 
+because they disrupt tokenization.
+3.3. Moving-average type-token ratio (MATTR)
+Measures of lexical richness are numerous [ 52]. The simplest, the type-token ratio (TTR), divides the number of distinct 
+words (types) by the total number of words (tokens). TTR falls as a text grows longer, because function words and other 
+frequent words recur ever more often while new types become rarer [ 53].
+The Moving-Average Type-Token Ratio (MATTR) of Covington and McFall [ 8] removes this dependence. A window of 
+W tokens moves through the text one token at a time. TTR is computed in each window, and MATTR is the mean of these 
+values:
+ Formula 1 : MATTR=∑L–W+1
+i=1Ti
+W(L–W+1) Table 1 . Composition of the two corpora.
+Corpus Texts Authors Publication years (mean) Tokens per text, median (range) Total tokens
+Children’s (ChiLit) 71 45 1826–1911 (1879) 56,061 (899–298,296) 4,440,948
+Adult (19C) 29 18 1813–1901 (1857) 151,292 (25,593–311,123) 4,513,391
+Total 100 61 1813–1911 8,954,339
+https://doi.org/10.1371/journal.pone.0363365.t001
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 6 / 19In Formula 1, W is the window size, L the text length in tokens and Ti the number of types in the i-th window. Higher val -
+ues indicate a greater variety of word forms.
+Tokens were alphabetic word forms, with internal apostrophes and hyphens allowed. Numerals and punctuation were 
+excluded, and all tokens were case-folded. No lemmatization was applied, so MATTR here indexes the variety of surface 
+word forms. Window size sets the span over which repetition is counted, and we computed MATTR at four sizes: 50, 
+100, 500 and 1000 tokens. A 50-token window is a common choice in methodological work on lexical diversity [ 38] and 
+registers repetition within a sentence or two. A 1000-token window covers several printed pages and registers how widely 
+a passage ranges over the vocabulary. All four are reported, and none is treated as primary. Two of Potter’s tales are 
+shorter than 1000 tokens, so the W = 1000 analysis includes 98 texts, with no plain-TTR value substituted for the two short 
+tales. Because lexical-diversity scores stabilize only once samples reach about 1,000–2,000 words [ 41], the length checks 
+described in Section 3.5 also excluded these very short tales.
+Two supplementary lexical measures were derived from the same windows. The standard deviation of the window 
+TTRs within a text captures how much local lexical variety fluctuates from passage to passage. Because this dispersion, 
+like any summary of a moving window, may depend on text length, it was computed both over whole texts and over the 
+central 20,000 tokens of every text at least that long. The same equal-length segments were also used to recompute 
+MATTR as a check on length effects (Section 3.5).
+3.4. Mean dependency distance (MDD)
+As Jarvis [ 54] and Castano et al. [ 49] note, syntactic complexity is harder to measure than lexical features. Mean sentence 
+length has often served as a proxy [ 55,56], but it does not rest on a linguistic analysis of the sentence and may misrepre -
+sent its syntactic make-up [ 57,58].
+Dependency grammar, established by Tesnière [ 59], describes a sentence as a set of asymmetric relations between 
+words. In each relation a governor (head) dominates a dependent, and the dependency distance is the linear distance 
+between the two [ 9,60]. Fig 1  works through the calculation for a sentence from Black Beauty .
+As Fig 1  illustrates for the sentence “There were six young colts in the meadow besides me,” each syntactically related 
+pair is connected by an arc running from the governor to its dependent, and the numbers beneath the words give their 
+linear positions. The dependency distance (DD) of a relation is the absolute difference between the two positions. The 
+verb were  is the root and has no governor. The nine remaining distances are 1 ( There ), 2 (six), 1 (young ), 3 (colts), 4 (in), 
+1 (the), 2 (meadow ), 7 (besides ) and 1 ( me). Most dependents sit next to or near their heads. The single long arc, from 
+were  to the late-placed besides , contributes almost a third of the total. Dividing the sum, 22, by the nine relations gives 
+a sentence-level MDD of 2.44. The example also shows why MDD tracks processing load: the parser must keep were  
+available across six intervening words before besides  can be attached. In general, the MDD of a sentence is
+ Formula 2 : MDD(sentence)=1
+n–1n–1∑
+i=1|DDi|
+ 
+where n is the number of words in the sentence, excluding punctuation, and | DDi| is the absolute dependency distance of 
+the i-th relation. For a whole text, the sum runs over all relations in all sentences:
+ Formula 3 : MDD(text)=1
+n–sn–s∑
+i=1|DDi|
+ 
+where n is the total number of words in the text, excluding punctuation, and s the number of sentences. Text-level MDD is 
+thus an average over every dependency relation in the text. A longer text contributes more relations to that average, but 
+its length does not by itself push the value up or down.
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 7 / 19Texts were parsed with spaCy 3.8.11 and the en_core_web_sm 3.8.0 English model [ 61]. Blank-line-separated para -
+graphs served as parser units, and hard line breaks inside a paragraph, an artifact of the plain-text editions, were joined 
+before sentence segmentation. Punctuation was handled following Liu [ 9]: punctuation tokens were removed, the remain -
+ing words renumbered consecutively within each sentence, and distances computed on the renumbered positions. Where 
+a punctuation token governed a word, the relation was reassigned to the nearest word ancestor. Of the 460,148 sen -
+tences the parser produced, 59 (0.01%) did not yield a well-formed tree after this step and were set aside, and 252 con -
+sisted of punctuation alone. The remaining 8,650,330 dependency relations entered the analysis. We also computed MDD 
+under the alternative convention that keeps punctuation in the position count while still excluding punctuation relations. 
+Absolute MDD values depend on this choice, so they can be compared across studies only when the conventions match.
+Parsers may be less accurate on direct speech, and novels differ in how much dialogue they contain. To check whether 
+this affected the corpus comparison, the proportion of characters inside quotation marks was computed for each text and 
+added as a covariate in a sensitivity model.
+3.5. Statistical analysis
+The unit of analysis was the text. Because 22 authors contribute more than one text (61 of the 100), texts cannot be 
+treated as independent observations. Each measure was analyzed with a linear mixed-effects model containing corpus 
+(19C vs. ChiLit) and centered publication year as fixed effects and author as a random intercept, fitted by restricted maxi -
+mum likelihood. Corpus effects are reported as adult-minus-children’s differences with 95% confidence intervals and exact 
+p-values. For MATTR, a cluster bootstrap of the raw difference in means (10,000 resamples of authors) provided a second 
+interval free of distributional assumptions.
+A non-significant difference test cannot show that two corpora are alike, so the syntactic part of the hypothesis was 
+tested for equivalence. We applied two one-sided tests (TOST) [ 62] to the year-adjusted corpus coefficient for MDD and 
+Fig 1 . Example dependency analysis (extracted from Black Beauty , ChiLit).  Circled numbers are dependency distances.
+https://doi.org/10.1371/journal.pone.0363365.g001
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 8 / 19concluded equivalence when its 90% confidence interval lay wholly inside the equivalence bounds. No minimally import -
+ant MDD difference has been established for comparisons between literary registers. We set the bound at ±0.20 MDD 
+units, about 8% of the mean text-level MDD in these corpora and less than the shift produced by the choice of punctuation 
+convention alone (Section 4.3). Bounds of ±0.10 and ±0.30 are reported as sensitivity checks.
+Further analyses addressed possible confounds. For publication date, the MDD model was extended with a cor -
+pus × year interaction or a quadratic year term, or refitted on the publication span common to both corpora (1826–1901) 
+and on texts published before 1900. For text length, models added log text length as a covariate. MATTR was also 
+recomputed on the central 20,000 tokens of the 90 texts of at least that length, and the models were refitted without the 
+six Potter tales, which differ sharply from the rest of ChiLit in length and format. Because dependency distance grows with 
+sentence length [ 63,64], a further MDD model added average words per sentence. For parsing, the MDD model added 
+the quotation proportion or used the alternative punctuation convention. Finally, following the logic of classic readability 
+formulas, we analyzed their two components separately, average words per sentence and average syllables per word, 
+using ordinary least squares with author-clustered standard errors.
+All statistics were computed in Python 3.13 with NumPy and SciPy, using a small set of routines written for this study. 
+Refitting the mixed models with statsmodels 0.14.6 gave identical coefficients. The data repository provides the source 
+texts, checksums, preprocessing logs, sentence-level parser output, a single text-level data table from which every 
+reported statistic can be recomputed, the analysis scripts, and the full software environment (see Data availability).
+4. Results
+4.1. Lexical variety
+Adult literature had the higher mean MATTR at every window size, but the gap widened as the window grew ( Table 2 ).
+As Table 2  shows, at a 50-token window the adjusted difference was only 0.005 MATTR units, and its confidence 
+interval comfortably spanned zero ([−0.003, 0.013], p = 0.245). Doubling the window almost doubled the estimate (0.009), 
+although the model-based interval still just reached zero ( p = 0.071) while the bootstrap interval sat marginally above 
+it. At the broad windows the contrast was unambiguous: 0.022 (95% CI [0.009, 0.035], p < 0.001) at W = 500 and 0.027 
+(95% CI [0.013, 0.042], p < 0.001) at W = 1000, with bootstrap intervals in close agreement. Publication year, by contrast, 
+had no detectable effect at any window (all p > 0.52). The broad-window differences amount to 4% to 7% of the mean 
+MATTR value. Because MATTR varies little from text to text (corpus standard deviations between 0.011 and 0.030), a 
+standardized effect size would make this gap look far larger than it is, and we therefore report differences in MATTR units 
+throughout.
+The text-level distributions behind these estimates are plotted in Fig 2 , with children’s texts as circles and adult texts as 
+triangles. The vertical scales differ between panels.
+As Fig 2  shows, the averages conceal two features of the data. First, the children’s corpus is much more dispersed 
+than the adult corpus at every window, and the shape of that dispersion changes with scale. At W = 50 the children’s 
+distribution stretches above the entire adult range: Catherine Sinclair’s Holiday House  reaches 0.860, against an adult 
+Table 2 . Lexical variety (MATTR) by corpus and window size. Text counts are given as children’s / adult. Differences are adult minus chil -
+dren’s, adjusted for publication year with author as a random intercept.
+W Texts Children’s M (SD) Adult M (SD) Difference [95% CI] p Author bootstrap 95% CI
+50 71 / 29 0.8060 (0.0158) 0.8113 (0.0113) 0.0047 [−0.0032, 0.0127] 0.245 [−0.0024, 0.0119]
+100 71 / 29 0.7129 (0.0190) 0.7219 (0.0121) 0.0087 [−0.0007, 0.0180] 0.071 [0.0004, 0.0165]
+500 71 / 29 0.4904 (0.0272) 0.5126 (0.0198) 0.0221 [0.0091, 0.0352] < 0.001 [0.0099, 0.0342]
+1000 69 / 29 0.4051 (0.0300) 0.4319 (0.0232) 0.0273 [0.0128, 0.0418] < 0.001 [0.0130, 0.0404]
+https://doi.org/10.1371/journal.pone.0363365.t002
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 9 / 19maximum of 0.835 for Wuthering Heights . This long upper tail explains why the narrow-window difference in means is 
+small, even though only 27% of children’s texts lie above the adult median. At W = 500 and W = 1000 the children’s dis -
+tribution moves down as a whole, and only 17% of children’s texts exceed the adult median at the broadest window. 
+Second, the texts at the extremes are telling. The lowest broad-window values belong to fairy tales and fables that keep 
+returning to a small cast and setting, such as George MacDonald’s At the Back of the North Wind , Wilde’s The Happy 
+Prince  and Potter’s Two Bad Mice . The highest children’s values belong to books whose readership was partly adult or 
+that move through many loosely linked episodes, such as Kenneth Grahame’s The Golden Age , Kipling’s Stalky and Co  
+and Holiday House . Among the adult novels, Wuthering Heights  and The Professor  stand at the top and Trollope’s The 
+Small House at Allington  at the bottom. The overlap between the two corpora is substantial: genre shifts the distribution of 
+broad-window lexical variety but does not separate the corpora.
+Because the adult novels are on average more than twice as long, and broad-window MATTR rises with text length 
+(r = 0.39), we tested whether length could account for the contrast. Fig 3  compares the primary estimates (filled circles) 
+with two length-controlled alternatives: models with log text length as a covariate (open squares) and MATTR recomputed 
+on the central 20,000 tokens of the 90 texts of at least that length (open diamonds).
+Fig 3  shows that length control reduced the broad-window contrast but did not remove it. With log text length in the 
+model, the difference at W = 500 fell from 0.022 to 0.020 (95% CI [0.006, 0.034], p = 0.005). Computed on equal-length 
+segments, it fell further, to 0.016 (95% CI [0.001, 0.030], p = 0.036). The corresponding W = 1000 estimates were 0.026 
+(95% CI [0.010, 0.041], p = 0.001) and 0.020 (95% CI [0.004, 0.036], p = 0.016). Depending on how length is controlled, 
+it accounts for between about a tenth and three-tenths of the raw broad-window gap, so most of the gap remains. The 
+narrow-window result was equally stable in the other direction: no specification produced a reliable difference at W = 50 (all 
+p > 0.20). Excluding the six Potter tales left every estimate essentially unchanged ( S2 Table ).
+Moving windows also reveal how lexical variety fluctuates within a text, as S1 Fig  shows. Over whole texts, the stan -
+dard deviation of window TTRs at W = 500 averaged 0.029 in adult and 0.027 in children’s literature, a difference that 
+disappeared once text length was controlled ( p = 0.914). Within equal-length central segments, however, adult novels fluc -
+tuated more ( W = 500: 0.004, 95% CI [0.001, 0.007], p = 0.008; W = 1000: 0.006, 95% CI [0.002, 0.009], p = 0.001). Over 
+Fig 2 . Lexical variety (MATTR) of children’s and adult literature at four window sizes.  (A–D) W = 50, 100, 500 and 1000. Each point is one text, and 
+horizontal bars mark corpus means.
+https://doi.org/10.1371/journal.pone.0363365.g002
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 10 / 19comparable stretches of text, then, the adult novels move more sharply between lexically dense and lexically repetitive 
+passages.
+Taken together, the lexical results bear out the expected contrast only at the broad windows. Adult literature showed 
+higher lexical variety at W = 500 and W = 1000, with or without length controls, but not at W = 50 or W = 100.
+4.2. Syntactic processing load
+Fig 4  plots the text-level MDD values, first by corpus and then against publication date. The lines in panel B are the 
+fixed-effect predictions of the primary model, drawn over each corpus’s date range.
+As Fig 4A  shows, the two distributions overlap almost completely. Mean MDD was 2.63 ( SD = 0.19) for children’s liter -
+ature and 2.64 ( SD = 0.17) for adult literature, a raw difference of 0.014 (95% CI [−0.064, 0.091], Welch p = 0.727), and 
+45% of children’s texts lie above the adult median. As with MATTR, the children’s corpus spans the wider range. Its lowest 
+values belong to three of Potter’s tales and to Stalky and Co . The highest belong to Charles Kingsley’s The Water-Babies  
+and Madam How and Lady Why  and to Leila at Home , books that interleave story with sustained instruction and whose 
+sentences rival the most demanding adult prose. The adult range runs from The Picture of Dorian Gray  and The Hound of 
+the Baskervilles , both late in the century, to Agnes Grey  and Cranford .
+Fig 4B  reveals what the raw comparison hides. MDD fell steadily across the century, by about 0.04 units per decade 
+(p < 0.001), and the two corpora declined at the same rate (corpus × year interaction p = 0.413). Because the children’s 
+books are on average 22 years younger, the raw comparison sets later children’s books against earlier adult novels. The 
+children’s texts published from 1900 onwards average an MDD of 2.43, against 2.69 for those published earlier. As the 
+two fitted lines in Fig 4B  show, at any given date children’s literature lies slightly above adult literature. With publication 
+year in the model, children’s literature showed a slightly higher MDD than adult literature of the same date (adult minus 
+children’s = −0.094, 95% CI [−0.178, −0.010], p = 0.029). The intraclass correlation for author was 0.58: texts by the same 
+author resembled one another closely, a reminder of how strongly individual style shapes dependency distance.
+The year-adjusted difference was small. Its 90% confidence interval, [−0.164, −0.023], fell inside the ± 0.20 equivalence 
+bound (TOST p = 0.007) and, a fortiori, inside ±0.30 ( p < 0.001), but not inside the stricter ±0.10 bound ( p = 0.44). The 
+expectation of comparable syntactic processing load is therefore supported: the corpora are practically equivalent in MDD 
+at the ± 0.20 margin, although the data leave open a difference of up to about 0.16 units in favor of children’s literature.
+Fig 3 . Adjusted differences in MATTR (adult minus children’s) across window sizes.  Estimates with 95% confidence intervals under the primary 
+model and two length controls.
+https://doi.org/10.1371/journal.pone.0363365.g003
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 11 / 194.3. Robustness of the MDD result
+Table 3  reports the MDD comparison under each alternative specification.
+As Table 3  shows, the direction of the year-adjusted difference held across all temporal specifications, but its statistical 
+significance did not. Allowing the year effect to differ between corpora gave −0.087 (95% CI [−0.173, −0.000], p = 0.049) 
+at the mean publication year, and restricting the analysis to the common span 1826–1901 gave −0.084 (95% CI [−0.167, 
+−0.000], p = 0.049). A quadratic year term (−0.080, p = 0.058) and restriction to texts published before 1900 (−0.080, 
+p = 0.066) left the estimate just short of conventional significance. None of these estimates approached the ± 0.20 bound, 
+so the equivalence conclusion holds under every specification, whereas the claim that children’s literature had the higher 
+MDD is better treated as suggestive. Text length played no comparable role: adding log length, excluding the Potter tales 
+or excluding all texts shorter than 20,000 tokens changed the estimate by about 0.01 at most.
+Direct speech did not drive the result either. Adult novels contained a larger share of quoted text (47% vs. 36% of 
+characters), yet this share was unrelated to MDD ( r = 0.09, p = 0.390), and adding it to the model left the corpus estimate 
+almost unchanged ( Table 3 ).
+The punctuation convention altered absolute values but not the comparison. Keeping punctuation in the position count 
+raised text-level MDD by 0.25 units on average while leaving the rank order of texts almost intact (Spearman’s ρ = 0.98), 
+and the year-adjusted difference under that convention was −0.132 (95% CI [−0.231, −0.033], p = 0.009).
+The two components of classic readability formulas reproduced the overall pattern. After year adjustment, average 
+words per sentence did not differ reliably between the corpora (adult minus children’s = −1.34 words, 95% CI [−2.97, 0.29], 
+p = 0.108), whereas average syllables per word was higher in adult literature (0.055, 95% CI [0.032, 0.079], p < 0.001). The 
+sentence-level component thus showed no simplification in children’s literature, while the word-level component separated 
+the genres, as MATTR did at broad windows.
+Sentence length also turned out to account for much of the variation in MDD itself. Across texts, MDD correlated 
+strongly with average words per sentence ( r = 0.86), and sentences grew shorter over the century in both corpora, by 
+about 0.9 words per decade ( p < 0.001). With words per sentence added to the primary model, the decline of MDD over 
+Fig 4 . Syntactic processing load (MDD) in children’s and adult literature.  (A) Text-level distributions. (B) MDD by publication year, with fitted lines 
+from the year-adjusted model.
+https://doi.org/10.1371/journal.pone.0363365.g004
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 12 / 19time shrank from 0.040 to 0.009 units per decade ( p = 0.075), so that about 77% of the temporal trend reflects shorter 
+sentences. The corpus difference also shrank to −0.039 (95% CI [−0.088, 0.010], p = 0.119) and was no longer reliable 
+(Table 3 , sentence-length row). Its 90% confidence interval, [−0.080, 0.002], lay within even the strict ±0.10 equivalence 
+bound (TOST p = 0.007). For sentences of a given length, then, children’s and adult prose arranged their dependencies in 
+practically the same way.
+At the level of individual texts, the two dimensions were also largely unrelated: the correlation between MATTR at 
+W = 500 and MDD was 0.18 ( p = 0.072), and it was weak within each corpus as well (children’s r = 0.17, adult r = 0.23). 
+A text’s lexical variety therefore says little about its dependency distances. With lower broad-window lexical variety and 
+equivalent MDD in children’s literature, and the two measures largely unrelated across texts, the results confirm the 
+hypothesized profile.
+5. Discussion
+We asked whether nineteenth-century children’s and adult literature differ in lexical variety, in syntactic processing load, 
+or in both. They differ in the first but not in the second, and even the lexical difference takes a form that a simple notion of 
+“writing down” to children would not predict. Children’s fiction drew on a narrower range of vocabulary than adult fiction, 
+but the difference emerged only over extended stretches of text. Its dependency-based processing load was no lower than 
+that of adult fiction, and for sentences of a given length it was practically identical. The hypothesized profile, lower lexical 
+variety with comparable syntactic load, is therefore confirmed, with one qualification: the lexical contrast holds only at the 
+broader scale. The sections below take up each finding, relate it to earlier work, and then consider what the combined pro -
+file implies.
+5.1. A narrower vocabulary range, not denser repetition
+The most informative feature of the lexical result is its dependence on scale. Within 50 or 100 tokens, a span of a few 
+sentences, children’s and adult prose introduced new word forms at much the same rate. Over 500 or 1000 tokens, adult Table 3 . Difference in MDD between adult and children’s literature under alternative specifications. Negative values indicate higher MDD in 
+children’s literature.
+Specification Texts Adult − children’s [95% CI] p
+Raw difference in means (Welch) 100 0.014 [−0.064, 0.091] 0.727
+Author random intercept, no year 100 −0.024 [−0.115, 0.067] 0.602
+Primary model: + publication year 100 −0.094 [−0.178, −0.010] 0.029
+Publication date
+ + corpus × year interaction 100 −0.087 [−0.173, −0.000] 0.049
+ + quadratic year 100 −0.080 [−0.163, 0.003] 0.058
+ Common span, 1826–1901 83 −0.084 [−0.167, −0.000] 0.049
+ Published before 1900 84 −0.080 [−0.165, 0.005] 0.066
+Text length
+ + log text length 100 −0.101 [−0.191, −0.011] 0.027
+ Excluding the Potter tales 94 −0.095 [−0.176, −0.013] 0.023
+ Texts ≥ 20,000 tokens 90 −0.104 [−0.189, −0.019] 0.016
+Sentence length
+ + average words per sentence 100 −0.039 [−0.088, 0.010] 0.119
+Parsing
+ + quotation proportion 100 −0.087 [−0.172, −0.002] 0.046
+ Punctuation kept in positions 100 −0.132 [−0.231, −0.033] 0.009
+https://doi.org/10.1371/journal.pone.0363365.t003
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 13 / 19prose kept drawing on new vocabulary, whereas children’s prose returned more often to words it had already used. The 
+two corpora therefore did not differ in how densely they packed new words into a sentence; they differed in how widely 
+they ranged over the lexicon in the course of a passage.
+Why should a genre contrast surface only at the broader scale? Within a short window, type-token ratios are dominated 
+by the function words and frequent content words that recur in any English prose, and these impose a similar local rhythm 
+of repetition on every text. Over longer stretches, variation comes increasingly from content words, which do not recur 
+at a steady rate but in bursts tied to the topic, characters and setting under discussion [ 65]. A text that stays with a small 
+cast in a single setting re-uses its topical vocabulary; a text that moves among many people, places and lines of reflection 
+keeps introducing new forms. The texts at the extremes of Fig 2  fit this reading. The children’s books lowest in broad-
+window variety are fairy tales and fables built around a few recurring figures, whereas the highest are episodic books, 
+some of them written partly for adults. On this account, the lexical difference between the genres reflects the scope of the 
+fictional world as much as the difficulty of individual words.
+This interpretation reconciles our results with corpus work on modern children’s books. Children’s books contain more 
+distinct and more rare words than speech addressed to children [ 26–28], and children’s and adult fiction share much of 
+their high-frequency vocabulary and phraseology [ 13]. Neither finding conflicts with a narrower broad-scale repertoire. A 
+children’s book can be lexically richer than conversation, and similar to adult fiction in its local texture, yet still range over 
+fewer topics and referents than an adult novel. Vocabulary was also the dimension most visibly adjusted in twentieth-
+century schoolbooks [ 50], and our results indicate that lexical range already distinguished children’s from adult fiction in 
+the nineteenth century, although the corpus comparison cannot show that writers narrowed it deliberately.
+The dispersion analysis adds a further nuance. Over equal-length segments, adult novels moved more sharply 
+between lexically dense and lexically repetitive passages. One plausible source is the greater variety of discourse modes 
+in the adult novels, which alternate narration, description, extended dialogue and embedded letters, each with its own 
+lexical profile. Children’s books, by comparison, kept a more even lexical texture.
+MATTR measures how often new word forms appear, not how abstract or difficult those words are. The higher 
+broad-window MATTR of the adult corpus may well go with more varied and more abstract themes, but establishing that 
+link would require an independent measure, such as the concreteness norms of Brysbaert et al. [ 66]. The higher syllable 
+count per word in the adult novels points in the same direction, since longer words tend to be less frequent, but it does not 
+settle the question.
+5.2. Syntactic processing load was not reduced
+On the syntactic dimension, the uniform-simplification account fails. Raw MDD was almost identical in the two corpora. 
+Once publication date was taken into account, children’s literature had, if anything, slightly longer dependencies. 
+With sentence length also in the model, the two corpora were equivalent within a tenth of an MDD unit. A reader of a 
+nineteenth-century children’s book thus faced the same memory demands in linking words to their heads as a reader of 
+an adult novel published in the same decade. Because MDD indexes the cost of holding a word in memory until its head 
+or dependent arrives [ 9,67], this is a substantive claim about the processing experience the texts required, and not merely 
+about their surface form.
+The result extends earlier corpus findings to historical fiction and to older readers. Thompson and Sealey 
+found the grammatical profiles of modern children’s and adult fiction to be strikingly similar [ 13]. Montag and 
+MacDonald showed that books for eight- to twelve-year-olds contain complex constructions, such as passive 
+relative clauses, far more often than speech does, and that children who read more produce such constructions 
+more often themselves [ 51]. Our data suggest that the syntactic richness of book language for children is not a 
+recent development. In the nineteenth century, children’s fiction already confronted its readers with the dependency 
+structures of adult prose.
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 14 / 19Why writers for children left syntax unadjusted cannot be settled from corpus data, but three explanations deserve 
+attention. The first concerns the texts with the longest dependencies in ChiLit: The Water-Babies , Madam How and Lady 
+Why and Leila at Home  all interleave story with explicit instruction, and the expository passages of such books carry the 
+long, embedded sentences of Victorian non-fiction. Part of the syntactic weight of the children’s corpus thus comes from 
+its didactic tradition. The second is that some of this fiction may have been read aloud or shared within households, so 
+that part of the parsing burden may have fallen on adult readers. Our data cannot test this possibility. The third is that the 
+conventions of literary prose may have constrained sentence construction more tightly than awareness of the audience 
+did. Whatever its causes, the outcome resembles what modern work describes as syntactic input richer than everyday 
+speech [ 29,51]. Whether nineteenth-century writers intended their books to serve that function is a historical question that 
+the present data cannot answer.
+5.3. A century of shortening sentences
+The strongest temporal pattern in the data was not a difference between genres but a change shared by both. MDD fell by 
+about 0.04 units per decade across the century, and roughly three-quarters of that decline (77%) reflects the shortening of 
+sentences. Within sentences of a given length, dependency distances changed little. This fits Biber and Finegan’s account 
+of English fiction drifting, from the late eighteenth century onwards, toward a less elaborated and more speech-like style 
+[68]. It also fits recent diachronic studies of dependency distance. Liu, Zhu and Lei found that minimization over two cen -
+turies of American presidential addresses depends on sentence length and is driven by a small number of dependency 
+types [ 69], and Chen et al. found little evidence that dependency distance in English parliamentary debates has fallen 
+once sentence length is held constant [ 70].
+These results bear on how Dependency Distance Minimization should be read. DDM, as formulated by Liu [ 9] and 
+demonstrated cross-linguistically by Futrell et al. [ 43], describes a general pressure toward shorter dependencies 
+under working-memory constraints. The level at which a text settles, however, depends on genre and purpose: English 
+fiction sustains higher MDD than news writing [ 45], and MDD varies systematically across academic disciplines [ 48]. 
+In nineteenth-century fiction, the level of MDD moved mainly with sentence length, a register-level choice, while the 
+arrangement of dependencies within sentences stayed largely constant. Comparisons of MDD between corpora that 
+differ in date or in sentence-length profile therefore need to model both, a point that also follows from the dependence of 
+dependency distance on sentence length [ 63,64].
+5.4. A dimension-specific profile
+Taken together, the two dimensions yield dissociable profiles, as hypothesized: relative to adult fiction, nineteenth-century 
+children’s literature combines lower lexical variety with comparable syntactic load. The profile holds at the level of individ -
+ual texts as well: a text’s broad-window lexical variety was only weakly related to its MDD ( r = 0.18). This separation par -
+allels the finding that lexical diversity and syntactic complexity load on distinct components in children’s own writing [ 31]. 
+The same dimensions thus come apart both in the language children produce and in the literature written for them.
+The two components of the classic readability formulas tell the same story. Syllables per word separated the genres, 
+whereas words per sentence did not. Readability formulas combine these components because each predicts text diffi -
+culty [ 4,5], and for that purpose the combination works well. For the present corpora, however, a composite score would 
+blend a genuine lexical difference with the absence of a syntactic one and would describe children’s fiction as moderately 
+easier overall. That summary would be accurate as a prediction and misleading as a description of how the texts were 
+written.
+Taken together, the findings suggest a refinement of how audience design operates in written literary registers. Writ -
+ers addressing children appear to have adjusted the range of what their texts talked about, and the vocabulary that 
+range requires, more than the grammatical architecture in which they said it. “Simplification” in this period was therefore 
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 15 / 19selective. Children’s literature emerges less as a grammatically reduced form of adult prose than as a register with nar -
+rower lexical worlds and fully adult syntax, a characterization that supports the growing corpus-stylistic interest in chil -
+dren’s literature as a register in its own right [ 12,14].
+5.5. Implications
+For research on text complexity, the results argue for decomposition. Composite indices remain useful for prediction, but 
+questions about how texts differ, or how writers adapt to readers, need dimension-specific measures, each reported at the 
+scale and under the conventions that define it.
+For corpus methodology, the study shows how strongly analytic choices can shape a comparison. The MATTR window 
+decided whether a lexical difference appeared at all. Publication date changed the sign of the MDD comparison, and sen -
+tence length absorbed most of the temporal trend. The punctuation convention shifted absolute MDD values by a quarter 
+of a unit. Each of these choices should be reported, and where no single choice is clearly correct, varied. Equivalence 
+testing is the appropriate tool whenever the claim of interest is that two registers do not differ.
+For literary history and the study of children’s reading, the results caution against assuming that a nineteenth-century 
+book labelled as being for children was linguistically easy. Its vocabulary ranged less widely than that of an adult novel, 
+but its sentences placed the same structural demands on a reader. Whether those demands affected comprehension by 
+children of the period cannot be inferred from the texts, and any application to modern readers would need direct testing. 
+Finally, the pipeline and data released with this study provide a dated reference point against which later periods can be 
+measured.
+5.6. Limitations and future directions
+Two limitations deserve emphasis. First, ChiLit and 19C are existing historical collections. Using them in full removes 
+any selection of titles by the researchers, but each still reflects its compilers’ aims, and neither records the age of the 
+readers its books were written for. Our conclusions therefore concern nineteenth-century children’s and adult fiction 
+as these two collections represent them, averaged over readerships that ranged from young children to adolescents. 
+Second, the corpus evidence describes the texts, not their reception. It shows what lexical and syntactic demands the 
+books made, but not how children of the period read them, who read the books aloud to them, or what their writers 
+intended.
+These limits point to three directions for future work. A diachronic study extending the same measures to twentieth- and 
+twenty-first-century children’s and adult fiction would show whether the selective adaptation documented here persisted 
+[71]. Annotating characters, settings and topics, or computing lexical diversity separately for nouns and verbs [ 72], would 
+test the topical account of the lexical contrast proposed in Section 5.1. Finally, reader-based evidence, such as compre -
+hension or eye-movement data from children reading historical texts, could establish whether adult-level dependency 
+distances in children’s books made them harder to read or simply supplied richer syntactic input.
+6. Conclusions
+This study asked whether the familiar view of children’s literature as uniformly simpler prose survives quantitative 
+scrutiny on two cognitively grounded dimensions. It does not. Across the complete ChiLit and 19C corpora, nineteenth-
+century children’s fiction ranged over a narrower vocabulary than adult fiction, but only at the scale of a passage, and its 
+dependency-based syntactic processing load was equivalent to that of adult fiction. The central contribution of the study 
+is to show that linguistic complexity is not a single scale on which children’s writing sits lower. It is a set of dissociable 
+dimensions, and writers for children in this period adjusted one of them while leaving the other at the level of adult prose.
+The study also shows how much such comparisons depend on analytic choices. The lexical contrast appeared only 
+at broad MATTR windows, and the syntactic comparison became interpretable only once repeated authors, publication 
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 16 / 19date and sentence length were modeled. For children’s literature, the result is a more precise picture of what writing for a 
+young audience meant in the nineteenth century: a narrower lexical world, built with the syntax of adult prose.
+Supporting information
+S1 Fig. Window-level type-token ratios in children’s and adult literature. (A, B) Distributions of non-overlapping win -
+dow TTRs at W = 500 and W = 1000. (C) Within-text standard deviation of window TTRs at W = 500 in the central 20,000 
+tokens of the 90 longer texts.
+(TIF)
+S1 Table. Corpus texts and text-level measures. The minimal dataset: corpus, title, author, publication year, token 
+count, MATTR at four window sizes, window-TTR dispersion, equal-length segment measures, MDD under both punctua -
+tion conventions, readability components and quotation proportion for all 100 texts.
+(XLSX)
+S2 Table. Sensitivity analyses. Corpus estimates for MATTR, window-TTR dispersion, MDD and the readability compo -
+nents under all temporal, length, sentence-length, parsing and punctuation specifications.
+(XLSX)
+Acknowledgments
+We thank the developers and maintainers of CLiC (Corpus Linguistics in Context) for making the corpora and their meta -
+data publicly available for research.
+Use of generative AI.  The authors used generative AI tools (Claude, Anthropic; ChatGPT, OpenAI) to assist with 
+language editing, drafting of analysis code, and checking of statistical output. All analyses were verified, and all text was 
+reviewed and revised, by the authors, who take full responsibility for the content of this article.
+Author contributions
+Conceptualization:  Demei Yang, Shilong Tao.
+Data curation:  Demei Yang.
+Formal analysis:  Demei Yang.
+Investigation:  Demei Yang.
+Methodology:  Demei Yang.
+Supervision:  Shilong Tao.
+Validation:  Demei Yang.
+Visualization:  Demei Yang.
+Writing – original draft:  Demei Yang.
+Writing – review & editing:  Shilong Tao.
+References
+ 1. Winch G, Johnston RR, March P, Ljungdahl L, Holliday M. Literacy: Reading, writing and children’s literature. 4th ed. South Melbourne: Oxford 
+University Press; 2010. 
+ 2. Bell A. Language style as audience design. Lang Soc. 1984;13(2):145–204. https://doi.org/10.1017/S004740450001037X  
+ 3. Şirin MR. Çocuk edebiyatına ele ştirel bir yakla şım. Istanbul: Kök Yayıncılık; 2007. 
+ 4. Flesch R. A new readability yardstick. J Appl Psychol. 1948;32(3):221–33. https://doi.org/10.1037/h0057532  PMID: 18867058
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 17 / 19 5. Kincaid JP, Fishburne RPJ, Rogers RL, Chissom BS. Derivation of new readability formulas (Automated Readability Index, Fog Count and Flesch 
+Reading Ease Formula) for Navy enlisted personnel. Millington (TN): Naval Technical Training Command; 1975. 
+ 6. Mosteller F, Wallace DL. Inference and disputed authorship: The Federalist. Reading (MA): Addison-Wesley; 1964. 
+ 7. Burrows JF. Computation into criticism: A study of Jane Austen’s novels and an experiment in method. Oxford: Clarendon Press; 1987. 
+ 8. Covington MA, McFall JD. Cutting the Gordian knot: The moving-average type–token ratio (MATTR). J Quant Linguist. 2010;17(2):94–100. https://
+doi.org/10.1080/09296171003643098  
+ 9. Liu H. Dependency distance as a metric of language comprehension difficulty. J Cogn Sci. 2008;9(2):159–91. https://doi.org/10.17791/
+jcs.2008.9.2.159  
+ 10. Mahlberg M, Stockwell P, de Joode J, Smith C, O’Donnell MB. CLiC Dickens: Novel uses of concordances for the integration of corpus stylistics 
+and cognitive poetics. Corpora. 2016;11(3):433–63. https://doi.org/10.3366/cor.2016.0102  
+ 11. Lukens RJ. A critical handbook of children’s literature. Boston: Pearson/Allyn and Bacon; 2007. 
+ 12. Burke M, Coats K. Stylistics and children’s literature. Lang Lit. 2022;31(1):3–10. https://doi.org/10.1177/09639470211072153  
+ 13. Thompson P, Sealey A. Through children’s eyes? Corpus evidence of the features of children’s literature. Int J Corpus Linguist. 2007;12(1):1–23. 
+https://doi.org/10.1075/ijcl.12.1.03tho  
+ 14. Čermáková A, Mahlberg M. Children’s literature and childhood discourses: Exploring identity through fiction. London: Bloomsbury; 2024. 
+ 15. Baumann JF, Graves MF. What is academic vocabulary?. J Adolesc Adult Lit. 2010;54(1):4–12. https://doi.org/10.1598/JAAL.54.1.1  
+ 16. Mesmer HA, Cunningham JW, Hiebert EH. Toward a theoretical model of text complexity for the early grades: Learning from the past, anticipating 
+the future. Read Res Q. 2012;47(3):235–58. https://doi.org/10.1002/RRQ.019  
+ 17. Baumann JF. Vocabulary and reading comprehension: The nexus of meaning. In: Israel SE, Duffy GG. Handbook of research on reading 
+comprehension. New York: Routledge; 2009. p. 323–46. 
+ 18. Hess K, Biggam S. A discussion of “increasing text complexity”. New England Common Assessment Program; 2004. https://www.nciea.org/
+wp-content/uploads/2021/11/TextComplexity_KH05.pdf  
+ 19. McNamara DS, Louwerse MM, McCarthy PM, Graesser AC. Coh-metrix: Capturing linguistic features of cohesion. Discourse Processes. 
+2010;47(4):292–330. https://doi.org/10.1080/01638530902959943  
+ 20. Yeboah-Banin AA, Fosu M, Tsegah M. Linguistic complexity and second language advertising audiences: Is there a case for linguistic exclusion?. J 
+Commun Inq. 2018;42(1):70–90. https://doi.org/10.1177/0196859917737292  
+ 21. Boudreau DM, Chapman RS. The relationship between event representation and linguistic skill in narratives of children and adolescents with Down 
+syndrome. J Speech Lang Hear Res. 2000;43(5):1146–59. https://doi.org/10.1044/jslhr.4305.1146  PMID: 11063236
+ 22. Karmiloff K, Karmiloff-Smith A. Pathways to language: From fetus to adolescent. Cambridge (MA): Harvard University Press; 2009. 
+ 23. Mäkinen L, Loukusa S, Nieminen L, Leinonen E, Kunnari S. The development of narrative productivity, syntactic complexity, referential cohesion 
+and event content in four- to eight-year-old Finnish children. First Language. 2013;34(1):24–42. https://doi.org/10.1177/0142723713511000  
+ 24. Berman RA. The psycholinguistics of developing text construction. J Child Lang. 2008;35(4):735–71. https://doi.org/10.1017/S0305000908008787  
+PMID: 18838011
+ 25. McDonald CC. The cognitive development of reading and reading comprehension. New York: Routledge; 2017. 
+ 26. Montag JL, Jones MN, Smith LB. The words children hear: Picture books and the statistics for language learning. Psychol Sci. 2015;26(9):1489–
+96. https://doi.org/10.1177/0956797615594361  PMID: 26243292
+ 27. Dawson N, Hsiao Y, Tan AWM, Banerji N, Nation K. Features of lexical richness in children’s books: Comparisons with child-directed speech. Lang 
+Dev Res. 2021;1(1):9–53. https://doi.org/10.34842/5we1-yk94  
+ 28. Li L, Song M, Cai Q. The words children hear and see: Lexical Diversity across-modalities and its impact on lexical development. Dev Sci. 
+2025;28(2):e13601. https://doi.org/10.1111/desc.13601  PMID: 39740222
+ 29. Montag JL. Differences in sentence complexity in the text of children’s picture books and child-directed speech. First Lang. 2019;39(5):527–46. 
+https://doi.org/10.1177/0142723719849996  PMID: 31564759
+ 30. Hsiao Y, Dawson NJ, Banerji N, Nation K. Lexical richness and syntactic complexity in children’s story writing. In: Proceedings of the 46th Annual 
+Boston University Conference on Language Development, 2022. 325–37. 
+ 31. Hsiao Y, Dawson NJ, Banerji N, Nation K. A corpus-based developmental investigation of linguistic complexity in children’s writing. Applied Corpus 
+Linguistics. 2024;4(1):100084. https://doi.org/10.1016/j.acorp.2024.100084  
+ 32. Noble CH, Cameron-Faulkner T, Lieven E. Keeping it simple: The grammatical properties of shared book reading. J Child Lang. 2018;45(3):753–
+66. https://doi.org/10.1017/S0305000917000447  PMID: 29145915
+ 33. Noble C, Sala G, Peter M, Lingwood J, Rowland C, Gobet F, et al. The impact of shared book reading on children’s language skills: A meta-
+analysis. Educ Res Rev. 2019;28:100290. https://doi.org/10.1016/j.edurev.2019.100290  
+ 34. Dowdall N, Melendez-Torres GJ, Murray L, Gardner F, Hartford L, Cooper PJ. Shared picture book reading interventions for child language 
+development: A systematic review and meta-analysis. Child Dev. 2020;91(2):e383–e399. https://doi.org/10.1111/cdev.13225
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 18 / 19 35. Hunt KW. Grammatical structures written at three grade levels. NCTE Research Report No.3. Champaign (IL): National Council of Teachers of 
+English; 1965. 
+ 36. Lu X. A Corpus ‐based evaluation of syntactic complexity measures as indices of college ‐level ESL writers’ language development. TESOL 
+Quarterly. 2011;45(1):36–62. https://doi.org/10.5054/tq.2011.240859  
+ 37. Ortega L. Syntactic complexity measures and their relationship to L2 proficiency: A research synthesis of college-level L2 writing. Applied 
+Linguistics. 2003;24(4):492–518. https://doi.org/10.1093/applin/24.4.492  
+ 38. Zenker F, Kyle K. Investigating minimum text lengths for lexical diversity indices. Assessing Writing. 2021;47:100505. https://doi.org/10.1016/j.
+asw.2020.100505  
+ 39. Bestgen Y. Measuring lexical diversity in texts: The twofold length problem. Lang Learn. 2024;74(3):638–71. https://doi.org/10.1111/lang.12630  
+ 40. Bestgen Y. Estimating lexical diversity using the moving average type-token ratio (MATTR): Pros and cons. Research Methods in Applied 
+Linguistics. 2025;4(1):100168. https://doi.org/10.1016/j.rmal.2024.100168  
+ 41. Zheng W. Text length requirements for stable and genre-sensitive lexical diversity measurement. Cogent Arts & Humanities. 2025;12(1). https://doi.
+org/10.1080/23311983.2025.2584418  
+ 42. Temperley D. Minimization of dependency length in written English. Cognition. 2007;105(2):300–33. https://doi.org/10.1016/j.cognition.2006.09.011  
+PMID: 17074312
+ 43. Futrell R, Mahowald K, Gibson E. Large-scale evidence of dependency length minimization in 37 languages. Proc Natl Acad Sci U S A. 
+2015;112(33):10336–41. https://doi.org/10.1073/pnas.1502134112  PMID: 26240370
+ 44. Gao J, Sun PP. Dependency distance reflects L2 processing difficulty: Evidence from the relationship between dependency distance, L2 
+processing speed, and L2 proficiency. Int J Biling. 2025;29(3):684–700. https://doi.org/10.1177/13670069241240936  
+ 45. Wang Y. A quantitative study of syntactic complexity across genres: Dependency distance in English and Chinese. In: Proceedings of the Third 
+Workshop on Quantitative Syntax (QUASY, SyntaxFest 2025), 2025. 39–46. 
+ 46. Tan H. Can syntactic complexity distinguish translator style?—A novel stylometric analysis of hongloumeng with dependency grammar. SAGE 
+Open. 2025;15(3). https://doi.org/10.1177/21582440251358121  
+ 47. Lian Z, Wang Z. Dependency grammar approach to the syntactic complexity in the discourse of alzheimer patients. Behav Sci (Basel). 
+2025;15(10):1334. https://doi.org/10.3390/bs15101334  PMID: 41153125
+ 48. Yi L, He Z. Syntactic complexity in knowledge construction across disciplines: Evidence from dependency distance. J Engl Acad Purp. 
+2026;79:101617. https://doi.org/10.1016/j.jeap.2025.101617  
+ 49. Castano E, Zanella J, Saedi F, Zunshine L, Ducceschi L. On the complexity of literary and popular fiction. Empirical Studies of the Arts. 
+2023;42(1):281–300. https://doi.org/10.1177/02762374231163483  
+ 50. Hayes DP, Wolfer LT, Wolfe MF. Schoolbook simplification and its relation to the decline in SAT-verbal scores. Am Educ Res J. 
+1996;33(2):489–508. 
+ 51. Montag JL, MacDonald MC. Text exposure predicts spoken production of complex sentences in 8- and 12-year-old children and adults. J Exp 
+Psychol Gen. 2015;144(2):447–68. https://doi.org/10.1037/xge0000054  PMID: 25844625
+ 52. Kubát M, Mili čka J. Vocabulary richness measure in genres. Journal of Quantitative Linguistics. 2013;20(4):339–49. https://doi.
+org/10.1080/09296174.2013.830552  
+ 53. Zipf GK. Human behavior and the principle of least effort: An introduction to human ecology. Cambridge (MA): Addison-Wesley; 1949. 
+ 54. Jarvis S. Capturing the diversity in lexical diversity. Language Learning. 2013;63(s1):87–106. https://doi.org/10.1111/j.1467-9922.2012.00739.x  
+ 55. Jiang J, Bi P, Liu H. Syntactic complexity development in the writings of EFL learners: Insights from a dependency syntactically-annotated corpus. 
+Journal of Second Language Writing. 2019;46:100666. https://doi.org/10.1016/j.jslw.2019.100666  
+ 56. Norris JM, Ortega L. Towards an organic approach to investigating CAF in instructed SLA: The case of complexity. Applied Linguistics. 
+2009;30(4):555–78. https://doi.org/10.1093/applin/amp044  
+ 57. Ouyang J, Jiang J, Liu H. Dependency distance measures in assessing L2 writing proficiency. Assess Writ. 2022;51:100603. https://doi.
+org/10.1016/j.asw.2021.100603  
+ 58. Biber D, Gray B, Staples S, Egbert J. Investigating grammatical complexity in L2 English writing research: linguistic description versus predictive 
+measurement. J Engl Acad Purp. 2020;46:100869. https://doi.org/10.1016/j.jeap.2020.100869  
+ 59. Tesnière L. Éléments de syntaxe structurale. Paris: Klincksieck; 1959. 
+ 60. Hudson R. Measuring syntactic difficulty. 1995. http://dickhudson.com/wp-content/uploads/2013/07/Difficulty.pdf  
+ 61. Honnibal M, Montani I, Van Landeghem S, Boyd A. spaCy: Industrial-strength natural language processing in Python. Zenodo. 2020. 
+ 62. Lakens D. Equivalence tests: A practical primer for t tests, correlations, and meta-analyses. Soc Psychol Personal Sci. 2017;8(4):355–62. https://
+doi.org/10.1177/1948550617697177  PMID: 28736600
+ 63. Ferrer-i-Cancho R, Liu H. The risks of mixing dependency lengths from sequences of different length. Glottotheory. 2014;5(2):143–55. https://doi.
+org/10.1515/glot-2014-0014  
+
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 19 / 19 64. Liu H, Xu C, Liang J. Dependency distance: A new perspective on syntactic patterns in natural languages. Phys Life Rev. 2017;21:171–93. https://
+doi.org/10.1016/j.plrev.2017.03.002  PMID: 28624589
+ 65. Altmann EG, Pierrehumbert JB, Motter AE. Beyond word frequency: Bursts, lulls, and scaling in the temporal distributions of words. PLoS One. 
+2009;4(11):e7678. https://doi.org/10.1371/journal.pone.0007678  PMID: 19907645
+ 66. Brysbaert M, Warriner AB, Kuperman V. Concreteness ratings for 40 thousand generally known English word lemmas. Behav Res Methods. 
+2014;46(3):904–11. https://doi.org/10.3758/s13428-013-0403-5  PMID: 24142837
+ 67. Gibson E. Linguistic complexity: Locality of syntactic dependencies. Cognition. 1998;68(1):1–76. https://doi.org/10.1016/s0010-0277(98)00034-1  
+PMID: 9775516
+ 68. Biber D, Finegan E. Drift and the evolution of english style: A history of three genres. Language. 1989;65(3):487–517. https://doi.
+org/10.2307/415220  
+ 69. Liu X, Zhu H, Lei L. Dependency distance minimization: A diachronic exploration of the effects of sentence length and dependency types. Humanit 
+Soc Sci Commun. 2022;9:420. https://doi.org/10.1057/s41599-022-01447-3  
+ 70. Chen Y, Zhao W, Breitbarth A, Stoeckel M, Mehler A, Schlechtweg D, et al. Syntactic language change in English and German: Metrics, parsers, 
+and convergences. PLoS One. 2026;21(4):e0346096. https://doi.org/10.1371/journal.pone.0346096  PMID: 42048401
+ 71. Nation K. Corpora of Children’s Books. International Encyclopedia of Language and Linguistics. Elsevier. 2026. p. 426–9. https://doi.org/10.1016/
+b978-0-323-95504-1.00893-0  
+ 72. Kim T, Larsson T, Kaatari H, Wang Y, Sundqvist P. Introducing and evaluating a measure of lexical diversity across word classes. TESOL Quarterly. 
+2026. https://doi.org/10.1002/tesq.70154  

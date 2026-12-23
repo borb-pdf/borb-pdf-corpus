@@ -1,0 +1,65 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0260518  December 20, 2021 1 / 16
+ 
+ OPEN ACCESS
+Citation: Luria D (2021) Copper technology 
+in the Arabah during the Iron Age and the role 
+of the indigenous population in the industry. 
+PLoS One 16(12): e0260518. https://doi.
+org/10.1371/journal.pone.0260518
+Editor: Anwar Khitab, Mirpur University of 
+Science and Technology, PAKISTAN
+Received:  May 26, 2020
+Accepted:  June 4, 2021
+Published: December 20, 2021
+Peer Review History: PLOS recognizes the 
+benefits of transparency in the peer review 
+process; therefore, we enable the publication 
+of all of the content of peer review and author 
+responses alongside final, published articles. The 
+editorial history of this article is available here: 
+https://doi.org/10.1371/journal.pone.0260518
+Copyright:  © 2021 David Luria . This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement: All relevant data 
+are within the manuscript and its Supporting 
+Information  files. Full information for the RESEARCH ARTICLE
+Copper technology in the Arabah during 
+the Iron Age and the role of the indigenous 
+population in the industry
+David Luria *
+Tel Aviv University, Tel Aviv, Israel 
+* dudiluria1@gmail.com
+Abstract 
+Following the Egyptian withdrawal in the mid-12th century BCE from their involvement in 
+the Arabah copper production, and after an additional period of organization, the degree 
+of copper efficiency and production at Timna and Faynan increased in the Early Iron Age 
+(11th–9th centuries), rendering the region the largest and most advanced smelting cen -
+tre in the Levant. The existing paradigm offered as an explanation for this technical and 
+commercial success is based on extraneous influence, namely, the campaign of Pharaoh 
+Sheshonq I near the end of the 10th century BCE that spurred a renewed Egyptian involve -
+ment in the Arabah copper industry. An alternative paradigm is suggested here, viewing 
+the advances in Arabah copper technology and production as a linear development and 
+the outcome of continuous and gradual indigenous improvements on the part of local 
+craftsmen, with no external intervention. Behind these outstanding technical achievements 
+stood excellent managerial personnel, supported by an innovative technical team. They 
+employed two techniques for copper-production optimization that can be defined based 
+on concepts taken from the world of modern industrial engineering: (i) "trial and error", in 
+which the effect of each production variable was tested individually and separately, and (ii) 
+"scaling-up", in which the size of some production elements (i.e., tuyère) was increased by 
+using existing techniques which required minimum developmental costs and experimental 
+risks.
+Introduction and background
+Large-scale copper production in the Arabah is known from extensive excavations and surveys 
+that focused mainly on the sites of Timna on the western side of the valley, in Israel, and Faynan, 
+ca. 100 km to the north on the eastern side of the valley, in Jordan [ 1,2]. Recently, the area of 
+Wadi Amram, south of Timna, has been explored as well [ 3–5]. The rich data accumulated per -
+tains both to the archaeological and to technological aspects of the copper production.
+In the Late Bronze Age (LBA), the operations at Timna were part of a wider industrial 
+establishment controlled by Egypt from the end of the 14th until the mid-12th centuries BCE 
+[6–8]. Following the Egyptian withdrawal from Canaan in the 12th century BCE, local cop -
+per production in the Arabah not only continued into the Early Iron Age (11th–9th centuries 
+BCE), but also expanded to include the site of Faynan, reaching an unprecedented scale, 

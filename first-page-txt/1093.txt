@@ -1,0 +1,53 @@
+RESEARCH ARTICLE
+A Corpus Investigation of Syntactic
+Embedding in Pirah ã
+Richard Futrell1*, Laura Stearns1, Daniel L. Everett2, Steven T. Piantadosi3☯,
+Edward Gibson1☯
+1Department of Brain and Cognitive Sciences, Massachusetts Institute of Technology, Cambridge, MA,
+United States of America, 2Dean of Arts and Sciences, Bentley University, Waltham, MA, United States of
+America, 3Department of Brain and Cognitive Sciences, University of Rochester, Rochester, NY, United
+States of America
+☯These authors contributed equally to this work.
+*futrell@mit.edu
+Abstract
+The Pirah ãlanguage has been at the center of recent debates in linguistics, in large part
+because it is claimed not to exhibit recursion , a purported universal of human language.
+Here, we present an analysis of a novel corpus of natural Pirah ãspeech that was originally
+collected by Dan Everett and Steve Sheldon. We make the corpus freely available for fur-ther research. In the corpus, Pirah ãsentences have been shallowly parsed and given mor-
+pheme-aligned English translations. We use the corpus to investigate the formal complexityof Pirah ãsyntax by searching for evidence of syntactic embedding. In particular, we search
+for sentences which could be analyzed as containing center-embedding, sentential comple-ments, adverbials, complementizers, embedded possessors, conjunction or disjunction.We do not find unambiguous evidence for recursive embedding of sentences or nounphrases in the corpus. We find that the corpus is plausibly consistent with an analysis of Pir-ahãas a regular language, although this is not the only plausible analysis.
+Introduction
+One of the most important empirical programs in cognitive science and linguistics aims to
+characterize the range of possible human languages. Linguistic universals —if any exist (see [ 1,
+2])—would point to deep properties of the cognitive mechanisms supporting language; at the
+same time, the search for possible universals and violations of universals creates rich data for
+linguistic theory.
+To date, one of the most compelling hypothesized universals is recursion , a computational
+mechanism that is central to modern linguistics, yet is frequently discussed with considerable
+terminological and conceptual sloppiness (see [ 3,4]). Hauser, Chomsky & Fitch [ 5] (hence-
+forth HCF) argue that recursion is theunique and defining feature of human language, con-
+trasting the rich productivity and structure observed in human language with the relatively
+restricted systems of animal communication. HCF do not define the term, instead giving only
+the example of sentential embedding: “There is no longest sentence (any candidate sentence
+PLOS ONE | DOI:10.1371/journal.pone.0145289 March 2, 2016 1/2 0
+OPEN ACCESS
+Citation: Futrell R, Stearns L, Everett DL, Piantadosi
+ST, Gibson E (2016) A Corpus Investigation ofSyntactic Embedding in Pirahã. PLoS ONE 11(3):e0145289. doi:10.1371/journal.pone.0145289
+Editor: Mark Aronoff, Stony Brook University,
+UNITED STATES
+Received: July 30, 2015
+Accepted: December 2, 2015
+Published: March 2, 2016
+Copyright: © 2016 Futrell et al. This is an open
+access article distributed under the terms of theCreative Commons Attribution License , which permits
+unrestricted use, distribution, and reproduction in anymedium, provided the original author and source arecredited.
+Data Availability Statement: All corpus files are
+available as a respository in the Open ScienceFramework at http://osf.io/kt2e8 and also online at
+http://tedlab.mit.edu/piraha .
+Funding: The data presented here was collected
+with support from the following grants to DLE: NSFgrant BCS-0344361 on “Information Structure in Five
+Amazonian Languages ”(2004 –2007), NSF grant
+SBR-9631322 on “Finalizing Documentation and
+Description of Three Family Isolates of WesternBrazil ”(1995 –1998), and NSF grant BNS-8405996
+on“Prosody and Syntax in Select Amazonian
+Languages ”(1984). The funders had no role in study

@@ -1,0 +1,116 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 10 □ Draft □ Ok to Print
+AH XSL/XML Fileid: … -form-2106/2026/a/xml/cycle06/source (Init. & Date) _______
+Page 1 of 8  9:23 - 2-Dec-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+2026
+Instructions for Form 2106
+Employee Business Expenses
+Section references are to the Internal Revenue Code 
+unless otherwise noted.
+Future Developments
+Go to IRS.gov/Form2106  for the latest developments 
+related to Form 2106 and its instructions.
+What’s New
+Standard mileage rate. The 2026 per mile rate for 
+business use of your vehicle is 72.5 cents (0.725) from 
+January 1, 2026, to June 30, 2026, and 76 cents (0.76) 
+from July 1, 2026, to December 31, 2026. See Notice 
+2026-10 and Announcement 2026-11.
+Depreciation limits on vehicles. The depreciation limits 
+apply under section 179 and section 280F .
+Under section 179. For tax years beginning in 2026, 
+the aggregate cost of any section 179 property that a 
+taxpayer elects to treat as an expense cannot exceed 
+$2,560,000. The $2,560,000 limitation is reduced (but not 
+below zero) by the amount by which the cost of section 
+179 property placed in service during the 2026 tax year 
+exceeds $4,090,000. The cost of any sport utility vehicle 
+(SUV) that may be taken into account under section 179 
+cannot exceed $32,000. See Rev. Proc. 2025-32.
+Under section 280F . The depreciation limitations for 
+passenger automobiles acquired after September 27, 
+2017, and placed in service during calendar year 2026, for 
+which the section 168(k) additional first-year depreciation 
+deduction applies is $20,300 for the 1st tax year, $19,800 for the 2nd tax year, $11,900 for the 3rd tax year, and 
+$7,160 for each succeeding year.
+The depreciation limitations for passenger automobiles 
+placed in service during calendar year 2026 for which no 
+section 168(k) additional first-year depreciation deduction 
+applies is $12,300 for the 1st tax year, $19,800 for the 2nd 
+tax year, $11,900 for the 3rd tax year, and $7,160 for each 
+succeeding year. See Rev. Proc. 2026-15.
+Note: The section 168(k) additional first-year 
+depreciation deduction is sometimes called special 
+depreciation allowance.
+General Instructions
+Purpose of Form
+Use Form 2106 if you were an Armed Forces 
+reservist, a qualified performing artist, a fee-basis state 
+or local government official, or an employee with 
+impairment-related work expenses. Employees who do 
+not fit into one of the listed categories may not use 
+the Form 2106 due to the termination of miscellaneous 
+itemized deductions subject to the 2% floor under section 
+67(a). Section 67(h) eliminated miscellaneous itemized 
+deductions for tax years beginning after 2017. See the 
+flowchart in these instructions to find out if you must file 
+this form.
+Excess reimbursements. If you are not a member 
+of the Armed Forces reserves, a qualified performing 
+artist, a fee-basis state or local government official, or 
+an employee with impairment-related work expenses, 
+Who Must File Form 2106
+NoDon’t /f_ile Form 2106 (see Notes below).
+Did you have job-related business expenses?B
+Were you reimbursed for any of your business
+expenses (count only reimbursements your employer
+didn’t include in box 1 of your Form W-2)?C
+File Form 2106.FFile Form 2106 (see
+Notes below).
+Notes
+• Armed Forces reservists, quali/f_ied performing artists, 
+fee-basis state or local government of/f_icials, and 
+individuals with disabilities should see the instructions 
+for line 10 to /f_ind out where to deduct employee 
+expenses.
+• Form 2106 may be used only by Armed Forces
+reservists, quali/f_ied performing artists, fee-basis 
+state or local government of/f_icials, and employees 
+with impairment-related work expenses because of 
+the elimination of miscellaneous itemized deductions 
+subject to the 2% /f_loor under section 67(a) by 
+section 67(h).Yes
+No
+Did you use a vehicle in your job during the 
+tax year that you also used for business in a 
+prior year?
+Is either (1) or (2) true?
+1. You owned this vehicle and used the actual
+expense method in the /f_irst year you used the
+vehicle for business.
+2. You used a depreciation method other than
+straight line for this vehicle in a prior year.E
+GYesNo
+NoDon’t /f_ile Form 2106.
+Are you claiming job-related vehicle,
+travel, transportation, meals, or 
+entertainment expenses?DYes
+Yes
+File Form 2106. Yes
+YesYes
+No
+NoAWere you employed during the tax year as an Armed 
+Forces reservist, a quali/f_ied performing artist, a fee-basis 
+state or local government of/f_icial, or an individual with a 
+disability claiming impairment-related work expenses?  
+See the line 10 instructions for de/f_initions.
+Are your deductible expenses more than your
+reimbursements (count only reimbursements your
+employer didn’t include in box 1 of your Form W-2)?
+For rules covering employer reporting of reimbursed
+expenses, see the instructions for line 7.Don’t /f_ile Form 2106.
+No
+Don’t /f_ile Form 2106.
+Instructions for Form 2106 (2026)  Catalog Number 64188V
+Aug 28, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

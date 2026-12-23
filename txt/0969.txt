@@ -1,0 +1,925 @@
+NBSTECHNICAL NOTE744
+Disclosures On:
+NewSyntheses ofPerfluorostyrene
+andOther Highly Fluor 'mated Derivatives
+Temperature-, Radiation-, andVacuum-Resistant Magnetic Tape
+Conductometric Titration Cell
+MillWork Positioner
+Process forFabricating Superconducting Microbridges
+Apparatus forDisplaying Average WindVane orOther Shaft Position
+Document Numbering Machine Responsive toaStaple
+inaPrintArea forPrinting inanAlternate Area
+
+NATIONAL BUREAU OFSTANDARDS
+TheNational Bureau ofStandards1was established byanactofCongress March 3,
+1901.TheBureau's overall goal istostrengthen andadvance theNation's science and
+technology and facilitate their effective application forpublic benefit. Tothisend, the
+Bureau conducts research andprovides: (1)abasis fortheNation's physical measure-
+ment system, (2)scientific andtechnological services forindustry andgovernment, (3)
+atechnical basis forequity intrade, and (4)technical services topromote public safety.
+TheBureau consists oftheInstitute forBasic Standards, theInstitute forMaterials
+Research, theInstitute forApplied Technology, theCenter forComputer Sciences and
+Technology, andtheOffice forInformation Programs.
+THEINSTITUTE FORBASIC STANDARDS provides thecentral basis within the
+United States ofacomplete andconsistent system ofphysical measurement; coordinates
+thatsystem withmeasurement systems ofother nations; andfurnishes essential services
+leading toaccurate anduniform physical measurements throughout theNation's scien-
+tificcommunity, industry, andcommerce. The Institute consists ofaCenter forRadia-
+tionResearch, anOffice ofMeasurement Services andthefollowing divisions:
+Applied Mathematics—Electricity—Heat—Mechanics—Optical Physics—Linac
+Radiation2—Nuclear Radiation2—Applied Radiation2—Quantum Electronics3—
+Electromagnetics3—Time andFrequency3—Laboratory Astrophysics3—Cryo-
+genics3
+.
+THEINSTITUTE FORMATERIALS RESEARCH conducts materials research lead-
+ingtoimproved methods ofmeasurement, standards, anddataontheproperties of
+well-characterized materials needed byindustry, commerce, educational institutions, and
+Government-; provides advisory andresearch services toother Government agencies;
+anddevelops, produces, and distributes standard reference materials. The Institute con-
+sistsoftheOffice ofStandard Reference Materials andthefollowing divisions:
+Analytical Chemistry—Polymers—Metallurgy—Inorganic Materials—Reactor
+Radiation—Physical Chemistry.
+THEINSTITUTE FORAPPLIED TECHNOLOGY provides technical services topro-
+mote theuseofavailable technology andtofacilitate technological innovation inindus-
+tryandGovernment; cooperates with public andprivate organizations leading tothe
+development oftechnological standards (including mandatory safety standards), codes
+andmethods oftest;andprovides technical advice andservices toGovernment agencies
+upon request. The Institute alsomonitors NBS engineering standards activities and
+provides liaison between NBS and national and international engineering standards
+bodies. The Institute consists ofaCenter forBuilding Technology and thefollowing
+divisions and offices:
+Engineering Standards Services—Weights andMeasures—Invention andInno-
+vation—Product Evaluation Technology—Electronic Technology—Technical
+Analysis—Measurement Engineering—FireTechnology—Housing Technology4
+—Federal Building Technology4—Building Standards andCodes Services4—
+Building Environment4—Structures, Materials and Life Safety4—Technical
+Evaluation andApplication4
+.
+THECENTER FORCOMPUTER SCIENCES ANDTECHNOLOGY conducts re-
+search andprovides technical services designed toaidGovernment agencies inimprov-
+ingcost effectiveness intheconduct oftheirprograms through theselection, acquisition,
+and effective utilization ofautomatic data processing equipment; andserves astheprin-
+cipal focus within theexecutive branch forthedevelopment ofFederal standards for
+automatic data processing equipment, techniques, andcomputer languages. TheCenter
+consists ofthefollowing offices and divisions:
+Information Processing Standards—Computer Information—Computer Services—Systems Development —Information Processing Technology.
+THEOFFICE FORINFORMATION PROGRAMS promotes optimum dissemination
+and accessibility ofscientific information generated withinNBS andother agencies of
+theFederal Government; promotes thedevelopment oftheNational Standard Reference
+Data System and asystem ofinformation analysis centers dealing with thebroader
+aspects oftheNational Measurement System; provides appropriate services toensure
+thattheNBS staffhasoptimum accessibility tothescientific information oftheworld,
+and directs thepublic information activities oftheBureau. The Office consists ofthe
+following organizational units:
+Office ofStandard Reference Data—Office ofTechnical Information and
+Publications—Library—Office ofInternational Relations.
+1Headquarters andLaboratories atGaithersburg, Maryland, unless otherwise noted;mailing address
+Washington, D.C. 20234.
+2Part oftheCenter forRadiation Research.
+3Located atBoulder, Colorado 80302.
+*Part oftheCenter forBuilding Technology.
+
+itIONAL BUREAU OFSTANDARDS
+NOV3omi
+\tioo DISCLOSURES ON:
+W1S3
+NewSyntheses ofPerfluorostyrene and
+Other Highly Fluorinated Derivatives
+Temperature-, Radiation-, andVacuum-Resistant Magnetic Tape
+Conductometric Titration Cell
+MillWork Positioner
+Process forFabricating Superconducting Microbridges
+Apparatus forDisplaying Average Wind Vane
+orOther Shaft Position
+Document Numbering Machine Responsive toaStaple ina
+Print Area forPrinting inanAlternate Area
+David Robbins andAlvin J.Englert, Editors
+Patent Adviser's Office
+National Bureau ofStandards
+Washington, D.C.20234
+NBS Technical Notes aredesigned tosupplement the
+Bureau's regular publications program. They provide a
+means formaking available scientific data thatareof
+transient orlimited interest. Technical Notes maybe
+listed orreferred tointheopen literature.
+\s
+'VauO^"'
+U.S.DEPARTMENT OFCOMMERCE, Peter G.Peterson, Secretary
+NATIONAL BUREAU OFSTANDARDS, Lawrence M.Kushner, Acfing Director,
+Issued November 1972
+
+National Bureau ofStandards Technical Note744
+Nat.Bur. Stand. (U.S.), Tech. Note 744,31pages (Nov. 1972)
+CODEN: NBTNAE
+ForsalebytheSuperintendent ofDocuments, U.S.Government Printing Office, Washington, D.C.20402
+(Order bySDCatalog No. C13.46:744). Price 55cents.
+
+PREFACE
+This NBSTechnical Note isoneofacontinuing
+series entitled "Disclosures on...." This series consists
+ofshort descriptions ofrecent developments from the
+Department ofCommerce primary operating units, depart-
+mental staff offices, andtheir contractors. Itis
+believed that these developments have important commercial
+applications. Unless otherwise stated inthedescription
+ofadevelopment, theproperty rights therein have been
+retained bytheUnited States asrepresented bythe
+Secretary ofCommerce.
+Previous NBSTechnical Notes inthis series are
+NBSTechnical Notes 237, 253, 263, 282, 287, 295, 437, 440
+and536.
+David Robbins
+Patent Adviser
+in
+
+CONTENTS
+Title
+NewSyntheses of
+Perfluorostyrene andOther
+Highly Fluorinated
+Derivatives
+Temperature- ,Radiation-,
+andVacuum-Resistant
+Magnetic Tape
+Conductometric Titration
+CellAuthor (s)
+Page
+L.A.Wall 1
+J.M.Antonucci
+D.W.Brown
+K.F.Plitt 4
+T.B.Hoover
+MillWork Positioner J.M.Holloway
+K.H.Gebert8
+Process forFabricating
+Superconducting Microbridges
+Apparatus forDisplaying
+Average Wind Vane orOther
+Shaft PositionL.0.Mullen
+H.H.Crouser10
+12
+Document Numbering Machine
+Responsive toaStaple in
+aPrint Area forPrinting
+inanAlternate AreaR.J.Varson
+R.L.Johnson19
+IV
+
+ABSTRACT
+This Note describes andillustrates seven
+developments that arebelieved toembody interesting
+andunusual solutions tocurrent problems intheir fields
+KEYWORDS
+Conduc tometry; decoding matrix; fluoroolef ins;
+integrator; magnetic sensing probe; magnetic tape;
+microbridge; numbering machine; perfluorostyrene; shaft
+position encoder; staple detector; superconducting;
+synthesis, chemical; titration; wind vane; work positioner.
+
+
+NEWSYNTHESES OFPERFLUOROSTYRENE ANDOTHER HIGHLY
+FLUORINATED DERIVATIVES
+L.A.Wall, J.M.Antonucci andD.W.Brown
+U.S.Pat. No.2,874,197 toDixon discloses that
+certain fluoroolef insarecapable ofreacting with organo-
+lithium compounds byanaddition-elimination process that
+results intheformation ofnew fluoroolef insandlithium
+fluoride. Thegeneral reaction scheme is
+RLi+CX1X2=CFY >RCYKJX^ +LiF
+where X^andX2areboth electronegative atoms orgroups
+andYisForafluoroalkyl group.
+Theapplication ofthismethod tothesynthesis of
+perfluorostyrene bythereaction ofperfluoropheny lithium
+andamoderate excess oftetraf luoroethylene atlow
+temperatures (-80 to20°C)failed toyield anyofthe
+desired monomer. Instead avery complex mixture ofsolid
+products wasisolated. Itisanticipated that thedesired
+monomer will beuseful forthepreparation ofnewthermally
+stable polymeric materials.
+Careful analysis ofallthechief products and
+reactants inaseries ofinvestigations enabled us,however,
+todevelop aprocess capable ofproducing thedesired
+monomer. Byemploying avery large excess oftetrafluoro-
+ethylene (threefold orgreater) andcontrolled reaction
+times atlowtemperatures, itwaspossible toform
+perfluorostyrene infair yields (10-20%) •Theformation of
+perfluorostyrene andtheother monomers bythisreaction was
+followed most conveniently bygas-liquid chromatography.
+From these studies, itwasfound that theyield ofmonomer
+isquite time dependent, reaching amaximum atacertain
+reaction time anddecreasing thereafter. Asexpected, the
+optimum reaction timevaries with thetemperature ofthe
+reaction andwith thespecific reaction mixture employed.
+
+General Method ofSynthesis
+Thegeneral scheme is
+CrFcLi+CF=CFX >C.FCCF=CFX
+65 2 65
+where X=F,CTjH,CF3
+Synthesis ofPerfluorophenyl lithium
+Direct Metallation .Pentafluoroiodobenzene in
+ether waslithiated at-20to0°Cbyuseofalithium
+dispersion inparaffin. Thetechnique employed was
+essentially thatused tolithiate conventional halobenzenes
+Exchange Reaction .Pentaf luorobenzene inether
+wastreated with anorganolithium reagent, such asmethyl-
+lithium, at-80° Ctogive thedesired perfluorophenyl-
+lithium. Thetechnique employed wasessentially that
+reported byTamborski etal.,J.Org. Chem. 29,2385 (1964)
+Synthesis ofPerfluorostyrene
+Onemole ofperfluorophenyl lithium in15liters of
+ether wasprepared ina30-liter steel bombmaintained at
+-80° C.Tothis wasadded carefully 15moles oftetra-
+fluoroethylene. Thebomb wassealed andthenagitated for
+3to5days at-20 C.Thereaction mixture wastreated as
+follows attheconclusion ofthereaction: anyunreacted
+perfluorophenyl lithium washydrolyzed, theunreacted
+tetrafluoroethylene wasremoved andcollected. Theether
+solution wasthenworked upintheusual waytoyield 20%
+perfluorostyrene, b.p. 122" C.
+Thesame technique also proved successful inthe
+reaction oftrifluoroethylene with perfluorophenyl lithium
+togive P-hydroheptaf luorostyrene. Other successful
+syntheses included thereaction ofperfluorophenyl lithium
+with chlorotrifluoroethylene andperfluoropropylene togive
+3-chioroheptaf luorostyrene andperfluoro-3-methyl styrene,
+respectively.
+
+Special Method ofSynthesis ofPerfluorostyrene
+Arelated butsomewhat different synthesis of
+perfluorostyrene wasdiscovered inthecourse ofthese
+investigations andinvolves thedehydrof luorination of
+Q'-hydrononafluoroethylbenzene (Wall etal.U.S.Pat. No.
+3,265,746) with methyl lithium at-80° C,followed by
+warming to25°C.Thereaction sequence isbelieved tobe
+CH~Li __o^®cC.F,CFHCF —~i>[C.FcCFLiCFjtozo—u
+>cFCF=CF65 3etherL65 3—LiF 65 2
+(-CH4)
+-80° C
+Yields ofperfluorostyrene oftheorder of85to90%canbe
+realized bythismethod.
+
+TEMPERATURE-, RADIATION-, ANDVACUUM-RESISTANT MAGNETIC TAPE
+K.F.Plitt
+
+TEMPERATURE-, RADIATION-, ANDVACUUM- RESISTANT MAGNETIC TAPE
+K.F.Plitt
+Satellite tape recorders frequently fail because
+themagnetic tape sticks toahead surface. This is
+apparently duetothetransfer ofmaterial from thetape
+tothehead surface until that surface adheres easily to
+thetape.
+Inaddition toatape thatwill notcontaminate head
+surfaces, asatellite recorder requires amagnetic tape that
+does notchange properties when exposed tohardvacuum and
+hasahigh resistance toradiation. Further, forsome
+applications, thetape should becapable ofoperating
+properly after sterilization bygaseous chemicals orby
+heating for24hours at140° C.
+Thetapedescribed inthisnote meets these require-
+ments. Itconsists ofabase film 10coated oneach side
+with adifferent coating. Thebase film isapolyimide
+material chosen foritsstability, temperature resistance,
+mechanical properties, andfreedom from liquid plasticizers
+andvolatile constituents. Thecoating 11onthefront side
+ofthebase film consists ofabinder, magnetic iron oxide,
+andconductive carbon. Itisapplied from solution, dried,
+andcured. Suitable binders arepolyimide resins and
+polyamide-imide resins. Other materials thatmaybeused
+include high temperature resistant polymers such as
+polybenz imidazoles andpyrrones .Thecoating 12onthe
+back side ofthebase consists ofabinder, preferably the
+same polymer used inthecoating onthefront side, con-
+ductive carbon, andinsome cases powdered polytetra-
+fluoroethylene. Coating 12reduces cupping oftapeduring
+curing andprovides lubrication fortapes that aretobe
+used in"endless-loop" tape recorders.
+
+CONDUCTOMETRIC TITRATION CELL
+T.B.Hoover
+
+CONDUCTOMETRIC TITRATION CELL
+T.B.Hoover
+Tenmicroequivalents orless ofaspecimen dissolved
+in25-50 mlofsolvent canbetitrated using this cell. The
+titration, which maybeperformed inaninert atmosphere, is
+monitored bymeasuring thesolution conductivity asthe
+reagent isadded. Thesolution isstirred magnetically and
+theelectrodes arepositioned away from thestirrer toavoid
+current induction bytherotating magnetic field.
+Asshown inthefigure, thecell consists ofan
+electrode chamber 10andaflask 12with aneck 14anda
+stirring chamber 16.Afeed arm18extending tangentially
+from thestirring chamber 16isconnected tothebottom of
+theelectrode chamber 10andareturn arm20isconnected
+totheflask neck 14.Amagnetic stirring bar22introduced
+into thestirring chamber 16through theneck 14isdriven
+byarotating magnet drive 24. Thesolution isthus
+centrifugally stirred andcirculated through thecell. The
+electrode circuit or"loop" (not shown), being outside the
+fringing stirrer field, avoids theinduction ofextraneous
+currents.
+Theelectrode chamber tophasastandard taper joint
+26forreceiving interchangeable dipping electrodes of
+different cell constants appropriate tothesolvent-reagent
+system used. Theflask 12maybeprovided with aserum cap
+(not shown) through which thetitrant andapurge orfilling
+gasforcontrolling thecell atmosphere maybeintroduced
+byhypodermic needles.
+
+MILLWORK POSITIONER
+J.M.Holloway andK.H.Gebert
+This device maybeused toposition work ona
+milling machine.
+Inthefigures bolt 10passes through post 11.
+Machine nut12isthreaded ononeendofthebolt and
+T-nut 13isthreaded ontheother end. Stop rod14is
+made offsetandhasoneendlocated inoneoftheholes
+15inthepost. Instead of14,twostraight arms anda
+swivel clamp maybeused. When thisarrangement isused,
+oneofthearms islocated inafixed position between the
+clamp andpost 11,while theother armislocated inthe
+clamp. Byproper adjustment oftheclamp, anendofthe
+second armmaybemoved horizontally, vertically, oralong
+adesired angle.
+Inatypical operation, T-nut 13ispositioned ina
+slot inthetable ofthemilling machine. TheT-nut is
+tightened. Apiece ofwork isplaced inavise onthetable.
+Stop rod14isthenpositioned inthehole inpost 11,
+corresponding totheheight ofthework, andtherodis
+rotated tomake fine adjustments inheight, ifrequired,
+before itisclamped bytherelated screw 16. Thepiece of
+work isthenmoved horizontally inthevise toengage the
+endofstop rod14andisthereby positioned precisely on
+themilling machine.
+8
+
+MILLWORK POSITIONER
+J.M.Holloway andK.H.Gebert
+FIG. Ifig.2
+FIG.3
+
+PROCESS FORFABRICATING SUPERCONDUCTING MICROBRIDGES
+L.0.Mullen
+2xiQUARTZ
+FIBER
+EVAPORATING
+SOURCE
+WATER COOLED
+HEARTH
+10
+
+PROCESS FORFABRICATING SUPERCONDUCTING MICROBRIDGES
+L.O.Mullen
+Theessence ofasuperconducting microbridge isa
+controlled constriction ofastrip ofsuperconducting thin
+filmwhere theconductivity isweakened inawell-defined
+area. This note describes aprocess forprecisely con-
+trolling thewidth andthickness ofthefilm inthe
+constriction ormetallic bridge.
+Thestructure shown inthefigure ispositioned ina
+suitable vacuum. Anevaporating source 10comprises aball
+ofsuperconducting material ,such asniobium, andisplaced
+inawater cooled hearth 11.Thesource isheated bya
+conventional electron beam arrangement, notshown, to
+between 3100° Kto3500° K.Some ofthemolecules,
+evaporated from thesource, travel inastraight line toward
+substrate 12,which ispreferably sapphire forniobium, and
+athin film 13isdeposited onthesurface ofthesubstrate.
+Thethickness andwidth ofthefilmdeposited along a
+selected line toform ametallic bridge 14iscontrolled by
+properly positioning athin quartz fiber 15. (The fiber
+maybe2microns thick.) More specifically, thewidth and
+thickness ofthebridge arecontrolled bythepenumbra 16
+oftheshadow 17produced bythefiber. Thewidth and
+thickness ofthepenumbra areinturn controlled bythe
+diameter andposition ofthefiber 15from substrate 12.
+Thethickness ofthebridge also depends upon thetime and
+rate ofdeposition ofthefilm.
+11
+
+APPARATUS FORDISPLAYING AVERAGE WINDVANE OROTHER SHAFT
+POSITION
+H.H.Crouser
+CONDUCTOR
+NON-CONDUCTOR
+Ej(orground)
+FIG. IBOTTOM VIEW
+OF
+CODE DISK
+12
+
+APPARATUS FORDISPLAYING AVERAGE WINDVANE OROTHER SHAFT
+POSITION
+H.H.Crouser
+This device encodes instantaneous shaft position in
+acyclic bitcode having equal on-and-off distributions and
+time integrates each bit. Iftheintegral exceeds a
+threshold, thebitisfedtoacode converter which drives
+adisplay unit. Thedevice isparticularly useful in
+reporting average wind directions from aremote battery-
+powered weather station.
+Asshown inFig. 1thefluctuating wind vane or
+other shaft 10isequipped with acyclic code disk 12. The
+first andsecond outer rings 14and16ofthedisk each have
+a180arcuate metal segment. Thethird ring 18hastwo
+evenly spaced 90°segments andthefourth ring 20hasfour
+45segments. Forgreater shaft position resolution there
+could beprovided afifth ringwith eight 22.5° segments,
+andsoon. Thecontinuous inner band 22isthecommon cir-
+cuit terminal energized with voltage E.frombrush 24.The
+voltage ispicked upfrom therings 14,16,18and20by
+brushes D,C,BandArespectively. Forease ofconstruction
+these brushes arepositioned at90°intervals around the
+disk 12. Theresulting cyclic code ofthesixteen wind
+directions isasfollows.
+N 0000 S 0011
+NNE 1000 ssw 1011
+NE 1100 sw 1111
+ENE 0100 wsw 0111
+E 0110 w 0101
+ESE 1110 WNW 1101
+SE 1010 NW 1001
+SSE 0010 NNW 0001
+13
+
+APPARATUS FORDISPLAYING AVERAGE WIND VANE OROTHER SHAFT
+POSITION
+H.H.Crouser
+SW
+OPEN
+CLOSED Ej/2
+50%CLOSED E[/4
+FIG.2SW(e.g.A)
+^h^>Eo
+SW
+OPEN Ei
+CLOSED Ei/2
+50%CLOSED 0.75E
+FIG.4
+(A)SWD
+^C
+V
+14
+
+Thecircuit forintegrating (smoothing) the
+individual encoder output bits isshown inFig. 2.The
+voltage E.picked upbyabrush such asA(shown asaswitch
+arm) isapplied across twoequal resistors. Acapacitor is
+connected across thelower resistor andazener diode is
+back connected tothejunction oftheresistors. The
+resistor values preferably arehigh tolimit thecurrent
+drain from thesource E.andthecapacitance value is
+selected toprovide thedesired averaging time constant. If
+thebrush contact time exceeds 50%thevoltage across the
+capacitor generally will bebetween E./4 andE./2. The
+zener diode therefore isselected toconduct atslightly
+more than E./4, providing theoutput bit"1".
+Thefour outputs, AtoD,maybeconnected toa
+conventional decoding matrix with 16output lines fordis-
+playing the16compass point wind directions. Thetophalf
+ofFig. 3shows thefirst three lines ofsuch amatrix. The
+bottom half ofFig. 3shows analternative matrix which
+provides 8overlapping wind directions. Here thedirection
+NNEisindicated bythesimultaneous energization ofthe
+lines "N"and"NE".
+Toprevent damage tothepower supply, brushes, or
+codedisk intheevent oneofthebrushes AtoDis
+accidentally shorted toground, thecommon voltage applied
+totheinner disk ring 22maybeground rather than the
+supply voltage E. •Fig. 4shows thesmoothing circuit in
+this case. Theoutput bit"1"isproduced when thebrush
+circuit closure time isless than 50%. This causes an
+inversion ofthecyclic code, with acorresponding change
+inthedecoding matrices, shown inFig. 5.Also thezener
+diode isselected toconduct atslightly more than 0.75 E..
+Under someweather service conditions itmaybe
+desirable todisplay theaverage wind direction ina36-
+point format. Acyclic code having equal on-and-off
+distributions forthis purpose isasfollows.
+15
+
+DIR. CODE DIR. CODE
+36 000000
+01 100000
+02 110000
+03 111000
+04 011000
+05 001000
+06 001100
+07 101100
+08 111100
+09 110100
+10 010100
+11 000100
+12 000110
+13 100110
+14 110110
+15 111110
+16 011110
+17 00111018 001111
+19 101111
+20 111111
+21 110111
+22 010111
+23 000111
+24 000011
+25 100011
+26 110011
+27 111011
+28 011011
+29 001011
+30 001001
+31 101001
+32 111001
+33 110001
+34 010001
+35 000001
+16
+
+APPARATUS FORDISPLAYING AVERAGE WINDVANE OROTHER SHAFT
+POSITION
+H.H.Crouser
+ABCD
+I7*+^NVERTER
+AND
+Pv
+uUN=ABCD
+NNE=ABCD
+NE=ABCD
+:3TOR
+"Ln
+"N"=ABC+ BCD
+"ne" =acd+bcd
+1 1 1 1 1 1 1 FIG.3
+17
+
+APPARATUS FORDISPLAYING AVERAGE WIND VANE OROTHER SHAFT
+POSITION
+H.H.Crouser
+/\EJc
+(<)
+7INVERTER
+^
+^7
+^J
+AND
+i
+(*N=ABCD
+<
+<—L^
+-—r^
+(
+<i
+(
+<vs
+i ^_mpapph^I\Jt-ADL>U
+^)
+<
+<
+1_,OR
+4
+-*-"N" =ABC+ BCD
+<
+<
+1i>
+V4mV
+tV1<m—*-"NE" =ACD+BCD
+<
+ir
+1
+1 FIG.5
+18
+
+DOCUMENT NUMBERING MACHINE RESPONSIVE TOASTAPLE INA
+PRINT AREA FORPRINTING INANALTERNATE AREA
+R.J,Varson andR.L.Johnson
+Inprocessing amulti-element separable document
+such asataxreturn, itiscommon toprint adocument
+locator number (DLN) onalltheelements tofacilitate their
+location after thedocument isseparated. TheDLNcanbe
+automatically printed byadocument feeding andnumbering
+machine, provided thedocument does notcontain astaple in
+theassigned print area. Astaple will damage theprint
+wheels, result inanillegible number, orcause anerroneous
+advance oftheprint wheels.
+Thepurpose ofthis apparatus istosense astaple
+intheprint area ofadocument anddelay theprinting of
+thenumber sothat itappears inanalternate area.
+Theapparatus isshown schematically inFig. 1.It
+includes aninductive staple sensing probe (SP) 1which is
+mounted ahead oftheprinter 24inthedocument feed path.
+Thesensing probe 1drives aloaded oscillator (OSC) 2
+which inturn strobes anANDcircuit 4.
+Asadocument isfedinto themachine itinterrupts
+alight beam impinging onaphotocell (PC) 12,causing the
+photocell amplifier (PA) 13toproduce anoutput aslong as
+thedocument ispassing over thephotocell 12. Theleading
+edge ofthis output pulse isdelayed byadelayed make
+circuit (DM) 14. Theamount ofdelay isadjustable bythe
+operator andserves toadjust theposition ofthefirst print
+onthedocument. Theoutput ofthedelayed make circuit 14
+isalsoused totrigger apulse width control circuit (PWC)
+3which establishes azone tobetested forstaples by
+providing anenable toANDcircuit 4.
+Ifthesensing probe 1detects astaple andthere-
+fore strobes ANDcircuit 4while thelatter isenabled by
+theoutput ofthepulse width control circuit 3,thestrobe
+signal will pass through andinitiate apulse width control
+curcuit 5.This circuit 5expands thestaple pulse sothat
+astaple detected atanytime inthetest zone will appear
+toexist during theentire test zone.
+19
+
+DOCUMENT NUMBERING MACHINE RESPONSIVE TOASTAPLE INA
+PRINT AREA FORPRINTING INANALTERNATE AREA
+R.J.Varson andR.L.Johnson
+LU
+•z,
+tr
+Q.kj(Mho
+20
+
+Thepreviously mentioned delayed make circuit 14
+identified thelocation ofthefirst print relative tothe
+sense probe 1.Itsoutput isapplied toapulse width
+control circuit 15where itisextended beyond thefirst
+print location attheprint head. Theoutput ofthis pulse
+width control circuit 15triggers adelayed make circuit 16
+which delays italmost tothefirst print. Pulse 16enables
+anANDcircuit 6atatimerelative tothetopofthe
+document sothat pulse 6will notvarywith thelocation of
+thestaple. Pulse 6triggers apulse width control circuit
+7which isoperator adjusted tosetthealternate print
+location ("staple detected infirst print location"). Pulse
+7isapplied toaninverting circuit (NOT) 8.The
+restoration ofpulse 8atthetrailing edge ofpulse 7
+triggers apulse width control circuit 9toproduce ashort
+pulse which passes through anORgate 10tooperate areed
+relay (RR) 11. TheORgate 10isneeded sothat thereed
+relay 11canbeoperated frommore than onesource to
+trigger theprint circuits inprinter 24.
+Ifnostaple pulse 1occurred tocoincide with
+enable 3then circuits 4through 9asdescribed above will
+remain inactive andpulse 16will initiate adelayed make
+circuit 17which delays ittoapproximately themiddle of
+thetest zone. Pulse 17strobes anANDcircuit 18which is
+enabled byNOTcircuit 8ifthealternate print logic was
+notactivated byastaple. Pulse 18passes through ORgate
+10tooperate thereed relay 11foranormal first print.
+Should asecond print bedesired5a"select second
+print" circuit 19enables anANDgate 20allowing the
+photocell 12toinitiate adelayed make circuit 21. This
+circuit 21isoperator adjustable anddelays thepulse to
+setthesecond print location andstart apulse width
+control circuit 22which extends itbeyond thesecond print
+location andtriggers adelayed make circuit 23. This
+circuit 23delays theleading edge toproduce theprint
+pulse. Pulse 23passes through ORgate 10andoperates the
+reed relay 11totrigger theprinter 24.
+Figs. 2and 3show twoexamples ofthepulses pro-
+duced bythecircuits fordocuments ofdifferent sizes with
+staples inandafter thetest zone. Theconditions for
+Fig. 2are:
+21
+
+Minimum PageLength -Close Spaced
+Minimum Delay First Print
+Minimum Delay Second Print
+First Document -Staple inTest Zone
+Second Document -Staple after Test Zone
+ForFig. 3theconditions are:
+Five Inch Page Length -Wide Spaced
+First Print \InchBelow Top
+Alternate Print OneInchAfter First
+Second Print \Inch from Bottom
+First Document -Staple Early inTest Zone
+Second Document -Staple Middle ofTest Zone
+Theabove-described apparatus isdesigned toprint
+near thetopofthedocument. Since staples areseldom
+encountered inother areas, thestaple detection isapplied
+only tothefirst print. However, thestaple detection
+could beapplied tothesecond print ifdesired. Also, the
+number ofprints perdocument could beexpanded.
+22
+
+DOCUMENT NUMBERING MACHINE RESPONSIVE TOASTAPLE INA
+PRINT AREA FORPRINTING INANALTERNATE AREA
+R..J.Varson andR.L.Johnson
+CD
+\D_„
+Q_
+CO
+.0DCMCD,
+<
+una«
+-oDcD
+egDDD
+DD
+roro
+cviex.O Ocvicvio.^: roOcvi CVJO-—cviro^-iocDi^cocng =cviro«;10con920}cvicvi^Jgj
+(0O(L<Q.<Q.ZQ.OKKQQ.QQ<(/)< QCLQ
+23
+
+DOCUMENT NUMBERING MACHINE RESPONSIVE TOASTAPLE INA
+PRINT AREA FORPRINTING INANALTERNATE AREA
+R.J.Varson andR.L.Johnson
+DD
+ana
+ro
+__D_udU
+x
+Q_V
+a.
+coo
+Q_\___0_UDUnca
+13
+DD$D
+Dnd
+OU
+DU
+ro ro
+c\ia.O Ocvi <\id.^: ro.Ocvj cvj
+-cvjro^iocDr-cocDQ-cvjro^io s2t52g>£J£jSJJ3
+o ooqoqqi-o q_OOq_Q
+COOQ.<Q.<Q.ZQ.O(ri<QQ. QQ<(0<q£o
+24
+
+FORM NBS-114A (1-71)
+U.S.DEPT. OFCOMM.
+BIBLIOGRAPHIC DATA
+SHEET1.PUBLICATION ORREPORT NO.
+NBSTN-7442.Gov't Accession
+No.3.Recipient's Accession No.
+4.TITLE ANDSUBTITLE
+Disclosures on:[See list oftitles initem 16]5.Publication Date
+November 1972
+6.Performing Organization Code
+7.AUTHOR(S)
+David Robbins andAlvin J.Englert, Editorsft.Performing Organization
+10.Project/Taslc/Work UnitNo.9.PERFORMING ORGANIZATION NAMEANDADDRESS
+NATIONAL BUREAU OFSTANDARDS
+DEPARTMENT OFCOMMERCE
+WASHINGTON, D.C.2023411.Contract/Grant No.
+12.Sponsoring Organization Name andAddress
+Same asitem 9.13.Type ofReport &Period
+Covered
+Final
+14.Sponsoring Agency Code
+15.SUPPLEMENTARY NOTES
+16.ABSTRACT (A200-word orless factual summary ofmost significant information. Ifdocument includes asignificant
+bibliography orliterature survey, mention ithere.)
+This Note describes andillustrates seven developments that are
+believed toembody interesting andunusual solutions tocurrent problems
+intheir fields.
+Disclosure titles:
+NewSyntheses ofPerfluorostyrene andOther Highly Fluorinated Derivative
+Temperature-, Radiation-, andVacuum-Resistant Magnetic Tape
+Conduc tometrie Titration Cell
+MillWork Positioner
+Process forFabricating Superconducting Microbridges
+Apparatus forDisplaying Average Wind Vane orOther Shaft Position
+Document Numbering Machine Responsive toaStaple inaPrint Area
+forPrinting inanAlternate Area
+KEYWORDS: Conduc tometry;decoding matrix; fluoroolef ins; integrator;
+magnetic sensing probe; magnetic tape; microbridge; numbering machine;
+perfluorostyrene; shaft position encoder; staple detector;
+superconducting; synthesis, chemical; titration; wind vane; work
+positioner.
+17.KEYWORDS (Alphabetical order, separated bysemicolons)
+SeeNo.16.
+18.AVAILABILITY STATEMENT
+fxlUNLIMITED.
+nFOROFFICIAL DISTRIBUTION. DONOTRELEASETONTIS.19.SECURITY CLASS
+(THISREPORT)
+UNCLASSIFIED
+20.SECURITY CLASS
+(THIS PAGE)
+UNCLASSIFIED21.NO.OFPAGES
+31
+22.Price
+55cents
+*U.S.GOVERNMENT PRINTING OFFICE 0.972—511-320/101 USCOMM-DC 66244-P7J
+
+
+NBSTECHNICAL PUBLICATIONS
+PERIODICALS
+JOURNAL OFRESEARCH reports National
+Bureau ofStandards research anddevelopment in
+physics, mathematics, andchemistry. Comprehensive
+scientific papers givecomplete details ofthework,
+including laboratory data, experimental procedures,
+andtheoretical andmathematical analyses. Illustrated
+with photographs, drawings, and charts. Includes
+listings ofotherNBS papers asissued.
+Published intwosections, available separately:
+•Physics andChemistry
+Papers ofinterest primarily toscientists working in
+these fields. This section covers abroad range of
+physical andchemical research, withmajor emphasis
+onstandards ofphysical measurement, fundamental
+constants, andproperties ofmatter. Issued sixtimes
+ayear.Annual subscription: Domestic, $9.50; $2.25
+additional forforeign mailing.
+•Mathematical Sciences
+Studies and compilations designed mainly forthe
+mathematician and theoretical physicist. Topics in
+mathematical statistics, theory ofexperiment design,
+numerical analysis, theoretical physics andchemis-
+try, logical design andprogramming ofcomputers
+andcomputer systems. Short numerical tables. Issued
+quarterly. Annual subscription: Domestic, $5.00;
+$1.25 additional forforeign mailing.
+TECHNICAL NEWS BULLETIN
+The best single source ofinformation concerning the
+Bureau's measurement, research, developmental, co-
+operative, and publication activities, thismonthly
+publication isdesigned for theindustry-oriented
+individual whose dailywork involves intimate contact
+with science andtechnology—
+forengineers, chemists,
+physicists, research managers, product-development
+managers, andcompany executives. Includes listing of
+allNBS papers asissued. Annual subscription: Do-
+mestic, $3.00; $1.00 additional forforeign mailing.
+Bibliographic Subscription Services
+Thefollowing current-awareness and literature-
+survey bibliographies areissued periodically by
+theBureau: Cryogenic Data Center Current
+Awareness Service (weekly), Liquefied Natural
+Gas (quarterly), Superconducting Devices and
+Materials (quarterly), and Electromagnetic
+Metrology Current Awareness Service (month-
+ly) .Available onlyfromNBS Boulder Labora-
+tories. Ordering and costinformation maybe
+obtained from theProgram Information Office,
+National Bureau ofStandards, Boulder, Colo-
+rado 80302.NONPERIODICALS
+Applied Mathematics Series. Mathematical tables,
+manuals, and studies.
+Building Science Series. Research results, test
+methods, andperformance criteria ofbuilding ma-
+terials, components, systems, and structures.
+Handbooks. Recommended codes ofengineering
+and industrial practice (including safety codes) de-
+veloped incooperation with interested industries,
+professional organizations, andregulatory bodies.
+Special Publications. Proceedings ofNBS confer-
+ences, bibliographies, annual reports, wall charts,
+pamphlets, etc.
+Monographs. Major contributions tothetechnical
+literature onvarious subjects related totheBureau's
+scientific andtechnical activities.
+National Standard Reference Data Series.
+NSRDS provides quantitative dataonthephysical
+andchemical properties ofmaterials, compiled from
+theworld's literature and critically evaluated.
+Product Standards. Provide requirements forsizes,
+types, quality, andmethods fortesting various indus-
+trial products. These standards aredeveloped co-
+operatively with interested Government andindustry
+groups andprovide thebasis forcommon understand-
+ingofproduct characteristics forboth buyers and
+sellers. Their use isvoluntary.
+Technical Notes. This series consists ofcommuni-
+cations andreports (covering both other-agency and
+NBS-sponsored work) oflimited ortransitory interest.
+Federal Information Processing Standards
+Publications. This series isthe official publication
+within theFederal Government forinformation on
+standards adopted andpromulgated under thePublic
+Law89—306, andBureau oftheBudget Circular A—86
+entitled, Standardization ofData Elements andCodes
+inData Systems.
+Consumer Information Series. Practical informa-
+tion, based onNBS research andexperience, cover-
+ingareas ofinterest totheconsumer. Easily under-
+standable language and illustrations provide useful
+background knowledge forshopping intoday's tech-
+nological marketplace.
+CATALOGS OFNBSPUBLICATIONS
+NBS Special Publication 305, Publications of
+theNBS. 1966-1967. When ordering, include
+Catalog No.C13.10:305. Price $2.00; 50cents addi-
+tional forforeign mailing.
+NBS Special Publication 305,Supplement 1,
+Publications oftheNBS, 1968-1969. When order-
+ing,include Catalog No.C13.10:305/Suppl. 1.Price
+$4.50; $1.25 additional forforeign mailing.
+NBS Special Publication 305,Supplement 2,
+Publications oftheNBS, 1970. When order-
+ing,include Catalog No.C13.10: 305/Suppl. 2.Price
+$3.25; 85cents additional forforeign mailing.
+Order NBS publications (except Bibliographic Subscription Services)
+from: Superintendent ofDocuments, Government Printing Office, Wash-
+ington, D.C. 20402.
+
+U.S.DEPARTMENT OFCOMMERCE
+National Bureau ofStandards
+Washington, D.C.20234
+OFFICIAL BUSINESS
+Penalty forPrivate Use.$300POSTAGE ANDFEES PAID
+U.S.DEPARTMENT OFCOMMERCE
+215
+i!
+i!

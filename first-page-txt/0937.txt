@@ -1,0 +1,62 @@
+PLOS ONE | https://doi.org/10.1371/journal.pone.0317962  March 5, 2025 1 / 31
+ 
+ OPEN ACCESS
+Citation: Buren V, Müllensiefen D, Degé F 
+(2025) Screening musicality in children: 
+Development and initial validation of a new tool 
+for rapid assessment of musical profiles. PLoS 
+ONE 20(3): e0317962. https://doi.org/10.1371/
+journal.pone.0317962
+Editor: Mona Dür, Duervation, AUSTRIA
+Received:  September 27, 2024
+Accepted:  January 7, 2025
+Published: March 5, 2025
+Copyright:  © 2025 Buren et al. This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : The dataset for 
+will be available through our OSF project at the 
+following link: osf.io/e8hsk . The three datasets 
+will be accessible via these specific links: 
+Dataset 1: osf.io/ktsqg  Dataset 2: osf.io/3rbu8  
+Dataset 3: osf.io/ducn6
+Funding: The author(s) received no specific 
+funding for this work.RESEARCH ARTICLE
+Screening musicality in children: 
+Development and initial validation of a new 
+tool for rapid assessment of musical profiles
+Verena Buren1*, Daniel Müllensiefen2, Franziska Degé1
+1 Department of Music, Max Planck Institute for Empirical Aesthetics, Frankfurt/M, Germany, 
+2 Department of Psychology, Goldsmiths, University of London, London, United Kingdom 
+* verena.buren@gmx.de
+Abstract 
+Musical development in childhood follows universal trajectories, such as the acquisition of 
+basic rhythm and pitch recognition, alongside individual differences shaped by environmen -
+tal, educational, and innate factors. Despite the importance of understanding these aspects 
+for both research and educational purposes, there remains a significant gap in the availabil -
+ity of validated tools that can quickly and comprehensively assess musicality in children. To 
+address this gap, this paper presents a series of studies on the development and validation 
+of the Child Musicality Screening, a standardised instrument for the assessment of musi -
+cality in children aged 3 to 10 years. In Study 1, an initial pool of items was compiled and 
+administered to 810 adults (293 English-speaking, 517 German-speaking) who regularly 
+interact with children. Factor analysis was used to reduce the number of items and to iden -
+tify three key dimensions of child musicality: Enthusiasm and Motivation , Music Percep -
+tion, and Music Production . In Study 2, confirmatory factor analysis on ratings of parents ( n 
+=  305) and educators ( n =  250) indicated moderate to high model fit, confirming the factor 
+structure of the questionnaire. Interrater agreement between parents and educators was 
+significant, with moderate agreement on the total scale and subscales. Preliminary evi -
+dence of convergent and divergent validity was also obtained. Study 3 further established 
+the convergent and divergent validity, as well as internal reliability and test-retest reliability, 
+of the instrument, using both English ( n =  323) and German ( n =  384) samples. Overall, 
+the Child Musicality Screening is a newly developed tool for assessing individual musical 
+profiles in children aged 3 to 10 years, with initial evidence supporting its validity and reli -
+ability. Available in both English and German, it offers a promising approach for researchers 
+and educators to assess musicality, map developmental trajectories, identify musically 
+gifted children, and enhance targeted music education.
+Introduction
+Scientific studies of musical development have generated extensive and remarkable knowl -
+edge on the emergence and development of musical perception and production abilities 
+(for a comprehensive review, see [ 1]). These studies mainly focused on identifying general 

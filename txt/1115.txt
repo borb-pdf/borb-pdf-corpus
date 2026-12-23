@@ -1,0 +1,856 @@
+RESEA RCH ARTICL E
+Systematic Influence ofPerceived Grasp
+Shape onSpeech Production
+Lari Vainio1*,Aleksi Rantala1,Mikko Tiainen1,Kaisa Tiippana1,Naeem Komeilipoor1,
+Martti Vainio1,2
+1Institute ofBehavio uralSciences, Division ofCognitive andNeuropsy chology, University ofHelsink i,
+Helsink i,Finland, 2Institute ofBehaviou ralSciences, Phone ticsandSpeech Synthesis Research Group,
+University ofHelsinki, Helsink i,Finland
+*lari.vainio@ helsinki.fi
+Abstract
+Previous research hasshown thatprecision andpower gripperformance isconsistently
+influenced bysimultaneous articulation. Forexample, power gripresponses areperformed
+relatively fastwith theopen-back vowel [a],whereas precision gripresponses areperformed
+relatively fastwith theclose-front vowel [i].Inthepresent study, theparticipants were pre-
+sented with apicture ofahand shaped totheprecision orpower grip. They were required to
+pronounce speech sounds according tothefront/above perspective ofthehand. The results
+showed thatnotonly thegripperformance isaffected bysimultaneously pronouncing the
+speech sound butalso theproduction ofspeech sound canbeaffected byviewing animage
+ofagrip. The precision gripstimulus triggered relatively rapid production ofthefront-close
+vowel [i].Incontrast, theeffect related tothepower gripstimulus was mostly linked tothe
+vertical dimension ofthepronounced vowel since thisstimulus triggered relatively rapid pro-
+duction oftheback-open vowel [a]andback-mid-open vowel [o]while production ofthe
+back-close vowel [u]was notinfluenced byit.The factthatproduction ofthedorsal conso-
+nant [k]orcoronal consonant [t]were notinfluenced bythese stimuli suggests thattheeffect
+was notassociated with arelative front-back tongue shape ofthearticulation intheabsence
+ofchanges inanyvertical articulatory components. These findings provide evidence foran
+intimate interaction between certain articulatory gestures andgriptypes, suggesting thatan
+overlapping visuomotor network operates forplanning articulatory gestures andgrasp
+actions.
+Introduction
+The present study uses behavioural techniques toinvestigate interaction between processes
+that plan articulatory gestures and hand movements. Given that body parts aresomatotopi-
+cally represented intheprimary motor cortex [1],atthefirst glance, thisresearch topic might
+appear toberather surprising. However, itisalso known that themotor representations ofone
+body part canbeinvolved inplanning and executing actions with another body part. Inpartic-
+ular, thishasbeen shown tobethecase inrelation tohand and mouth actions [2,3]. Forexam-
+ple,magnetoencephalography (MEG) evidence have shown increased activation inthehand
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 1/18a1111111111
+a1111111111
+a1111111111
+a1111111111
+a1111111111
+OPEN ACCESS
+Citation: Vainio L,Rantala A,Tiainen M,Tiippana
+K,Komeilipoor N,Vainio M(2017) Systemat ic
+Influence ofPerceived Grasp Shape onSpeech
+Productio n.PLoS ONE12(1): e0170221.
+doi:10.137 1/journal.pone .0170221
+Editor: Niels O.Schiller, Leiden University,
+NETHERLA NDS
+Received: June 3,2016
+Accepted: January 1,2017
+Published: January 19,2017
+Copyright: ©2017 Vainio etal.Thisisanopen
+access article distributed under theterms ofthe
+Creative Commons Attribution License, which
+permits unrestricte duse,distribu tion,and
+reproduction inanymedium, provided theoriginal
+author andsource arecredited.
+Data Availabilit yStatement: Allrelevant dataare
+within thepaper anditsSupport ingInformation
+files.
+Funding: Theresearch leading tothese results has
+received funding from theAcademy ofFinland
+(http://ww w.aka.fi/fi/a katemia/stn/ )under grant
+agreement numbers 1265610, received byMV.
+Thefunders hadnoroleinstudy design, data
+collection andanalysis ,decision topublish, or
+preparation ofthemanuscript.
+Competing Interests :Theauthors have declared
+thatnocompeting interests exist.
+motor area oftheprimary motor cortex during lipand tongue protrusion task and during
+silent phoneme production [4].Correspondingly, electromyographic (EMG) responses of
+hand muscles areincreased bythetranscranial magnetic stimulation (TMS) applied tohand
+motor area ifparticipants arereading, speaking orlistening tospeech spontaneously during
+thestimulation [5±7].
+Inaddition, themotor areas outside oftheprimary motor cortex similarly show overlap in
+planning articulatory gestures and hand actions. Forexample, theposterior part oftheinferior
+frontal gyrus, known asBroca's area, hasbeen shown tobearegion where action goals (gesture
+primitives) ofhand and mouth movements arerepresented [8,9], and therefore itiscritical for
+planning and producing, forexample, grasp shapes and articulatory gestures [10]. Broca's area
+hasbeen also often associated with anatomical and functional overlap between speech pro-
+cesses and manual processes [11,12].
+One reason why there seems tobeaninteraction between mouth and hand processes inthe
+motor system might bethat they arejointly involved ineating behaviour. Indeed, electrical
+stimulation ofcertain premotor neurons cantrigger ethologically relevant joint hand-mouth
+behaviour such asclosing thehand grip while bringing thehand tothemouth and opening the
+mouth [13]. Asimilar effect ofelectrical stimulation hasbeen recently shown inhumans [14].
+Moreover, ithasbeen found that thesame premotor neurons, called thedouble grasp neurons,
+areinvolved incommanding grasp motor acts with both themouth and thehand [8].This evi-
+dence wasproposed toreflect double grasp preparation processes that aretypically accom-
+plished bygrasping apiece offood with thehand, bringing thefood tothemouth and finally
+grasping itwith themouth (i.e., taking possession ofthefood with themouth).
+The mouth-hand mimicry theories [15,16] assume that theoverlap between mouth and
+hand mechanisms may have resulted inatendency toinvoluntarily imitate hand actions with
+articulators (i.e., tongue and lips). Inlinewith these mouth-hand mimicry theories, Darwin
+already in1872 noted that people seem tohave thiskind oftendency asthey, forexample,
+often involuntarily clench and unclench their jaws when they arecutting something with scis-
+sors [17]. More recently, asimilar phenomenon hasbeen observed inyoung children who per-
+form sympathetic mouth actions, such astongue protrusions, inimitative synchrony with
+manual actions [18].
+Inaddition, Gentilucci and hiscolleagues have provided behavioural evidence fortheidea
+that mouth actions areautomatically shaped bysimultaneously performed hand actions and
+correspondingly hand actions areshaped bymouth actions. Inthese studies, forexample,
+when theparticipants were required tograsp anobject and simultaneously pronounce amean-
+ingless syllable, themore theobject required finger opening forthegrasp duetoitssize, the
+more theparticipants opened their lipsduring vocalization [19]. Furthermore, when partici-
+pants reached tograsp objects while pronouncing anopen (/a/) oraclose (/i/) vowel, finger
+opening ofthegrasp increased with theopen vowel incomparison totheclose vowel [20].
+The recent gestural theories oflanguage evolution [21,22] take thismouth-hand mimicry
+hypothesis even further and assume that speech might have evolved bytransferring communi-
+cation from hand gestures toarticulatory gestures. Likewise, Gentilucci and Corballis [23]
+have proposed that themost significant evolutionary step inthistransfer process might be
+based onshared programming ofhand and mouth grasps ineating behaviour [14] that has
+boosted transferring communication from hand tomouth, and enabled co-opting grasp-
+related mouth actions forspeech.
+Ifarticulators areindeed copying routine hand actions such asgrasping, and some articula-
+tory gestures have been co-opted from manual grasp types, itcould beassumed that thearticu-
+latory gesture repertoire could have been modulated bythepre-existing manual action
+repertoire. Consequently, itcould behypothesized that some articulatory gestures might be
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 2/18
+analogues ofgrasp actions. Insupport ofthishypothesis, interaction between specific mouth
+gestures andprecision grasp actions hasbeen observed inhuman andnon-human apes. Waters
+andFouts [24] observed that chimpanzees increasingly produce mouth movements such aspro-
+trusion andcompression ofthelipsandtongue during fine manual manipulation, particularly
+when themanipulation requires theprecision grip. Similarly inhumans, Higginbotham, Isaak
+andDomingue [25] observed anincrease inelectromyographic (EMG) responses oftheorbicu-
+laris orismuscleÐlinked tothearticulation ofbilabial stops andround vowelsÐduring preci-
+sion grasping. These findings might beviewed asevidence forevolutionary andfunctional
+interaction between representations ofsome communicative mouth gestures andprecision
+grasping.
+The articulatory gesture repertoire could beexpected toinclude anoral counterpart not
+only fortheprecision grip butalso forthepower grip ifspeech mechanisms have indeed
+evolved ontopofthemechanisms that have originally programmed manual actions. Ingen-
+eral, theterminal phase ofdifferent kinds ofgrasps canbedivided into these twomain grip
+types [26]. The precision grip hasevolved inprimates forgrasping and manipulation ofsmall
+objects bypinching theobject between thetipsoftheindex finger and thumb. Incontrast, the
+power grip hasdeveloped forgrasping and holding larger objects using aclamp formed bythe
+partly flexed fingers and thepalm. These grip types have their very own neural, functional and
+developmental characteristics [26±28].
+Because oftheabove mentioned identification oftwoseparate grip prototypes, wehave
+recently expanded theinvestigation ofconnection between speech and grasping byexploring
+whether precision and power grips canboth besystematically associated with specific articula-
+tory gestures [29]. Our original study provided behavioural support fortheview that atleast
+some articulatory gestures may share action planning mechanisms with theprecision and
+power grip. Weused adual-action protocol inwhich theparticipants were required topro-
+nounce thesyllable displayed onthecomputer monitor and simultaneously perform either a
+precision orpower grip response according tothecolour ofthedisplayed syllable. Power grip
+responses were linked torelatively short reaction times and small error rates when thepro-
+nounced syllable was[kα], [ke] or[hα]. Incontrast, precision grip responses were linked to
+relatively short reaction times and small error rates when thepronounced syllable was[ti],[te]
+or[hi]. Inother words, theconsonant [t]and thevowel [i]were associated with theprecision
+grip and theconsonant [k]and thevowel [α]were associated with thepower grip.
+Since theoriginal observation, wehave shown thiseffect inseveral different task contexts.
+Forexample, these speech units facilitate thecongruent grip responses when they areread
+silently orpresented auditorily [30]. Wehave also shown that theeffect canbeobserved in
+vocal responses: production ofthese vowels and consonants isfacilitated iftheparticipant is
+required toprepare thegrip response prior toonset ofthevocal response congruent with the
+grip [31].
+Wehave proposed that thisarticulation-grip congruency effect reflects partially overlapped
+planning ofgoal shapes ofthetwodistal effectors: avocal tract shape forarticulation and a
+hand shape forgrasping [29±31]. Inmore detail, wepropose that articulation oftheconsonant
+[t]isanalogous totheprecision grip, asinboth actions theprimary functional component is
+thetipoftheeffector (i.e., tipofthetongue and tipoftheindex finger and thethumb). Incon-
+trast, articulation oftheconsonant [k]involves relatively large surface ofthetongue body,
+which isbrought into contact with thesoftpalate. This articulatory gesture isassumed tobe
+analogous tothepower grip, which utilizes theintermediate and proximal components ofall
+fingers aswell asthepalmar surface ofthehand. Infact, similar analogy between thepower
+grip and thedorsal consonants hasbeen proposed also byRamachandran and Hubbard [32]
+who suggested that hand actions that involve flexion offingers toward palmar crease, asisthe
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 3/18
+case with thepower grasp, ismimicked byarticulators inthegestures inwhich tongue body is
+brought onto back ofthepalate.
+Moreover, wepropose that articulation ofthevowel [i]isassociated with theprecision grip
+because theaperture ofdifferent parts ofavocal tract associated with thisarticulation remains
+relatively closed inthesame way astheaperture between theindex finger and thethumb
+remains relatively small inprecision grasping asitistypically used tograsp small objects. In
+thesame vein, articulation ofthevowel [α]isassociated with thepower grip because articula-
+tion ofthat vowel requires relatively large aperture ofthevocal tract inthesame way asthe
+aperture between thethumb and restofthefingers isspread relatively wide inpower grasping
+asitistypically used tograsp large objects.
+Insum, wepropose that aninnate overlap inmechanisms that areinvolved inplanning
+mouth and hand actions might have led,inturn, totheinvoluntary tendency toimitate routine
+hand actions with articulators leading also, attheevolutionary scale, totheutilization and
+development ofarticulatory gestures that bear atleast crude relation tothehand gestures that
+they accompany. Inother words, development ofsome articulatory gestures may have been
+boosted bypartially overlapped planning mechanisms between certain mouth actions and pre-
+cision and power grasp actions. Consequently, weassume that thecurrent repertoire ofarticu-
+latory gestures includes ones that arelinked with theprecision grasp and others that arelinked
+tothepower grasp.
+Perception ofgrasping modulates grasp-planning andspeech processes
+Because theprimary purpose ofthepresent paper istoexplore how grasp-related information
+ofperceived stimuli influences speech performance, itisimportant toconsider how grasp-
+related information ofperceived stimuli isprocessed inthemotor planning system ingeneral.
+Firstly, thegrasp motor processes canbeautomatically modulated byperceived grasping
+[33,34]. The phenomenon inwhich motor processes aremodulated byaction-based stimuli
+hasbeen linked totheso-called mirror mechanisms, which areresponsible forencoding
+observed actions inthemotor representations, butwhich arealso involved inprogramming
+thecorresponding actions [35,36]. These mirror neurons were initially discovered inthepre-
+motor region F5ofmonkey. Subsequently, forexample, brain imaging [37] and single cell
+recording [38] studies have shown that asimilar mirror neuron system canbealso observed in
+humans.
+Regarding grasp actions, some mirror neurons inthepremotor region F5encode actions in
+astrictly congruent manner [39]. Inother words, perceiving precision grasping activates the
+motor representation that isinvolved inproducing theprecision grasp whereas perceiving
+power grasping activates themotor representation that isinvolved inproducing thepower
+grasp. Furthermore, although these hand motor representations were originally assumed to
+preferably operate forperceiving object-directed grasp actions [40], perceiving mimicked
+grasp actions have also been observed toactivate these motor areas [41].
+Importantly forourcurrent methodological purposes, theinteraction between perceived
+grasping and grasp performance hasalso been investigated using abehavioural technique [42].
+Inthat study, theparticipants were presented with stimuli inwhich ahand wasmaking the
+precision orpower grasp inabsence ofanygoal object. The stimuli consisted oftwodifferent
+kinds ofprecision and power grasp stimuli. The final shape ofthegrasps waseither conven-
+tional orunconventional. Intheunconventional stimuli oftheprecision and power grip, the
+final position ofthethumb wasslightly twisted from itstypically observed position. The partic-
+ipants were required toperform precision and power grip responses according tothecatego-
+riesofconventional and unconventional grip type. The main finding wasthat precision and
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 4/18
+power grip responses were made relatively rapidly andaccurately when thehand stimuli pre-
+sented conventional precision andpower grasps, respectively. The effect wasproposed toreflect
+automatic activation ofaspecific grasp motor program triggered bytheobserved grip type.
+Perceived grasping notonly influences thehand motor processes butitcanalso modulate
+themouth motor processes. Forexample, some mouth mirror neurons inmonkeys areacti-
+vated byobservation ofhand and mouth movements aslong asthey have thesame goal [33].
+Similarly inhumans, articulation issystematically influenced byobserved grasp actions. For
+example, lipopening increases when theparticipants areasked tovocalize thesyllable [ba] and
+simultaneously observe ahand which isgrasping alarge object, using thepower grasp, as
+opposed toasmall object, using theprecision grasp [43,44]. However, thiseffect hasnotbeen
+reported inrelation toobserving amimicked grasp action inabsence ofagoal object. More-
+over, although thestimuli ofthat study consisted ofadynamic reach-to-grasp action, thevocal
+response wasperformed intheterminal phase when thehand washolding thegoal object
+bytheprecision orpower grip. Consequently, itisnotknown whether theeffect isbased on
+thedynamic properties oftheobserved reach-to-grasp action (e.g., increased finger opening
+during reach phase oftheprehension) orwhether simply perceiving static image ofahand
+shaped totheprecision orpower grip, intheabsence ofanygoal object, could influence vocal
+responses. Indeed, ifthearticulatory and grasp processes areconnected, onemight assume
+that observing animage oftheprecision orpower grip±even intheabsence ofanygoal object±
+might produce acorresponding effect onvocal responses that hasbeen previously reported in
+relation tomanual responses byVainio etal.[42]. Finally, inthose studies reported byGenti-
+lucci and hiscolleagues, theparticipants were pronouncing thesame syllable (i.e., [ba]) inall
+experimental trials; theeffect reflected theextent towhich theobserved grasping influenced lip
+opening related tovocalization ofthissyllable. However, itisnotknown whether selection of
+specific articulatory gestures could bebiased byperceiving ahand that isshaped tothepreci-
+sion orpower grip. Asaconsequence, thepresent study investigated whether presenting an
+image oftheprecision grip totheparticipants would prime vocalization ofthose speech units
+that arehypothetically congruent with that grip type (e.g., [t]and [i])and whether presenting
+animage ofthepower grip totheparticipants would prime vocalization ofthose speech units
+that arehypothetically congruent with that grip type (e.g., [k]and [α]).
+Experiment 1
+Intheparadigm used byVainio etal.[42] theparticipants were required torespond using the
+precision orpower grip while they were presented with theprecision orpower grasp stimuli.
+Inthecurrent task, themanual responses were replaced byvocal responses. The participants
+were presented with animage oftheprecision orpower grip and they were required tovocalize
+asfastaspossible oneofthetwovocal response choices (Block 1:[i]or[α];Block 2:[ti]or
+[kα]) according towhether thehand stimulus wasshown from thefront orabove perspective.
+Similarly tothetraditional stimulus-response compatibility (SRC) tasks [45], wewere in-
+terested inmeasuring how atask-irrelevant stimulus property (i.e., agrip type) influences
+responses. Weassumed that inthistask, articulatory motor responses would beprimed by
+visual properties inthesame way asgrasp motor responses areprimed inthetask reported by
+Vainio etal.[42]. That is,theperceived grip type could result inautomatic activation ofthe
+articulatory gesture associated with thegrip type leading torelatively rapid production ofthis
+articulatory gesture incomparison totheopposite response. Based onourprevious observa-
+tions ofmotor interactions [29], wepredicted that thevisual precision grip stimuli would be
+associated with relatively rapid vocal responses of[i]and [ti]whereas thevisual power grip sti-
+muli would beassociated with relatively rapid vocal responses of[α]and [kα].
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 5/18
+Inaddition toobserving whether theinteraction between grip types andspeech units would
+manifest themselves inreaction times, wealso anticipated that theperceived grip type might
+have some systematic influence oncertain elements ofvocal sounds. Consequently, thepresent
+study also explored whether intensity, fundamental frequency (f0),formant 1(F1) orformant 2
+(F2) aremodulated bytheviewed grip type. Changes inF1reflect changes inthevertical dimen-
+sion oftheshape oftheoral cavity during articulation (i.e., F1increases with mouth opening)
+while changes inF2reflect changes inthehorizontal dimension ofthetongue shape during
+articulation (i.e., F2increases asthetongue ispushed more forward) [46]. Asaconsequence,
+given that wehave previously proposed that front-close articulations areconnected toprecision
+grasp processes whereas back-open articulations areconnected topower grasp processes [29],
+weanticipated that viewing theprecision grip might decrease F1values andincrease F2values,
+while thepower grip might increase F1values anddecrease F2values. Moreover, intensity and
+f0have been shown tochange asafunction ofchanges inF1[47,48], andconsequently we
+might also observe some grip-triggered modulations inthese elements ofvocal sounds.
+Methods
+Participants. Sixteen naïve volunteers participated inExperiment 1(20±38 years ofage;
+mean age=24.8 years; 4males; 1left-handed). Allparticipants were native speakers ofFinnish
+Fig1.The illustratio nofthestimuli (A)and thedesign (B)used inExperiment s1and 2.The participants
+were required toperform avocal response (e.g., [i]or[α])according totheperspective ofthehand (above-
+perspective softheprecision andpower griparepresented ontheleftside andfront-pers pectives ofthese grips are
+presente dontheright side).
+doi:10.137 1/journal.pone. 0170221.g001
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 6/18
+and reported normal hearing and normal orcorrected-to-normal vision. Weobtained awrit-
+teninformed consent from allparticipants. The study wasconducted according totheprinci-
+ples expressed intheDeclaration ofHelsinki. The study wasapproved bytheEthical Review
+Board inHumanities and Social and Behavioural Sciences attheUniversity ofHelsinki.
+Apparatus, stimuli and procedure. Each participant satinadimly litroom with hisor
+herhead 60cminfront ofa19-in. CRT monitor (screen refresh rate: 85Hz;screen resolution:
+1280 x1024). Ahead-mounted microphone wasadjusted close totheparticipant's mouth. The
+target stimuli (Fig 1A) consisted offour different stillimages ofahand. The hand images were
+always pointing from right toleft,and they were presented incolour. Two images presented a
+hand inaprecision grip position and twopresented ahand inapower grip position. Inaddi-
+tion, both ofthese grip types were presented intwodifferent perspectives: front-perspective
+and above-perspective. Hence, thefollowing images were used asstimuli: precision grip/above
+(horizontally 12.4Ê xvertically 7.2Ê), precision grip/front (12.4Ê x7.2Ê), power grip/above
+(10.9Ê x6.2Ê) and power grip/front (10.9Ê x6.2Ê). The stimuli were presented centrally onthe
+monitor onawhite background.
+The experiment began with practice trials. Each participant wasgiven asmuch practice as
+ittook toperform thetask fluently. The trial started with apresentation ofacentral fixation
+cross (1Êx1Ê),which wasdisplayed for1000 ms.Ablank screen wasdisplayed for1000 ms
+after theoffset ofthecross. Then thetarget waspresented for1000 ms.Target stimuli were pre-
+sented inrandomized order. Finally, ablank screen wasdisplayed for1000 msafter theoffset
+ofthetarget. The illustration ofthisdesign ispresented inFig1B.
+The experiment wasdivided into twoblocks. The participants were allowed tohave ashort
+break between theblocks andwithin each block. Inthevowel block, theparticipants were asked
+torespond bypronouncing either thevowel [i]or[α],andinthesyllable block, they were asked
+torespond bypronouncing either thesyllable [ti]or[kα]. The order ofthese blocks wascounter-
+balanced between theparticipants. Inboth blocks, theparticipants were required torespond as
+fastandaccurately aspossible according totheperspective ofthehand. Half oftheparticipants
+responded inthevowel block bypronouncing [i]totheabove-perspective and[α]tothefront-
+perspective, andinthesyllable block bypronouncing [ti]totheabove-perspective and[kα] to
+thefront-perspective. Other halfresponded inopposite response-to-perspective mapping. In
+total, theexperiment consisted of240trials [30repetitions x2(grip) x2(response) x2(block)].
+The vocal responses were recorded for2000 msstarting from theonset ofthetarget object.
+Atthebeginning oftheexperiment, therecording levels were calibrated individually using the
+voice calibration function ofPresentation1 software (Version 16.1, www.neurobs.com) so
+that therecording levels would match with thenatural intensity oftheparticipant's voice. In
+thecalibration, theparticipants were required topronounce thevowels [i]and [α]oneafter
+another approximately once every second. Stimulus presentation and sound recording were
+done with Presentation1 software.
+Results
+Reaction times: Vocal data wasanalysed using Praat v.5.3.49 (http://www.praat.org). Onsets
+ofvocalization were located individually foreach trial asthefirst observable peak intheacous-
+ticsignal fortheconsonant burst (consonant block) orthevowel (vowel block). Reaction
+times were measured from theonset ofthetarget object totheonset ofthevocalization. Errors
+(i.e., theparticipant uttered thewrong speech unit) and RTs more than twostandard devia-
+tions from each participant's condition means were excluded from thereaction time analysis.
+Ofthetrials, 0.7% were removed aserrors and 4.2% were removed asoutliers. The combined
+removal oferrors and outliers left95.1% oftherawdata ascorrect responses. Inaddition, six
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 7/18
+trials were missing from recordings foranunknown technical reason. The condition means of
+thisremaining data were computed foreach participant and subjected toarepeated-measures
+analysis ofvariance (ANOVA) with thewithin-subjects variables ofGrip (precision orpower)
+and Response ([i]/[ti] or[α]/[kα]), and Block ([i]-[α] or[ti]-[kα]). Post hoccomparisons were
+performed bymeans oft-tests applying aBonferroni correction when appropriate. Apartial-
+eta-squared statistic served asaneffect sizeestimate.
+The participants made only 27errors altogether. Consequently, theerror data wasnotana-
+lysed. The analysis ofreaction times revealed asignificant interaction between Grip and
+Response, F(1,15) =19.39,MSE =17510.13, p=.001, ηp2=.564. This interaction ispresented
+inFig2.The three-way interaction between Grip, Response and Block wasnotsignificant (p=
+.798). Inthevowel block, though thevowel [i]wasproduced, onaverage, faster when thevisual
+stimulus presented theprecision grip (M=609ms) rather than thepower grip (M=628ms),
+thiseffect wasnotstatistically significant (p=.065). Incontrast, thevowel [α]wasproduced
+faster when thevisual stimulus presented thepower grip (M=613ms) rather than thepreci-
+sion grip (M=643ms) (p=.044). Inthesyllable block, thesyllable [ti]wasproduced faster
+when thestimuli were presenting theprecision grip (M=640ms) rather than thepower grip
+(M=666ms) (p=.003). Incontrast, thesyllable [kα] wasproduced faster when thestimuli
+were presenting thepower grip (M=627ms) rather than theprecision grip (M=646ms)
+(p=.003). Finally, when themapping condition (MP1: [i]/[ti]-above vs.[α]/[kα]-front; MP2:
+[i]/[ti]-front vs.[α]/[kα]-above) wasincluded intheanalysis asabetween-subjects factor, the
+three-way interaction between Grip, Response and Mapping (p=.828) orthefour-way inter-
+action between Grip, Response, Block and Mapping (p=.606) were notsignificant.
+Fig2.The mean reaction times (RTs) forExperiment 1asafunction ofthestimulus type (Grip) and the
+pronounce dspeech unit (Respon se)(Block 1:[i]vs[α];Block 2:[ti]vs[kα]). RTs were faster when the
+pronounced speech unitwas congrue ntrather than incongru entwith thestimulus type (e.g., [kα]-power grip). The
+right section ofthefigure presents thedistribu tionofthemean RTdiffere ncebetween Grips (Mean Precision Ð
+Mean Power )forfour response categori es.Each data point shows mean forasingle participa nt.Inthose data points
+thatfallbelow thezero line, mean RTs arefaster with theprecision gripstimulus, andinthose thatriseabove the
+zero line, mean RTs arefaster with thepower gripstimulus. The vertical lineonthezero axis separate soneblock
+from another .*<.05,**=p<.01,***=p<.001.
+doi:10.137 1/journal.pone. 0170221.g002
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 8/18
+Voice characteristics: Fortheintensity value, thepeak intensity ofthevoiced vowel section
+(the section between theonset and offset ofthevowel vocalization) wasselected. Thef0and
+formants F1and F2were allcalculated asamedian value from themiddle third ofthevowel
+section ofthevocalization area. Infewoccasions, theformant value that wasprovided asan
+output ofthePraat analysis clearly exceeded variations that canbenormally observed within
+voice characteristics ofthegiven vowels. Forexample, thePraat might have infewcases mixed
+F2values with F3values. These values (0.3%) were removed from theanalysis. Then thevalues
+more than twostandard deviations from each participant's condition means ofeach vocal
+response condition forintensity (0.2%),f0(0.3%), F1(0.5%) and F2(0.2%) were excluded
+from thevoice characteristic analysis.
+The analysis ofintensity didnotreveal anysignificant main effects orinteractions. Further-
+more, theanalysis didnotreveal anymain effects orinteractions related tof0,F1orF2that
+would have been relevant toourhypothesis. However, ascould beexpected, these spectral
+components were modulated asafunction ofapronounced vowel. That is,theanalysis off0,
+F1and F2revealed asignificant main effect ofResponse. F0waslower forResponses [α]/[kα]
+(M=180Hz) than for[i]/[ti] (M=200Hz) (p<.001). Similarly, F2waslower forResponses
+[α]/[kα] (M=1115 Hz) than for[i]/[ti] (M=2633 Hz) (p<.001). Incontrast, F1waslower
+forResponses [i]/[ti] (M=333Hz) than for[α]/[kα] (M=591Hz) (p<.001).
+Discussion
+The results ofExperiment 1showed that [ti]vocalizations were performed relatively rapidly
+iftheviewed hand wasshaped totheprecision grip whereas [α]and [kα] vocalizations were
+performed relatively rapidly iftheviewed hand wasshaped tothepower grip. Inaddition, [i]
+vocalizations showed acongruent pattern with theprecision grip albeit thiseffect wasnotsta-
+tistically significant. These findings supports ourhypothesis according towhich anoverlap-
+ping visuomotor network operates forperceiving and planning articulatory gestures and grasp
+actions, and that there aresystematic interactions between theprecision and power grip repre-
+sentations and specific articulatory gestures within thisnetwork. Forexample, [α]articulations
+arenotonly associated with power grip performance [27] butalso observing theimage ofthe
+power grip cansimilarly facilitate [α]articulations.
+Experiment 2
+The results ofExperiment 1leave open couple ofquestions: Firstly, they donotconclusively
+show whether viewing theprecision orpower grip isassociated with facilitated pronunciation
+ofconsonants [t]and [k],respectively. That is,because theeffect ismostly linked topronounc-
+ingthevowels alone, itremains unclear whether theconsonant content contributed tothe
+effect inthe[ti]-[kα] block. Asaconsequence, Experiment 2investigates whether theeffect
+canbeassociated with pronouncing theconsonants [t]and [k]byasking theparticipants to
+pronounce thesyllables [te]or[ke] inthetask used inExperiment 1.The consonants were
+coupled with thevowel [e]because itisdifficult topronounce them alone. The vowel [e]was
+selected because itisunrounded and relatively neutral inFinnish language interms oftongue
+position.
+Secondly, given that [α]isanopen-back vowel, italso remains unresolved whether theeffect
+reflects articulatory processes related tovertical orhorizontal dimension ofthegesture. Conse-
+quently, inaddition tothe[te]-[ke] block, Experiment 2also included theblocks [i]-[o] and[i]-
+[u]inorder toinvestigate thismatter. Ifthepower grip islinked tofacilitated [o]responses
+instead of[u]responses, itwould suggest that theeffect reflects articulatory processes related to
+vertical dimension ofthegesture because [o]and [u]areboth back vowels but[o]ismid-open
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 9/18
+while [u]isclosed. Incontrast, ifthepower grip islinked tofacilitated [o]and[u]responses, it
+would suggest that theopenness ofthevocalization does notcontribute totheeffect butitis
+exclusively based onarticulatory processes related tothehorizontal dimension.
+Methods
+Participants. Eighteen naïve volunteers participated inExperiment 2(20±30 years ofage;
+mean age=24.8 years; 2males; 1left-handed). Allparticipants were native speakers ofFinnish
+and hadanormal orcorrected- to-normal vision. Weobtained awritten informed consent
+from allparticipants. The study wasconducted according totheprinciples expressed inthe
+Declaration ofHelsinki. The study wasapproved bytheEthical Review Board inHumanities
+and Social and Behavioural Sciences attheUniversity ofHelsinki.
+Apparatus, stimuli and procedure. The apparatus, environmental conditions, calibra-
+tion, stimuli, procedure and task were thesame asthose inExperiment 1.However, incontrast
+toExperiment 1,thisexperiment consisted ofthree blocks inwhich theparticipants were
+required toprovide different vocal responses. Depending ontheblock, theparticipants hadto
+pronounce theconsonants [te]or[ke], thevowels [i]or[o],orthevowels [i]or[u].The order
+oftheblocks wascounterbalanced. Hence, intotal, theexperiment consisted of360trials [30
+repetitions x2(grip) x2(response) x3(block)].
+Results
+Reaction times: Reaction times and errors were processed similarly asinExperiment 1.Ofthe
+trials, 1.4% were removed aserrors and 4.7% were removed asoutliers. The combined removal
+oferrors and outliers left94.9% oftherawdata ascorrect responses. The condition means of
+thisremaining data were computed foreach participant and subjected toarepeated-measures
+analysis ofvariance (ANOVA) with thewithin-subjects variables ofGrip (precision orpower)
+and Response ([te]/[i]/[i] oror[ke]/[o]/[u]), and Block ([te]-[ke], [i]-[o] or[i]-[u]). Post hoc
+comparisons were performed bymeans oft-tests applying aBonferroni correction when
+appropriate. Apartial-eta-squared statistic served asaneffect sizeestimate.
+The participants made only 93errors altogether. Due tothelowerror rate, theerror data was
+notanalysed. The analysis ofreaction times revealed asignificant interaction between Grip and
+Response, F(1,17) =21.63,MSE =20995.08, p<.001, ηp2=.560. The three-way interaction
+between Grip, Response andBlock wasmarginally significant, F(2,34) =3.21,MSE =3235.89,
+p=.053, ηp2=.159. This interaction ispresented inFig3.Inthe[te]-[ke] block, thegrip type
+didnotinfluence vocal responses ([te]: p=.228; [ke]: p=.921). However, inthe[i]-[o] block,
+thevowel [i]wasproduced faster when thestimuli were presenting theprecision grip (M=650
+ms) rather than thepower grip (M=684ms) (p=.009). Incontrast, thevowel [o]wasproduced
+faster when thestimuli were presenting thepower grip (M=654ms) rather than theprecision
+grip (M=680ms) (p=.004). Similarly, inthe[i]-[u] block, thevowel [i]wasproduced faster
+when thestimuli were presenting theprecision grip (M=627ms) rather than thepower grip
+(M=667ms) (p<.001). However, thepronunciation speed related tothevowel [u]wasnot
+significantly influenced bythegrip type inthat block (p=.377). Finally, when themapping
+condition (MP1: [te]/[i]/[i]-above vs.[ke]/[o]/[u]-front; MP2: [te]/[i]/[i]-front vs.[ke]/[o]/[u]-
+above) wasincluded intheanalysis asabetween-subjects factor, thethree-way interaction
+between Grip, Response andMapping (p=.202) orthefour-way interaction between Grip,
+Response, Block andMapping (p=.303) wasnotsignificant.
+Finally, inorder toexplore whether thecongruency effect changes over time between the
+early and lateresponses within asingle experimental block, wecarried outaseparate repeated-
+measures ANOVA byincluding afactor ofTrial position totheanalysis: The first third (early),
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 10/18
+thesecond third (middle), and thefinal third (late). Because cutting thedata setinto three
+parts decreased thestatistical power ofanalysis incatching theinteraction effect between Grip
+and Response inseparate levels ofTrial position variable, thevariables ofGrip and Response
+were replaced byanew factor ofGrip-Response congruency. Inthisway, weincreased the
+number ofdata points that reflected thecongruency between Gip and Response, themost
+important variable ofthisanalysis. The congruent conditions were those where thepresented
+grip wastheprecision and thevocal response was[i]and where thepresented grip wasthe
+power and thevocal response was[o].Incontrast, theincongruent data points included those
+cases where thepresented grip wastheprecision and thevocal response was[o]and where the
+presented grip wasthepower and thevocal response was[i].Asaresult, theanalysis included
+thevariables ofTrial position (early, middle orlate) and Grip-Response congruency (congru-
+entorincongruent). This analysis wascarried outonly forthedata oftheblock 2([i]-[o])
+because inthat block theeffect wassignificant forboth vocal responses.
+The analysis showed that reaction times didnotdiffer between theearly, middle and late
+responses, F(2,34) =0.17, MSE =1924.66, p=.841, ηp2=.010. Asexpected, themain effect of
+Grip-Response congruency wassignificant, F(1,17) =19.20, MSE =19655.94, p<.001, ηp2=
+.530. The vowels were pronounced faster incongruent (M=661ms) rather than inincongru-
+entconditions (M=688ms). Importantly, theinteraction between Trial position and Grip-
+Response congruency wasnotsignificant [F(2,34) =0.27, MSE =258.95, p<.765, ηp2=.016]
+showing that thecongruency effect didnotchange over time between theearly, middle and
+lateresponses. That is,thecongruency effect between theperceived grip type and thevocal
+response wasobserved with theearly (congruent: M=655ms;incongruent: M=679ms;p=
+.038), middle (congruent: M=659ms;incongruent: M=692ms;p=.008) and late(congru-
+ent:M=670ms;incongruent: M=694ms;p=.025) responses.
+Voice characteristics: Voice characteristics were analysed inthesame way asinExperiment 1.
+Firstly, thevalues (0.2%) that clearly exceeded variations that canbenormally observed within
+Fig3.The mean reaction times (RTs) forExperimen t2asafunctio nofthestimulus type and thepronounce d
+speech unit (Block 1:[te]vs[ke]; Block 2:[i]vs[o];Block 3:[i]vs[u]). RTs were faster when thepronounced
+speech unitwas congruent rather than incongruent with thestimulus type (e.g., [i]-precision grip). The right section of
+thefigure present sthedistributio nofthemean RTdifference between Grips (Mean Precision ÐMean Power )forsix
+response categories. Each data point shows mean forasingle participa nt.Inthose data points thatfallbelow thezero
+line, mean RTs arefaster with theprecision gripstimulus, andinthose thatriseabove thezero line, mean RTs are
+faster with thepower gripstimulus .The vertical lineonthezero axis separates oneblock from another. *<.05,
+**=p<.01,***=p<.001.
+doi:10.137 1/journal.pone. 0170221.g003
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 11/18
+voice characteristics ofthegiven vowels were removed from theanalysis. Then thevalues more
+than twostandard deviations from each participant's condition means ofvocal response condi-
+tion forintensity (0.1%),f0(0.6%), F1(0.3%) andF2(0.3%) were excluded from thevoice charac-
+teristic analysis.
+The analysis ofintensity didnotreveal anysignificant main effects orinteractions. Further-
+more, theanalysis didnotreveal anymain effects orinteractions related tof0,F1orF2that
+would have been relevant toourhypothesis. However, ascould beexpected, these spectral com-
+ponents were modulated asafunction ofapronounced speech unit. That is,theanalysis off0,
+F1andF2revealed asignificant interaction between Response andBlock. Inthe[i]-[o] block,f0
+wassignificantly lower for[o](M=194Hz) than for[i](M=208Hz) (p=.001). Similar differ-
+ence wasnotobserved inthe[te]-[ke] (p=.176) or[i]-[u] (p=.225) block. Regarding F1,inthe
+[te]-[ke] block, F1waslower for[ke] (M=535Hz) than for[te](M=552Hz) (p<.001). Inthe
+[i]-[o] block, itwaslower for[i](M=336Hz) than for[o](M=481Hz) (p<.001). Similarly,
+inthe[i]-[u] block, itwaslower for[i](M=342Hz) than for[u](M=360Hz) (p=.012).
+Regarding F2,inthe[i]-[o] block, F2waslower for[o](M=888Hz) than for[ti](M=2749
+Hz) (p<.001). Similarly, inthe[i]-[u] block, itwaslower for[u](M=665Hz) than for[i]
+(M=2735 Hz) (p<.001). There wasnotobserved anysignificant difference inthe[te]-[ke]
+block (p=.509) inF2values.
+Discussion
+The results ofExperiment 2expand thefindings ofExperiment 1.Firstly, Experiment 2suggest
+that thearticulation-grip congruency effect cannot betriggered bytheconsonants [t]or[k]
+alone. Secondly, Experiment 2shows that theopenness dimension ofarticulation contributes
+tothearticulation-grip congruency effect. That isbecause, thepower grip wasassociated with
+facilitated [o]vocalizations inthe[i]-[o] block, while itwasnotassociated with facilitated [u]
+vocalizations inthe[i]-[u] block even though itisalso aback vowel asisthevowel [o]butthe
+difference isthat [u]isaclosed vowel.
+General Discussion
+Ithasbeen previously found that when participants pronounce asyllable andsimultaneously
+perform either aprecision orpower grip response, themanual responses aremade faster when
+there isacongruency between thesyllable andthegrip response (e.g., [ti]-precision grip) [29].
+The current study shows that thisarticulation-grip congruency effect canbealso observed in
+reaction times ofvocal responses when theparticipants arepresented with ahand that isshaped
+totheprecision orpower grip. These findings support theaccount that theoverlapping visuo-
+motor network operates forperceiving andplanning articulatory gestures andgrasp actions,
+andthere aresystematic interactions between theprecision andpower grip representations and
+specific articulatory gestures within thisnetwork. That is,theinteraction between certain articu-
+latory andmanual grasp processes manifest itself notonly inbehavioural level when articulation
+andgrasping hastobeperformed simultaneously, butalso viewing animage ofahand grip sim-
+ilarly primes articulatory processes that arecongruent with theperceived grip type.
+Inmore detail, theresults ofExperiment 1demonstrated that theperceived grip type has
+consistent impact onvocal responses. Reaction times ofthose vocal responses that have previ-
+ously been shown tobeassociated with precision grip performance (i.e., articulation ofthe
+syllable [ti]) were faster when theperceived stimulus wasahand shaped totheprecision grip.
+Similar pattern wasobserved between theprecision grip and thevowel [i],albeit thiseffect
+wasnotstatistically significant. Incontrast, reaction times ofthose vocal responses that have
+previously been shown tobeassociated with power grip performance (i.e., articulation ofthe
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 12/18
+syllable [kα] orthevowel [α]) were faster when theperceived stimulus wasahand shaped to
+thepower grip.
+The results ofExperiment 2showed that theeffect oftheperceived grip type onvocalization
+isnotobserved with thesyllables [te]and [ke]. That is,when only theconsonant content ofthe
+articulation changes between alternative vocal responses, inabsence ofchanges inthevowel
+content, theeffect wasremoved. However, given that inExperiment 1thecongruency effect
+with thevowel [i]wasabsent whereas with thesyllable [ti]theeffect wasclear, itmight bespec-
+ulated that theconsonant [t]nevertheless contributed totheeffect; Atleast when itwaspro-
+nounced intheconsonant-vowel (CV) context inwhich thevowel production, similarly tothe
+consonant [t],required pushing thetongue into ahigh-anterior position. Infact, theframe/
+content theory ofevolution ofspeech production [49] assumes that CVsyllables form thecen-
+tralunits ofspeech that evolved from lip-and tongue-smack types ofvocalizations. Inthisthe-
+ory, theconsonant content ofthevocalization reflects, orevolved from, theclosing phase of
+thelip-and/or tongue-smack, while thevowel content isassociated with theopening phase of
+these orofacial gestures. According tothetheory, thefactthat thefront vowels arepreferen-
+tially associated with coronal consonants while theback vowels arepreferentially associated
+with dorsal consonants [50] isareflection ofthese above-mentioned milestones ofspeech evo-
+lution. Consequently, inthecontext oftheframe/content theory, itcould beassumed that the
+motor representations oftheprecision and power grip optimally interact with thearticulatory
+representations ofCVsyllables. This concerns particularly those syllables where thecoronal
+consonant [t]isassociated with thefront vowel [i](i.e., [ti]) orwhere thedorsal consonant [k]
+isassociated with theback vowel [α](i.e., [kα]). According tothisview, theinteraction might
+berelated toarticulatory representations ofindividual consonants orvowels only subordi-
+nately. This might explain why theeffect wasobserved with thesyllable [ti](Experiment 1)
+while itwasmissing with thevowel [i](Experiment 1)and with thesyllable [te](Experiment
+2).Nevertheless, theresults ofExperiment 2([i]-[o] block &[i]-[u] block) also showed that the
+effect canbeobserved with thevowel [i]even when itisnotpronounced intheCVcontext.
+This contradicts with theidea that theeffect operates ideally with articulatory representations
+ofCVsyllables. Consequently, theidea that thiseffect works optimally with CVsyllables that
+arebuild from acoronal consonant and afront vowel (oralternatively from adorsal consonant
+and aback vowel) warrants forfurther investigation.
+Itappears that twocriteria have tobemet sothat thevocalization canbefacilitated bythe
+perceived precision grip. Firstly, thearticulation hastobeperformed with anarrow front cav-
+ityinfront ofthetongue constriction (i.e., thetongue blade hastobepushed into ahigh-ante-
+rior position) asisthecase with front vowels. Secondly, inthearticulation, thejawhastobe
+kept relatively closed asisthecase with close vowels. The vowel [i]meets both ofthese criteria
+and consequently shows theeffect with theprecision grip. Furthermore, theresults suggest
+that twocriteria have tobealso met sothat thevocalization canbefacilitated bytheperceived
+power grip. Firstly, thearticulation hastobeperformed with alarge front cavity sothat the
+tongue isconsiderably retracted asisthecase with back vowels. Secondly, thejawhastobe
+lowered asisthecase with open vowels. The vowel [α]clearly meets both ofthese criteria and
+consequently shows theeffect with thepower grip. Ithastobementioned that inFinnish, the
+jawand tongue arenotjustslightly lower in[o]than in[u],butthetongue isalso slightly more
+retracted in[o]than in[u][51]. Therefore, [o]marginally meets theopenness criterion and
+clearly meets thebackness criterion forbeing associated with thepower grip. Consequently, it
+shows theeffect with thepower grip. However, thevowel [u]does notmeet thefrontness crite-
+rion sothat itcould beassociated with theprecision grip, butitneither meets theopenness cri-
+terion sothat itcould beassociated with thepower grip. Consequently, itisnotassociated
+with either ofthegrip types.
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 13/18
+The present study didnotreveal anygrip-related modulations ofvoice spectra components.
+Regarding theopening ofvocal organs reflected byF1values, forexample, thesyllable [α]
+appeared tobearticulated inthesame manner regardless ofwhether theperceived hand was
+shaped totheprecision orpower grip. Incontrast, Gentilucci etal.[43,44] found that thepower
+grasp stimuli were also linked toincreased F1values that supposedly reflected increased opening
+ofthevocal tract asafunction ofthegrasp type. This discrepancy might becaused bymethodo-
+logical differences. The behavioural effects observed inthecurrent study arelikely toreflect rela-
+tively coarse stimulus triggered biases inselection ofthevocal response. Forexample, observed
+power grip stimulus might activate both thestored prototypical representation ofthepower grip
+andthecorresponding articulatory gesture (e.g., [o])which consequently results indecreased
+reaction times of[o]responses incomparison to[i]responses. Incontrast, theeffects observed
+byGentilucci andhiscolleagues [43,44] aremore likely toreflect stimulus-triggered modulations
+ofactual vocal performance astheir participants were notrequired toselect between vocal
+response alternatives; they were required topronounce thesame syllable ineach trial.
+Inouroriginal study, theprecision and power grip responses were facilitated bysimulta-
+neously pronouncing theconsonant [t]or[k],respectively [29]. Inaddition, ourrecent obser-
+vations [31] have shown that thearticulation-grip congruency effect does notonly manifest
+itself inmanual reaction times, butvocal reaction times canalso besystematically modulated as
+afunction ofperformed grip types. That is,theconsonant [t]isvocalized relatively fastwhen it
+isexecuted together with precision grip while [k]isvocalized relatively fastwhen itisexecuted
+together with power grip. However, thepresent study didnotreplicate thisarticulation-grip
+congruency effect with theconsonants [t]and[k].The present data donotprovide aconclusive
+explanation ofthisdiscrepancy. However, itisnoteworthy that thepresently observed visually
+triggered congruency effect operates mostly within thevertical dimension ofvowel articulation,
+related todifferential shaping ofanoral cavity involving jawopening, which inturn provides
+clear visual cues about thearticulated vowel. This characteristic might make processes related to
+production ofthese kinds ofvowels relatively sensitive tospecific visual cues such asvertical
+mouth movements ofother individuals ordifferent grasp types. People have learned toassociate
+these kinds ofvowels with specific visual cues. Incontrast, thepreviously observed effect related
+to[t]and[k]operates within thehorizontal dimension ofconsonant articulation. Thus, asthese
+consonants aremostly produced byshaping thetongue inside themouth, access tovisual fea-
+tures related tothese different consonants ismostly removed. This might bethereason why
+processes related toproduction ofthese kinds ofconsonants arenotsimilarly sensitive tospe-
+cific visual cues. People have notlearned toassociate them with anyvisual cues. Itispossible
+that influence ofgrasp-related information onproduction oftheconsonants [t]and[k]might
+require that thegrasp isactually performed byaparticipant him/herself by,forexample, squeez-
+inganobject with theprecision orpower grip.
+Theoretical considerations related totheinteraction between thegrip
+types andtheproduction ofdifferent vowels
+Similarly totheoriginal study [29], thepresent study also explored theinteraction between
+processes that plan certain articulatory gestures and theterminal phase oftheprecision and
+power grasp actions. However, itisnoteworthy that even though intheterminal phase ofthe
+precision and power grasp thehand isclosed, wehave nevertheless proposed that theeffect,
+regarding tothevowel production, mostly reflects analogy between thespecific grip type and
+openness/closeness dimension ofthevowel production. That is,theprecision grip isassociated
+with theclosed vowel and thepower grip isassociated with theopen vowel. Hence, onemight
+rightly question theproposed analogy between these grip types and thearticulatory gestures
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 14/18
+required forproducing these vowels because theterminal phase ofthepower grip isequally
+close astheterminal phase oftheprecision grip.
+The effect hastobeplaced within awider context ofsensory-motor planning processes so
+that ourview concerning theeffect canbecomprehended. Regarding manual grasping, our
+view isrelated tosome extent tothemirror neuron model ofgrasp development [52]. Accord-
+ingtothismodel, infants first learn tousegrasp affordance information oftheobject (e.g.,
+size) toprogram grasping. Atthisstage, children learn toassociate small objects with thepreci-
+sion grip and with therelatively narrow finger opening whereas large objects areassociated
+with thepower grip and with therelatively wide finger opening. Gradually they also learn to
+relate thisgrasp affordance information ofobjects tocorresponding visual hand information
+byobserving their own hand while grasping objects. Later, thisability isextended tocover mir-
+roring ofgrasp actions ofother individuals.
+The critical parts ofthisgrasp development model [52] areinlinewith behavioural evi-
+dence. Arelatively large object automatically facilitates selection ofthepower grip response
+when itisperceived [53], and increases finger opening when itisreached tograsp [54]. The
+opposite occurs inrelation torelatively small objects: they areassociated with facilitated selec-
+tion oftheprecision grip response and relatively narrow finger opening [53,54]. Moreover,
+corresponding effects canbeobserved even with semantic sizeinformation. Forexample, the
+magnitude ofanumber hasbeen shown toinfluence grip selection processes aswell asfinger
+opening; small numbers areassociated with theprecision grip and narrow finger opening
+whereas large number areassociated with thepower grip and wide finger opening [55±57].
+Taken together, thegrasp development model [52] aswell asrelated behavioural evidence
+[53±57] assumes that grasp planning isprogrammed within theassociative sensory-motor net-
+work that integrates object sizeinformation with therelevant grasp parameters including the
+grip type and thelevel offinger opening. According tothisview, itcould bepredicted that, for
+example, solely seeing alarge object ornumber aswell asthetransport (i.e., awide finger
+opening) ortheterminal phase (i.e., thepower grip) ofthepower grasp prehension allactivate
+overlapping sensory-motor network related toplanning processes ofthepower grasp. The
+objective ofthepresent paper istoplace also thearticulatory processes within thisframework.
+Wepropose that mechanisms that areresponsible forplanning certain articulatory gestures
+also operate within thisnetwork leading tofacilitated selection ofarticulatory gesture forpro-
+ducing anopen vowel when thepower grip isviewed and aclose vowel when theprecision
+grip isviewed. This account also predicts that similar modulation ofarticulatory processes
+should beobserved ifparticipants arepresented with asmall vs.large sized object oranumber
+with asmall vs.large magnitude. Forexample, seeing alarge number, incomparison toasmall
+number, should facilitate selection ofanopen vowel, incomparison toaclose vowel. These
+predictions should beinvestigated infuture inorder tovalidate ourhypothesis.
+Conclusion
+The present study shows that notonly aremanual grasp responses influenced byobserved
+grasp actions [40] butsimilar SRC effects canalso beobserved inrelation tovocal responses.
+Reaction times ofthose vocal responses that areassociated with precision grip execution (artic-
+ulation ofthevowel [i])arerelatively short when participants seeahand shaped tothepreci-
+sion grip. Incontrast, reaction times ofthose responses that areassociated with thepower grip
+execution (e.g., articulation ofthevowel [α]) arerelatively short iftheseen stimulus isahand
+shaped tothepower grip. The effect appears tobemostly linked toprocesses responsible for
+programming vertical mouth movements related tovowel production. Inaddition toshowing
+evidence that there isintimate and systematic interaction between certain articulatory gestures
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 15/18
+and grip types, ourresults also suggest that theoverlapping visuomotor network operates for
+planning articulatory gestures and grasp actions aswell asperceiving grasp actions.
+Supporting Information
+S1Table. Datasets forExperiment 1used forstatistical analyses.
+(XLSX)
+S2Table. Datasets forExperiment 2used forstatistical analyses.
+(XLSX)
+Acknowledgmen ts
+The research leading tothese results hasreceived funding from theAcademy ofFinland under
+grant agreement numbers 1265610. Wealso would liketothank tworeviewers fortheir
+reviewer comments onthemanuscript.
+Author Contributions
+Conceptualization: LVARMT KTNKMV.
+Data curation: LVARMT KTNKMV.
+Formal analysis: LVARMT KTNKMV.
+Funding acquisition: LVKTMV.
+Investigation: LVARMT KTNKMV.
+Methodology: LVARMT KTNKMV.
+Project administration: LVARMT KTNKMV.
+Resources: LVARMT KTNKMV.
+Software: LVARMT.
+Supervision: LVARMT KTNKMV.
+Validation: LVARMT KTNKMV.
+Visualization: LVARMT KTNKMV.
+Writing ±original draft: LVARMT KTNKMV.
+Writing ±review &editing: LVARMT KTNKMV.
+References
+1. Penfield W,Boldrey E.Somatic motor andsensory represent ation inthecerebral cortex ofman asstud-
+iedbyelectrical stimulation. Brain. 1937; 60:389± 443.
+2. Binkofski P,Buccino G.Motor functions oftheBroca's region.Bra inLang. 2004; 89:362±369 doi:10.
+1016/S0093- 934X(03) 00358-4 PMID: 150689 19
+3. Iverson JM,Thelen E.Hand, mouth, andbrain: The dynamic emerge nceofspeech andgesture. JCon-
+scious Stud. 1999; 6:19±40.
+4. Salmelin R,Sams M.Motor cortex involvement during verbal versus non-verbal lipandtongue move-
+ments. Hum Brain Mapp. 2002; 16:81±91 PMID: 11954058
+5. Tokimura H,Tokimura Y,Oliviero A,Asakura T,Rothwe llJC.Speech-indu cedchanges incorticos pinal
+excitability. Ann Neurol. 1996; 40:628± 634doi:10.1002/an a.410400413 PMID: 887158 3
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 16/18
+6. Meister IG,Boroojerd iB,Foltys H,Sparing R,Huber W,Topper RMotor cortex hand area andspeech:
+implication sforthedevelop ment oflanguage. Neuropsyc hologia. 2003; 41:401± 406PMID: 12559157
+7. Floel A,Ellger T,Breitens teinC,Knecht S.Language percepti onactivates thehand motor cortex: impli-
+cations formotor theories ofspeech perception, EurJNeurosci. 2003; 18;704± 708. PMID: 12911767
+8. Rizzolatt iG,Cama rdaR,Fogassi L,Gentiluc ciM,Luppin oG,Matelli M.Functiona lorganiz ation ofinfe-
+riorarea 6inthemacaque monkey. II.Area F5andthecontrol ofdistal movements .Exp Brain Res.
+1988; 71:491± 507. PMID: 3416965
+9. Fogassi L,Ferrari PF,Gesierich B,Rozzi S,Chersi F,Rizzolatt iG.Parietal lobe: from action tounder-
+standing. Science. 2005; 308:662±667. doi:10.1126/s cience.110 6138 PMID: 15860620
+10. Fazio P,Cantagallo A,Craighero L,D'Ausilio A,Roy AC,Pozzo T,etal.Encoding ofhuman action in
+Broca's area. Brain. 2009; 132:1080±198 8.
+11. Stout D,Chaminade T.Stone tools, langua geandthebrain inhuman evolution .Philos Trans RSoc
+Lond B.2012; 367:75± 87.
+12. Greenfield PM. Langua ge,tools, andbrain: theontogeny andphylogeny ofhierarchicall yorganiz ed
+sequentia lbehavior. Behav Brain Sci.1991; 14:531±551.
+13. Graziano MSA, Aflalo TN.Mapping behavio ralrepertoire onto thecortex. Neuron. 2007; 56:239± 251.
+doi:10.1016 /j.neuron.200 7.09.013 PMID: 17964243
+14. Desmurget M,Richard N,Harquel S,Baraduc P,Szathma riA,Mottolese C,etal.Neural representa-
+tions ofethologically relevan thand/mou thsynergies inthehuman precentral gyrus. PNAS. 2014;
+111:5718±5 722. doi:10.1073/p nas.132190911 1PMID: 24706796
+15. Paget R.Human speech. New York: Harcourt Brace; 1930.
+16. Hewes GW. Primate commu nication andthegestural origins oflanguage. Curr Anthropol. 1973; 14:5±
+24.
+17. Darwin C.The expression oftheemotions inman andanimals, London: John Murray; 1872.
+18. Forreste rG,Rodrigu ezA.Slipofthetongue: Implications forevolution andlanguage develop ment.
+Cognition .2015; 141:103 ±111. doi:10.1016/ j.cognition.20 15.04.012 PMID: 259668 41
+19. Gentilucc iM,Benuzzi F,Gangitano M,Grimaldi S.Grasping with hand andmouth: akinematic study on
+healthy subjects. JNeuroph ysiol. 2001; 86:1885±1 699.
+20. Gentilucc iM,Campione GC. DoPostures ofDistal Effectors Affect theControl ofActions ofOther Distal
+Effectors? Evidence foraSystem ofInteractio nsbetween Hand andMouth. PLoS One. 2011; 6,5:
+e19793. doi:10.1371 /journal.pon e.00197 93PMID: 21625428
+21. Rizzolatt iG,Arbib MA. Language within ourgrasp. Trends inNeurosc ience 1998; 21:188± 194.
+22. Arbib MA. From monkey-like action recognition tohuman language: Anevolution aryframework forneu-
+rolinguistic s.Behav Brain Sci.2005; 28:105±124. PMID: 16201457
+23. Gentilucc iM,Corballi sMC. From manual gesture tospeech: Agradual transition. Neurosc iBiobeha v
+Rev. 2006; 30:949± 960. doi:10.1016 /j.neubiorev.20 06.02.00 4PMID: 166209 83
+24. Waters GS, Fouts RS.Sympatheti cmouth movem ents accomp anying finemotor movements inchim-
+panzees (Pan troglodytes )with implication stoward theevolution oflanguage. Neurol Res. 2002;
+24:174±180 .doi:10.1179/0161 64102101199 585PMID: 118779 02
+25. Higginbo tham DR, Isaak MI,Domingu eJM.The exaptation ofmanual dexterity forarticula tespeech: an
+electromyog ram investigatio n.Exp Brain Res. 2008; 186:603 ±609. doi:10.1007 /s00221-007- 1265-9
+PMID: 182243 08
+26. Napier JR.The prehensile movem ents ofthehuman hand. JBone Joint Surg. 1956; 38B:90 2±913.
+27. Halverson HM. Anexperime ntalstudy ofprehens ionininfants bymeans ofsystematic cinema records.
+Genetic Psychology Monographs .1931; 10:107± 285.
+28. Ehrsson HH, Fagergren A,Johnsson T,Westling G,Johanss onRS,Forssberg H.Cortical activity in
+precision -versus power-g riptasks: anfMRI study. JNeurophysio l.2000; 83:528± 536. PMID:
+10634893
+29. Vainio L,Schulman M,Tiippan aK,Vainio M.Effect ofsyllable articulation onprecision andpower grip
+performanc e.PLoS One. 2013; 8(1):e5306 1.doi:10.1371/jour nal.pone.0 053061 PMID: 23326381
+30. Vainio L,Tiainen M,Tiippana K,Vainio M.Shared processing ofplanning articulatory gestures and
+grasping. Exp Brain Res. 2014; 232.2359±236 8.doi:10.1007/s 00221-014- 3932-y PMID: 247106 66
+31. Tiainen M,Tiippana K,Vainio M,Komeilipoor N,Vainio L.Interaction inplanning vocaliza tions and
+grasping. QJExp Psychol. 2016; 20:1±13 .
+32. Ramach andran VS,Hubbard EM. Synaesthe siaÐa window intopercepti on,thought andlanguage. J
+Conscious Stud. 2001; 8:3±34.
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 17/18
+33. Gallese V,Fadiga L,Fogassi L,Rizzolatti G.Action recognition inthepremotor cortex. Brain. 1996;
+119:593±60 9.PMID: 8800951
+34. Fadiga L,Fogass iL,Pavesi G,Rizzola ttiG.Motor facilitatio nduring action observatio n:amagnetic
+stimulation study. JNeuroph ysiol. 1995; 73:2608 ±2611. PMID: 7666169
+35. DiPellegrino G,Fadiga L,Fogassi L,Gallese V,Rizzolatt iG.Understan ding motor events: aneuro-
+physiolog icalstudy. Exp Brain Res. 1992; 91:176±180. PMID: 1301372
+36. Rizzolatt iG,Fadiga L,Gallese V,Fogassi L.Premoto rcortex andtherecognition ofmotor actions.
+Cogn Brain Res. 1996; 3:131±141.
+37. Iacoboni M,Woods RP,Brass M,Bekkering H,Mazziott aJC,Rizzolatti G.Cortical mechanism sof
+human imitation. Science. 1999; 286:2526±252 8.PMID: 10617472
+38. Mukamel R,Ekstrom AD,Kaplan J,Iacoboni M,Fried I.Single-ne uron responses inhumans during
+execution andobservatio nofactions. Curr Biol. 2010; 20:750±756. doi:10.1016 /j.cub.2010 .02.045
+PMID: 203813 53
+39. Rizzolatt iG,Fogass iL,Gallese V.Neurophysio logical mechanis msunderlying theundersta nding and
+imitation ofaction. NatRev Neurosc i.2001; 2:661±670. doi:10.1038/35090 060PMID: 11533734
+40. Umiltà M,Kohler E,Galles eV,Fogassi L,Fadiga L,Keysers C,etal.Iknow what youaredoing. A
+neurophys iological study. Neuron. 2001; 31:155± 165. PMID: 11498058
+41. Nelissen K,Luppino G,Vandu ffelW,Rizzola ttiG,Orban GA. Observi ngothers: multiple action repre-
+sentation inthefrontal lobe. Science. 2005; 310:332 ±336 doi:10.1126/ science.1115 593PMID:
+16224029
+42. Vainio L,Tucker M,Ellis R.Precisio nandpower grippriming bygrasp observatio n.Brain Cogn. 2007;
+65:195±207 .doi:10.1016/j.ba ndc.2007.07 .004 PMID: 17766020
+43. Gentilucc iM.Grasp observatio ninfluence sspeech production. EurJNeurosci. 2003; 17:179± 184.
+PMID: 125349 83
+44. Gentilucc iM,Stefanin iS,Roy AC,Santunione P.Action observatio nandspeech production: study on
+children andadults. Neuropsyc hologia. 2004; 42:1554 ±1567. doi:10.1016/ j.neuropsyc hologia.2004 .
+03.002 PMID: 15246292
+45. Simon JR.Reacti onstowards thesource ofstimulation. JExp Psychol. 1969; 81:174± 176PMID:
+5812172
+46. Fant C.Acoustic Theory ofSpeech producti on.Mouton's: The Hague; 1960.
+47. Alku P,Vintturi J,Vilkman E.Evidence ofthesignificance ofsecondar yexcitations ofthevocal tract for
+vocal intensity. Folia Phoniatr Logop. 2001; 53:185±197. PMID: 11385278
+48. Whalen D.H, Levitt A.G. The universalit yofinterinsic F0ofvowels. JPhon. 1995; 23:349±36 6.
+49. MacNeilage PF.The frame/conte nttheory ofevolution ofspeech production. Behav Brain Sci.1998;
+21:499±556 .PMID: 10097020
+50. Oller DK,Steffans ML.Syllables andsegments ininfant vocalization sandyoung child speech. InYavas
+M.(Ed.), First andsecond language phonology (pp. 45±62). San Diego: Singular Publish ingCo.1993.
+51. Sovija ÈrviA.Suomen kielen aÈaÈnnekuvas to.JyvaÈskylaÈ:Gummer us;1963.
+52. Oztop E,Arbib MA. Schema design andimplementa tionofthegrasp-rela tedmirror neuron system. Biol
+Cybern. 2002; 87:116± 140. doi:10.1007/ s00422-002- 0318-1 PMID: 121815 87
+53. Tucker M,Ellis R.The potentiation ofgrasp types during visual object categorizat ion.VisCogn. 2001;
+8:769±800.
+54. Jeannerod M,Arbib MA, Rizzola ttiG,Sakata H.Grasping objects: thecortical ofvisuomoto rtransfor -
+mation Trends Neurosci. 1995; 18:314±320. PMID: 7571012
+55. Moretto G,diPellegrino G.Grasping number s.Exp. Brain Res. 2008; 188:505±515. doi:10.1007/
+s00221-008 -1386-9 PMID: 18427791
+56. Andres M,Davare M,Pesenti M,Olivier E,Seron X.Number magnitud eandgripaperture interaction.
+Neuroreport. 2004; 15:2773±2777 .PMID: 15597052
+57. Andres M,Ostry DJ,Nicol F,Paus T.Time course ofnumber magnitud einterference during graspin g.
+Cortex. 2008; 44:414± 419. doi:10.1016 /j.cortex.200 7.08.007 PMID: 18387573
+Grip Stimuli andArticula tion
+PLOS ONE |DOI:10.137 1/journal.po ne.0170 221 January 19,2017 18/18

@@ -1,0 +1,623 @@
+
+
+
+
+
+
+Rational Bureau ofStandar3s
+Library, E-01Admin. Bldg.
+197V JUL 1
+NBSTECHNICAL NOTE602
+National Bureau ofStandarrls
+Library, E-01Admin. Bldg,
+OCT 61981
+191100
+ICD
+U.S.
+APARTMENT
+OF
+COMMERCE
+National^Bureau
+of
+7J13andards
+'illABroadband
+Noncontacting
+Sliding Short
+
+NATIONAL BUREAU OFSTANDARDS
+TheNational Bureau ofStandards1was established byanactofCongress March 3,
+1901.TheBureau's overall goal istostrengthen andadvance theNation's science and
+technology and facilitate their effective application forpublic benefit. Tothisend, the
+Bureau conducts research andprovides: (1)abasis fortheNation's physical measure-
+ment system, (2)scientific andtechnological services forindustry andgovernment, (3)
+atechnical basis forequity intrade, and (4)technical services topromote public safety.
+TheBureau consists oftheInstitute forBasic Standards, theInstitute forMaterials
+Research, theInstitute forApplied Technology, theCenter forComputer Sciences and
+Technology, andtheOffice forInformation Programs.
+THEINSTITUTE FORBASIC STANDARDS provides thecentral basis within the
+United States ofacomplete andconsistent system ofphysical measurement; coordinates
+thatsystem withmeasurement systems ofother nations; andfurnishes essential services
+leading toaccurate anduniform physical measurements throughout theNation's scien-
+tificcommunity, industry, andcommerce. The Institute consists ofaCenter forRadia-
+tionResearch, anOffice ofMeasurement Services andthefollowing divisions:
+Applied Mathematics —Electricity—Heat—Mechanics-—Optical Physics—Linac
+Radiation2—Nuclear Radiation2—Applied Radiation2—Quantum Electronics3-—
+Electromagnetics3—Time andFrequency3—Laboratory Astrophysics3—Cryo-
+genics3
+.
+THEINSTITUTE FORMATERIALS RESEARCH conducts materials research lead-
+ingtoimproved methods ofmeasurement, standards, anddataontheproperties of
+well-characterized materials needed byindustry, commerce, educational institutions, and
+Government; provides advisory andresearch services toother Government agencies;
+anddevelops, produces, anddistributes standard reference materials. The Institute con-
+sistsoftheOffice ofStandard Reference Materials andthefollowing divisions:
+Analytical Chemistry—Polymers— Metallurgy—Inorganic Materials—Reactor
+Radiation—Physical Chemistry.
+THEINSTITUTE FORAPPLIED TECHNOLOGY provides technical services topro-
+mote theuseofavailable technology andtofacilitate technological innovation inindus-
+tryandGovernment; cooperates with public and private organizations leading tothe
+development oftechnological standards (including mandatory safety standards), codes
+andmethods oftest;andprovides technical advice andservices toGovernment agencies
+upon request. The Institute alsomonitors NBS engineering standards activities and
+provides liaison between NBS and national and international engineering standards
+bodies. The Institute consists ofthefollowing technical divisions and offices:
+Engineering Standards Services—Weights andMeasures—Flammable Fabrics—
+Invention and Innovation—Vehicle Systems Research—Product Evaluation
+Technology—Building Research—Electronic Technology—Technical Analysis—
+Measurement Engineering.
+THECENTER FORCOMPUTER SCIENCES ANDTECHNOLOGY conducts re-
+search andprovides technical services designed toaidGovernment agencies inimprov-
+ingcost effectiveness intheconduct oftheirprograms through theselection, acquisition,
+and effective utilization ofautomatic dataprocessing equipment; andserves astheprin-
+cipal focus within theexecutive branch forthedevelopment ofFederal standards for
+automatic data processing equipment, techniques, andcomputer languages. TheCenter
+consists ofthefollowing offices and divisions:
+Information Processing Standards—Computer Information—Computer Services—Systems Development —Information Processing Technology.
+THEOFFICE FORINFORMATION PROGRAMS promotes optimum dissemination
+and accessibility ofscientific information generated withinNBS andother agencies of
+theFederal Government; promotes thedevelopment oftheNational Standard Reference
+Data System and asystem ofinformation analysis centers dealing with thebroader
+aspects oftheNational Measurement System; provides appropriate services toensure
+thattheNBS staff hasoptimum accessibility tothescientific information oftheworld,
+and directs thepublic information activities oftheBureau. The Office consists ofthe
+following organizational units:
+Office ofStandard Reference Data—Office ofTechnical Information and
+Publications—Library—Office ofPublic Information—Office ofInternational
+Relations.
+1Headquarters andLaboratories atGaithersburg, Maryland, unless otherwise noted; mailing address Washing-
+ton,D.C. 20234.
+-Part oftheCenter forRadiation Research.
+3Located atBoulder, Colorado 80302.
+
+,00
+\VIUNITED STATES DEPARTMENT OFCOMMERCE
+Maurice H.Stans, Secretary
+NATIONAL BUREAU OFSTANDARDS •Lewis M.Branscomb, Director
+NBS TECHNICAL NOTE 602
+ISSUED JUNE 1971
+Nat. Bur.Stand. (U.S.), Tech. Note 602, 18pages (June 1971)
+CODEN: NBTNA
+ABroadband Noncontacting Sliding Short
+Wilbur Larson andRonald D.Hunter
+Electromagnetics Division
+Institute forBasic Standards
+National Bureau ofStandards
+Boulder, Colorado 80302
+"»£AU Of
+NBSTechnical Notes aredesigned tosupplement the
+Bureau's regular publications program. They provide
+ameans formaking available scientific data thatare
+oftransient orlimited interest. Technical Notes may
+belisted orreferred tointheopen literature.
+ForsalebytheSuperintendent ofDocuments, U.S.Government Printing Office, Washington, D.C.20402
+(Order bySDCatalog No.C13.46:602), Price30cents.
+
+
+CONTENTS
+PAGE
+ABSTRACT 1
+1.
+INTRODUCTION 1
+2.NONCONTACTING SLIDING SHORT CIRCUITS 2
+3. THEORETICAL ANDEXPERIMENTAL EVALUATION 3
+4. INSERTION LOSS OFTWO- ANDTHREE-SLUG SECTIONS.... 4
+5. INSERTION LOSS OFATHREE-SECTION DUMBBELL DESIGNED
+FORLOWER FREQUENCIES 6
+6. REFLECTION COEFFICIENT OFABROADBAND SLIDING
+SHORT 6
+7.CONCLUSION 7
+8 .ACKNOWLEDGMENT 8
+9 .REFERENCES 9
+
+
+ABROADBAND NONCONTACTING SLIDING SHORT
+By
+Wilbur Larson andRonald D.Hunter
+ABSTRACT
+Anewsliding short that eases microwave measure-
+ments also yields superior electrical andmechanical
+properties. Easily fabricated byencasing noncontactinj
+cylindrical brass slugs inablock ofpolytetraf luoro-
+ethylene, thedevice slides smoothly andprevents metal-
+to-metal contact with theinside walls ofprecision
+waveguide.
+Design details andresults ofintercomparing other
+short circuits aregiven.
+Keywords: microwave; reflection coefficient; return
+loss; sliding short; shorted termination; waveguide.
+1.INTRODUCTION
+Many microwave measurement systems require asliding
+short circuit toperform specific tuning procedures. An
+improved sliding short developed attheNBSBoulder Labs
+reduces thecalibration uncertainty ofinterlaboratory
+microwave standards.
+Byencasing cylindrical brass slugs inablock of
+polytetraf luoroethy lene (PTFE) ,thesliding- short device
+exhibits superior electrical andmechanical properties.
+Themechanical PTFE carrier permits stable andprecise
+positioning inside thewaveguide, prevents metal -to-metal
+contact with thewaveguide walls, andyields higher attenua-
+tion andflatter frequency response than existing dumbbell-
+type designs.
+
+Aswell asbeing abasic waveguide component, theslidin;
+short isanessential tuning element formaking general
+microwave measurements .Specific applications employ itin
+tunable detector mounts andE-Htuners. Thenoncontacting
+sliding short ispreferable tocontinuous -contact types
+currently employed throughout themicrowave industry [1],
+[2], [3] ,[4].
+Asamodification oftheso-called dumbbell- type
+traveling short, theimproved sliding short-circuit element
+forwaveguide retains thelarge cylindrical slugs butomits
+theaxial connecting metal rodofthedumbbell. Thenew
+design, therefore, does notallow acontinuous coaxial TEM-
+mode propagation along thedumbbell. Itisbelieved that
+suppression oftheTEM-mode propagation accounts forthe
+improved electrical characteristics. Inaddition, this new
+design iseasier tofabricate, anditsdimensions areless
+critical than thedumbbell type.
+2.NONCONTACTING SLIDING SHORT CIRCUITS
+Thesliding short described inthis paper (fig. 1)is
+anoncontacting type having good stability. Moreover, the
+fabrication time ishalf that required forother types (figs.
+2and 3) .Theshort fabricated asillustrated infigure 1
+hasthree distinct features related toitscompactness:
+(1)thelength isreduced about half, (2)theprecision-
+waveguide tuning section canbeshortened, and (3)it
+
+operates incloser proximity tothetuning plane. Note
+that theearlier-type (fig. 2)useexposed brass slugs
+positioned inthewaveguide. This type construction can
+damage precision waveguide walls, particularly large wave
+guides orwhere wall irregularities result inerratic
+scrubbing motions between theshort andthewaveguide.
+Also, metal- to-metal contact with theinner walls caninduce
+large errors during tuning procedures orphase-shift meas-
+urements .
+Thenoncontacting configuration, which encases the
+metal slugs inaPTFE carrier, prevents metal- to-metal
+contact with thewaveguide, eliminates aconductive path
+between thethree slugs, accomodates PTFE spacers between
+slugs, andprovides mechanical stability during axial travel.
+Thelowstatic anddynamic coefficient offriction charac-
+teristic ofPTFE, made itanideal material fortheapplica-
+tion. ThePTFE slugs that separate thebrass slugs also
+maintain aconstant spacing toinsure stability.
+3.THEORETICAL ANDEXPERIMENTAL EVALUATION
+Atheoretical study accompanied byexperimental spacings
+ofdumbbell- type sliding short circuits hasbeen reported
+byR.N.Assaly ofMIT, Lincoln Laboratory [5], inwhich
+hevaries thedimensions S,D,L,anddofathree-section
+sliding-short (fig. 4)with connecting rods. Assaly gave
+optimum values forD,S,L,and dbased onattenuation.
+
+AttheNBS-Boulder Laboratories, two- andthree-section
+brass dumbbells were milled tomeet theoptimum values of
+D,S,L, and dandwere placed inPTFE blocks. Insertion-
+lossmeasurements oftherespective sections, when placed
+inamatched WR112 waveguide system, agreed closely with
+thework atLincoln Laboratory.
+4.INSERTION LOSS OFTWO- ANDTHREE-SLUG SECTIONS
+InthenewNBSdesign, theslugs ofbrass areseparated
+byPTFE slugs instead ofbrass connecting rods. ThePTFE
+slugs were fabricated inavariety ofthicknesses that
+accomodate arange ofspacings between brass slugs (sec. 3,
+fig. 4).
+Tocompare thequality oftwo- andthree -section dumb-
+bells versus two- andthree-section cylindrical slugs, the
+insertion- loss ofeach section wasmeasured inWR112 wave-
+guide. Insertion- loss-versus-frequency plots over the
+WR112 wavguide band (fig. 5)indicate that themeasured
+insertion loss ofatwo-section cylindrical slug ismore
+than that ofadumbbell section, butexhibits slightly more
+frequency sensitivity than thelatter. Note, however, that
+atthecenter frequencies themaximum insertion loss
+approaches thetheoretical value [5]based onoptimum
+separation ofthecylindrical slugs forthedumbbell design.
+
+Increasing thediameter ofthecylindrical slugs
+slightly anddecreasing thespacing between each slug causes
+more than 20-dB increase inthemeasured insertion loss at
+allfrequencies forthethree-section cylindrical slug as
+compared tothethree-section dumbbell (fig. 6). Also note
+that theoptimum dimensions andspacing ofthecylindrical
+slugs arerelatively insensitive tofrequency across the
+entire band ofWR112 waveguide. Thestraight line (fig. 6),
+which corresponds totheaverage values ofinsertion loss,
+isabout 5dBbelow thetheoretical value that corresponds
+tooptimum spacing fordumbbells.
+Thelossy material associated with theassembly
+(figs. 1,2,and 3)wasnotused during theinsertion- loss
+measurements .
+Therandom error ofmeasured values (3o) at35-dB
+nominal insertion loss is0.020 dB ;at50-dB nominal inser-
+tion loss, theerror is0.054 dB .Therandom error is
+based onthecomputed standard deviation using five readings
+ateach frequency.
+Theestimated limits ofsystematic error atthenominal
+values of35-and50-dB insertion loss are0.035 and
+0.100 dB ,respectively.
+
+5.INSERTION LOSS OFATHREE-SECTION DUMBBELL DESIGNED
+FORLOWER FREQUENCIES
+Amodel ofthedumbbell sliding-short design (fig. 3)
+wasfabricated toyield optimum response atthelower fre-
+quencies inWR112 waveguide. Themeasured insertion- loss
+curve (fig. 7)confirms this design. This design model is
+notconsidered broadband because theinsertion- loss varia-
+tionbetween maximum andminimum values isabout 30dB.
+6.REFLECTION COEFFICIENT OFABROADBAND SLIDING SHORT
+Measuring return loss from theplane oftheshort
+circuit isthemost common measurement performed. However,
+thepreceding intercomparisons were adirect comparison
+with theLincoln Laboratory method ofmeasurement which was
+based oninsertion- lossmeasurements ofthedevices. In
+evaluating more fully thecharacteristics oftheNBSsliding
+short, measuring return loss attwofrequencies allowed
+thecharacteristics oftheNBSthree-slug model tobemore
+fully evaluated. These measurements, performed inthe
+microwave reflection- calibration system, employed theNBS
+quarter-wave short-circuit standards ofreflection.
+At7.75 and8.56 GHz, themagnitude ofthereflection
+coefficient (|r|) ofthesliding short was0.9990 and0.9989,
+respectively. This isremarkably close to0.9995 and0.9996
+forthequarter-wave short-circuit standards.
+
+Therandom error ofmeasured values (3a) ofthereflection-
+coefficient magnitude are0.000084 and0.000117. These are
+based onthecomputed standard deviation using twelve readings
+taken during themeasurement at7.75 and8.56 GHz, respectively
+Theestimated limits ofsystematic error ofeach meas-
+urement ofreflection- coeffi cient magnitude (|r|) are
+±(0.0002 +0.0012 |r| ).
+7.CONCLUSION
+This report describes thedesign andmeasurement ofthe
+NBS-f abricated sliding short circuit inWR112 waveguide.
+Encasing slugs inaPTFE carrier provides anexcellent
+means toempirically evaluate this device atdifferent wave-
+guide sizes. Added benefits include reduced construction
+costs andimproved frequency characteristics. Thereflec-
+tion-coefficient magnitude measured about 0.999 ateach
+frequency. Thereflection coefficient ofthebroadband
+sliding short circuit iscloser tounity than earlier types
+ofsliding short circuits.
+
+8.ACKNOWLEDGMENT
+Theauthors extend their appreciation toJ.E.Kluge
+forsuggestions regarding thepaper and G.C.Counas for
+hishelp inmeasurements.
+
+9.REFERENCES
+[1]Anson, W.J.,"Aguide totheuseofthemodified
+reflectometer technique ofVSWR measurement," J.Res.
+NBS 6_5C, No.4.,217-223 (Oct. -Dec. 1961).
+[2]Magid, M. ,"Precision microwave phase shift measurements,"
+IRETrans, onInstr., 1-7
+,No. 3and 4,321-331 (Dec.
+1958).
+[3]Ellerbruch, D.A.,"Evaluation ofmicrowave phase measure-
+ment system," J.Res. NBS, C.Eng .§Instr., 69C,
+No. 1,55-65 (Jan. -March 1965).
+[4]Schafer, G.E.,"Mismatch errors inmicrowave phase shift
+measurements," IRETrans. Microwave Theory andTechniques,
+MTT-8 ,No. 6,617-622 (Nov. 1960).
+[5]Assaly, R.N.,"The study ofmicrowave shorting plungers,"
+315G-0001, MIT, Lincoln Laboratory (Jan. 25,1961).
+
+ss
+JhT3
+OCD& CO
+tortu
+ooeaCD
+•H
+T)bO
+•H3Hi—l
+[/)CO
+nJCO
+COm cd
+ofn
+Xi
+co
+£r—1
+CDnj
+•Hu
+>•r-f
+M
+t3x
+CDPi"3HOi—1
+i—1
+X
+Plo
+X
+CD£O
+T3•H
+£4->
+cCo
+CD
+t3 CO
+CD1
+I—1
+X CD
+S!-i •
+CDJ2m
+C/)P fJ-i
+V) E-h<ctia,
+GO
+•H
+PL,
+10
+
+rd
++->
+H
+5;
+p
+u
+ox
+t/j
+bO C/)
+a!h
+H
+t3S
+•HG
+rH3
+t/) f-i
+caW
+Phm•—
+oPh
+w-3
+2s
+cd
+•p-t
+>rH
+rH
+T=! CD
+-C'
+Tj£3Os
+i—1
+3&T3
+X
+CD£O
+T3•H
+CP
+oJU
+CD
+T3 t/1
+0) i
+i—1
+CD^ CD
+6 f-t
+CD^
+to 4-1
+Cfl<OJ
+H
+11
+
+yr-
+12
+
+— s
+i
+IdE^^^BHEI^^^z
+Fig. 4.Athree-section sliding short circuit with connecting
+rods inwhich thedistance Smaybevaried.
+13
+
+MCD
+i— 103Xl
+03A-HU+->3HM
+5-i (/)CD
+X3 CD>C>03
+•H 5-iSo >H3
+<-> XONU rH
+XIi-l
+ca<aOU2
+•1-1
++j•»mU^~NO
+0)X
+oS
+,atwo-s
+spectivel
+ncyrange
+c_>COCDCD
+<T>
+imension
+esign,r
+hefrequ
+LO XiX3+->
+OO
+XJ E-"f->
+<s> Si-lCD
+_ o3S>>— O
+CJ> bOX!
+i fiC«
+=D •H o3 t/)
+<->O UO
+OOLlJ
+Ll_
+timumspa
+bellCNBS
+sertion1
+r—:
+swithop
+tiondumb
+asuredin
+c_>+->UCDr—
+Slidingshor
+andatwo-se
+showtheirm
+8P NlSS01 N0I1U3SNI
+bOH
+fin
+14
+
+60
+55-
+50-
+-45
+-40
+35
+30THEORETICAL VALUE THREE SECTIONS WITH OPTIMUM SEPARATION
+THREE SECTION CYLINDRICAL
+D=15/32"—L-1/4"
+r—s=i/4"
+PTFE
+L=1/4"
+——S=7/16"
+7.0 7.5 3.0 8.5
+FREQUENCY, GHZ9.0 9.5 10.0
+Fig Sliding shorts with optimum spacing anddimensions,
+athree-section cylindrical and athree-section
+dumbbell short (NBS andMITdesign, respectively);
+andsmooth curves that show their measured insertion
+loss over thefrequency range ofWR112 waveguide.
+15
+
+70-L-0.345" (TYP.)-S*0.318 "(TYP.)
+D-0.490"
+BRASSd-0.125"
+BRASS
+PTFE
+60
+50
+40
+30\
+\
+\
+\
+\
+\ S//S
+\ s
+FREQUENCY, GHZ
+Fig. 7.Three-section dumbbell sliding short (Fig. 3
+configuration) and acurve that shows themeasured
+insertion loss over thefrequency range ofWR112
+waveguide.
+16
+GPO 835-6IB
+
+NBSTECHNICAL PUBLICATIONS
+PERIODICALS NONPERIODICALS
+JOURNAL OFRESEARCH reports National
+Bureau ofStandards research anddevelopment in
+physics, mathematics, chemistry, and engineering.
+Comprehensive scientific papers givecomplete details
+ofthework, including laboratory data, experimental
+procedures, and theoretical andmathematical analy-
+ses. Illustrated with photographs, drawings, and
+charts.
+Published inthree sections, available separately:
+•Physics andChemistry
+Papers ofinterest primarily toscientists working in
+these fields. This section covers abroad range of
+physical andchemical research, withmajor emphasis
+onstandards ofphysical measurement, fundamental
+constants, andproperties ofmatter. Issued sixtimes
+ayear. Annual subscription: Domestic, $9.50; for-
+eign, $11.75*.
+•Mathematical Sciences
+Studies and compilations designed mainly forthe
+mathematician and theoretical physicist. Topics in
+mathematical statistics, theory ofexperiment design,
+numerical analysis, theoretical physics andchemis-
+try, logical design andprogramming ofcomputers
+and computer systems. Short numerical tables.
+Issued quarterly. Annual subscription: Domestic,
+$5.00; foreign, $6.25*.
+•Engineering andInstrumentation
+Reporting results ofinterest chiefly totheengineer
+andtheapplied scientist. This section includes many
+ofthenewdevelopments ininstrumentation resulting
+from theBureau's work inphysical measurement,
+data processing, anddevelopment oftestmethods.
+Itwill alsocover some ofthework inacoustics,
+applied mechanics, building research, andcryogenic
+engineering. Issued quarterly. Annual subscription:
+Domestic, $5.00; foreign, $6.25*.
+TECHNICAL NEWS BULLETIN
+The best single source ofinformation concerning the
+Bureau's research, developmental, cooperative and
+publication activities, thismonthly publication is
+designed fortheindustry-oriented individual whose
+dailywork involves intimate contact with science and
+technology—
+forengineers, chemists, physicists, re-
+search managers, product-development managers, and
+company executives. Annual subscription: Domestic,
+$3.00; foreign, $4.00*.
+•Difference inprice isduetoextra costofforeign mailing.Applied Mathematics Series. Mathematical tables,
+manuals, and studies.
+Building Science Series. Research results, test
+methods, andperformance criteria ofbuilding ma-
+terials, components, systems, and structures.
+Handbooks. Recommended codes ofengineering
+and industrial practice (including safety codes) de-
+veloped incooperation with interested industries,
+professional organizations, andregulatory bodies.
+Special Publications. Proceedings ofNBS confer-
+ences, bibliographies, annual reports, wall charts,
+pamphlets, etc.
+Monographs. Major contributions tothetechnical
+literature onvarious subjects related totheBureau's
+scientific and technical activities.
+National Standard Reference Data Series.
+NSRDS provides quantitative dataonthephysical
+andchemical properties ofmaterials, compiled from
+theworld's literature and critically evaluated.
+Product Standards. Provide requirements forsizes,
+types, quality andmethods fortesting various indus-
+trialproducts. These standards aredeveloped coopera-
+tively with interested Government andindustry groups
+andprovide thebasis forcommon understanding of
+product characteristics forboth buyers and sellers.
+Their use isvoluntary.
+Technical Notes. This series consists ofcommuni-
+cations and reports (covering both other agency and
+NBS-sponsored work) oflimited ortransitory interest.
+Federal Information Processing Standards Pub-
+lications. This series istheofficial publication within
+theFederal Government forinformation onstandards
+adopted andpromulgated under thePublic Law
+89-306, andBureau oftheBudget Circular A-86
+entitled, Standardization ofData Elements andCodes
+inData Systems.
+Consumer Information Series. Practical informa-
+tion,based onNBS research andexperience, covering
+areas ofinterest totheconsumer. Easily understand-
+ablelanguage and illustrations provide useful back-
+ground knowledge forshopping intoday's technolog-
+icalmarketplace.
+NBS Special Publication 305,Supplement 1,
+Publications oftheNBS, 1968-1969. When order-
+ing, include Catalog No.C13.10:305. Price $4.50;
+foreign, $5.75.
+OrderNBS publications from: Superintendent ofDocuments
+Government Printing Office
+Washington, D.C. 20402
+
+U.S.DEPARTMENT OFCOMMERCE
+WASHINGTON, D.C. 20230
+OFFICIAL BUSINESSPOSTAGE ANDFEESPAID
+U.S.DEPARTMENT OFCOMMERCE
+PENALTY FORPRIVATE USE, S300

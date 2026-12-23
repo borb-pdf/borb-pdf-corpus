@@ -1,0 +1,108 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 10 □ Draft □ Ok to Print
+AH XSL/XML Fileid: … orm-5472/202612/a/xml/cycle08/source (Init. & Date) _______
+Page 1 of 9  7:12 - 11-Dec-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Form 5472
+(Rev. December 2026)
+Information Return of a 25% Foreign -Owned U.S. Corporation or a Foreign 
+Corporation Engaged in a U.S. Trade or Business
+Section references are to the Internal Revenue Code 
+unless otherwise noted.
+Future Developments
+For the latest information about developments related 
+to Form 5472 and its instructions, such as legislation 
+enacted after they were published, go to IRS.gov/
+Form5472 .
+What’s New
+Part VII, lines 38a, 38b, and 38c.  On page 3 of the 
+form, lines 38a, 38b, and 38c have been revised to 
+better reflect the rules of section 1059A, which apply to 
+taxpayers who import from related parties.
+Part VII, line 41a. On page 3 of the form, line 41a 
+has been revised to reflect changes made to Code 
+section 250 by section 70323 of P .L. 119-21, commonly 
+known as the One Big Beautiful Bill Act. Specifically, 
+the term “foreign-derived intangible income” has been 
+replaced with the phrase “foreign-derived deduction 
+eligible income.”
+General Instructions
+Purpose of Form
+Use Form 5472 to provide information required under 
+sections 6038A and 6038C when reportable transactions 
+occur during the tax year of a reporting corporation with a 
+foreign or domestic related party.
+Definitions
+Reporting corporation. A reporting corporation is either:
+•A 25% foreign-owned U.S. corporation (including a 
+foreign-owned U.S. disregarded entity (DE)), or
+•A foreign corporation engaged in a trade or business 
+within the United States.
+25% foreign owned. A corporation is 25% foreign 
+owned if it has at least one direct or indirect 25% foreign 
+shareholder at any time during the tax year.
+25% foreign shareholder. Generally, a foreign person 
+(defined later) is a 25% foreign shareholder if the person 
+owns, directly or indirectly, at least 25% of either:
+•The total voting power of all classes of stock entitled to 
+vote, or
+•The total value of all classes of stock of the corporation.
+The constructive ownership rules of section 318 
+apply with the following modifications to determine if a 
+corporation is 25% foreign owned. Substitute “10%” for 
+“50%” in section 318(a)(2)(C). Do not apply sections 
+318(a)(3)(A), (B), and (C), so as to consider a U.S. person 
+as owning stock that is owned by a foreign person.Direct 25% foreign shareholder. A foreign person is 
+a direct 25% foreign shareholder if it owns directly at least 
+25% of the stock of the reporting corporation by vote or 
+value.
+Ultimate indirect 25% foreign shareholder. An 
+ultimate indirect 25% foreign shareholder is a 25% foreign 
+shareholder whose ownership of stock of the reporting 
+corporation is not attributed (under the principles of 
+sections 958(a)(1) and (2)) to any other 25% foreign 
+shareholder. See Rev. Proc. 91-55, 1991-2 C.B. 784.
+Related party. A related party is:
+•Any direct or indirect 25% foreign shareholder of the 
+reporting corporation,
+•Any person who is related (within the meaning of 
+section 267(b) or 707(b)(1)) to the reporting corporation,
+•Any person who is related (within the meaning of 
+section 267(b) or 707(b)(1)) to a 25% foreign shareholder 
+of the reporting corporation, or
+•Any other person who is related to the reporting 
+corporation within the meaning of section 482 and the 
+related regulations.
+“Related party” does not include any corporation filing a 
+consolidated federal income tax return with the reporting 
+corporation.
+The rules in section 318 apply to the definition of 
+related party with the modifications listed under the 
+definition of 25% foreign shareholder , earlier.
+Reportable transaction. A reportable transaction is:
+•Any type of transaction listed in Part IV (for example, 
+sales, rents, etc.) for which monetary consideration 
+(including U.S. and foreign currency) was the sole 
+consideration paid or received during the reporting 
+corporation’s tax year;
+•Any transaction listed in Part V; or
+•Any transaction or group of transactions listed in Part 
+VI.
+T ransactions with a U.S. related party, however, are not 
+required to be specifically identified in Parts IV , V , and VI.
+Foreign person. A foreign person is:
+•An individual who is not a citizen or resident of the 
+United States;
+•An individual who is a citizen or resident of a U.S. 
+possession who is not otherwise a citizen or resident of 
+the United States;
+•Any partnership, association, company, or corporation 
+that is not created or organized in the United States;
+•Any foreign estate or foreign trust described in section 
+7701(a)(31); or
+•Any foreign government (or agency or instrumentality 
+thereof) to the extent that the foreign government is 
+engaged in the conduct of a commercial activity, as 
+defined in section 892.
+Instructions for Form 5472 (Rev. 12-2026)  Catalog Number 59641T
+Oct 30, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

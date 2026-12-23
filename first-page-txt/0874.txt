@@ -1,0 +1,101 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 10  Draft  Ok to Print
+AH XSL/XML Fileid: … 8964-tra/202512/a/xml/cycle04/source (Init. & Date) _______
+Page 1 of 5  17:26 - 5-Jan-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Form 
+8964 -TRA
+(December 2025)
+Section 987 Transition Information
+Section references are to the Internal Revenue Code 
+unless otherwise noted.
+Future Developments
+For the latest information about developments related to 
+Form 8964-TRA and its instructions, such as legislation 
+enacted after they were published, go to IRS.gov/
+Form8964TRA .
+What’s New
+On December 11, 2024, final regulations were issued 
+under section 987 of the Internal Revenue Code (TD 
+10016, 89 FR 100138). Section 987 applies to any 
+taxpayer that has a qualified business unit (QBU) with a 
+functional currency other than the dollar.
+The section 987 regulations provide rules for 
+determining and translating taxable income or loss with 
+respect to the QBU.
+In addition, the regulations provide rules for calculating 
+foreign currency gain or loss under section 987(3), which 
+requires proper adjustments for transfers of property 
+between QBUs of the taxpayer having different functional 
+currencies.
+General Instructions
+Purpose of Form
+Form 8964-TRA is used to report the section 987 
+transition information required under Regulations section 
+1.987-10(k).
+The transition rules under Regulations section 1.987-10 
+address how taxpayers should transition from their 
+previous methods of accounting for section 987 gain or 
+loss to the method prescribed by the section 987 
+regulations. In particular, an owner is required to compute 
+pretransition gain or loss with respect to each section 987 
+QBU, deferral QBU, and outbound loss QBU under 
+Regulations section 1.987-10(e).
+Who Must File
+The following persons must complete Form 8964-TRA 
+and check the applicable box in Part I. However, a 
+partnership or S corporation is not required to file Form 
+8964-TRA. The filing of Form 8964-TRA in accordance 
+with these instructions satisfies an owner’s obligation to 
+file a section 987 transition information statement under 
+Regulations section 1.987-10(k).
+•An owner must complete Form 8964-TRA with respect 
+to a section 987 QBU if it was the owner of the section 987 
+QBU on the transition date. Form 8964-TRA should be filed with respect to the section 987 QBU for the tax year 
+beginning on the transition date.
+•A deferral QBU owner or the owner of an outbound loss 
+QBU must complete Form 8964-TRA with respect to the 
+deferral QBU or outbound loss QBU if the deferral event or 
+outbound loss event occurred before the transition date. 
+Form 8964-TRA should be filed for the tax year beginning 
+on the transition date.
+•The owner of a terminating QBU must complete Form 
+8964-TRA with respect to the terminating QBU. Form 
+8964-TRA should be filed in the first tax year beginning 
+after December 31, 2024.
+Note: When a schedule is required but all reportable 
+amounts are zero, the schedule should still be filed with 
+one or more zero amounts.
+Note: Complete a separate  Form 8964-TRA for each 
+applicable QBU.
+When and Where To File
+Attach Form 8964-TRA to your income tax return (or, if 
+applicable, exempt organization return) and file both by 
+the due date (including extensions) for that return.
+Definitions
+QBU
+A qualified business unit (QBU) is generally defined as 
+any separate and clearly identified unit of a trade or 
+business of a taxpayer provided that separate books and 
+records are maintained. See Regulations section 
+1.989(a)-1(b).
+For this purpose, a corporation, partnership, trust, 
+estate, or disregarded entity is not itself a QBU, but the 
+activities of such an entity may be a QBU.
+Section 987 QBU
+A section 987 QBU is an eligible QBU that has a 
+functional currency different from that of its owner.
+An eligible QBU means a QBU that is not subject to the 
+United States dollar approximate separate transactions 
+method (DASTM) rules of Regulations section 1.985-3.
+An owner generally may elect to treat all section 987 
+QBUs with the same functional currency as a single 
+section 987 QBU. See Form 8964-ELE.
+Owner of a Section 987 QBU
+The owner of a section 987 QBU is generally the person 
+who is treated as owning the assets and liabilities of the 
+section 987 QBU for Federal income tax purposes.
+A section 987 QBU cannot be the owner of another 
+section 987 QBU.
+Instructions for Form 8964 (12-2025)  Catalog Number 69579M
+Jan 5, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

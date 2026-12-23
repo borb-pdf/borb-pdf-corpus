@@ -1,0 +1,60 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0339261  January 23, 2026 1 / 20
+ 
+ OPEN ACCESS
+Citation: MacGregor C, Mednicoff S, Vollweiler 
+DJ, Hannon E, Müllensiefen D (2026) The child 
+Musicality Index: A child-friendly version of the 
+Goldsmiths Musical Sophistication Index. PLoS 
+One 21(1): e0339261. https://doi.org/10.1371/
+journal.pone.0339261
+Editor: Gal Harpaz, The Open University of 
+Israel, ISRAEL
+Received:  April 3, 2025
+Accepted:  December 2, 2025
+Published: January 23, 2026
+Peer Review History: PLOS recognizes the 
+benefits of transparency in the peer review 
+process; therefore, we enable the publication 
+of all of the content of peer review and 
+author responses alongside final, published 
+articles. The editorial history of this article is 
+available here: https://doi.org/10.1371/journal.
+pone.0339261
+Copyright:  © 2026 MacGregor et al . This is an 
+open access article distributed under the terms 
+of the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, RESEARCH ARTICLE
+The child Musicality Index: A child-friendly 
+version of the Goldsmiths Musical Sophistication 
+Index
+Chloe MacGregor1*, Solena Mednicoff2, David J. Vollweiler2, Erin Hannon2, 
+Daniel Müllensiefen1
+1 Department of Psychology, Goldsmiths, University of London, London, England, United Kingdom, 
+2 Department of Psychology, University of Nevada, Las Vegas, Nevada, United States of America 
+* cstac001@gold.ac.uk
+Abstract 
+The Goldsmiths Musical Sophistication Index (Gold-MSI) has contributed significantly 
+to the study of musical sophistication in adolescence and adulthood, however the 
+field lacks an equivalent self-report instrument for childhood. Existing measures focus 
+heavily on instrumental learning and fail to consider social, emotional and motiva -
+tional factors which are likely to underlie engagement with music. To address this 
+gap, the current research introduces the child Musicality Index (cMI), a new psycho -
+metric self-report measure of musicality for 6- to 13-year-olds which captures chil -
+dren’s motivation for and enjoyment of music. In study 1, a large cohort (N = 302) of 
+children (6–13yrs) responded to items adapted from the Gold-MSI to suit a younger 
+age range. Factor analysis (N = 283) was used to select 8 items for the children’s 
+version of the measure, split into two group factors (‘musical drive’ and ‘enjoyment of 
+music making’) and one general factor (‘musicality’). Studies 1b and 1c then investi -
+gated whether children’s responses to these 8 items were valid and reliable (N = 250–
+460). Study 2 provided evidence for the psychometric properties of the final 8-item 
+version of the task in a new sample (N = 56). The new, 8-item cMI provides a short 
+and robust measure which can facilitate investigation of the most critical aspects of 
+musicality during childhood. It has demonstrated good psychometric properties in UK 
+and US samples and is now openly available for use in wider research.
+Introduction
+The Goldsmiths Musical Sophistication Index (Gold-MSI [ 1]) is a popular psychomet -
+ric tool that has been used in a great number of research projects since it’s develop -
+ment. It uniquely offers a standardised assessment of musical expertise and skilled 
+behaviour that covers a diverse range of musical abilities, is appropriate for measur -
+ing individuals at all levels of musical experience and has been translated into sev -
+eral languages. In providing the research community with an effective and versatile 

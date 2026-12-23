@@ -1,0 +1,1047 @@
+RESEARCH ARTICLE
+Feature Integration and Task Switching:
+Diminished Switch Costs after Controlling forStimulus, Response, and Cue Repetitions
+James R. Schmidt *, Baptist Liefooghe
+Department of Experimental Clinical and Health Psychology, Ghent University, Ghent, Belgium
+*james.schmidt@ugent.be
+Abstract
+This report presents data from two versions of the task switching procedure in which the
+separate influence of stimulus repetitions, response key repetitions, conceptual responserepetitions, cue repetitions, task repetitions, and congruency are considered. Experiment 1used a simple alternating runs procedure with parity judgments of digits and consonant/vowel decisions of letters as the two tasks. Results revealed sizable effects of stimulus andresponse repetitions, and controlling for these effects reduced the switch cost. Experiment2 was a cued version of the task switch paradigm with parity and magnitude judgments ofdigits as the two tasks. Results again revealed large effects of stimulus and response repeti-
+tions, in addition to cue repetition effects. Controlling for these effects again reduced the
+switch cost. Congruency did not interact with our novel “unbiased ”measure of switch costs.
+We discuss how the task switch paradigm might be thought of as a more complex version ofthe feature integration paradigm and propose an episodic learning account of the effect. Wefurther consider to what extent appeals to higher-order control processes might be unneces-sary and propose that controls for feature integration biases should be standard practice intask switching experiments.
+Introduction
+Mental flexibility is a hallmark of executive functioning [ 1–3]. That is, our ability to shift our
+thinking from one concept to another is deemed a crucial aspect of higher-order cognitive
+functioning. In attempting to measure such cognitive control processes, however, many lowerlevel learning or memory biases are often a concern. For instance, it is known that the repeti-
+tion of stimulus or response features can have a considerable effect on performance [ 4,5].
+These repetition effects can often represent confounds in “cognitive control ”tasks (e.g., pro-
+portion congruent and congruency sequence tasks), because they are often not equally distrib-
+uted among the various conditions in an experiment (e.g., [ 6]). For instance, it has been argued
+that one supposed cognitive control phenomenon, the congruency sequence effect, might beexplained by unintentional confounding of feature repetitions in the task [ 7–9] (for a review,
+see [10]).
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 1/2 4
+OPEN ACCESS
+Citation: Schmidt JR, Liefooghe B (2016) Feature
+Integration and Task Switching: Diminished Switch
+Costs after Controlling for Stimulus, Response, andCue Repetitions. PLoS ONE 11(3): e0151188.doi:10.1371/journal.pone.0151188
+Editor: Eva Van den Bussche, Vrije Universiteit
+Brussel, BELGIUM
+Received: August 28, 2015
+Accepted: February 24, 2016
+Published: March 10, 2016
+Copyright: © 2016 Schmidt, Liefooghe. This is an
+open access article distributed under the terms of theCreative Commons Attribution License , which permits
+unrestricted use, distribution, and reproduction in anymedium, provided the original author and source arecredited.
+Data Availability Statement: All relevant data are
+within the paper and its Supporting Information files.
+Funding: This research was supported by a
+postdoctoral researcher mandate (1211814N) of theResearch Foundation –Flanders (FWO –
+Vlaanderen) to JRS, and funds from Grant BOF09/01M00209 from Ghent University to BL. The fundershad no role in study design, data collection andanalysis, decision to publish, or preparation of themanuscript.
+Competing Interests: The authors have declared
+that no competing interests exist.
+Other paradigms might suffer from similar problems. In particular for the present report,
+we ask whether feature repetitions also contribute, and perhaps even fully explain, the switch
+cost? The switch cost is the observation that responses are considerably slower when the task
+on the previous trial (e.g., parity judgment of digits) is different than the task on the currenttrial (e.g., consonant/vowel decisions of letters), relative to when the task repeats [ 11] (for
+reviews, see [ 12–14]). An example of two tasks is presented in Fig 1 . Quite frequently, accounts
+of the switch cost center around the concept of task sets . Although there are some ambiguities
+in what constitutes a “task set ”[15], we here borrow a definition from Vandierendonck and
+colleagues [ 14]:“a collection of control settings or task parameters that program the system to
+perform processes such as stimulus identification, response selection, and response execution ”
+(p. 601). Accounts of the switch cost are typically interpreted in terms of cognitive control pro-cesses engaged during transitions between task sets. For instance, the switch cost is often inter-
+preted in terms of a task reconfiguration cost on a task switch (e.g., [ 16,17]). That is, it is
+argued that the task set needs to be changed when the task on the previous trial is differentthan the task on the current trial. Another view proposes that the switch cost is related to pro-active interference between the currently- and previously-active task sets (e.g., [ 18]). Such
+accounts thus propose that the switch cost, or at least much of it, reflects higher-order control
+of task sets.
+However, there are alternative accounts which propose an entirely different mechanism.
+Rather than appealing to higher-order control processes, these accounts suggest that lower-
+level cue, stimulus, or response transitions explain the switch cost [ 19–23]. For instance, Logan
+and Bundesen [ 19,20] argued that the cued version of the task switch paradigm (i.e., in which
+a pre-presented cue indicates which of the two tasks to perform on the upcoming trial) might
+be fully, or at least primarily, driven by cue repetition benefits. Example stimuli for such adesign are presented in Fig 2 . More specifically, if there are two cues that indicate Task A and
+two other cues that indicate Task B, then it is possible for the cue to repeat (or not) if the task
+repeats. It is impossible for the cue to repeat if the task alternates. Logan and Bundesen demon-strated very large cue repetition benefits. Furthermore, controlling for these cue repetition ben-efits accounts for the majority of the “task ”switch cost. Though the entire effect does not
+appear to be explained by such repetitions [ 24,25], most of it is. This would suggest that much
+of the switch cost has little to do with a change in the task itself, contrary to the reconfigurationcost and proactive interference notions.
+Fig 1. Example representation of the tasks used in Experiment 1.
+doi:10.1371/journal.pone.0151188.g001
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 2/2 4
+Cue repetition effects are only one of many factors that can bias switch costs. As we will pro-
+pose in the current work, the “true ”switch costs that remain after controlling for cue repeti-
+tions are further complicated by other confounds. Of particular interest for the current work, alarge part of this switch cost might actually be due to feature integration biases , because the
+types of features that can or cannot repeat is different on task alternations and task repetitions.
+Performance is very fast when making the same response to the same stimulus as in the previ-ous trial, termed a complete repetition , and when making a different response to a different
+stimulus, termed a complete alternation [5]. In contrast, performance is hindered when making
+(a) a different response to the same stimulus or (b) the same response to a different stimulus,
+both termed a partial repetition . Note that while the terms “repetition ”and “switch ”are typi-
+cally used in the task switching literature, the terms “repetition ”and “alternation ”are typically
+used in feature integration work. To avoid potential confusion, we use the term “alternation ”
+consistently throughout the paper.
+As a concrete example of how feature integration biases impact the switch cost, consider the
+version of the task switching paradigm in which participants respond to digits with a parity
+(odd/even) decision in one task and to letters with a consonant/vowel decision in the other task(e.g., [ 17]; see Fig 1 ). With a task repetition, it is possible for an exact stimulus repetition of the
+attended stimulus. For instance, after responding to the letter “M”another “M”might be pre-
+sented as the imperative stimulus (M !M). Because participants make the same response to
+the same stimulus (i.e., complete repetition), performance will benefit. Such a stimulus repeti-tion is notpossible when the task changes, because the target stimulus alternates from a letter
+to a digit, or vice versa. Thus, faster performance in the task repetition condition might, in
+part, be explained by these stimulus repetitions. Although stimulus repetitions are sometimesdisallowed in the procedure or trimmed after the fact [ 26–28], this is not always the case.
+Of course, other versions of the task switch paradigm do allow for stimulus repetitions on
+both task alternations and repetitions. For instance, consider a cued version of the paradigm inwhich participants always respond to digits, but with either a parity or magnitude judgment,
+depending on the cue (see Fig 2 ). The two tasks do not have two different sets of stimuli. How-
+ever, a repeated stimulus always entails the same response on a task repetition (complete repe-
+tition), but sometimes requires a different response on a task alternation (partial repetition).
+Some evidence indicates that such feature integration biases probably do impact the switch
+cost. For instance, Goschke [ 29] found differences in performance between complete repeti-
+tion/alternation and partial repetition trials, which contributed (but did not fully explain) the
+Fig 2. Example representation of the tasks used in Experiment 2.
+doi:10.1371/journal.pone.0151188.g002
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 3/2 4
+switch cost (see also, [ 30,31]). Although results such as this seem to indicate that feature inte-
+gration between stimuli and responses plays an important role in switching experiments, most
+research so far has neglected to control for feature integration biases. As we will argue, the pres-ence of these biases results in a systematic overestimation of the magnitude of switch costs. Asa result, the switch cost might have more to do with low-level repetition biases, and less to do
+with higher-order control.
+Yet another potential contributor to the switch cost is a physical response repetition bias.
+That is, the response a participant has to make (e.g., left or right key press) can repeat (e.g.,
+left!left) or alternate (e.g., left !right). If physical response repetitions are faster than alterna-
+tions [ 32], then this might matter for the switch cost. Physical response repetitions might ini-
+tially seem to be less problematic, as they should be equally distributed among task repetitions
+and alternations. However, this is complicated by the interactions response repetitions can
+have with other types of repetitions. We already discussed how making a different response tothe same stimulus can impair performance. We discuss a further complication in the following.
+Yet another type of potential “bias ”in the switch cost are conceptual response repetitions
+[33]. Different than the actual physical response, the conceptual response can repeat (e.g.,
+odd!odd) or alternate (e.g., odd !even or odd !consonant). A conceptual response repeti-
+tion, which benefits performance [ 28,33–35], can only occur with a task repetition. In contrast,
+on a task alternation the most that can repeat is the physical key press response, not the actual
+conceptual response. For instance, if even digits and consonants are responded to with thesame response key (e.g., the right key), then the physical response can repeat on a task alterna-
+tion (right !right) but the conceptual response cannot (even !consonant). Thus, conceptual
+response repetitions might also explain part of the switch cost.
+Not only are conceptual response repetitions only possible on a task repetition, thus produc-
+ing a response repetition benefit , but it is also the case that a repeated physical response on a
+task alternation entails making a different conceptual response with the same physicalresponse. This “partial repetition ”might thus produce an impairment in performance on
+response repetitions during a task alternation. Indeed, several authors have studied response
+repetition benefits and costs within the context of task switching experiments [ 17,26–28,33,
+36,37]. Typically, there is a response repetition benefit for task repetitions, but a response repe-
+tition costfor task alternations. Furthermore, Altmann [ 36] (see also, [ 21,23]) observed that
+the response repetition benefit is particularly large on task repetitions with a cue repetition.
+Although Altmann was not primarily concerned with the switch cost itself, these results lendcredence to our suggestion that the bindings of conceptual and physical responses impacts the
+switch cost.
+Similarly, Meiran [ 33] provides a mathematical model in which the connection between a
+physical and conceptual response are strengthened after being linked together (e.g., oddwith
+the left key) and the connection between a physical response and the conceptual response that
+was
+notmade on that trial (e.g., less than five and the left key) are weakened. This means that it
+will be easier to make the same conceptual response (e.g., odd) with the same key (left) on thenext trial (complete repetition), but harder to make a different conceptual response (less than
+five) with the same key (left; partial repetition). Although this past work was primarily con-
+cerned with response repetition effects directly, it is also important to note the confound thatthese biases represent for the switch cost. Easy complete repetitions (i.e., same concept, same
+key) are only possible on a task repetition. Hard partial repetitions (i.e., different concept, same
+key) are only possible on a task alternation. Thus, any “pure ”task switch cost is confounded
+with conceptual-physical response binding effects.
+As we will argue, binding of differing stimulus, response, and cue features into memory can
+lead to retrieval biases on subsequent trials that produce a switch cost. These biases alone
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 4/2 4
+might provide a sufficient (or perhaps nearly sufficient) account of the switch cost. We note
+that this notion is related to some previous work assessing the role of stimulus bindings to
+tasks [ 38–40]. Specifically, it has been proposed that stimuli previously presented with a differ-
+ent task are linked in memory to the task it was encountered with. This leads to feature integra-tion costs when the same stimulus is presented with a new task, which contributes to the
+switch cost. We will expand on this idea in the Discussion section, but note that it is slightly dif-
+ferent than the account we suggest, still proposing a role for higher-order control functions(i.e., the linking of task sets to stimuli).
+We suggest that feature integration processes systematically bias the switch cost, thereby
+explaining much of it. Novel to the current paper, we present an integrative approach, in whichwe simultaneously consider various types of feature integration biases concurrently. As we will
+demonstrate, this is important as the magnitude of the impact of feature integration biases on
+the switch cost can only be properly appreciated by illustrating the net impact of all biases atonce (i.e., as opposed to controlling for one sort of bias, but neglecting others). That said, our
+account does share some similarities with the account of response repetition benefits and costs
+presented by Altmann [ 36], with two differences. First, we present our episodic model as an
+account of the switch cost, not merely response repetition effects. Second, we propose that thetask itself may not be particularly relevant in this episodic binding process. We feel that our
+account is also comparable to the work of Logan and colleagues on cue repetition effects (e.g.,
+[20]), except that we expand our analysis beyond just cue repetition effects. Specifically, we sug-
+gest that considering bindings involving cues, stimuli, and responses, and argue that such bind-
+ings might be sufficient to account for much of the switch cost, without needing to appeal to
+the notion of retrieval of prior tasks. Also novel to the present report, we argue that controlsfor feature integration biases should become standard practice in task switching research, as is
+the case in other literatures (for a discussion, see [ 6]).
+Experiment 1
+In order to test for these potentially confounding factors, we ran a simple alternating runs pro-
+cedure [ 17] in Experiment 1. That is, the experiment alternated between pairs of trials from
+two tasks. Participants were presented with a single stimulus, either a letter or a digit. One task
+was letter type identification (vowel vs. consonant) and the other task was digit parity identifi-
+cation (odd vs. even; e.g., similar to [ 17], but with univalent stimuli). We were then able to gen-
+erate five types of trials. For condition names, we use a notation to help keep track of the task,
+stimulus, and response repetitions in each trial type. Specifically, each condition is represented
+by the prefix “rep”or“alt”for task repetitions and alternations, respectively. This is then fol-
+lowed by two serial letters, such as “AR,”with “R”for repetition and “A”for alternation. The
+first letter in the pair represents the repetition or alternation of the stimulus. The second letter
+refers to the response. Thus, for instance, “alt-AR ”means that the task alternates, the stimulus
+alternates, and the response repeats. Note that conceptual response repetitions are not repre-
+sented in this notation, but physical response repetitions are always a conceptual response rep-
+etition on a task repetition, and always a conceptual response alternation on a task alternation.
+The five conditions that our manipulation produces are presented in Table 1 . Three of the
+five conditions that our manipulation produced were task repetitions (e.g., parity judgment fol-
+lowed by parity judgment). In rep-RR trials, both the stimulus and the response repeat (e.g.,
+2!2). In rep-AR trials, the response repeats but the stimulus changes (e.g., 2 !4). The differ-
+ence between these two conditions thus indexes a stimulus repetition benefit. In rep-AA trials,
+both the stimulus and response change (e.g., 2 !3). The difference between rep-AR andrep-AA
+is thus the response repetition effect (both the conceptual and physical response).
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 5/2 4
+The remaining two conditions were task alternations. In alt-AR trials, the physical key
+response repeats, but the stimulus changes (e.g., 2 !M, assuming even digits and consonants
+are mapped to the same key). Finally, in alt-AA trials, both the stimulus and response change
+(e.g., 2!A). The only difference between alt-AR andalt-AA is the repetition or alternation of
+the physical key response. Because the physical response is linked to a new conceptualresponse, we should expect a response repetition cost. Finally, the only difference between alt-
+AAandrep-AA is the repetition of the task, thus allowing a test of the switch cost independent
+of a stimulus or response repetition.
+Altogether then, we have independent tests of task repetitions ( alt-AA –rep-AA ), stimulus
+repetitions ( rep-AR –rep-RR ), response repetition benefits when the conceptual response
+repeats ( rep-AA –rep-AR ), and response repetition costs when the conceptual response alter-
+nates ( alt-AA –alt-AR ). Conceptual response repetitions cannot necessarily be assessed inde-
+pendent of physical response repetitions (see Table 1 ), but the binding of conceptual and
+physical responses can be.
+Note that while switching between two stimulus sets is less common than using one stimu-
+lus set with two tasks (and tends to produce smaller switch costs; e.g., [ 17,18]), the current
+design does allow us to assess stimulus and response repetition effects in a paradigm that is not
+confounded by congruency effects. When the same stimuli are used for two different tasks, theresponse to a given stimulus can either be: (a) congruent , engendering the same response in
+both tasks, or (b) incongruent , engendering a different response in the two tasks [ 16,17,41].
+Congruent stimuli are responded to faster than incongruent stimuli, and thus taking into con-sideration these additional congruency relations would complicate our analyses. We return to
+this point later in the paper.
+Method
+Participants. Thirty-eight Ghent University undergraduates participated in the study in
+exchange for €5. This study was approved by the Ethics Committee of Ghent University. Par-
+ticipants provided written consent before participating.
+Apparatus. Stimulus presentation was controlled by E-Prime 2 (Psychology Software
+Tools, Pittsburgh, PA). Responses were made on an AZERTY keyboard using the “F”and “J”
+keys with the left and right index fingers, respectively.
+Design. White 18pt Courier New bold stimuli were presented on a black background.
+There were eight stimuli in total, consisting of four uppercase letters and four digits. Two of the
+letter stimuli were consonants (K, M) and two were vowels (A, E). Two of the digit stimuliwere odd (1, 3) and two even (2, 4). Half of the participants responded to consonants with the
+“F”key and vowels with the “J”key, while the other half had the reverse mappings. Orthogonal
+to this, half of the participants responded to odd digits with the “F”key and even digits withTable 1. Five trial types in Experiment 1.
+Repetition Type
+Condition Task Stimulus Conceptual Response Physical Response
+rep-RR ✓✓ ✓ ✓
+rep-AR ✓ ✗ ✓✓
+rep-AA ✓ ✗✗ ✗
+alt-AR ✗✗ ✗ ✓
+alt-AA ✗✗ ✗ ✗
+doi:10.1371/journal.pone.0151188.t001
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 6/2 4
+the“J”key, while the other half had the reverse mappings. As previously mentioned, these
+manipulations allow for five types of trials: rep-RR ,rep-AR ,rep-AA ,alt-AR , and alt-AA .
+Procedure. On each trial, participants saw a white fixation “+”for 150ms, followed by a
+blank screen for 150ms, followed by a single target stimulus (i.e., a letter or a digit) for 2000msor until a response was made. Following correct responses, the next trial immediately began.
+Following incorrect responses and trials in which participants failed to respond in 2000ms,
+“XXX ”in white was presented for 500ms before the next trial. There were 300 trials in total,
+presented in one large block. Trials followed a fixed, repeating sequence of letter, letter, digit,
+digit, etc. This was mentioned to participants on the instruction screen. Each letter or digit was
+selected at random with replacement on each trial out of the four possible stimuli.
+Results
+Mean correct RT and percentage error data were analyzed. All trials in which participantsfailed to respond in 2000ms ( <1% of trials) and trials for which an error was made on the pre-
+vious trial were excluded from analyses.
+Response times. First, we conducted the traditional analysis, ignoring the distinctions
+between the repetition or alternation of stimuli, conceptual responses, and physical responses.There was a significant benefit for task repetitions (562ms) over task alternations (647ms;
+effect: 85ms), t(37) = 8.403, SE
+diff= 10, p<.001, Z2
+p¼:66. Thus, we replicated the standard
+switch cost.
+Next, an ANOVA was conducted using the within factor of trial type ( rep-RR ,rep-AR ,rep-
+AA,alt-AR ,alt-AA ). The mean RT data are presented in the left panel of Fig 3 . This ANOVA
+was significant, F(4,148) = 82.816, MSE = 2237, p<.001, Z2
+p¼:69. Planned comparisons
+revealed that rep-RR trials (480ms) were signi ﬁcantly faster than rep-AR trials (567ms; effect:
+87ms), t(37) = 9.862, SEdiff=9 ,p<.001, Z2
+p¼:72, indicating a stimulus repetition bene ﬁt.
+Rep-AR trials were signi ﬁcantly faster than rep-AA trials (604ms; effect: 37ms), t(37) = 4.831,
+SEdiff=8 ,p<.001, Z2
+p¼:39, indicating a conceptual-physical response repetition bene ﬁt.
+Rep-AA trials were signi ﬁcantly faster than alt-AA trials (643ms; effect: 39ms), t(37) = 3.980,
+SEdiff= 10, p<.001, Z2
+p¼:30, indicating a task repetition bene ﬁt. Note that this 39ms task
+switch cost is considerably smaller than that with the traditional analysis (85ms). Finally,
+Fig 3. Experiment 1 response times in milliseconds (left) and percentage errors (right) with standard error bars.
+doi:10.1371/journal.pone.0151188.g003
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 7/2 4
+alt-AR trials (652ms) did not signi ﬁcantly differ from alt-AA trials (effect: −9ms), t(37) =
+−1.130, SEdiff=8 ,p= .266, Z2
+p¼:03, indicating no cost for repeating a physical key press if the
+conceptual response changes. This ﬁnalﬁnding suggests also that the difference between rep-
+ARandrep-AA trials is not merely due to a repetition of the same physical key press, but
+instead due to the repetition of the same conceptual response.
+Percentage error. In the traditional analysis, there was a significant benefit for task repeti-
+tions (5.3%) over task alternations (11.0%; effect: 5.7%), t(37) = 6.867, SEdiff= .8, p<.001,
+Z2
+p¼:56. Thus, we replicated the standard task switch cost in errors.
+Next, an ANOVA was conducted using the within factor of trial type ( rep-RR ,rep-AR ,rep-
+AA,alt-AR ,alt-AA ). The percentage error data are presented in the right panel of Fig 3 . This
+ANOVA was significant, F(4,148) = 35.861, MSE = 24.375, p<.001, Z2
+p¼:498. Planned com-
+parisons revealed that rep-RR trials (0.3%) produced signi ﬁcantly less errors than rep-AR trials
+(5.9%; effect: 5.6%), t(37) = 6.052, SEdiff= .9, p<.001, Z2
+p¼:50, indicating a stimulus repetition
+beneﬁt.Rep-AR trials produced marginally less errors than rep-AA trials (7.5%; effect: 1.6%), t
+(37) = 1.924, SEdiff= .8, p= .062, Z2
+p¼:09, indicating a conceptual and/or physical response
+repetition bene ﬁt.Rep-AA trials did not differ from alt-AA trials (8.4%; effect: 0.9%), t(37) =
+1.320, SEdiff= .7, p= .195, Z2
+p¼:04. Thus, the switch cost was not statistically signi ﬁcant in
+errors with the current controls. Finally, alt-AR trials (13.7%) produced signi ﬁcantly more
+errors than alt-AA trials (effect: −5.2%), t(37) = −3.965, SEdiff= 1.3, p<.001, Z2
+p¼:30. This is
+consistent with the numerical pattern observed in the RT data, and suggests that there is a cost
+for repeating a physical key press if the conceptual response changes. This again suggests that
+the difference between rep-AR andrep-AA trials is not merely due to a physical repetition of
+the same key press, but instead due to the repetition of the same conceptual response.
+Discussion
+The results of Experiment 1 demonstrate several interesting things. First, it is interesting thatwe observed robust switch costs with univalent stimuli. In some reports, this has not been
+observed [ 11,42] (but see [ 43]), though our design did involve very different tasks (e.g., Jersild
+used univalent responses; see [ 33]). Secondly, we observed clear effects of stimulus and
+response repetitions that had notable effects on the switch cost. This is consistent with past
+reports [ 17,29,33], though our analysis broke down the data into finer comparisons than pre-
+viously reported. Notice, critically, how these biases can lead to a systematic overestimation ofthe true effect of task switching. For instance, note that rep-AA trials were the slowest and most
+error prone task repetitions, whereas alt-AA trials were the fastest and least error prone task
+alternations. The switch cost is thus substantially reduced when considering this de-con-founded (or less confounded) measure of task set switching. Stimulus and response repetitions
+thus unambiguously contribute to an increase in the switch cost. These feature repetition biases
+did not account for the entire switch cost, however. The remaining switch cost was still signifi-cant in the RT data, albeit much reduced. It was statistically eliminated in the errors, butnumerically in the correct direction. As we will discuss shortly, however, there are still further
+considerations for this remaining switch cost that still leave open the possibility that switch
+costs are exclusively driven by low-level transitions and not higher-order control.
+Experiment 2
+In Experiment 1, we were able to account for potential biases from stimulus repetitions, con-
+ceptual response repetitions, and physical response repetitions. Though switching between two
+stimulus sets has been done in some reports (e.g., [ 17]), one concern is that most task switching
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 8/2 4
+paradigms do not use this approach. Though we were able to rule out congruency effects by
+design, Experiment 1 is less comparable to the typical task switching experiment. The alternat-
+ing runs design also has the potential limitation of possible “restart ”costs occurring for the
+first trial in a fixed sequence of trials of the same task [ 44], which is not quite the same as the
+switch cost that is typically of interest. Indeed, we observed a relatively large switch cost with
+the classically-computed simple contrast between task alternations and task repetitions relative
+to other task switch experiments with distinct stimulus sets. This may have been due to thealternating runs design.
+More critically for the current report, still other learning and memory biases might have
+been present that we did not assess. For instance, a task alternation entailed a change of stimu-lus type (i.e., from a letter to a digit, or vice versa), whereas a task repetition did not. It could be
+that a change in stimulus type entails a cost. Experiment 2 can partially control for this poten-
+tial bias by making use of the same stimuli for two different decisions, as is more typical in thetask switch literature. More specifically, digits were always the targets, and participants had to
+make either a parity or greater/less than five decision on each trial. For this, we abandoned the
+alternating runs design and used the cued version of the task switch paradigm, instead. That is,the colour of a rectangle presented before the target digit indicated the upcoming task. Thus,the same stimuli and physical key press responses can be used for both tasks.
+The cued version of the task switch paradigm introduces another complication, however. It
+is known that the switch cost in this paradigm is largely, but not completely, driven by trials onwhich the cue on the previous trial matches the cue on the current trial [ 20,45–48]. More con-
+cretely, responses are considerably faster when the cue on the previous trial matches the cue on
+the following trial, and cue repetitions can only occur when the task repeats. Thus, cue repeti-tion benefits, another sort of feature integration effect, are directly confounded with the mea-
+sure of task switching. Following previous reports, we use two cues for each task, which means
+that it is nevertheless possible for the task to repeat even when the cue changes (for some cave-ats with this approach, see [ 49]). We deliberately used non-meaningful cues (viz., coloured
+rectangles), because it is known that such cues produce much larger “true ”switch costs than
+meaningful cues [ 50–52]. This thereby gives us the greatest possible chance of observing true
+effects of task set switching.
+We again use the same (or similar) naming scheme for the conditions in this study, with the
+following alterations. The condition prefixes are “cue,”“rep,”and “alt,”referring, respectively,
+to the cases where both the task and cue repeat, just the task repeats (i.e., but not the cue), andwhen the task (and therefore cue) alternates. These three categories break further down into
+ten unique conditions when considering biases from stimulus and response repetitions. Again,
+“A”refers to an alternation, “R”to a repetition, and the two letters in the suffix (e.g., “AR”)
+refer to the stimulus and response, respectively.
+The ten conditions that our manipulation produces are presented in Table 2 . For task alter-
+nations, a full factorial combination of stimulus repetitions (repeat vs. alternation) andresponse repetitions (repeat vs. alternation) are possible, giving the conditions alt-RR (e.g., 1
+parity!1 magnitude, assuming that odd and less than five are mapped to the same key), alt-
+AR(e.g., 1 parity !2 magnitude), alt-RA (e.g., 2 parity !2 magnitude), and alt-AA (e.g., 4
+parity!2 magnitude). For task repetitions with or without a repeated cue, it is impossible to
+have the stimulus repeat without having the response repeat (though the reverse is possible), so
+the“RS
+”conditions were not observable (however, this could be possible in “transition cue ”
+designs [ 53]; but see [ 54] for potential problems with the use of transition cues). This leaves
+rep-RR (e.g., 2 parity !2 parity), rep-AR (e.g., 4 parity !2 parity), and rep-AA (e.g., 3 parity
+!4 parity) for task repetitions with no cue repetitions; and cue-RR ,cue-AR , and cue-AA for
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 9/2 4
+task repetitions with cue repetitions (note that the same example trials apply to cueandreptri-
+als, except that the colour of the cue also repeats in the former).
+The number of potentially interesting comparisons that could theoretically be conducted
+between these ten conditions is quite large. We decided to restrict our data analyses to a few
+comparisons that we found of particular interest to reduce the potential of false positives,which would be inevitable when comparing all conditions in an indiscriminate manner. Some
+readers might think that one manner of analyzing the data would be to code each type of repe-
+tition as a separate binary regressor (i.e., one for task repetition vs. alternation, another forstimulus repetition vs. alternation, etc.), and then run a regression to independently measure
+the influence of each. Such an approach has been used to assess feature integration biases in the
+congruency sequence effect literature [ 55]. However, Schmidt and colleagues [ 6] have recently
+demonstrated an inherent problem with the statistical assumptions of such an approach. In
+particular, this approach ignores the potential interactions between different types of repeti-
+tions (e.g., a response repetition combined with a stimulus repetition). As we will see, consider-ing these types of interactions is critically important for the current data. For instance, featureintegration work [ 5] suggests that responding is faster on complete repetitions , where both the
+stimulus and response repeat, and on complete alternations , where both the stimulus and
+response change, relative to partial repetitions , where only the stimulus orthe response repeats.
+Thus, the benefit for stimulus and response repetitions should not be additive.
+We also consider congruency biases in a supplementary analysis. Of particular interest, we
+investigate whether the “pure ”switch cost is modulated by stimulus congruency. Some reports
+have suggested that the switch cost is smaller for congruent trials (e.g., [ 33]), but this interac-
+tion seems to be fickle (for a discussion, see [ 56]) and was never tested with an “unbiased ”mea-
+sure of the switch cost.
+Methods
+Participants. Twenty-six Ghent University undergraduates participated in the study in
+exchange for €8. None had participated in Experiment 1. This study was approved by the Eth-
+ics Committee of Ghent University. Participants provided written consent before participating.
+Note that a smaller sample size was collected given the greater number of observations per par-ticipants. Note, however, that this experiment is actually a replication of another experiment
+with more participants. The older experiment was exactly identical, except that there were only
+200 trials per participant. Following the advice of two anonymous reviewers of an earlierTable 2. Ten trial types in Experiment 2.
+Repetition Type
+Condition Task Cue Stimulus Conceptual Response Physical Response
+cue-RR ✓✓ ✓ ✓ ✓
+cue-AR ✓✓ ✗ ✓✓
+cue-AA ✓✓ ✗✗ ✗
+rep-RR ✓ ✗ ✓✓ ✓
+rep-AR ✓ ✗✗ ✓✓
+rep-AA ✓ ✗✗ ✗ ✗
+alt-RR ✗✗ ✓ ✗ ✓
+alt-RA ✗✗ ✓ ✗✗
+alt-AR ✗✗ ✗ ✗ ✓
+alt-AA ✗✗ ✗ ✗ ✗
+doi:10.1371/journal.pone.0151188.t002
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 10 / 24
+version of this manuscript, the older experiment was dropped as reliability was too low. Gener-
+ally, the older experiment produced exactly the same pattern of results as the current Experi-
+ment 2, save that some comparisons were not statistically significant in the older experiment.The most notable difference was that the “pure ”task switch measure was not significant, albeit
+trending in the same direction. Readers interested in the results of this discarded experiment
+can contact the lead author for more information.
+Apparatus. The apparatus was identical to Experiment 1.
+Design. The materials and design were identical to Experiment 1 with the following excep-
+tions. There were eight stimuli in total, consisting of the digits 1, 2, 3, 4, 6, 7, 8, and 9. In the
+parity judgment task, half of the participants responded to even digits with the “F”key and odd
+digits with the “J”key. The other half of the participants had the reverse mapping. In the mag-
+nitude task, all participants responded with the “F”key to digits less than five and with the “J”
+key for digits greater than five (i.e., in order to maintain S-R compatibility). Four task cueswere used, consisting of a rectangle with a 5 pixel wide coloured border 40 x 30 pixels in dimen-
+sion. The four colours were blue (0,0,255), yellow (255,255,0), orange (255,165,0), and pink
+(255,192,203). Which two colours were mapped to which task was randomized for each partici-pant. As previously mentioned, these manipulations allow for ten types of trials: cue-RR ,cue-
+AR,cue-AA ,rep-RR ,rep-AR ,rep-AA ,alt-AA ,alt-RA ,alt-AR , and alt-AA . Given the greater dif-
+ficulty of the task, participants were also given a paper with a reminder of the mappings of con-
+ceptual responses to keys, and of colours to tasks.
+Procedure. On each trial, participants saw a blank screen for 500ms, followed by the cue for
+200ms, followed by the stimulus in the middle of the coloured rectangle for 3000ms or until a
+response was made (i.e., the cue remained on the screen). Participant were given 3000ms ratherthan 2000ms due to the greater difficulty of the task in Experiment 2. Following correct responses,
+the next trial immediately began. Following incorrect responses and trials in which participants
+failed to respond in 3000ms, “XXX ”in white was presented for 500ms before the next trial. There
+were 800 trials in total, presented in four blocks of 200. Each block was separated by a five secondpause. In contrast to Experiment 1, the trial sequence was random rather than a fixed alternating
+runs structure. Each trial was selected at random with replacement out of all the potential stimuli.
+Thus, there were approximately 50% alternations and 50% repetitions. Monsell and Mizon [ 25]
+highlighted the important role of transition frequency on the magnitude of switch costs. We
+would tend to agree with Logan and colleagues [ 47] that a random (50%) probability is ideal, as it
+does not introduce biased contingencies between the probability of one cue following another. Aswith other paradigms, such as the proportion congruent and congruency sequence tasks [ 9,57–
+59], non-chance contingencies can introduce unintended learning confounds.
+Results
+Mean correct RT and percentage error data were analyzed. All trials in which participants
+failed to respond in 3000 ms (2.6% of trials) and trials for which an error was made on the pre-
+vious trial were excluded from analyses. One participant had below chance (48%) accuracy inthe task. This participant was excluded from analyses, though this participant did not affect
+any of the important results reported below.
+Response times. First, we conducted the traditional analysis, ignoring the distinctions
+between the repetition or alternation of cues, stimuli, or responses. There was a significant ben-
+efit for task repetitions (707ms) over task alternations (906ms; effect: 199ms), t(24) = 11.767,
+SE
+diff= 17, p<.001, Z2
+p¼:85. Thus, we replicated the standard switch cost.
+Next, we consider the influence of cue repetitions on the switch cost by dividing the task
+repetitions into trials where the cue did or did not repeat. A three condition ( cue,rep,alt)
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 11 / 24
+ANOVA was significant, F(2,48) = 116.451, MSE = 4017, p<.001, Z2
+p¼:83. Again, we
+observed that task repetitions without cue repetitions (785ms) were signi ﬁcantly faster than
+task alternations (906ms; effect: 121ms), t(24) = 8.474, SEdiff= 14, p<.001, Z2
+p¼:75. Thus, we
+observed a task switch cost independent of cue repetition bene ﬁts, but it was greatly reduced in
+magnitude. We also observed that task repetitions with cue repetitions (633ms) were consider-
+ably faster than task repetitions without cue repetitions (effect: 152ms), t(24) = 9.251, SEdiff=
+17,p<.001, Z2
+p¼:78, demonstrating that over half of the switch cost in this paradigm is
+driven by cue repetition bene ﬁts.
+Next, we consider the more fine-grained analyses. These data are presented in the left panel
+ofFig 4 . The ten unique trial types were submitted to an ANOVA. The main effect of condition
+was significant, F(9,216) = 91.193, MSE = 6476, p<.001, Z2
+p¼:79.
+F o rt h ef i n e rc o m p a r i s o n s ,f i r s tw ec o n s i d e rt r i a ls in which the task alternated. The four unique
+trial types represent a factorial combination of stim ulus repetitions (repetition vs. alternation) and
+response repetitions (re petition vs. alternation). Inserting these two factors into an ANOVA did
+n o tp r o d u c eas i g n i f i c a n tm a i ne f f e c to fs t i m u l u sr e p e t i t i o n , F(1,24) = .738, MSE = 4669, p= .399,
+Z2
+p¼:03, or of response repetition, F(1,24) = .823, MSE = 4891, p= .373, Z2
+p¼:03. However, there
+was a signi ﬁcant interaction between the two, F(1,24) = 20.466, MSE = 5213, p<.001, Z2
+p¼:46.
+This interaction was due to faster responses to trials in which the same response was made to the
+same stimulus (complete repetitions) and trials in which a different response was made to a differ-
+ent stimulus (complete alternations). Speci ﬁcally, alt-RR trials were signi ﬁcantly faster (858ms)
+than alt-RA trials (935ms; effect: 77ms), t(24) = 2.933, SEdiff=2 6 , p= .007, Z2
+p¼:26,a n d alt-AR
+trials (936ms; effect: 78ms), t(24) = 3.845, SEdiff= 20, p<.001, Z2
+p¼:38. Additionally, alt-AA
+trials were signi ﬁcantly faster (883ms) than alt-AR trials (effect: 53ms), t(24) = 5.359, SEdiff=1 0 ,
+p<.001, Z2
+p¼:54,a n d alt-RA trials (effect: 52ms), t(24) = 2.643, SEdiff=2 0 , p= .014, Z2
+p¼:23.
+Thus, the overall pattern matches tha t of the feature integration account.
+Next we consider trials in which the task repeats with a cue repetition ( cuecondition) or
+without ( repcondition). We performed a three condition ( RR,AR,AA) by two cue repetition
+(cuevs.rep) ANOVA. This produced a very large and significant cue repetition effect, F(1,24) =
+87.874, MSE =1 1 9 1 6 , p<.001, Z2
+p¼:79. The main effect of condition was also signi ﬁcant,
+F(2,48) = 133.504, MSE = 3575, p<.001, Z2
+p¼:85, as was the interaction, F(2,48) = 10.919,
+Fig 4. Experiment 2 responses times in milliseconds (left) and percentage errors (right) with standard error bars.
+doi:10.1371/journal.pone.0151188.g004
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 12 / 24
+MSE = 2148, p<.001, Z2
+p¼:31. Decomposing this interaction, there was a signi ﬁcant response
+repetition bene ﬁt (i.e., SSvs.SR),F(1,24) = 38.621, MSE =2 2 7 5 , p<.001, Z2
+p¼:62,w h i c hw a s
+signiﬁcantly larger in the cuecondition than in the repcondition, F(1,24) = 14.655, MSE = 1357,
+p<.001, Z2
+p¼:38. There was also a signi ﬁcant stimulus repetition bene ﬁt( i . e . , SRvs.RR),F
+(1,24) = 166.623, MSE = 2599, p<.001, Z2
+p¼:87, but this did not signi ﬁcantly differ in the cue
+andrepconditions, F(1,24) = 2.477, MSE = 2083, p=. 1 2 9 , Z2
+p¼:09.
+As a final analysis, we now consider a comparison between task alternations ( alt) and task
+repetitions without cue repetitions ( rep). Specifically, we perform a task switch ( altvs.rep)b y
+condition ( RR,AR,AA) ANOVA. This analysis produced a significant main effect of condition,
+F(2,48) = 44.518, MSE = 3204, p<.001, Z2
+p¼:65, which has already been broken down in the
+analyses above. Most importantly, this ANOVA also revealed a signi ﬁcant task switch cost,
+F(1,24) = 67.080, MSE = 10029, p<.001, Z2
+p¼:74. The interaction was also signi ﬁcant,
+F(2,48) = 13.810, MSE = 3629, p<.001, Z2
+p¼:37. Decomposing this interaction, we are partic-
+ularly interested to know whether there is a switch cost on AAtrials, where neither the concep-
+tual nor physical response repeats. This critical comparison was signi ﬁcant ( rep-AA : 817ms;
+alt-AA : 883ms; effect: 66ms), t(24) = 4.469, SEdiff= 15, p<.001, Z2
+p¼:45. Thus, a “pure ”
+switch cost was observed. It is also noteworthy that this measure of “true ”switch costs is much
+smaller than that observed when just controlling for cue repetition bene ﬁts (121ms). Thus, like
+the preceding experiment, it is clear that elimination of stimulus and response repetitions
+greatly attenuates the switch cost, even after ruling out cue repetition bene ﬁts. There were also
+signiﬁcant differences between rep-AR (786ms) and alt-AR (936ms; effect: 150ms), t(24) =
+7.876, SEdiff= 19, p<.001, Z2
+p¼:72, and between rep-RR (669ms) and alt-RR (858ms; effect:
+189ms), t(24) = 6.670, SEdiff= 28, p<.001, Z2
+p¼:65. Note, however, that these last two con-
+trasts do not control for conceptual response repetitions (i.e., participants make the same con-
+ceptual response with the same key in the repcondition, and a different conceptual response
+with the same key in the altcondition).
+As an additional consideration, congruency can be coded as another factor. While alt-RA
+trials are inherently incongruent (viz., as they entail responding to the same stimulus with a dif-
+ferent response) and alt-RR trials are inherently congruent (viz., because they require respond-
+ing to the same stimulus with the same response in both tasks), the remaining eight trial types
+can be congruent or incongruent. Table 3 presents the full dataset. Here, however, our primary
+Table 3. Congruent and incongruent trials in Experiment 2.
+Response Time Errors
+Condition Congruent Incongruent Congruent Incongruent
+Mean SE Mean SE Mean SE Mean SE
+cue-RR 458 15 470 13 0.0 0.0 0.4 0.4
+cue-AR 588 22 631 22 1.6 0.8 7.4 1.1
+cue-AA 673 25 724 30 6.1 1.2 10.7 1.8
+rep-RR 660 33 693 43 4.2 1.4 5.2 1.6
+rep-AR 780 37 791 33 4.2 1.0 11.2 1.7
+rep-AA 781 33 859 39 5.0 0.9 10.3 1.5
+alt-RR 858 42 7.2 1.5
+alt-RA 935 35 19.4 2.5
+alt-AR 905 39 964 37 6.6 0.9 20.0 2.3
+alt-AA 852 37 928 36 3.9 0.7 12.2 1.4
+doi:10.1371/journal.pone.0151188.t003
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 13 / 24
+concern is whether the “pure ”switch cost that we observed between alt-AA andrep-AA trials is
+modified by congruency. A two switch condition ( altvs.rep) by two congruency (congruent vs.
+incongruent) ANOVA produced a significant main effect of congruency, F(1,24) = 37.690,
+MSE = 3918, p<.001, Z2
+p¼:61, indicating overall faster responses to congruent relative to
+incongruent trials. Interestingly, the ANOVA did not produce a signi ﬁcant interaction,
+F(1,24) = .003, MSE = 2922, p= .960, Z2
+p<:01. Furthermore, the switch cost was signi ﬁcant
+for both congruent trials, t(24) = 3.771, SEdiff= 19, p<.001, Z2
+p¼:37, and incongruent trials,
+t(24) = 4.085, SEdiff= 17, p<.001, Z2
+p¼:41.
+Percentage error. First, we conducted the traditional analysis, ignoring the distinctions
+between the repetition or alternation of cues, stimuli, or responses. There was a significant ben-
+efit for task repetitions (6.7%) over task alternations (11.1%; effect: 4.4%), t(24) = 8.935, SEdiff=
+0.5,p<.001, Z2
+p¼:77. Thus, we replicated the standard switch cost in errors.
+Next, we consider the influence of cue repetitions on the switch cost by dividing the task
+repetitions into trials where the cue did or did not repeat. A three condition ( cue,rep,alt)
+ANOVA was significant, F(2,48) = 38.836, MSE = 5.5, p<.001, Z2
+p¼:62. Consistent with the
+response times, we observed that task repetitions without cue repetitions (8.0%) generated less
+errors than task alternations (11.1%; effect: 3.1%), t(24) = 5.350, SEdiff= 0.6, p<.001, Z2
+p¼:54.
+Again, this indicates a task switch cost independent of cue repetition bene ﬁts. Task repetitions
+with cue repetitions (5.3%) also generated signi ﬁcantly less errors than those without (effect:
+2.7%), t(24) = 3.553, SEdiff= 0.8, p= .002, Z2
+p¼:34.
+Similar to the response times, the ten unique trial types were submitted to an ANOVA. The
+data are presented in the right panel of Fig 4 . The main effect of condition was significant, F
+(9,216) = 23.017, MSE = 30.7, p<.001, Z2
+p¼:49.
+Again, we first consider trials in which the task (and cue) alternated. The stimulus repetition
+(repetition vs. alternation) by response repetition (repetition vs. alternation) ANOVA pro-
+duced only a marginal stimulus repetition effect, F(1,24) = 3.003, MSE = 61, p= .096, Z2
+p¼:11,
+and a marginal response repetition effect, F(1,24) = 3.488, MSE = 39, p= .074, Z2
+p¼:13. Criti-
+cally, the interaction was signi ﬁcant, F(1,24) = 33.953, MSE = 66, p<.001, Z2
+p¼:59. This inter-
+action was driven by reduced errors when the same response was made to the same stimulus
+(complete repetitions) and when a different response was made to a different stimulus (com-
+plete alternations). Speci ﬁcally, alt-RR trials generated signi ﬁcantly less errors (7.2%) than alt-
+RAtrials (19.4%; effect: 12.2%), t(24) = 4.149, SEdiff= 2.9, p<.001, Z2
+p¼:42, and alt-AR
+(14.4%; effect: 7.2%), t(24) = 4.420, SEdiff= 3.8, p<.001, Z2
+p¼:45. Additionally, alt-AA gener-
+ated signi ﬁcantly less errors (7.6%) than alt-AR (effect: 6.8%), t(24) = 5.452, SEdiff= 1.2, p<
+.001, Z2
+p¼:55, and alt-RA (effect: 11.8%), t(24) = 4.893, SEdiff= 2.4, p<.001, Z2
+p¼:50. Thus,
+the errors replicate the pattern in the response times.
+Next we consider trials in which the task repeats with a three condition ( RR,AR,AA)b y
+two cue condition ( cuevs.rep) ANOVA. Again, we observed a significant cue repetition effect,
+F(1,24) = 20.986, MSE = 10, p<.001, Z2
+p¼:47, and a signi ﬁcant main effect of condition, F
+(2,48) = 23.537, MSE = 17, p<.001, Z2
+p¼:50. The interaction was also signi ﬁcant, F(2,48) =
+6.553, MSE = 13, p= .003, Z2
+p¼:21. Decomposing this interaction, there was a signi ﬁcant
+response repetition bene ﬁt (i.e., AAvs.AR),F(1,24) = 5.310, MSE = 13, p= .030, Z2
+p¼:18,
+which was signi ﬁcantly larger in the cuecondition than in the repcondition, F(1,24) = 6.912,
+MSE = 14, p= .015, Z2
+p¼:22. There was also a signi ﬁcant stimulus repetition bene ﬁt (i.e., AR
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 14 / 24
+vs.RR),F(1,24) = 28.347, MSE = 13, p<.001, Z2
+p¼:54, but this did not signi ﬁcantly differ in
+thecueandrepconditions, F(1,24) = 1.056, MSE =7 ,p= .314, Z2
+p¼:04.
+Again, we finally consider a comparison between task alternations and task repetitions with-
+out cue repetitions in a task switch ( altvs.rep) by condition ( RR,AR,AA) ANOVA. This anal-
+ysis produced a significant main effect of condition, F(2,48) = 13.295, MSE = 27, p<.001,
+Z2
+p¼:36, which has already been broken down in the analyses above. Most importantly, this
+ANOVA also revealed a signi ﬁcant task switch cost, F(1,24) = 18.060, MSE = 19, p<.001,
+Z2
+p¼:43. The interaction was also signi ﬁcant, F(2,48) = 6.826, MSE = 19, p= .002, Z2
+p¼:22.
+Decomposing this interaction, we are particularly interested to know whether there is a task
+switch cost on AAtrials, where neither the conceptual or physical response repeats. This critical
+comparison was not signi ﬁcant ( rep-AA : 7.6%; alt-AA : 7.6%; effect: <0.1%), t(24) = .054,
+SEdiff= 0.7, p= .957, Z2
+p<:01. Thus, no “pure ”switch cost was observed, in contrast to the
+response times. This again demonstrates that elimination of stimulus and response repetitions
+greatly attenuates the switch cost, even after ruling out cue repetition bene ﬁts. There was a
+signiﬁcant difference between rep-AR (7.9%) and alt-AR (14.4%; effect: 6.5%), t(24) = 6.606,
+SEdiff= 1.0, p<.001, Z2
+p¼:65, but not between rep-RR (4.6%) and alt-RR (7.2%; effect: 2.6%),
+t(24) = 1.496, SEdiff= 1.8, p= .148, Z2
+p¼:09. Note again that these last two contrasts do not
+control for conceptual response repetitions.
+Given the lack of a switch cost, congruency was not analysed further. However, the full
+error dataset is presented in Table 3 .
+Discussion
+The results of Experiment 2 provide further support for the notion that feature repetitions play
+a sizable role in the switch cost. First, we replicated the finding of Logan and Bundesen [ 19]
+and Mayr and Kliegl [ 48] that the cued switch cost is sizably reduced when removing the influ-
+ence of cue repetitions (i.e., from 199ms to 121ms in response times, and 4.4% to 3.1% inerrors). Second, we also replicated the finding that a relatively large switch cost remains after
+controlling for cue repetitions when non-meaningful cues are used [ 50–52]. Third, we observed
+that the effect is further reduced when eliminating stimulus, physical response, and conceptualresponse repetitions (66ms in response times and <0.1% in errors). What these results clearly
+show is that the vast majority of the switch cost can be explained by feature integration biases.
+This was further underscored by analyses of complete repetitions, complete alternations, andpartial repetitions, which revealed evidence for a benefit for the first two relative to the latter
+(see also, [ 29]). Like Experiment 1, our results again also indicated the importance of the dis-
+tinction between a conceptual response repetition (e.g., even !even) and a simple response key
+repetition [ 36]. Additionally, we found evidence that response repetitions produced larger
+effects on cue repetition trials than on task repetitions without cue repetitions, consistent with
+previous results [ 36]. Most critically, a “pure ”switch cost wasobserved in Experiment 2, albeit
+of a reduced magnitude and only in the response times. Collectively, the results demonstratethat the majority of the switch cost is explainable by cue, stimulus, and response repetitions.
+However, a switch cost is still present. Congruency was not found to impact the switch cost, in
+contrast to some prior reports (e.g., [ 33]). Notably, the present report investigated the effect of
+congruency on an unbiased measure of the switch cost, which may explain the discrepancy.
+General Discussion
+The goal of this study was to investigate for the first time the combined impact of various typesof feature integration biases (e.g., cue repetition, stimulus-response bindings, etc.) on the
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 15 / 24
+switch cost. Our novel integrative approach hi ghlights the important point that one can only
+understand the true extent to which feature integration plays a role in the switch cost by con-
+trolling for all feature integration effects s imultaneously. In two experiments, we observed
+very large impacts of feature integration biases on the switch cost. In Experiment 1, weobserved that performance is subst antially increased in task repetitions when both the stimu-
+lus and response repeat from the previous tri al. When only the response (but not the stimu-
+lus) repeats, this leads to a benefit for a task repetition, but a cost for a task alternation. Thus,these stimulus and response repetition biases w ork to systematically increase the switch cost.
+We also found evidence that conceptua l response repetitions (e.g., even !even) have effects
+above and beyond those for a simple response key repetition. Importantly, there was still atask switch cost for the trials in which neither the stimulus nor the response repeated. How-
+ever, this effect was considera bly reduced. It also remains possible that some or all of the
+remaining effect may have been due to biases from alternating stimulus types on a task alter-nation (e.g., a digit followed by a letter, or vi ce versa) versus repeating the same stimulus
+types on a task repetition.
+Experiment 2 was able to get around the stimulus set problem by using a cued version of the
+task switch paradigm. The same stimuli were responded to with different tasks. In this experi-ment, we again found clear evidence of interactive stimulus and response biases. For instance,
+complete repetitions (both the stimulus and response repeat) and complete alternations (both
+change) benefited relative to partial repetitions (either the stimulus or the response repeats; see
+also, [ 29]). We also replicated the finding of sizeable cue repetition effects [ 19,20] and the find-
+ing of response repetition benefits with a conceptual response repetition (i.e., on a task repeti-
+tion) and response repetition costs with a conceptual response alternation (i.e., on a taskalternation) [ 36]. Most critically, we controlled for all of these stimulus, response, and cue repe-
+titions effects simultaneously for the first time in the present report and we found that the
+remaining task switch cost was much reduced. Indeed, it was only significant in the responsetimes of Experiment 2. Taken together, our results demonstrated that considering the featureintegration biases of stimuli, physical responses, conceptual responses, and cues explain the
+majority, but not all, of the switch cost. Whether appeals to higher-order cognitive control
+mechanisms are necessary to explain the remaining switch cost is uncertain (as will be dis-cussed shortly). However, our integrative approach clearly indicates that lower-level integra-
+tion biases explain most of the variance in the switch cost. More importantly, the novel
+suggestion of our work is that controlling for feature integration biases should be standardpractice in task switching experiments when one is interested in cognitive processes other than
+feature integration.
+An Integrative Account
+We suggest that these results fit nicely with an episodic learning (e.g., [ 60]) or event file [ 5]
+account of task switching. To the extent that previous memory bindings, particularly from
+immediately preceding trials, overlap with events on the current trial, performance can be
+aided or impaired. As we have shown, these biases happen to work more in the favour of taskrepetitions and more to the detriment of task alternations. Specifically, stimulus repetitionsalways require a response repetition (i.e., “complete repetition ”) on a task repetition, but often
+require a different response (i.e., “partial repetition ”) on a task alternation. Similarly, physical
+key repetitions always entail a conceptual response repetition on a task repetition, but always
+entail a conceptual response alternation on a task alternation. Finally, cue repetitions are only
+possible on a task repetition. Thus, nearly all feature integration biases work to the advantage
+of task repetitions and to the disadvantage of task alternations.
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 16 / 24
+It is important to note that stimulus, response, and cue repetitions do not necessarily repre-
+sent “confounds ”or“bias ”in the switch cost, depending on the goal of the researcher. The
+switch cost is obviously a real and interesting effect, regardless of what mechanism drives it.Indeed, feature integration effects are interesting in their own right. If feature integration biasessuch as these explain the entire switch cost, then the switch cost is no less real. Feature integra-
+tion “biases ”are merely one potential account of origin of the switch cost. However, our results
+do suggest some complications for the case in which the goal of the research isto specifically
+study the effect of switching the task itself, as would be implied by several important theories of
+the switch cost. For instance, the idea that the switch cost comes about via a reconfiguration of
+the task set with a switch [ 17] or via proactive interference [ 18] should imply that a switch cost
+is still observable after removing all trials with a stimulus, response, or cue repetition from the
+data. We did observe this. However, performing a task switch experiment without the sort of
+controls used in the current experiments is simply insufficient to draw any inferences abouthigher-order control.
+For instance, consider what happens when a researcher uses the standard (biased) design,
+manipulates Variable X, and observes that it impacts the size of the switch cost. The researchermight want to conclude that Variable X influences cognitive control. However, this is not awarranted conclusion, because Variable X may actually be influencing the binding processes
+responsible for feature integration effects, instead. Indeed, given that more of the switch cost is
+explained by feature integration effects than anything else, it may actually be more likely that
+Variable X impacts feature integration. As an example, the finding that switch costs decay with
+increasing response-cue intervals (RCI) might indicate, on the one hand, that task set reconfig-
+uration takes time [ 61]. On the other hand, the decay with RCI might indicate decreases in epi-
+sodic binding with changes in the RCI [ 62]. Similarly, the finding that switch costs are smaller
+with compatible stimulus-response mappings (e.g., auditory-vocal and visual-manual) than
+with incompatible stimulus-response mappings (e.g., auditory-manual and visual-vocal) [ 63,
+64] might be (very slightly) reinterpreted as indicating that two sets of bindings (one for each
+task) are easier to keep separate with two distinct compatible input-output relations, but the
+bindings from the two tasks get crossed with incompatible mappings. While not all task switch-
+ing experiments are as heavily biased as those used in the present investigation [ 26–28], it is
+common practice to use measures of task set switching that contain at least some of these
+biases. We suggest that this should change in all future research on the topic, as has gradually
+become the case in the congruency sequence effect literature (for a review, see [ 10]).
+Unfortunately, the types of experiments used in the current report are not really ideal for
+this sort of research, as the data must be split multiple ways to rule out all “confounds. ”Statisti-
+cal power therefore becomes a concern. This is particularly the case in the cued version of thetask, where data must be split more ways. Though more trials could of course be run to increase
+the number of trials that “survive ”the trimming, it is still problematic how small a proportion
+of trials can be used to assess the “pure ”switch cost (34.375% for the critical comparisons in
+Experiment 2, before taking into account errors), particularly when one is interested in orthog-onally manipulating other factors, such as the cue-stimulus interval or response-cue interval
+(i.e., because the data must be divided even further).
+One possible solution to this predicament might be to take inspiration from recent work on
+congruency sequence effects. The congruency sequence effect (i.e., a reduced congruency effect
+following an incongruent trial [ 65]) is also plagued with feature repetition biases [ 7–9]. One
+recent approach to dealing with this issue is to split up the task into two alternating stimulusand response sets [ 66–71], such that it is impossible to have repetitions of stimuli or responses.
+In the case of task switching, this could be (partially) achieved by splitting the stimulus set in
+half (e.g., 1469 and 2378) and alternating between these two sets on even and odd trials. Task
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 17 / 24
+alternations and repetitions can still occur orthogonally to this, but the stimuli can never repeat
+(alternatively, a large stimulus set can be used to prevent repetitions of stimuli [ 25,56]). Simi-
+larly, in the cued version of the task, two cues (one for each task) could occur only on odd trialsand the other two only on even trials. Thus, the cue could never repeat. Response repetitions,however, are more inherently “confounded ”in task switching paradigms. These response repe-
+titions cannot be ignored, particularly given the large systematic biases from conceptual
+response repetitions observed in the current manuscript. Thus, some trimming would still benecessary. Still, such manipulations would greatly reduce the need to delete large portions of
+data when assessing a “pure ”switch cost.
+Congruency
+With the modified design mentioned above, attention to the impact of congruency on the task
+switch effect is probably warranted [ 16,17,33]. We observed clear congruency effects, but did
+not find evidence of an interaction between congruency and switching in our data. This mightbe because congruency was completely orthogonal to the task switch factor in our “unbiased ”
+measure of the switch cost, and was also measured in the absence of any feature integration
+biases. This is unlike past reports. That said, consideration of congruency biases in addition tofeature integration biases in future research is desirable.
+One approach to modelling congruency biases is to assume that a stimulus both (a) strongly
+biases the task-relevant response, and (b) weakly biases the task-irrelevant response [ 41] (see
+also, [ 23,72]). This leads to an advantage for congruent trials, where both tasks point to the
+same (key) response, relative to incongruent trials, where both response keys are biased. In
+fact, this notion is highly interrelated with the learning perspective suggested here. A stimulusis only “congruent ”to the extent that it is consistently bound with the same response, and
+“incongruent ”to the extent that it is not. In this sense, congruency is episodic binding beyond
+the immediately preceding trial.
+Remaining Switch Costs
+Of course, we still observed a remaining switch cost in our response time data. Although this iscertainly consistent with the notion that higher-order control processes may play some role in
+the switch cost, it is possible that this remaining switch cost is also due to feature integrationeffects. For instance, Schneider and Logan [ 23] suggested that when two arbitrary cues are
+assigned to each task, the cues of the same task might prime the same mediator (for related
+work on inter-cue priming, see [ 22]). For instance, blue and yellow might prime a “parity ”
+mediator, and retrieval of the mediator can be easier when the task repeats (i.e., mediator repe-
+tition) relative to when the task alternates (i.e., mediator alternation). It is possible that media-
+tor priming might explain the remaining switch cost we observed in Experiment 2, though it isdifficult to distinguish between such mediator priming and control via task sets. Future
+research might aim to distinguish between these two possibilities.
+The above also relates to the priming and inhibition account [ 27,34]. In addition to general
+inhibition of responses that were activated, this account explains response repetition effects byassuming that the stimulus category (e.g., “odd, ”“less than five, ”etc.) of one trial remains active
+on the following trial, and this category priming makes it easier to make the same category
+decision on the next trial (which is only ever the case on a task repetition). Of course, our“pure ”measure of the switch cost specifically discards all trials in which the stimulus category
+repeats (i.e., because response repetitions are excluded), so it is unlikely that category priming
+confounded our measure. However, the notion that the stimulus category and/or the mediator
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 18 / 24
+(e.g., “parity ”or“magnitude ”) plays a role in the typical switch cost is generally consistent with
+our feature integration account.
+Similarly, inter-cue priming might also occur. Each cue is linked in memory to the concep-
+tual responses of just one task. For instance, if blue and yellow cues are consistently paired with“even ”and “odd ”conceptual responses, then these two cues might become linked via their
+overlap with conceptual responses. This could lead to inter-cue priming. Indeed, it has been
+observed that if Stimulus A is associated with Response X (i.e., Stimulus A $Response X) and
+Stimulus B is also associated with Response X (i.e., Stimulus B $Response X), then Stimulus
+A and Stimulus B become associated via an indirect association (e.g., Stimulus A $Response
+X$Stimulus B) [ 73]. Thus, cue alternations may be less “pure ”on a task repetition than on a
+task alternation. Relatedly, because each cue is only associated with two conceptual responses
+(e.g., “even ”and “odd ”), both conceptual responses may be primed on cue presentation. Of
+course, only one conceptual response will be selected, but the other conceptual response mightbe partially primed as well [ 33,41]. Such passive conceptual response priming might also con-
+tribute to the switch cost. These speculative ideas could be investigated in future task switching
+research.
+As the above analysis indicates, it may or may not be necessary to appeal to the notion of
+task set reconfiguration costs [ 16,17] or even to retrieval of previous task sets [ 38–40]. Indeed,
+it is possible that there are no active higher-order control processes that distinguish task alter-
+nations from task repetitions. Episodic retrieval biases from lower-level feature repetitionsmight provide a complete and highly parsimonious account of the switch cost. We suggest this
+hesitantly, however, as more work is still needed to investigate this possibility more closely.
+Indeed, the present results clearly indicated that a reliable switch cost does remain after con-trolling for cue, stimulus, and response repetitions, and this remaining effect might, in fact, be
+due to some form of task set control. It should be clear, however, that the “true ”task switch
+cost that remains after controlling for lower-level feature biases is of a much smaller magnitudein comparison to results with the standard, biased approach of analysing data.
+Of course, intermediate views also exist. For instance, some authors suggest that the task set
+might be encoded into the episodic representation of a trial [ 38–40]. For instance, Waszak and
+colleagues presented participants with incongruent picture-word stimuli, with alternating pic-ture naming and word reading as the two tasks. The switch cost was particularly large for word
+reading when words had been previously presented as distracters in picture naming. They
+interpret their findings as indicating that the stimuli become linked to the previously-experi-enced task in memory, thus biasing the wrong task when a stimulus has previously been pre-
+sented as a distracter in the other task. In this way, control and memory binding are intimately
+interrelated (see also, [ 74,75]). A caveat with their experimental approach is that their effects
+could alternatively be interpreted in terms of stimulus-response bindings formed between the
+previous presentation of the word with the response that had been made to the picture [ 76].
+Nevertheless, the notion that participants not only encode the cues, stimuli, and responses intoepisodes, but also encode task and/or control settings is one potential interpretation of both:(a) the large feature integration effects we observed, and (b) the remaining switch cost.
+Similarly, it could be the case that some higher-order control processes do explain the
+remaining switch cost we observed, but these higher-order processes may be unrelated to tasksets. For instance, participants might have a greater expectancy for a task repetition over a task
+alternation. This might then lead to a priming of the conceptual responses for the repeated
+task, producing a benefit for task repetitions over task alternations. For instance, when partici-pants are allowed to pick which task they do on any given trial, they have a tendency to repeat
+rather than switch tasks [ 77
+,78]. Whether the same expectancy biases would occur in the cued
+version of the paradigm is less clear, however. Indeed, the objective task switch frequency is
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 19 / 24
+50%. That said, expectations for repetitions has been argued to occur under the same scenario
+in other tasks [ 65].
+Concluding Remarks
+Mental flexibility is argued to be a key part of executive functioning [ 1–3]. However, studies of
+higher-order cognitive functions can often be entangled with unintended biases. In particular,
+lower-level learning processes often masquerade as higher-order control processes. We argue
+that it is critical to take into consideration the basic learning and memory biases that may con-found analyses aimed to assess higher-order cognitive control processes in order to preventfalse confidence that control is producing an effect. Indeed, our integrative approach demon-
+strates that it is important to consider all sources of feature integration biases concurrently in
+order to obtain a truly-unbiased measure of the task switch cost. This is not only true for taskswitching, but also for other paradigms that aim to assess cognitive control, such as the propor-
+tion congruency and congruency sequence effects [ 10]. Indeed, controls for feature integration
+biases have become standard practice in other literatures, and we argue for the first time thatthe same should be true in task switching research. If there are low-level regularities in a task,
+then they will almost certainly affect performance. If these biases systematically confound a key
+comparison, as they do with the switch cost, then it becomes difficult to know what one is trulystudying. Since these low-level biases are very rarely what the researcher is actually interested
+in, rigorous controls, comparable to the ones used in the current manuscript, are necessary for
+every experiment aiming to study higher-order control. In the specific case of task switching,we demonstrated that these low-level biases explain most of the switch cost. That is, repetitionsof cues, stimulus-response bindings, and conceptual-physical response bindings all serve to
+systematically benefit performance on a task repetition and to impair performance on a task
+alternation. These biases can be parsimoniously explained in a simple episodic storage andretrieval model of performance. Our data do not rule out the possibility that control processes
+explain at least part of the switch cost (i.e., particularly given that we found remaining switch
+costs), but we believe appeals to high-order control processes when explaining switch costsshould be made cautiously. Occam ’s razor should favour the simpler account.
+Supporting Information
+S1 Data. Experiment 1 raw E-Prime 2 data file (task switch.emrg2).
+(EMRG2)
+S2 Data. Experiment 2 raw E-Prime 2 data file (switch3.emrg2).
+(EMRG2)
+Acknowledgments
+We would like to thank Marijke Theeuwes for her assistance collecting the data for Experiment2.
+Author Contributions
+Conceived and designed the experiments: JRS BL. Performed the experiments: JRS BL. Ana-
+lyzed the data: JRS. Contributed reagents/materials/analysis tools: JRS. Wrote the paper: JRS
+BL.
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 20 / 24
+References
+1. Chelune GJ, Baer RA. Developmental norms for the Wisconsin card sorting test. Journal of Clinical and
+Experimental Neuropsychology. 1986; 8:219 –28. PMID: 3722348
+2. Scott WA. Cognitive complexity and cognitive flexibility. Sociometry. 1962; 25(4):405 –14.
+3. Zelazo PD, Frye D. Cognitive complexity and control: II. The development of executive function in child-
+hood. Current Directions in Psychological Science. 1998; 7(4):121 –6.
+4. Dalrymple-Alford EC, Budayr B. Examination of some aspects of the Stroop color-word test. Perceptual
+and Motor Skills. 1966; 23:1211 –4. PMID: 5972923
+5. Hommel B. Event files: Evidence for automatic integration of stimulus-response episodes. Visual Cog-
+nition. 1998; 5(1 –2):183 –216.
+6. Schmidt JR, De Schryver M, Weissman DH. Removing the influence of feature repetitions on the con-
+gruency sequence effect: Why regressing out confounds from a nested design will often fall short. Jour-nal of Experimental Psychology: Human Perception and Performance. 2014; 40(6):2392 –402. doi: 10.
+1037/a0038073 PMID: 25419672
+7. Hommel B, Proctor RW, Vu KPL. A feature-integration account of sequential effects in the Simon task.
+Psychological Research. 2004; 68(1):1 –17. PMID: 14752663
+8. Mayr U, Awh E, Laurey P. Conflict adaptation effects in the absence of executive control. Nature Neuro-
+science. 2003; 6:450 –2. PMID: 12704394
+9. Schmidt JR, De Houwer J. Now you see it, now you don't: Controlling for contingencies and stimulus
+repetitions eliminates the Gratton effect. Acta Psychologica. 2011; 138:176 –86. doi: 10.1016/j.actpsy.
+2011.06.002 PMID: 21745649
+10. Schmidt JR. Questioning conflict adaptation: Proportion congruent and Gratton effects reconsidered.
+Psychonomic Bulletin & Review. 2013; 20(4):615 –30.
+11. Jersild AT. Mental set and shift. Archives of Psychology. 1927; 14 (Whole No. 89).
+12. Kiesel A, Steinhauser M, Wendt M, Falkenstein M, Jost K, Philipp AM, et al. Control and interference in
+task switching: A review. Psychological Bulletin. 2010; 136(5):849 –74. doi: 10.1037/a0019842 PMID:
+20804238
+13. Monsell S. Task switching. Trends in Cognitive Sciences. 2003; 7(3):134 –40. PMID: 12639695
+14. Vandierendonck A, Liefooghe B, Verbruggen F. Task switching: Interplay of reconfiguration and inter-
+ference control. Psychological Bulletin. 2010; 136(4):601 –26. doi: 10.1037/a0019791 PMID: 20565170
+15. Schneider DW, Logan GD. Tasks, task sets, and the mapping between them. In: Grange JA, Houghton
+G, editors. Task switching and cognitive control. New York: Oxford University Press; 2014. p. 27 –44.
+16. Meiran N. Reconfiguration of processing mode prior to task performance. Journal of Experimental Psy-
+chology: Learning, Memory, and Cognition. 1996; 22(6):1423 –42.
+17. Rogers RD, Monsell S. Costs of a predictable switch between simple cognitive tasks. Journal of Experi-
+mental Psychology: General. 1995; 124(2):207 –31.
+18. Allport A, Styles EA, Hsieh SL. Shifting intentional set: Exploring the dynamic control of tasks. In: Umilt à
+C, Moscovitch M, editors. Attention and Performance XV. Attention and Performance. 15 ed. Cam-
+bridge, MA: MIT Press; 1994. p. 421 –52.
+19. Logan GD, Bundesen C. Clever homunculus: Is there an endogenous act of control in the explicit task-
+cuing procedure? Journal of Experimental Psychology: Human Perception and Performance. 2003; 29
+(3):575 –99. PMID: 12848327
+20. Logan GD, Bundesen C. Very clever homunculus: Compound stimulus strategies for the explicit task-
+cuing procedure. Psychonomic Bulletin & Review. 2004; 11(5):832 –40.
+21. Arrington CM, Logan GD. Episodic and semantic components of the compound-stimulus strategy in the
+explicit task-cuing procedure. Memory & Cognition. 2004; 32:965 –78.
+22. Logan GD, Schneider DW. Priming or executive control? Associative priming of cue encoding
+increases "switch costs" in the explicit task-cuing procedure. Memory & Cognition. 2006; 34(6):1250 –9.
+23. Schneider DW, Logan GD. Modeling task switching without switching tasks: A short-term priming
+account of explicitly cued performance. Journal of Experimental Psychology: General. 2005; 134
+(3):343 –67.
+24. Arrington CM, Logan GD, Schneider DW. Separating cue encoding from target processing in the
+explicit task-cuing procedure: Are there "true" task switch effects? Journal of Experimental Psychology:
+Learning, Memory, and Cognition. 2007; 33:484 –502. PMID: 17470002
+25. Monsell S, Mizon GA. Can the task-cuing paradigm measure an endogenous task-set reconfiguration
+process? Journal of Experimental Psychology: Human Perception and Performance. 2006; 32(3):493 –
+516. PMID: 16822121
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 21 / 24
+26. Druey MD, Hübner R. Response inhibition under task switching: Its strength depends on the amount of
+task-irrelevant response activation. Psychological Research. 2008; 72:515 –27. PMID: 17901980
+27. Hübner R, Druey MD. Response execution, selection, or activation: What is sufficient for response-
+related repetition effects under task shifting? Psychological Research. 2006; 70(4):245 –61. PMID:
+16151720
+28. Hübner R, Druey MD. Multiple response codes play specific roles in response selection and inhibition
+under task switching. Psychological Research. 2008; 72(4):415 –24. PMID: 17534655
+29. Goschke T. Intentional reconfiguration and involuntary persistence in task set switching. In: Monsell S,
+Driver J, editors. Control of cognitive processes: Attention and performance XVIII. Cambridge, MA:
+MIT Press; 2000. p. 331 –55.
+30. Kleinsorge T, Heuer H. Hierarchical switching in a multi-dimensional task space. Psychological
+Research. 1999; 62(4):300 –12.
+31. Kleinsorge T, Heuer H, Schmidtke V. Assembling a task space: Global determination of local shift
+costs. Psychological Research. 2004; 68(1):31 –40. PMID: 12774231
+32. Bertelson P. Serial choice reaction-time as a function of response versus signal-and-response repeti-
+tion. Nature. 1965; 206:217 –8. PMID: 5830165
+33. Meiran N. Modeling cognitive control in task switching. Psychological Research. 2000; 63(3 –4):234 –
+49. PMID: 11004878
+34. Druey MD. Stimulus-category and response-repetition effects in task switching: An evaluation of four
+explanations. Journal of Experimental Psychology: Learning, Memory, and Cognition. 2014; 40:125 –
+46. doi: 10.1037/a0033868 PMID: 23895451
+35. Schuch S, Koch I. The costs of changing the representation of action: Response repetition and
+response-response compatibility in dual tasks. Journal of Experimental Psychology: Human Perception
+and Performance. 2004; 30(3):566 –82. PMID: 15161387
+36. Altmann EM. Testing probability matching and episodic retrieval accounts of response repetition effects
+in task switching. Journal of Experimental Psychology: Learning, Memory, and Cognition. 2011;
+37:935 –51. doi: 10.1037/a0022931 PMID: 21728467
+37. Kleinsorge T. Response repetition benefits and costs. Acta Psychologica. 1999; 103(3):295 –310.
+PMID: 10668302
+38. Allport A, Wylie G. "Task-switching," stimulus-response bindings, and negative priming. In: Monsell S,
+Driver J, editors. Control of cognitive processes: Attention and performance XVIII. Cambridge, MA:
+MIT Press; 2000. p. 35 –70.
+39. Koch I, Allport A. Cue-based and stimulus-based priming of tasks in task switching. Memory & Cogni-
+tion. 2006; 34:433 –44.
+40. Waszak F, Hommel B, Allport A. Task-switching and long-term priming: Role of episodic stimulus-task
+bindings in task-shift costs. Cognitive Psychology. 2003; 46(4):361 –413. PMID: 12809680
+41. Meiran N, Kessler Y, Adi-Japha E. Control by action representation and input selection (CARIS): A the-
+oretical framework for task switching. Psychological Research. 2008; 72(5):473 –500. doi: 10.1007/
+s00426-008-0136-8 PMID: 18350316
+42. Spector A, Biederman I. Mental set and mental shift revisited. Am J Psychol. 1976; 89(4):669 –79. doi:
+10.2307/1421465 PMID: WOS:A1976CV63200007 .
+43. Stephan DN, Koch I. The role of input-output modality compatibility in task switching. Psychological
+Research. 2011; 75(6):491 –8. doi: 10.1007/s00426-011-0353-4 PMID: WOS:000296090900005 .
+44. Altmann EM. Comparing switch costs: Alternating runs and explicit cuing. Journal of Experimental Psy-
+chology: Learning, Memory, and Cognition. 2007; 33:475 –83. PMID: 17470001
+45. Grange JA, Houghton G. Cue-switch costs in task-switching: Cue priming or control processes? Psy-
+chological Research. 2010; 74(5):481 –90. doi: 10.1007/s00426-009-0270-y PMID: 20037766
+46. Logan GD, Schneider DW. Interpreting instructional cues in task switching procedures: The role of
+mediator retrieval. Journal of Experimental Psychology: Learning, Memory, and Cognition. 2006; 32(2):347 –63. PMID: 16569151
+47. Logan GD, Schneider DW, Bundesen C. Still clever after all these years: Searching for the homunculus
+in explicitly cued task switching. Journal of Experimental Psychology: Human Perception and Perfor-
+mance. 2007; 33(4):978 –94. PMID: 17683241
+48. Mayr U, Kliegl R. Differential effects of cue changes and task changes on task-set selection costs. Jour-
+nal of Experimental Psychology: Learning, Memory, and Cognition. 2003; 29(3):362 –72. PMID:
+12776747
+49. Jost K, De Baene W, Koch I, Brass M. A review of the role of cue processing in task switching. Z Psy-
+chol. 2013; 221(1):5 –14. doi: 10.1027/2151-2604/a000125 PMID: WOS:000316435000002 .
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 22 / 24
+50. Arbuthnott KD, Woodward TS. The influence of cue-task association and location on switch cost and
+alternating-switch cost. Canadian Journal of Experimental Psychology. 2002; 56:18 –29. PMID:
+11901958
+51. Mayr U, Kliegl R. Task-set switching and long-term memory retrieval. Journal of Experimental Psychol-
+ogy: Learning, Memory, and Cognition. 2000; 26(5):1124 –40. PMID: 11009248
+52. Miyake A, Emerson MJ, Padilla F, Ahn JC. Inner speech as a retrieval aid for task goals: the effects of
+cue type and articulatory suppression in the random task cuing paradigm. Acta Psychologica. 2004;
+115(2 –3):123 –42. PMID: 14962397
+53. Forstmann BU, Brass M, Koch I. Methodological and empirical issues when dissociating cue-related
+from task-related processes in the explicit task-cuing procedure. Psychological Research. 2007; 71
+(4):393 –400. PMID: 16397813
+54. Schneider DW, Logan GD. Task switching versus cue switching: Using transition cuing to disentangle
+sequential effects in task-switching performance. Journal of Experimental Psychology: Learning, Mem-
+ory, and Cognition. 2007; 33(2):370 –8. PMID: 17352618
+55. Notebaert W, Verguts T. Dissociating conflict adaptation from feature integration: A multiple regression
+approach. Journal of Experimental Psychology: Human Perception and Performance. 2007; 33
+(5):1256 –60. PMID: 17924821
+56. Schneider DW. Isolating a mediated route for response congruency effects in task switching. Journal of
+Experimental Psychology: Learning, Memory, and Cognition. 2015; 41(1):235 –45. doi: 10.1037/
+xlm0000049 PMID: 25068859
+57. Mordkoff JT. Observation: Three reasons to avoid having half of the trials be congruent in a four-alter-
+native forced-choice experiment on sequential modulation. Psychonomic Bulletin & Review. 2012;
+19:750 –7.
+58. Schmidt JR. Contingencies and attentional capture: The importance of matching stimulus informative-
+ness in the item-specific proportion congruent task. Frontiers in Psychology. 2014; 5:Article 540.
+59. Schmidt JR, Besner D. The Stroop effect: Why proportion congruent has nothing to do with congruency
+and everything to do with contingency. Journal of Experimental Psychology: Learning, Memory, and
+Cognition. 2008; 34:514 –23. doi: 10.1037/0278-7393.34.3.514 PMID: 18444752
+60. Logan GD. Toward an instance theory of automatization. Psychological Review. 1988; 95:492 –527.
+61. Meiran N, Chorev Z, Sapir A. Component processes in task switching. Cognitive Psychology. 2000; 41
+(3):211 –53. doi: 10.1006/cogp.2000.0736 PMID: WOS:000090140600001 .
+62. Horoufchin H, Philipp AM, Koch I. The dissipating task-repetition benefit in cued task switching: Task-
+set decay or temporal distinctiveness? Journal of Experimental Psychology: Human Perception andPerformance. 2011; 37(2):455 –72. doi: 10.1037/a0020557 PMID: WOS:000289134600009 .
+63. Stephan DN, Koch I. Central cross-talk in task switching: Evidence from manipulating input-output
+modality compatibility. Journal of Experimental Psychology: Learning Memory and Cognition. 2010; 36
+(4):1075 –81. doi: 10.1037/a0019695 PMID: WOS:000279023900020 .
+64. Stephan DN, Koch I. Modality-specific effects on crosstalk in task switching: Evidence from modality
+compatibility using bimodal stimulation. Psychological Research. in press.
+65. Gratton G, Coles MGH, Donchin E. Optimizing the use of information: Strategic control of activation of
+responses. Journal of Experimental Psychology: General. 1992; 121:480 –506.
+66. Jiménez L, Méndez A. It is not what you expect: Dissociating conflict adaptation from expectancies in a
+Stroop task. Journal of Experimental Psychology: Human Perception and Performance. 2013; 39
+(1):271 –84. doi: 10.1037/a0027734 PMID: 22428671
+67. Kim S, Cho YS. Congruency sequence effect without feature integration and contingency learning.
+Acta Psychologica. 2014; 149:60 –8. doi: 10.1016/j.actpsy.2014.03.004 PMID: 24704781
+68. Schmidt JR, Weissman DH. Congruency sequence effects without feature integration or contingency
+learning confounds. Plos One. 2014; 9(7):e0102337.
+69. Schmidt JR, Weissman DH. Contingent attentional capture triggers the congruency sequence effect.
+Acta Psychologica. 2015; 159:61 –8. doi: 10.1016/j.actpsy.2015.05.007 PMID: 26036421
+70. Schmidt JR, Weissman DH. Congruency sequence effects and previous response times: Conflict adap-
+tation or temporal learning? Psychological Research. in press.
+71. Weissman DH, Jiang JF, Egner T. Determinants of congruency sequence effects without learning and
+memory confounds. Journal of Experimental Psychology: Human Perception and Performance. 2014;
+40(5):2022 –37. doi: 10.1037/a0037454 PMID: 25089574
+72. Schneider DW, Logan GD. Selecting a response in task switching: Testing a model of compound cue
+retrieval. Journal of Experimental Psychology: Learning, Memory, and Cognition. 2009; 35(1):122 –36.
+doi:10.1037/a0013744 PMID: 19210085
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 23 / 24
+73. Hughes S, De Houwer J, Perugini M. Expanding the boundaries of evaluative learning research: How
+intersecting regularities shape our likes and dislikes. Journal of Experimental Psychology: General.
+2015.
+74. Verguts T, Notebaert W. Adaptation by binding: A learning account of cognitive control. Trends in Cog-
+nitive Sciences. 2009; 13(6):252 –7. doi: 10.1016/j.tics.2009.02.007 PMID: 19428288
+75. Verguts T, Notebaert W. Hebbian learning of cognitive control: Dealing with specific and nonspecific
+adaptation. Psychological Review. 2008; 115(2):518 –25. doi: 10.1037/0033-295X.115.2.518 PMID:
+18426302
+76. Rothermund K, Wentura D, De Houwer J. Retrieval of incidental stimulus-response associations as a
+source of negative priming. Journal of Experimental Psychology: Learning, Memory, and Cognition.
+2005; 31(3):482 –95. PMID: 15910132
+77. Arrington CM, Logan GD. Voluntary task switching: Chasing the elusive homunculus. Journal of Experi-
+mental Psychology: Learning, Memory, and Cognition. 2005; 31:683 –702. PMID: 16060773
+78. Arrington CM, Logan GD. The cost of a voluntary task switch. Psychological Science. 2004; 15(9):610 –
+5. PMID: 15327632
+Feature Integration and Task Switching
+PLOS ONE | DOI:10.1371/journal.pone.0151188 March 10, 2016 24 / 24

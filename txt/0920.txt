@@ -1,0 +1,617 @@
+NITED STATES
+ARTMENT OF
+MMERCE
+BLICATION
+-^°' C<VNBSTECHNICAL NOTE 387
+U.S.
+ARTMENT
+OF
+SMMERCE
+National
+Bureau
+StandardsHydrogen Spin
+Exchange Frequency
+Shifts
+
+NATIONAL BUREAU OFSTANDARDS
+TheNational Bureau ofStandards'wasestablished byanactofCongress March 3,1901. Today,
+inaddition toserving astheNation's central measurement laboratory, theBureau isaprincipal
+focal point intheFederal Government forassuring maximum application ofthephysical and
+engineering sciences totheadvancement oftechnology inindustry andcommerce. Tothisend
+theBureau conducts research andprovides central national services infourbroad program
+areas. These are: (1) basic measurements and standards, (2) materials measurements and
+standards, (3)technological measurements andstandards, and(4)transfer oftechnology.
+TheBureau comprises theInstitute forBasic Standards, theInstitute forMaterials Research, the
+Institute forApplied Technology, theCenter forRadiation Research, theCenter forComputer
+Sciences andTechnology, andtheOffice forInformation Programs.
+THEINSTITUTE FORBASICSTANDARDS provides thecentral basis within theUnited
+States ofacomplete andconsistent system ofphysical measurement; coordinates thatsystem with
+measurement systems ofother nations; andfurnishes essential services leading toaccurate and
+uniform physical measurements throughout theNation's scientific community, industry, andcom-
+merce. The Institute consists ofanOffice ofMeasurement Services andthefollowing technical
+divisions:
+Applied Mathematics —Electricity—Metrology—Mechanics—Heat-—Atomic andMolec-
+ular Physics—Radio Physics-—Radio Engineering-—Time andFrequency-—Astro-
+physics-—Cryogenics.-
+THEINSTITUTE FORMATERIALS RESEARCH conducts materials research leading toim-
+proved methods ofmeasurement standards, and dataontheproperties ofwell-characterized
+materials needed byindustry, commerce, educational institutions, andGovernment; develops,
+produces, and distributes standard reference materials; relates thephysical andchemical prop-
+erties ofmaterials totheir behavior and their interaction with their environments; andprovides
+advisory andresearch services tootherGovernment agencies. The Institute consists ofanOffice
+ofStandard Reference Materials and thefollowing divisions:
+Analytical Chemistry—Polymers—Metallurgy—Inorganic Materials—Physical Chemistry.
+THEINSTITUTE FORAPPLIED TECHNOLOGY provides technical services topromote
+theuseofavailable technology and tofacilitate technological innovation inindustry andGov-
+ernment; cooperates with public andprivate organizations inthedevelopment oftechnological
+standards, and testmethodologies; andprovides advisory andresearch services forFederal, state,
+andlocalgovernment agencies. The Institute consists ofthefollowing technical divisions and
+offices:
+Engineering Standards—Weights andMeasures—Invention andInnovation—Vehicle
+Systems Research— Product Evaluation—Building Research—Instrument Shops—Meas-
+urement Engineering—Electronic Technology—Technical Analysis.
+THECENTER FORRADIATION RESEARCH engages inresearch, measurement, andap-
+plication ofradiation tothesolution ofBureau mission problems andtheproblems ofother agen-
+ciesand institutions. TheCenter consists ofthefollowing divisions:
+Reactor Radiation—Linac Radiation—Nuclear Radiation—Applied Radiation.
+THECENTER FORCOMPUTER SCIENCES ANDTECHNOLOGY conducts research and
+provides technical services designed toaidGovernment agencies intheselection, acquisition,
+and effective useofautomatic data processing equipment; and serves astheprincipal focus
+forthedevelopment ofFederal standards forautomatic data processing equipment, techniques,
+andcomputer languages. TheCenter consists ofthefollowing offices and divisions:
+Information Processing Standards— Computer Information—Computer Services—Sys-
+temsDevelopment— Information Processing Technology.
+THEOFFICE FORINFORMATION PROGRAMS promotes optimum dissemination and
+accessibility ofscientific information generated' withinNBS andother agencies oftheFederal
+government; promotes thedevelopment oftheNational Standard Reference DataSystem anda
+system ofinformation analysis centers dealing with thebroader aspects oftheNational Measure-
+ment System, andprovides appropriate services toensure that theNBS staffhasoptimum ac-
+cessibility tothe scientific information oftheworld. The Office consists ofthefollowing
+organizational units:
+Office ofStandard Reference Data—Clearinghouse forFederal Scientific andTechnical
+Information'—Office ofTechnical Information andPublications—Library-—Office of
+Public Information—Office ofInternational Relations.
+'Headquarters andLaboratories atGaithersburg, Maryland, unless otherwise noted; mailing address Washington, D.C. 20234.
+-Located atBoulder, Colorado 80302.
+•'Located at5285 PortRoyal Road, Springfield. Virginia 22151.
+
+UNITED STATES DEPARTMENT OFCOMMERCE
+Maurice H.Stans, Secretary
+NATIONAL BUREAU OFSTANDARDS •Lewis M.Branscomb, Director
+NBS TECHNICAL NOTE 387
+ISSUED MARCH 1970
+Nat. Bur.Stand. (U.S.), Tech.Note 387, 13pages (March 1970)
+CODEN: NBTNA
+Hydrogen Spin Exchange Frequency Shifts
+Helmut Hellwig
+Atomic Frequency andTime Standards Section
+TimeandFrequency Division
+Institute forBasic Standards
+National Bureau ofStandards
+Boulder, Colorado 80302
+NBSTechnical Notes aredesigned tosupplement the
+Bureau's regular publications program. They provide
+ameans formaking available scientific data thatare
+oftransient orlimited interest. Technical Notes may
+belisted orreferred tointheopen literature.
+ForsalebytheSuperintendent ofDocuments, U.S.Government Printing Office, Washington, D.C.20402
+(Order bySDCatalog No.C13.46:387), Price30cents
+
+
+TABLE OFCONTENTS
+Page
+ABSTRACT 1
+1.INTRODUCTION 1
+2.SPINEXCHANGE FREQUENCY SHIFT 2
+3.CONDITIONS FORTHEHYDROGEN STORAGE
+BEAM TUBE 3
+4.CONDITIONS FORTHEHYDROGEN MASER OSCILLATOR 6
+5.TUNING OFTHEHYDROGEN MASER 9
+6.CONCLUSIONS 11
+7.REFERENCES . 13
+in
+
+
+HYDROGEN SPINEXCHANGE FREQUENCY SHIFTS
+Helmut Hellwig
+Frequency shifts duetohydrogen spinexchange
+collisions arediscussed forthehydrogen maser and
+thehydrogen storage beam tube. Thecombined effects
+ofspinexchange andcavity pulling inthehydrogen
+maser areevaluated withemphasis onfrequency errors
+introduced bystandard tuning procedures. Itisfound
+thatanautomatic cavity tuning system based ona
+variation ofthelinewidth does notintroduce afrequency
+error. Incontrast, manual tuning procedures based on
+aninterpolation ofmeasurements atdifferent cavity
+settings donotyield aperfect compensation ofspin
+exchange effects. However, thefrequency error be-
+comes only significant atunnecessarily large cavity
+offsets.
+Thesmallness ofthespinexchange shifts andthe
+nearabsence ofcavity pulling inahydrogen storage
+beam tubeareexpected topermit adetermination of
+spinexchange shifts byvarying thebeam intensity
+with aprecision adequate forstability andaccuracy
+figures of1Q~14orbetter.
+KeyWords: Frequency pulling; hydrogen beam tube;
+hydrogen maser; maser tuning; spinexchange.
+1.INTRODUCTION
+Collisions between radiating hydrogen atoms cause abroadening
+oftheresonance lineaswell asafrequency shift. Animportant feature
+ofthehydrogen maser istheautomatic cancellation ofthespinexchange
+frequency shiftbycavity pulling ifthehydrogen maser tuning method
+isbased onvarying thehydrogen relaxation time. Themost widely
+usedmethod isthebeam intensity modulation technique (Vanier and
+Vessot, 1964).
+
+Aneedwas felttodiscuss andrecheck this result. Anadditional
+impetus forreevaluating thisaspect ofthehydrogen maser -wasprovided
+bythefact thatonly oneshort discussion ofspinexchange andcavity
+pulling ispublished intheopen literature (Crampton, 1967) although the
+result iswidely used inexperiments with thehydrogen maser (Vanier
+andVessot, 1964). Furthermore, aquantitative estimate ofthespin
+exchange frequency shift tobeexpected intheproposed hydrogen storage
+beam tube -wasneeded (Hellwig, 1970).
+Thefollowing discussion starts from basic equations forspin
+exchange effects given byBender(1963 ).Thetreatment differs some-
+whatfrom theonegiven byCrampton(1967);inparticular adetailed
+discussion ofthecavity pulling incombination with spinexchange shifts
+isgiven, andthefrequency errors associated withmaser tuning tech-
+niques areevaluated.
+2.SPINEXCHANGE FREQUENCY SHIFT
+2Theshifted frequency a/'differs from theunperturbed transition
+frequency tcbyanamount proportional totherate ofspinexchange
+phase shifting Vand tothepopulation difference (p -p )ofthetwo
+m =levels. Therelationships aregiven by(l9), (22),and (24) inF
+Bender's article (1963)
+^-a.
+o=-iV(P22.p44) (!)
+CO
+/V=2irnv ,/{sin£(R))RdR (2)rel
+Every publication giving afrequency determination ofthehydrogen
+maser relies ontheautomatic cancellation ofthespinexchange shift
+bycavity pulling when themaser istuned.
+2Throughout thispaper a)isjustcalled "frequency" although, ina
+strict sense, itistheangular frequency.
+
+p DK'tli£^£T(3) P22"P44~
+PK[K2+(co- co')2
+][2+U/r] +
+Thesymbols have thefollowing meaning: CO=running frequency;
+n=atomic density; v =relative atomic velocity; R=collision
+rel
+parameter; Z^(R) =phase shift;K=total relaxation constant; U=rate
+ofspinexchange collisions; R-rfmagnetic fieldparameter; r=rate
+ofescape ofatoms from thebulb. Kand8canbeexpressed as
+K=r+iU (4)
+2h
+where \i-magnetic dipole moment ofthetransition, and(H )=
+average magnetic rffield inthebulb region. Itmust benoted that
+relaxation processes other thanescape from thebulbandspinexchange
+arenotincluded inthisdiscussion.
+3.CONDITIONS FORTHEHYDROGEN STORAGE BEAM TUBE
+Thehydrogen storage beam tube (Hellwig, 1970) isaproposed
+newdevice which potentially combines theadvantages ofthehydrogen
+maser withthose ofabeam tube. Itsconcept isalogical extension
+ofRamsey's original storage beam proposal andhis"bounce box"
+experiments withcesium (Kleppner, Ramsey,and Fjelstad, 1956) which
+ledtothedevelopment ofthehydrogen maser (Kleppner, Goldenberg,
+andRamsey, 1962).
+
+Thehydrogen storage beam tuberesembles essentially the
+configuration ofahydrogen maser, however itisoperated wellbelow
+oscillation threshold, andanexternal microwave signal isinjected into
+thecavity. Thenumber ofatoms leaving thebulbwhich haveundergone
+atransition ismonitored with asecond selector magnet andabeam
+detector inafashion quite similar tothestandard operational principle
+ofanatomic beam tube.
+Ofthevarious aspects ofthehydrogen storage beam tube the
+onewhich isofimportance tothediscussion presented here isthenear
+absence ofcavity pulling. Forpassive beam tubedevices oneobtains
+approximately apulling which isproportional totheratio ofthelinewidths
+ofcavity andatomic transition squared (Holloway andLacey, 1964) whereas
+thepulling inamaser isdirectly proportional tothis ratio ascanbeseen
+from (20)below. Asaresult thecavity pulling inthehydrogen storage
+beam tubecanbeexpected tobereduced bymany orders ofmagnitude
+ascompared tothehydrogen maser (Hellwig, 1970).
+Inthefollowing weshall estimate thespinexchange frequency
+shift tobeexpected inahydrogen storage beam tube.
+Weassume thatbeam intensities of10atoms persecond at
+,3storage times ofabout 1sshall notbeexceeded. Forthese conditions
+thespinexchange linebroadening issmall compared tothelinewidth due
+tothestorage time. Wetherefore mayusetheapproximations
+U/r<<1andKjk r .
+For abulb of10cmvolume thiscorresponds toanatomic
+density ofabout 10atoms percm3
+.
+
+Wefurthermore restrict ourselves tomicrowave driving frequencies
+wellwithin thelinewidth 5W=2Kofthetransition. Wemaythenuse
+theapproximation
+CO-CO'<<K.
+With theabove approximations (3)simplifies to
+ZZ442r2+8/322+8(P/vf
+Thepower oftheexciting microwave signal willapproximately be
+chosen as
+r 2
+Bender (1963) evaluated numerically theintegral in(2),and
+gave asaresult
+V^I37ra3nv (8)rel
+where aistheBohr radius (a =0.529X10'cm). After combining
+(1)> (6),(7),and (8)weobtain with v1=2X15cm/s
+rel
+C0!-C0n=kn (9)
+wherek^-2.6XlO"12cm3/s, andnismeasured incm"3
+-A
+
+Thespinexchange frequency shift isproportional totheatomic den-
+sity n,and itsvalue fortheassumed highest density ofn=109atoms/cm3
+is to' -LC'^-2.6X10~" s"1orafractional frequency shift ofabout
+3X10-1
+.According to(9)thisfrequency shift islinear with theatomic
+density andcantherefore bemeasured conveniently byvarying thebeam
+intensity. Ithastobenoted thatavariation ofthebeam intensity causes
+only negligible cavity pulling duetothenear-absence ofthis effect inthe
+beam tubedevice aswaspointed outpreviously.
+4.CONDITIONS FORTHEHYDROGEN MASER OSCILLATOR
+Thecondition forself-sustained maser oscillations canbewritten
+as
+P =P (10)rad abs
+where theradiated power isgiven by
+dp
+P ,==nVnO>-~- (11)rad b dt
+andtheabsorbed power by
+V
+Pk=-£-5T-<h2>' (12 >absU 877 c
+Visthebulbvolume, Vthecavity volume, dp /dttherate of
+b c ZZ
+emission from oneatom, and(H2
+)theaverage squared rfmagnetic
+field inthecavity. The rate ofemission wasgiven byBender (1963)
+as
+
+dP22 ZB3K
+[Ka+(60-w')a
+][2+U/r] +—-^
+Thecombination of(10) to(13)yields(13)
+l67rt,QV, £3
+[Ka+(co-ai')5
+][2+U/r] +8^K=—nK .
+rV<H2
+>c c
+3
+Pin(l4)canbesubstituted from (5).The filling factor 77'asdefined
+byKleppner andVessot etal. (1965)isgiven by
+zbb,
+r?'=
+. (15)
+(H2
+>V
+cc
+Weintroduce theparameter \'which contains onlyconstants fora
+givenmaser configuration
+fi
+l6rr/i3
+7?'Q(16)
+Equations (14) to(16)combine with (l),(3),and (5)to
+2
+
+Inserting (8)into (17)leads to
+a—,CO- CO'2
+co'-co =-Urr^Q vrel\'[l+(——)]K . (18)
+Ifwerestrict thefrequencies toasmall range around co'weobtain
+withC=13tta2vJ1
+rel
+CD'-co =-CK . (19)
+Equations (l7)and (l8)donotcontain explicitly thebeam intensity;
+instead, thespinexchange frequency shift isproportional tothetotal
+linewidth 6CO=2K.Atfirst theresult (l9) issurprising because one
+3.
+would expect (co!-CO^)-* for 6CO->6CO-,.,where 6CO,., istheline-
+a E E
+width duetoescape from thebulb alone (vanishing contribution ofspin
+exchange effects). However, (18)does notpermit thelimit ofvanishing
+spinexchange effects. Theequation wasderived using thecondition (10)
+forself-sustained maser oscillations and istherefore onlyvalid under
+these conditions. Inorder torealize anoscillating maser inthelimit
+4
+6CO~*6CO ,theparameter \'hastoapproach zero,and (co1-CO )-*
+a E
+according to(l8).
+4
+X1relates tothemaser oscillation parameter q,which wasdefined
+byKleppner andVessot etal. (1965).
+
+5.TUNING OFTHEHYDROGEN MASER
+Thepulling ofthemaser output frequency byacavity which is
+detuned from theatomic transition frequency isoneoftheearliest
+discoveries inmaser theory (Gordon, Zeiger, andTownes, 1955), and
+isquantitatively given by(Shirley, 1968)
+6coco+6coco
+-(20)
+6co+6co
+c a
+where fiCOand 5coarethelinewidths ofcavity andtransition line,
+c a
+respectively, and COistheatomic transition frequency. Spinexchange
+isinclude
+cavity Q)isincluded bysubstituting co'for co .Wealso substitute (Q=loaded
+cL
+COc
+6CO=-pr-and 6co=2K
+cQ a
+andobtain
+W-'W'=
+(co/2Q)+KH"W,)
+' Ul)
+c
+CO1canbeexpressed from (18), and (2l)thenreads aftersome simple
+regrouping
+<*> /,.,.. \2
+CO-01,=
+fa=
+(c0c/2Q)+Kl^c-%-T5C(fir)](22)
+
+Ifweusetheapproximations
+CO
+c——>>Kand CO-CO1<<K
+(22)simplifies to
+2Q °-c
+co-co_ =—K(o -w_-tptC). (23)
+co c 2Q
+Equation (23) isthestandard "tuning equation" forthehydrogen maser
+(Vanier andVessot, 1964). Ifthemaser istuned sothatavariation
+ofKdoes notcause achange inthemaser output frequency then the
+maser frequency isequal totheunperturbed atomic transition fre-
+quency (co=01),andthecavity isdetuned byanamount equal tothe
+spinexchange frequency shift (co-CO. =Cco/2Q) ascanbeseen
+c c
+from (23).
+Theerror committed intuning themaser inthisfashion canbe
+evaluated from theabove approximations. Omitting Kinthedenom-
+inator ofthe"pulling factor" in(22)does notintroduce anyerror in
+thetuning procedure. Theomission ofthelast, K-dependent, term
+in(22)seems tointroduce afrequency error. TheK-dependent part
+ofthisterm canberewritten using (19)
+(**)-PR' (=?«;(24)
+Theconstant Cinthisexpression does notintroduce anerror inthe
+above tuning method. TheK-dependent part (co-co )/Kapproaches zero
+asthemaser istuned (co-*CO).Asaresult noappreciable frequency
+error isintroduced byatuning procedure which uses thevariation ofK.
+10
+
+This isonly true forexperiments -where themaser isactually setto
+oscillate onthetransition frequency ooasforexample inautomatic
+servo tuning systems (Hellwig andPannaci, 1967; andVessot, Levine,
+Mueller, andBaker, 1967). Frequently, however, themaser frequency
+isonly indirectly determined using twoormore cavity settings atwhich
+Kisvaried (Vanier andVessot, 1964). Themaser frequency isthen
+calculated using alinear interpolation between themeasured variations
+ofthemaser output frequency. Inthiscase afrequency error isin-
+troduced which corresponds tothevariation withKofthelastterm in
+(22). Thisterm canbewritten as-C —
+.Theerror follows
+I-'V3
+thenapproximately asC 773—^K,whereAK isthevariation ofK.
+Themaser constant Chastypically avalue ofC^10".Fortunately,
+theerror hasanappreciable magnitude only iffairly large cavity off-
+setsandlarge K-variations areused. Forexample acavity setting
+corresponding toafractional maser frequency offset of10-1will
+produce afractional error ofabout 10-13ifAK^Ka. 1s~.
+6.CONCLUSIONS
+Thediscussion given inthisreport indicates thatanautomatic
+cavity servo control based onvarying thelinewidth oftheatomic tran-
+sition yields anexact tuning ofthemaser. Thespinexchange frequency
+shift willbeperfectly compensated byaproper cavity detuning. A
+manual tuning procedure inwhich themaser tuning isfound byinter-
+polating between measurements atdifferent cavity settings -willintroduce
+ingeneral asystematic error duetoanincomplete compensation of
+frequency shifts. However, thiserror onlyhasanappreciable magnitude
+ifunnecessarily large cavity offsets areused.
+11
+
+Itwaspointed outthattheautomatic compensation ofspin
+exchange andcavity pulling effects, asdescribed by(23), isonly
+valid foranoscillating maser.
+Inapassive device such astheproposed hydrogen storage
+beam tube thefrequency shift duetospinexchange ispresent. The
+shift islinear with thebeam intensity (atomic density inthestorage
+bulb) andcanbemeasured andcorrected forbyvarying thebeam
+flux. Themagnitude oftheshift issmall; oftheorder of10~13for
+typical beam intensities andstorage times. Thus only amoderate
+measurement precision andamoderate control ofthebeam flux is
+necessary ifstabilities andaccuracies of10-14arethedesign goal
+ofapassive device (Hellwig, 1970).
+12
+
+7.REFERENCES
+Bender, P.L.(1963), Effects ofhydrogen-hydrogen exchange colli-
+sions, Phys. Rev. 132 ,2154-2158.
+Crampton, S.B„(1967), Spin-Exchange shifts inthehydrogen maser,
+Phys. Rev. j_58, 57-6l.
+Gordon, J.P.,H.J.Zeiger, andC.H.Townes (1955), Themaser-
+newtype ofmicrowave amplifier, frequency standard, and
+spectrometer, Phys. Rev. 99_,1264-1274„
+Hellwig, H.(1970), thehydrogen storage beam tube, aproposal
+foranewfrequency standard. Accepted forpublication in
+Metrologia 6,No. 2,April 1970.
+Hellwig, H. ,andE.Pannaci (1967), Automatic tuning ofhydrogen
+masers, Proc. IEEE, 55,551-552.
+Holloway, J.H. ,andR.F.Lacey (1964), Factors which limit the
+accuracy ofcesium atomic beam frequency standards, Proc.
+CIC, Lausanne, 317-331.
+Kleppner, D.,H.C.Berg, S.B.Crampton, N.F.Ramsey,
+R.F.C.Vessot, H.E.Peters, and J.Vanier (1965), Hydrogen-
+maser principles andtechniques ,Phys. Rev. 138,A972-A983.
+Kleppner, D. ,H.M.Goldenberg, andN.F.Ramsey (1962), Theory
+ofthehydrogen maser, Phys. Rev. 126, 603-615.
+Kleppner, D. ,N.F.Ramsey, andP.Fjelstad (l958) ,Broken atomic
+beam resonance experiment, Phys. Rev. Letters 1,232-233.
+Shirley, J.H.(l968), Dynamics ofasimple maser model, American
+J.Phys. 36,949-963.
+Vanier, J.,andR.F.C.Vessot (1964), Cavity tuning andpressure
+dependence offrequency inthehydrogen maser, Appl. Phys.
+Letters^, 122-123.
+Vessot, R.F.C. ,M.Levine, L.Mueller, andM.Baker (1967), The
+design ofanatomic hydrogen maser system forsatellite ex-
+periments, Proc. 2lstAnnual Symposium onFrequency
+Control, FortMonmouth, N.J.,512-542.
+13
+
+Itwaspointed outthattheautomatic compensation ofspin
+exchange andcavity pulling effects, asdescribed by(23), isonly
+valid foranoscillating maser.
+Inapassive device such astheproposed hydrogen storage
+beam tube thefrequency shift duetospinexchange ispresent. The
+shift islinear with thebeam intensity (atomic density inthestorage
+bulb) andcanbemeasured andcorrected forbyvarying thebeam
+flux. Themagnitude oftheshift issmall; oftheorder of10~13for
+typical beam intensities andstorage times. Thus only amoderate
+measurement precision andamoderate control ofthebeam flux is
+necessary ifstabilities andaccuracies of10~14arethedesign goal
+ofapassive device (Hellwig, 1970).
+12
+
+7.REFERENCES
+Bender, P.L.(1963), Effects ofhydrogen-hydrogen exchange colli-
+sions, Phys. Rev. 132,2154-2158.
+Crampton, S.B.(1967), Spin-Exchange shifts inthehydrogen maser,
+Phys. Rev. 158, 57-6l.
+Gordon, J.P.,H.J.Zeiger, andC.H.Townes (1955), Themaser-
+newtype ofmicrowave amplifier, frequency standard, and
+spectrometer, Phys. Rev.9%1264-1274.
+Hellwig, H.(1970), thehydrogen storage beam tube, aproposal
+foranewfrequency standard. Accepted forpublication in
+Metrologia _6,No. 2,April 1970.
+Hellwig, H. ,andE.Pannaci (1967), Automatic tuning ofhydrogen
+masers, Proc. IEEE, 55,551-552.
+Holloway, J.H. ,andR.F.Lacey (1964), Factors which limit the
+accuracy ofcesium atomic beam frequency standards, Proc.
+CIC, Lausanne, 317-331.
+Kleppner, D. ,H.C.Berg, S.B.Crampton, N.F.Ramsey,
+R.F.C.Vessot, H.E.Peters, and J.Vanier (1965), Hydrogen-
+maser principles andtechnique s,Phys. Rev. 138,A972-A983.
+Kleppner, D. ,H.M.Goldenberg, andN.F.Ramsey(1962) ,Theory
+ofthehydrogen maser, Phys. Rev. 126, 603-615.
+Kleppner, D. ,N.F.Ramsey, andP.Fjelstad (1958) ,Broken atomic
+beam resonance experiment, Phys. Rev. Letters 1,232-233.
+Shirley, J.H.(l968), Dynamics ofasimple maser model, American
+J.Phys. 36,949-963.
+Vanier, J.,andR.F.C.Vessot (1964), Cavity tuning andpressure
+dependence offrequency inthehydrogen maser, Appl. Phys.
+Letters jl,122-123.
+Vessot, R.F.C. ,M.Levine, L.Mueller, andM.Baker (1967), The
+design ofanatomic hydrogen maser system forsatellite ex-
+periments, Proc. 2lstAnnual Symposium onFrequency
+Control, FortMonmouth, N.J.,512-542.
+13
+
+
+NBSTECHNICAL PUBLICATIONS
+PERIODICALS NONPERIODICALS
+JOURNAL OFRESEARCH reports National
+Bureau ofStandards research anddevelopment in
+jhysics, mathematics, chemistry, and engineering.
+Comprehensive scientific papers givecomplete details
+ifthework, including laboratory data, experimental
+jrocedures, and theoretical andmathematical analy-
+ses. Illustrated with photographs, drawings, and
+charts.
+Published inthree sections, available separately:
+•Physics andChemistry
+Papers ofinterest primarily toscientists working in
+these fields. This section covers abroad range of
+physical andchemical research, withmajor emphasis
+onstandards ofphysical measurement, fundamental
+constants, andproperties ofmatter. Issued sixtimes
+ayear. Annual subscription: Domestic, $9.50; for-
+eign, $11.75*.
+•Mathematical Sciences
+Studies and compilations designed mainly forthe
+mathematician and theoretical physicist. Topics in
+mathematical statistics, theory ofexperiment design,
+numerical analysis, theoretical physics andchemis-
+try, logical design andprogramming ofcomputers
+and•computer systems. Short numerical tables.
+Issued quarterly. Annual subscription: Domestic,
+$5.00; foreign, $6.25*.
+•Engineering andInstrumentation
+Reporting results ofinterest chiefly totheengineer
+andtheapplied scientist. This section includes many
+ofthenewdevelopments ininstrumentation resulting
+from theBureau's work inphysical measurement,
+data processing, anddevelopment oftestmethods.
+Itwill alsocover some ofthework inacoustics,
+applied mechanics, building research, andcryogenic
+engineering. Issued quarterly. Annual subscription:
+Domestic, $5.00; foreign, $6.25*.
+TECHNICAL NEWS BULLETIN
+The best single source ofinformation concerning the
+Bureau's research, developmental, cooperative and
+publication activities, thismonthly publication is
+designed fortheindustry-oriented individual whose
+dailywork involves intimate contact with science and
+technology—
+forengineers, chemists, physicists, re-
+search managers, product-development managers, and
+company executives. Annual subscription: Domestic,
+$3.00; foreign, $4.00*.
+•Difference inprice i3duetoextra costofforeign mailing.Applied Mathematics Series. Mathematical tables,
+manuals, and studies.
+Building Science Series. Research results, test
+methods, andperformance criteria ofbuilding ma-
+terials, components, systems, and structures.
+Handbooks. Recommended codes ofengineering
+and industrial practice (including safety codes) de-
+veloped incooperation with interested industries,
+professional organizations, andregulatory bodies.
+Special Publications. Proceedings ofNBS confer-
+ences, bibliographies, annual reports, wall charts,
+pamphlets, etc.
+Monographs. Major contributions tothetechnical
+literature onvarious subjects related totheBureau's
+scientific and technical activities.
+National Standard Reference Data Series.
+NSRDS provides quantitive data onthephysical
+andchemical properties ofmaterials, compiled from
+theworld's literature and critically evaluated.
+Product Standards. Provide requirements for sizes,
+types, quality andmethods fortesting various indus-
+trialproducts. These standards aredeveloped coopera-
+tively with interested Government andindustry groups
+andprovide thebasis forcommon understanding of
+product characteristics forboth buyers and sellers.
+Their use isvoluntary.
+Technical Notes. This series consists ofcommuni-
+cations andreports (covering both other agency and
+NBS-sponsored work) oflimited ortransitory interest.
+Federal Information Processing Standards Pub-
+lications. This series istheofficial publication within
+theFederal Government forinformation onstandards
+adopted andpromulgated under thePublic Law
+89-306, andBureau oftheBudget Circular A-86
+entitled, Standardization ofData Elements andCodes
+inData Systems.
+CLEARINGHOUSE
+The Clearinghouse forFederal Scientific and
+Technical Information, operated byNBS, supplies
+unclassified information related toGovernment-gen-
+erated science and technology indefense, space,
+atomic energy, and other national programs. For
+further information onClearinghouse services, write:
+Clearinghouse
+U.S.Department ofCommerce
+Springfield, Virginia 22151
+OrderNBS publications from: Superintendent ofDocuments
+Government Printing Office
+Washington, D.C. 20402
+1
+siZM
+Mm
+*>• ;• »:<< r.
+
+U.S.DEPARTMENT OFCOMMERCE
+WASHINGTON, D.C. 20230
+OFFICIAL BUSINESSPOSTAGE ANDFEESPAID
+U.S.DEPARTMENT OFCOMMERCE

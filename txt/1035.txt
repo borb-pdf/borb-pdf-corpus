@@ -1,0 +1,136 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 10  Draft  Ok to Print
+AH XSL/XML Fileid: … m-1099-h/202504/a/xml/cycle03/source (Init. & Date) _______
+Page 1 of 2  8:37 - 25-Feb-2025
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+Instructions for Form 1099 -H
+(Rev. April 2025)
+Health Coverage Tax Credit (HCTC) Advance Payments
+Section references are to the Internal Revenue Code 
+unless otherwise noted.
+Future Developments
+For the latest information about developments related to 
+Form 1099-H and its instructions, such as legislation 
+enacted after they were published, go to IRS.gov/
+Form1099H .
+Y ou can get the General Instructions for Certain 
+Information Returns at IRS.gov/1099GeneralInstructions .
+Reminders
+General instructions. In addition to these specific 
+instructions, you should also use the current General 
+Instructions for Certain Information Returns . Those 
+general instructions include information about the 
+following topics.
+•Backup withholding.
+•Electronic reporting.
+•Penalties.
+•Who must file.
+•When and where to file.
+•T axpayer identification numbers (TINs).
+•Statements to recipients.
+•Corrected and void returns.
+•Other general topics.
+Continuous use revision.  Use these instructions for tax 
+year 2025 and subsequent years until a superseding 
+revision is issued.
+Specific Instructions
+File Form 1099-H if you received any advance payments 
+during the calendar year of qualified health insurance 
+payments for the benefit of recipients of eligible trade 
+adjustment assistance (TAA), Alternative TAA (ATAA), 
+Reemployment TAA (RTAA); or Pension Benefit Guaranty 
+Corporation (PBGC) payees, and their qualifying family 
+members. These individuals are referred to in these 
+instructions as recipients.
+Who Must File
+Section 6050T requires providers of qualified health 
+insurance coverage (defined in section 35(e)) that receive 
+advance payments of the HCTC from the Department of 
+the T reasury on behalf of eligible recipients (pursuant to 
+section 7527) to file Forms 1099-H to report those 
+advance payments and to furnish a statement reporting 
+that information to the recipient.
+However, Notice 2004-47, 2004-29 I.R.B. 48, available 
+at IRS.gov/irb/2004-29_IRB#NOT -2004-47 , provides that 
+the IRS HCTC Program (formerly the IRS HCTC 
+T ransaction Center), as an administrator of the HCTC, will 
+file the required returns and furnish statements to the 
+recipients unless you elect to file and furnish information returns and statements on your own. Contact the HCTC 
+Program for this purpose by emailing the HCTC Program 
+at wi.hctc.stakehldr.en@irs.gov . Unless you notify the 
+HCTC Program of your intent to file information returns 
+and furnish statements, you will be considered to have 
+elected to have the HCTC Program file Form 1099-H and 
+furnish statements to recipients in satisfying section 
+6050T filing and furnishing requirements.
+How To File
+For filing with the IRS, see part E in the current General 
+Instructions for Certain Information Returns  and Pub. 
+1220.
+Statements to Recipients
+If you are required to file Form 1099-H, a statement must 
+be furnished to the recipient. The HCTC Program will 
+furnish a copy of Form 1099-H or an acceptable substitute 
+statement to each recipient on your behalf, unless you 
+elect to file Form 1099-H and furnish the copy or 
+substitute statement yourself. If you make this election, 
+you may fill out the form, found online at IRS.gov/
+Form1099H , and send Copy B to the recipient. See part J 
+in the current General Instructions for Certain Information 
+Returns .
+Truncating recipient‘s TIN on recipient statements. 
+Pursuant to T reasury Regulations section 301.6109-4, all 
+filers of this form may truncate a recipient’s TIN (social 
+security number (SSN), individual taxpayer identification 
+number (ITIN), or adoption taxpayer identification number 
+(ATIN)) on recipient statements. T runcation is not allowed 
+on any documents the filer files with the IRS. A filer’s TIN 
+may not be truncated on any form. See part J in the 
+current General Instructions for Certain Information 
+Returns .
+Expired ITINs may continue to be used for 
+information return purposes regardless of whether 
+they have expired for individual income tax return 
+filing purposes. See part J in the current General 
+Instructions for Certain Information Returns .
+Waiver of penalties. Section 6724(a) authorizes the IRS 
+to waive any penalties under sections 6721 and 6722 for 
+failure to comply with the reporting requirements of 
+section 6050T if such failures resulted from reasonable 
+cause and not willful neglect. The HCTC Program will 
+furnish a copy of Form 1099-H or an acceptable substitute 
+statement to each recipient on your behalf, unless you 
+elect to file Form 1099-H and furnish the copy or 
+substitute statement yourself. The IRS will not assert the 
+penalties imposed by sections 6721 and 6722 for 
+information returns and statements required to be filed 
+and furnished under section 6050T against you if you 
+allow the HCTC Program to file and furnish Forms 1099-H. 
+If you elect not to allow the HCTC Program to file and 
+CAUTION!
+Instructions for Form 1099-H (Rev. 4-2025)  Catalog Number 35080G
+Aug 30, 2024 Department of the T reasury  Internal Revenue Service   www.irs.gov
+Page 2 of 2  Fileid: … m-1099-h/202504/a/xml/cycle03/source 8:37 - 25-Feb-2025
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+furnish Forms 1099-H, the general rules for seeking a 
+penalty waiver under section 6724(a) apply. See 
+Regulations section 301.6724-1. For more information on 
+penalties, see part O in the current General Instructions 
+for Certain Information Returns .
+Box 1—Amount of HCTC Advance Payments
+Enter the total amount of advance payments of health 
+insurance premiums received on behalf of the recipient for 
+the period January 1 through December 31 of the current 
+year. The amount received for the current year cannot 
+exceed 72.5% of the total health insurance premium for 
+the individual.Box 2—No. of Mos. HCTC Payments Received
+Enter the number of months payments were received on 
+behalf of the recipient. This number cannot be more than 
+12.
+Boxes 3 Through 14—Amount of Advance 
+Payment(s) Included in Box 1
+Enter the amount of the advance payment received for 
+each month in the applicable box. Y ou may receive these 
+payments prior to the month for which they are paid. Be 
+sure to enter the amounts in the correct box.
+2 Instructions for Form 1099-H (Rev. 4-2025)

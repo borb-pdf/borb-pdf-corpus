@@ -1,0 +1,60 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0319154  May 15, 2025 1 / 30
+ 
+ OPEN ACCESS
+Citation: Rizou V, Papadopoulou D, Özsoy 
+O, Alexiadou A (2025) Novel forms for the 
+expression of aspect in heritage Greek 
+across majority languages. PLoS One 20(5): 
+e0319154. https://doi.org/10.1371/journal.
+pone.0319154
+Editor: Laura Morett, University of Missouri 
+Columbia, UNITED STATES OF AMERICA
+Received:  April 19, 2024
+Accepted:  January 28, 2025
+Published: May 15, 2025
+Copyright:  © 2025 Rizou et al . This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : Analysis in R: 
+https://figshare.com/s/003925847c44eb68607b  
+Data set with all participants: https://figshare.
+com/s/6a563ec00d285e164bc6  background 
+linguistic data of participants: https://figshare.
+com/s/3e6d5360505c4fe98260RESEARCH ARTICLE
+Novel forms for the expression of aspect in 
+heritage Greek across majority languages
+Vasiliki Rizou1*, Despina Papadopoulou2, Onur Özsoy3, Artemis Alexiadou1,3
+1 Department of German Studies and Linguistics, Institute of German Language and Linguistics, 
+Humboldt University, Berlin, Germany, 2 School of Philology, Linguistics, Aristotle University, Thessaloniki, 
+Greece, 3 Leibniz-Center General Linguistics, Berlin, Germany 
+* vasiliki.rizou@hu-berlin.de
+Abstract 
+This paper investigates, on the one hand, which verbal features are re-organized in 
+heritage grammars and, on the other hand, the production of novel non-canonical 
+forms for the expression of verbal aspect by Greek heritage speakers in Germany 
+and the US compared to monolingually-raised speakers of Modern Greek (henceforth 
+Greek). As aspect cannot be seen in isolation from other morphological features such 
+as voice, tense, and phi-features, the analysis of the novel forms is conducted under 
+the prism of the verbal complex. The results indicate that φ-features and aspect seem 
+to be the most re-organized elements encoded in Greek verbs and, furthermore, 
+that heritage speaker groups differ significantly from monolingually-raised controls 
+in terms of the production of novel morphological forms, demonstrating that heritage 
+speakers, especially those in the US, face difficulties with the morpho-phonological 
+adjustments needed to be built in verbal forms.
+Introduction
+Aspect has been extensively examined in diverse languages and represents one of 
+the primary areas that are studied in research related to heritage languages [ 1–3]. 
+Aspect is regarded as one of the most assailable phenomena affected by language 
+contact, particularly in languages with concatenate morphology, such as Greek. 
+The aim of the present study is twofold. First, it investigates the verbal features that 
+might undergo re-organization while constructing a verbal form in Greek. Second, 
+morphologically novel verbs in heritage speakers’ grammar are explored through an 
+elicited production task. Although several experimental studies have explored heri -
+tage speakers’ accuracy on the use of aspect, this study analyzes the composita of 
+the verbal forms that are susceptible to change. More specifically, heritage speakers’ 
+verbal productions are explored through an error analysis and the morphologically 
+novel forms are categorized according to the features that appear to be precarious to 
+change.

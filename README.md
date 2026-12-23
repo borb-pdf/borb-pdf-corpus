@@ -30,8 +30,8 @@ The repository also includes automated metrics to help understand the overall st
 
 | Property      | Value |
 | ------------- | ----- |
-| Smallest PDF | 2.00 KB |
-| Average PDF | 1.48 MB |
+| Smallest PDF | 0.00 MB |
+| Average PDF | 1.49 MB |
 | Largest PDF  | 55.19 MB |
 
 ## 2. Creation Year
@@ -47,6 +47,6 @@ The repository also includes automated metrics to help understand the overall st
 | Property      | Value |
 | ------------- | ----- |
 | Largest PDF | 346574 |
-| Average PDF | 6682 |
+| Average PDF | 6702 |
 | Smallest PDF  | 14 |
 

@@ -1,0 +1,110 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 9.5 Draft  Ok to Print
+AH XSL/XML Fileid: … -form-6251/2025/a/xml/cycle06/source (Init. & Date) _______
+Page 1 of 14  16:07 - 8-Jan-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+2025
+Instructions for Form 6251
+Alternative Minimum Tax —Individuals
+Section references are to the Internal Revenue Code unless 
+otherwise noted.
+General Instructions
+Future Developments
+For the latest information about developments related to 
+Form 6251 and its instructions, such as legislation enacted 
+after they were published, go to IRS.gov/Form6251 .
+What’s New
+Exemption amount. The exemption amount on Form 6251, 
+line 5, has increased to $88,100 ($137,000 if married filing 
+jointly or qualifying surviving spouse; $68,500 if married filing 
+separately).
+Also, the amount used to determine the phaseout of your 
+exemption has increased to $626,350 ($1,252,700 if married 
+filing jointly or qualifying surviving spouse).
+AMT tax brackets. For 2025, for noncorporate taxpayers, 
+the 26% tax rate applies to the first $239,100 ($119,550 if 
+married filing separately) of taxable excess (the amount on 
+line 6). This change is reflected on lines 7, 18, and 39.
+Enhanced deduction for seniors. New legislation 
+generally provides an enhanced deduction for seniors of 
+$6,000 for taxpayers born before January 2, 1961. The 
+deduction is reported on Schedule 1-A (Form 1040), line 37. 
+The deduction is treated as a personal exemption that is 
+added back to alternative minimum taxable income as an 
+adjustment under section 56(b)(5)(D). Accordingly, line 1 has 
+been revised and split into two parts, line 1a and line 1b, to 
+account for the enhanced deduction for seniors as an 
+adjustment to alternative minimum taxable income. See the 
+instructions for Line 1 , later.
+Who Must File
+Attach Form 6251 to your return if any of the following 
+statements are true.
+1.Form 6251, line 7, is greater than line 10.
+2.Y ou claim any general business credit, and either line 6 
+(in Part I) of Form 3800 or line 25 of Form 3800 is more than 
+zero.
+3.Y ou claim the qualified electric vehicle credit (Form 
+8834), the personal-use part of the alternative fuel vehicle 
+refueling property credit (Form 8911), or the credit for prior 
+year minimum tax (Form 8801).
+4.The total of Form 6251, lines 2c through 3, is negative 
+and line 7 would be greater than line 10 if you didn’t take into 
+account lines 2c through 3.
+Purpose of Form
+Use Form 6251 to figure the amount, if any, of your alternative 
+minimum tax (AMT). The AMT is a separate tax that is 
+imposed in addition to your regular tax. It applies to taxpayers 
+who have certain types of income that receive favorable treatment or who qualify for certain deductions under the tax 
+law. These tax benefits can significantly reduce the regular 
+tax of some taxpayers with higher economic incomes. The 
+AMT sets a limit on the amount these benefits can be used to 
+reduce total tax.
+Also use Form 6251 to figure your tentative minimum tax 
+(Form 6251, line 9). Y ou may need to know that amount to 
+figure the tax liability limit on the credits listed under Who 
+Must File , earlier.
+Figuring AMT Amounts
+For the AMT , certain items of income, deductions, etc., 
+receive different tax treatment than for the regular tax. 
+Therefore, you will need to figure items for the AMT differently 
+from how you figured them for the regular tax. These 
+instructions will help you figure AMT items by using the 
+amount you figured for the regular tax and refiguring it for the 
+AMT . In some cases, it is easiest to refigure an item for AMT 
+by completing a tax form or worksheet a second time using 
+additional AMT instructions. These instructions refer to such 
+a form or worksheet as an “AMT” version. If you do complete 
+an AMT version of a form or worksheet, don’t attach it to your 
+tax return unless instructed to do so. For example, you may 
+have to attach an AMT Form 1116, Foreign T ax Credit, to 
+your return; see Line 8 , later.
+As you figure some deductions and credits for the AMT , 
+carrybacks or carryforwards to other tax years may be 
+different from what you figured for the regular tax. Examples 
+are investment interest expense, a net operating loss (NOL), 
+a capital loss, a passive activity loss, and the foreign tax 
+credit. Y our at-risk limits and basis amounts may also differ 
+for the AMT .
+Recordkeeping
+Y ou must keep records to support items reported on Form 
+6251 in case the IRS has questions about them. If the IRS 
+examines your tax return, you may be asked to explain the 
+items reported. Good records will help you explain any item 
+and arrive at the correct AMT .
+Keep records that show how you figured income, 
+deductions, etc., for the AMT . Also keep records of any items 
+that you used to figure the AMT that differ from what you 
+used to figure the regular tax. For example, you will need to 
+separately figure and track certain carrybacks, carryforwards, 
+basis amounts, depreciation, and loss limitation amounts that 
+differ between the AMT and the regular tax.
+If you refigure an item for AMT by completing an AMT 
+version of a form or worksheet, keep a copy of that AMT form 
+or worksheet for your records.
+Partners and Shareholders
+If you are a partner in a partnership or a shareholder in an S 
+corporation, see Schedule K-1 and its instructions to figure 
+your adjustments or preferences from the partnership or S 
+corporation to include on Form 6251.
+Instructions for Form 6251 (2025)  Catalog Number 64277P
+Jan 8, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov

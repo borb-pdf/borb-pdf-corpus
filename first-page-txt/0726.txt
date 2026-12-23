@@ -1,0 +1,59 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0324168  June 2, 2025 1 / 24
+ 
+ OPEN ACCESS
+Citation: Shan Y, Hu F , Xie Y, Bai L, Niyomsilp 
+E (2025) A statistical analysis of causal factors 
+influencing college student’s willingness to 
+consume digital music. PLoS One 20(6): 
+e0324168. https://doi.org/10.1371/journal.
+pone.0324168
+Editor: Yasuko Kawahata, Rikkyo University: 
+Rikkyo Daigaku, JAPAN
+Received:  January 10, 2025
+Accepted:  April 21, 2025
+Published: June 2, 2025
+Copyright:  © 2025 Shan et al . This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : All relevant data 
+are within the manuscript and its Supporting 
+information  files.
+Funding: The author(s) received no specific 
+funding for this work.RESEARCH ARTICLE
+A statistical analysis of causal factors influencing 
+college student’s willingness to consume digital 
+music
+Yu Shan1,2¤, Fengdie Hu3, Yabo Xie1, Lixin Bai4*, Eksiri Niyomsilp2
+1 School of Music and Dance, Xihua University, Chengdu, China, 2 School of Management, Shinawatra 
+University, Pathum Thani, Thailand, 3 School of Management, Southeast Asia University, Bangkok, 
+Thailand, 4 College of Water Resource and Hydropower, Sichuan University, Chengdu, China 
+¤ Current address: Chengdu, Sichuan Province, China
+* blx@scu.edu.cn
+Abstract 
+Determining the causal factors influencing college students’ willingness to consume 
+digital music in China is crucial given the rapid integration of digital technology with 
+the traditional music industry. Chengdu, as a rapidly developing city in China with 
+a thriving youth culture and a significant presence of higher education institutions, 
+provides an ideal setting to explore the factors influencing college students’ willing -
+ness to consume digital music. Using a mixed-method approach and a sample of 431 
+college students from various universities in Chengdu, this research examines the 
+impact of perceived value, behavioral attitude, subjective norms, user participation, 
+user stickiness, and psychological needs on digital music consumption intention. The 
+empirical results show that these factors jointly affect consumption intention, with 
+user stickiness and psychological needs serving as mediators. Specifically, perceived 
+value, behavioral attitude, subjective norms, and user participation have a significant 
+positive impact on consumption intention. These findings provide valuable insights 
+for digital music platforms and the music industry to develop targeted marketing 
+strategies and services tailored to the demands and behaviors of college students in 
+Chengdu.
+1. Introduction
+Digital music refers to the type of music that is saved and transmitted using advanced 
+digital technology. It can achieve efficient transmission and sharing of music through 
+the Internet and wireless networks. Compared to traditional music, digital music has 
+the characteristics of being easier to download, copy, and play, and while retaining 
+high-quality sound quality, it can also provide a more flexible and autonomous digital 
+experience for music fans [ 1]. This has enabled digital music to achieve excellent 
+performance in terms of speed, convenience, fashion, and has become one of the 

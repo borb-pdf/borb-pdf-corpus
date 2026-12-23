@@ -1,0 +1,60 @@
+PLOS One | https://doi.org/10.1371/journal.pone.0363365  November 24, 2026 1 / 19
+ 
+ OPEN ACCESS
+Citation: Yang D, Tao S (2026) Lexical variety 
+versus syntactic processing load in nineteenth-
+century children’s and adult literature. 
+PLoS One 21(11): e0363365. https://doi.
+org/10.1371/journal.pone.0363365
+Editor: Michael Flor, Educational Testing 
+Service: ETS, UNITED STATES OF AMERICA
+Received:  June 9, 2026
+Accepted:  November 7, 2026
+Published: November 24, 2026
+Copyright:  © 2026 Yang, Tao . This is an open 
+access article distributed under the terms of 
+the Creative Commons Attribution License , 
+which permits unrestricted use, distribution, 
+and reproduction in any medium, provided the 
+original author and source are credited.
+Data availability statement : All data and 
+code underlying the findings are available 
+from Zenodo: https://doi.org/10.5281/zeno -
+do.23294601 . The record contains the source 
+texts, file checksums, metadata, preprocessing 
+logs, sentence-level parser output, the text-level 
+data table, the analysis scripts, statistical 
+outputs, figure source data and the software RESEARCH ARTICLE
+Lexical variety versus syntactic processing 
+load in nineteenth-century children’s and adult 
+literature
+Demei Yang1, Shilong Tao2*
+1 School of Foreign Languages, Sun Yat-sen University, Guangzhou, Guangdong, China,   2 School of 
+Foreign Languages, Hunan University, Changsha, Hunan, China 
+* taoshilong@hnu.edu.cn
+Abstract 
+Children’s literature, written by adults for young readers, is widely assumed to be 
+linguistically simpler than literature for adults, yet this assumption has rarely been 
+tested along separate dimensions of complexity. We compared lexical variety and 
+syntactic processing load in all 100 texts of two CLiC corpora: the 19th Century 
+Children’s Literature Corpus (ChiLit, 71 texts) and the 19th Century Reference Cor -
+pus (19C, 29 adult novels). Lexical variety was measured with the Moving-Average 
+Type-Token Ratio (MATTR) at window sizes from 50 to 1000 tokens, and syntactic 
+processing load with mean dependency distance (MDD). Mixed-effects models 
+treated author as a random effect and adjusted for publication year, and equivalence 
+tests asked whether the corpora differed negligibly in MDD. Adult fiction showed 
+greater lexical variety at broad windows ( W = 500: difference = 0.022, 95% CI [0.009, 
+0.035]; W = 1000: 0.027 [0.013, 0.042]) but not at a 50-token window (0.005 [−0.003, 
+0.013]), and the broad-window contrast survived control for text length. Mean MDD 
+was almost identical in the two corpora (2.63 vs. 2.64). Adjusted for publication 
+year, children’s fiction had marginally longer dependencies (adult minus children’s = 
+−0.09, 95% CI [−0.18, −0.01]), a difference that lay within a ± 0.20 equivalence bound 
+(p = 0.007) and largely reflected sentence length. Over the century, MDD fell in both 
+corpora, mainly because sentences grew shorter. Writers for children in this period 
+thus narrowed the range of their vocabulary without simplifying their syntax. The find -
+ings support a dimension-specific account of audience design and show that lexical 
+comparisons depend on the scale at which lexical variety is measured.
+1. Introduction
+Children’s literature is “literature that is usually written by adults, for children and 
+to children” [ 1]. Because it addresses readers whose language is still developing, 
+it is widely assumed to be simpler than literature for adults. Writers do shape their 

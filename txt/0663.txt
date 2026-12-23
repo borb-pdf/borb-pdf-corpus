@@ -1,0 +1,555 @@
+RESEA RCH ARTICL E
+Development offricative sound perception in
+Korean infants: Therole oflanguage
+experience and infants' initial sensitivity
+Minha Shin1,Youngon Choi1*,Reiko Mazuka2,3
+1Department ofPsychology, Chung-A ngUniversity ,Seoul, South Korea, 2Laboratory forLanguag e
+Developm ent,RIKEN Center forBrain Science, Tokyo ,Japan, 3Departme ntofPsychology and
+Neurosc ience, Duke University ,Durham, NC, United States ofAmerica
+*yochoi@ cau.ac.kr
+Abstract
+Inthispaper, wereport data onthedevelopment ofKorean infants' perception ofarare frica-
+tivephoneme distinction. Korean fricative consonants have received much interest inthelin-
+guistic community duetothelanguage's distinct categorization ofsounds. Unlike many
+fricative contrasts utilized inmost oftheworld's languages, Korean fricatives (/s*/-/s/) areall
+voiceless. Moreover, compared with other sound categories, fricatives have received very
+little attention inthespeech perception development field andnostudies thus farhave
+examined Korean infants' development ofnative phonology inthisdomain. Using avisual
+habituation paradigm, wetested 4±6-month-old and7±9-month-old Korean infants ontheir
+abilities todiscriminate theKorean fricative pairinthe[a]vowel context, /s*a/-/sa/, which
+canbedistinguished based onacoustic cues, such asthedurations ofaspiration andfrica-
+tionnoise. Korean infants older than 7months were able toreliably discriminate thefricative
+pairbutyounger infants didnotshow clear signs ofsuch discrimination. These results add
+tothegrowing evidence thatthere arenative sound contrasts infants cannot discriminate
+early onwithout acertain amount oflanguage exposure, providing further data tohelp delin-
+eate thespecific nature ofearly perceptual capacity.
+Introduction
+Past research onthedevelopment ofspeech perception suggests that infants' perception goes
+through areorganization during thefirst year oftheir lives. Inthemost dominant pattern,
+infants discriminate non-native aswell asnative phonetic contrasts early onbutbecome
+attuned tothesounds oftheir native language bytheend ofthefirst year. This pattern is
+referred toastheperceptual narrowing pattern [1±3]. The factthat thiswasthemost fre-
+quently documented pattern hasplayed akeyrole inshaping theories such asthePerceptual
+Assimilation Model [4±6], theNative Language Magnet Model [7],and theProcessing Rich
+Information from Multidimensional Interactive Representations framework [8]toexplain the
+mechanisms underlying thisdevelopmental change.
+However, agrowing number ofstudies have shown that thedevelopment ofinfants' sensi-
+tivity tosome phonetic contrasts follows different patterns [9±13]. Forexample, young Filipino
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01990 45 June 13,2018 1/12a1111111111
+a1111111111
+a1111111111
+a1111111111
+a1111111111
+OPEN ACCESS
+Citation: Shin M,Choi Y,Mazuka R(2018)
+Developmen toffricative sound perception in
+Korean infants: Theroleoflanguage experience
+andinfants' initial sensitivit y.PLoS ONE13(6):
+e0199045. https://d oi.org/10.1371/j ournal.
+pone.019904 5
+Editor: Johan J.Bolhuis, Utrecht University ,
+NETHERLA NDS
+Received: January 23,2018
+Accepted: May30,2018
+Published: June 13,2018
+Copyright: ©2018 Shin etal.Thisisanopen
+access article distributed under theterms ofthe
+Creative Commons Attribution License, which
+permits unrestricte duse,distribu tion,and
+reproduction inanymedium, provided theoriginal
+author andsource arecredited.
+Data Availabilit yStatement: Data areavailable at
+thisURL(https://figsha re.com/s/
+2bbe8d6e16 ad17c5d799) .
+Funding: Thisresearch wassupported bythe
+Chung-Ang University Graduate Research
+Scholarship in2018 toM.Shin, byaKorean
+National Research Foundation grant (NRF-
+2014R1A1A 2054072) toY.Choi, andbya
+Japanese Society forPromotion ofScience Grant-
+in-Aid forScientific Research S(16H0 6319),
+Japanese Ministry ofEducation, Culture, Sports,
+infants donotshow anability todiscriminate between thenasal sound contrast [na] and [ηa]
+early on,butthey areable todistinguish them by10±12 months ofage[12]. Japanese infants
+showed asimilar pattern intheir development oflong/short vowel discrimination [11] and sin-
+gleton-geminate stop contrast (/pata/ vs./patta/) [10]. These studies show poor discrimination
+abilities atayounger age, butasinfants grow, they develop thesensitivity needed todiscrimi-
+nate between thesound contrasts. Wecallthispattern ofdevelopment theªenhancementº pat-
+tern [14]. These findings also suggest that developmental patterns may diverge depending on
+theacoustic parameters that distinguish specific contrasts. Identifying phonetic contrasts that
+aredifficult foryoung infants todiscriminate, especially those intheir native language, can
+illuminate thebounds oftheinfants' early sensitivity insegmental discrimination. Itcanalso
+elucidate theprocess bywhich infants gain thesensitivity required tobeable todiscriminate
+those contrast with maturation and increasing language experience.
+Inthefield ofinfant speech perception development, alimited number ofcontrasts invow-
+elsand consonants have been experimentally examined. Among these, thevoicing contrasts of
+stops areoneofthemost extensively tested contrasts todate [15±19]. Bycomparison, fricatives
+have received very little attention. Asdiscussed further below, afewearly studies ofEnglish-learn-
+inginfants' discrimination ofvoicing contrasts infricatives [20±22] reported that 1±3-month-old
+infants could notdiscriminate thefricative voicing contrast, asin[sa]-[za], anditwasnotuntil
+6±8months that they became able todoso.This isincontrast tothevoicing contrast instops,
+which English-learning infants were found todiscriminate asyoung as1month ofage[15].
+Unfortunately, these earlier results have notreceived much attention since they were considered
+asexceptions duetotheir methodological limitations. Amore recent study byBest andMcRo-
+berts [5]tested American infants onEnglish alveolar fricatives andisiZulu lateral fricatives. How-
+ever, astheir study didnotinclude infants younger than 6months, itisnotclear whether infants
+younger than 6months would have been able todiscriminate these contrasts.
+The present study attempts tore-open thisunexplored area bytesting Korean infants' abil-
+itytodiscriminate africative contrast intheir native language. Inparticular, weexamined
+whether young infants candistinguish thecontrast and, ifnot, when such ability develops, by
+testing Korean infants from 4to9months ofage.
+Korean utilizes arare type offricative contrast. Inmany European languages, fricatives con-
+trast both invoicing and inplace ofarticulation. InEnglish, forexample, voiced and voiceless
+fricatives occur atdifferent places ofarticulation, such as[v]-[f] atthelips, [z]-[s] atthealveo-
+larridge, and [ð]-[θ] pairs attheinterdental place (see also thecase ofisiZulu, 5).The differ-
+ence inaspiration duration related tovoice onset time (VOT) isknown toserve asamain cue
+indistinguishing these categories [23±25]. InKorean, theonly fricative contrast isbetween for-
+tis/s/and lenis /s/,both ofwhich arevoiceless. Anexample ofaminimal pair is[sal]`rice'
+versus [sal] `flesh' [26]. Itshould benoted that Korean hasathree-way contrast instops and
+affricates, allofwhich arevoiceless: fortis, lenis, and aspirated. Note also that Korean stops
+occur atthree places ofarticulation: labial, alveolar, and velar [27].
+While both fortis and lenis fricatives fallinthepositive range ofVOT spectrum, theVOTs
+forthefortis category tend tobeshorter than those forthelenis category [23±25]. Inaddition
+toaspiration duration, frication noise duration plays akeyrole inthediscrimination offrica-
+tivesounds, owing toitsmanner ofarticulation (airturbulence caused bypartial blockage of
+airflow ateach place ofarticulation) [23±25]. Recent studies have proposed that thefunda-
+mental frequency (f0)ofthevowels following thefricative consonant and theamplitude
+difference between thefirst and second harmonics (H1−H2) canplay additional roles inthe
+distinction ofKorean fricative [s]versus [s][24, 25,28]. English fricatives have also been
+found toshow significant differences infrication noise duration, aspiration duration, H1−H2,
+and f0[29].
+Develo pment offricative sound perception inKorean infants
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01990 45 June 13,2018 2/12Science andTechnology Grant-in-A idfor
+Innovative Areas #4903 (17H06382) toR.Mazuka.
+Competing interests :Theauthors have declared
+thatnocompeting interests exist.
+Using ahigh-amplitude sucking procedure, Eilers and Minifie [20] observed that 1±
+3-month-old English-learning infants could distinguish fricative contrasts that differ inthe
+place ofarticulation, such as/sa/-/va/ and /sa/-/ʃa/. However, they didnotshow clear signs of
+discrimination forthevoicing contrast /sa/-/za/. Later, using aconditioned head-turn method,
+Eilers, Wilson, and Moore [21] further demonstrated that /sa/-/za/ discrimination isdeveloped
+around 6±8months after birth, and foranother fricative pair, /f/-/θ/, theability todiscriminate
+thecontrast may notemerge until 8months ofage. These results seem tosuggest that infants'
+ability todiscriminate thevoicing contrast infricatives may follow anenhancement pattern,
+rather than thetypical perceptual narrowing pattern. However, these results areonly partially
+informative because themethod used totesttheyounger group in[20] differs from that in[21]
+and [5],disallowing direct comparisons across agegroups.
+Inthepresent study, wetested Korean infants ontheir ability todiscriminate the[s]-[s] (for-
+tis-lenis) contrast across twoagegroups, 4±6-month-olds and7±9-month-olds, using awell-estab-
+lished andwidely-accepted infant-testing procedure (that is,thevisual habituation method [30])
+inourstudy. The goals ofthepresent study aretwo-fold. First, wewillexamine whether fricative
+voicing contrasts aregenerally difficult foryoung infants, such thatKorean-learning infants, like
+their English-learning counterparts, areunable todiscriminate them atayoung ageandonly
+become able todosoasthey grow older±that is,develop intheenhancement pattern. Given that
+every study that tested infants' discrimination offricative contrasts wascarried outwith English-
+learning infants, evidence from Korean, which isnotonly typologically very different from
+English butalsohasarare fricative contrast, canaddvaluable data totheliterature.
+Second, wewillalso examine whether infants' sensitivity tothefricative contrasts differs
+when thetwocategories areboth inthevoiceless dimension. Among stop contrasts, very
+young infants were found tobesensitive tostops that cross a+30ms VOT boundary (i.e., the
+English and German type), butonly older infants were able todiscriminate French [18] and
+Spanish [31] stop contrasts, whose boundaries arenear 0ms VOT. Since weknow very little
+regarding infants' sensitivity totherelevant acoustic cues forfricatives, wecanentertain three
+possible outcomes. First, although aspiration duration and frication noise duration cues are
+used inboth English and Korean fricative contrasts, itispossible that theboundary forKorean
+fricative contrast (analogous tothe+30ms VOT range forstops) may bemore salient than that
+forEnglish fricatives (analogous tothe0ms VOT range forstops). Inthiscase, Korean infants'
+ability todiscriminate the[s]-[s] contrast might emerge earlier than English-learning infants'
+discrimination ofthe[s]-[z] pair. Alternatively, wecanalso speculate that across-linguistically
+rare fricative contrast [s]-[s] isharder todiscriminate than the[s]-[z] contrast, which occurs
+more commonly intheworld's languages. This may beanalogous totherare nasal contrast
+[n]-[η] inFilipino language (Tagalog) being more difficult foryoung Filipino infants todis-
+criminate than the[m]-[n] contrast, which occurs more widely [12]. This would predict that
+Korean infants' discrimination ofthe[s]-[s] contrast would appear later than English-learn-
+inginfants' discrimination of[s]-[z]. Finally, itisalso possible that Korean infants' discrimina-
+tion ofthe[s]-[s] pair emerges ataround thesame time asEnglish infants' discrimination
+ofthe[s]-[z] contrast, which would indicate that fricative voicing contrasts aregenerally diffi-
+cultforyounger infants, and that thisdifficulty transcends therarity oftheKorean [s]-[s]
+contrast.
+Methods
+Participants
+Twenty-one 4-to6-month-old infants (7girls, mean age: 165.19 days, agerange: 138±209
+days) and 237-to9-month-olds (9girls, mean age: 254.79 days, agerange: 215±301 days)
+Develo pment offricative sound perception inKorean infants
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01990 45 June 13,2018 3/12
+participated inthisexperiment. Allinfants were born fullterm and healthy according toparen-
+talreports. Anadditional 19infants were tested butexcluded from thefinal analysis forthefol-
+lowing reasons: crying (n=8),parental intervention (n=2),experimenter error (n=8),and
+failing tohabituate during 28habituation trials (n=1).Their parents gave written informed
+consent before theexperiment. This study wasapproved bytheChung-Ang University IRB.
+Stimuli
+Ten naturally uttered tokens oflenis /sa/and fortis /sa/(20tokens total) were used, recorded
+byafemale Korean native speaker (first author) inInfant-Directed Speech (IDS) style (using a
+Marantz PMD 661recorder). Paired t-tests were conducted toconfirm theacoustic differences
+between thetwosound groups. Acoustic characteristics ofthestimuli and theresults ofacous-
+ticanalyses ofthetokens aresummarized inTable 1.
+The acoustic properties ofallsound stimuli were analyzed inPraat byawell-trained
+researcher (first author). The noise duration [24] wasmeasured from theonset ofnoise tothe
+onset ofadistributed spectrum characteristic ofaspiration. The aspiration duration wasmea-
+sured between theend ofthenoise duration and theonset ofthevowel duration (i.e., [24]).
+The total duration wasmeasured from theonset ofthenoise duration totheend ofthevowel
+duration. Centroid frequency wasmeasured over anaverage spectrum ofthemiddle 50ms of
+thenoise duration. H1-H2 wasmeasured astheamplitude difference between thefirst and sec-
+ond harmonics during thefirst 25ms ofthevowel [24]. Measurements off0onset were taken
+byconverting theaverage wavelength ofthefirst 25ms ofthevowels. Intensity wasmeasured
+using theaverage ofintensity during thevowel.
+Asmentioned above, adult Korean listeners rely strongly onfrication noise duration to
+distinguish lenis from fortis fricatives [24, 25]. Aspiration duration (Msa=70.4,SD=19and
+Msa=3.6,SD=1;t(9)=10.963,p<.001) and noise duration (Msa=123.27,SD=10and
+Msa=170.07,SD=30;t(9)=−3.940,p=.003) were significantly different between thetwo
+sound groups. Lenis /sa/hadalonger aspiration duration than fortis /sa/,butfortis /sa/had
+longer frication noise than lenis overall. The twosound categories also differed bytwoadditi-
+onal cues: (1)H1−H2, which indicates amplitude differences between thefirst and second har-
+monics, with thelenis having alarger value than thefortis group, and (2)centroid frequency,
+which shows higher frequency forfortis than lenis. These characteristics were very similar to
+those reported earlier [28]. However, differences were notfound inoverall syllable duration
+(Msa=.600,SD=.033 andMsa=.62,SD=.03;t(9)=−1.152,p=.279), intensity (Msa=
+69.919,SD=1.421 andMsa=69.841,SD=1.25;t(9)=0.237,p=.818), orf0(Msa=311.568,
+Table 1.Acoustic characteris tics ofKorean lenis versus fortis fricatives.
+Acoustic parameter Lenis /sa/ Fortis /sa/ t
+M SD M SD
+Duration (msec) 600 33 618 32 -1.152
+Intensity (dB) 69.919 1.421 69.841 1.25 0.237
+F0(Hz) 311.568 46.410 323.453 40.060 -0.723
+Aspiration duration (msec) 70.4 19 3.6 1 10.963
+Noise duration (msec) 123.27 10 170.07 30 -3.940
+H1-H2 (dB) 12.340 4.458 -4.510 5.794 6.232
+Centroid frequency (Hz) 8552.970 655.629 9183.966 378.229 -2.876
+p<.05.
+p<.001.
+https://do i.org/10.1371/j ournal.pone .0199045.t001
+Develo pment offricative sound perception inKorean infants
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01990 45 June 13,2018 4/12
+SD=46.409 andMsa=323.453,SD=40.059;t(9)=−.723p=.488). Fig1further shows that
+thetwosound categories arewell separated byaspiration and frication duration.
+Before testing infants, wefirst checked thediscriminability ofourstimuli with native adult
+listeners ofKorean. Twenty Korean adults (mean age=22.85 years, range =20to27years,
+female =10)were asked toidentify thesound after hearing thesample byclicking onthe
+appropriate syllable choice from thetwochoices displayed onthescreen [23±25]. Each stimu-
+luswaspresented once, and theorder ofpresentation wasrandomized. Overall, Korean adult
+listeners were highly accurate inidentifying thesound categories (range ofaccuracy: 95% to
+100% (M=98.35,SD=1.424), allofthem significantly higher than chance level (50% chance
+with twosyllable choices),ts(19)>15.666,ps<.001).
+Forinfant experiments, four lists ofeach stimulus group were prepared byrandomly
+sequencing 10tokens ofeach sound group, resulting inatotal ofeight playlists. Stimulus onset
+asynchrony wasmade about 1.5seconds between tokens and thus thelength ofeach playlist
+wasapproximately 15seconds intotal. Also, several tokens ofnaturally spoken /panta/ were
+recorded bythesame female Korean native speaker topresent during thepretest and posttest
+trials.
+Procedure
+Infant testing wasconducted inadimly-lit sound-attenuated room controlled byE-Prime 2.0
+software (Psychology Software Tools, Pittsburgh, PA) [32] onalaptop computer located inan
+adjacent room. The infants satontheir parents' laps facing amonitor, which wasplaced 1
+meter (approximately 39inches) away. Two speakers, placed 40cm(approximately 15inches)
+away from each other, were located below themonitor, from which thestimuli were presented
+Fig1.Distributio noflenis /sa/ and fortis /sa/tokens asafunction ofaspiration and frication noise duration used
+inthestudy. Circles represent fortis fricativ es;triangles represent lenis fricativ es.The data represent tokens naturally
+uttered byafemale native Korean speaker inIDS style.
+https://d oi.org/10.1371/j ournal.pon e.0199045.g0 01
+Develo pment offricative sound perception inKorean infants
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01990 45 June 13,2018 5/12
+atapproximately 60−65dB sound pressure level. Anexperimenter monitored theinfants' visual
+responses intheadjacent control room viaavideo camera (Sony HDR-CX700) and the
+responses were simultaneously recorded byarecorder (EzRecorder 130) forlater offline cod-
+ing. Both theexperimenter and theparent wore headphones (Sony MDR-7506) tomask the
+auditory stimuli presented totheinfants.
+Amodified version ofthevisual habituation method [10±11, 30]wasused totestinfants'
+discrimination ofthesound pair, inwhich increased looking time after asound change after
+habituation toonesound category indicates discrimination.
+The infants were first presented with apretest trial, hearing thesound /panta/ while watch-
+ingananimated display (i.e., aladybug flying around). The habituation phase then followed.
+During thehabituation phase, oneofthefour lists from either ofthetwosound categories was
+randomly played, together with aredand black checkerboard image onthescreen. Assoon as
+theinfant turned towards themonitor, theexperimenter pressed thekeyonthecomputer to
+enable thecontrol software tomeasure and calculate thecumulative looking time. The habitu-
+ation phase ended iftheaverage looking time onthelastfour habituation trials fellbelow 65%
+oftheaverage looking time during thefirst four habituation trials, orifamaximum of28
+habituation trials wasreached. Approximately half oftheinfants were habituated toonesound
+category ineach condition.
+Immediately after thehabituation phase ended, thetestphase began, consisted oftwotrials,
+theSwitch (different sound category from habituation) and Same (same sound category as
+habituation) trials. Half oftheinfants performed thesame trial first followed bytheswitch
+trial, and theremaining half performed theswitch trial before thesame trial. Each trial began
+assoon astheinfant successfully oriented toward themonitor. During each testtrial, aredand
+black checkerboard image wasdisplayed onthescreen together with thetarget sound (the
+same ordifferent). Ananimation portraying abrightly colored moving chick wasplayed to
+grab theinfant's attention. Each trial lasted about 15seconds, thesame asthelength ofeach
+playlist (1.5 secx10tokens). The experiment ended with aposttest trial (the same asthepretest
+trial) tocheck whether theinfant hadbecome tired/uninterested during thetestphase.
+Two trained coders, blind tothetrial information, manually coded infants' looking times
+during thetesttrials byviewing therecorded video frame byframe (29.97 frames persecond).
+Two coders fully double-coded 30% ofthedata and their coding agreement was99.01%. Look-
+ingtimes during thepretest and posttest trials were obtained from online computer keypress
+data.
+Results
+First, wechecked whether infants were able tomaintain interest throughout theexperiment by
+comparing thelooking times measured during thepretest and posttest trials. The mean look-
+ingtimes during theposttest trials didnotsignificantly decrease foreither group: 4±6-month-
+olds (Mpretest =13.752s,SD=2.377s,Mposttest =14.290s,SD=1.371s, 95% confidence interval
+(CI) ofthedifference [−1.319, 0.234],t(20) =−1.452,p=.162), and 7±9-month-olds (Mpretest =
+14.135,SD=1.279,Mposttest =14.262,SD=1.833, 95% CIofthedifference, [−.960 to.706],t
+(22) =−.316,p=.755). These results indicate that both groups ofinfants were able tomaintain
+interest and attention until theend oftheexperiment.
+The average looking times forthesame and switch trials were calculated and submitted toa
+2(age group) x2(habituation stimuli) x2(trial type) repeated-measures analysis ofvariance
+(ANOVA), with age(4-to6-months, 7-to9-months) and habituation stimuli (/sa/, /sa/)as
+between-participant variables and thetrial type (same, switch) asawithin-participant variable.
+The results show that none ofthemain effects were significant: fortrial (F(1, 40)=1.792,p=
+Develo pment offricative sound perception inKorean infants
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01990 45 June 13,2018 6/12
+.188, partial η2=.043), age(F(1, 40)=.071,p=.791, partial η2=.002), and habituation stimuli
+(F(1, 40)=1.521,p=.225, partial η2=.037). However, asignificant interaction effect was
+observed between theagegroup and trial type,F(1, 40)=6.171,p=.017, partial η2=.134. As
+shown inFig2,7-to9-month-old infants looked longer during theswitch trials than thesame
+trials, while thelooking times were notsignificantly different for4-to6-month-olds. Other
+interaction effects were notfound tobesignificant (Fs<2.95,ps>.09).
+Tofurther examine theeffect ofthetrial type and habituation stimuli foreach agegroup,
+two-way repeated-measures ANOVA were performed separately. Fortheolder group, trial
+type hadasignificant effect (F(1, 21)=6.807,p=.016, partial η2=.245,Msame =5.706,
+SDsame =2.586,Mswitch =7.792,SDswitch =3.683). Aninteraction between trial type and ha-
+bituation stimuli wasmarginally significant (F(1, 21)=3.807,p=.065, partial η2=.153), indi-
+cating atendency foradirectionality effect [33]. When theinfants were habituated tothe/sa/
+sound, their looking time differences between theswitch and same trials tended tobelarger
+than forthose who were habituated tothe/sa/sound (Mean difference in/sa/habituation
+group =3.531,SD=4.591, 95% CIofthedifference =[0.614, 6.448]; Mean difference in/sa/
+habituation group =0.509,SD=2.392, 95% CIofthedifference =[−1.097, 2.117]). Though
+thiswasonly atendency, itmay beindicative that thefortis category might beused asan
+anchor forcategorical discrimination, similar toprior findings ontheasymmetrical pattern of
+vowel category perception [11].
+Fortheyounger group, neither thetrial type (F(1, 19)=0.728,p=.404, partial η2=.037)
+northeinteraction between thetrial type andthehabituation stimuli (F(1, 21)=0.181,p=.676,
+partial η2=.009) were significant. These results show that 4±6-month-olds failed todiscrimi-
+nate thefricative pair regardless ofthetype ofsound they were habituated to(Msame =6.838,
+SDsame =3.123,Mswitch =6.218,SDswitch =2.780; 95% CIofthedifference =[−.828, 2.067]).
+Fig2.Mean lookin gtimes during thesame and switch trials fornaturally uttered lenis /sa/ and fortis /sa/sounds
+among 4-to6-month- olds and 7-to9-month-o lds.The 7-to9-month-olds exhibited significan tlylonger looking
+times between theswitch trials than thesame trials.p<.05.Error bars indicate standard errors ofthemeans.
+https://d oi.org/10.1371/j ournal.pon e.0199045.g0 02
+Develo pment offricative sound perception inKorean infants
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01990 45 June 13,2018 7/12
+Ofthe214−6-month-old infants tested, 10(47.6%) showed longer looking times during
+theswitch trials than thesame trials, whereas theothers showed longer looking times during
+thesame trials. However, 16ofthe23(69.6%) 7−9-month-olds showed longer looking times
+during theswitch trials, whereas theremainder oftheinfants showed longer looking times
+during thesame trials. These patterns show that, consistent with theaverage duration oflook-
+ingtime, 7−9-month-olds discriminated thelenis and fortis fricative contrast, but4−6-month-
+olds didnot.
+Discussion and conclusion
+Inthisstudy, wepredicted that Korean infants' discrimination offricative contrast would
+emerge intheenhancement pattern, based onprevious studies inEnglish. Our findings con-
+firmed thisprediction, and showed that Korean infants' discrimination ofthe[sa]-[sa] con-
+trast does emerge following theenhancement pattern. This adds tothegrowing evidence [9±
+13,17,18]that there arenative phonemic contrasts that infants cannot discriminate atayoung
+agebutbecome able todiscriminate asthey grow older. Asdiscussed intheintroduction, these
+results could elucidate thedevelopmental changes that make itpossible forolder infants todis-
+criminate these contrasts.
+Regarding thetiming ofwhen Korean infants' discrimination ability emerges, weconsid-
+ered three alternative hypotheses: 1)Korean infants' discrimination emerges earlier than that
+reported inEnglish-learning infants, 2)Korean infants' discrimination emerges later than
+English-learning infants', and 3)they emerge ataround thesame time. Wefound that Korean
+infants' ability todiscriminate [s]-[s] contrast emerged at7±9months ofage, which isasimi-
+lartimeline tothat ofEnglish-learning infants' discrimination ofthe/s/-/z/ fricative contrast
+[21], and consistent with ourthird hypothesis.
+Note that thisisrelatively early timing compared toother studies that have reported the
+enhancement pattern ofdevelopment, many ofwhich examine rare contrasts among the
+world's languages. The Filipino /n/-/η/ nasal contrast discrimination ability wasreported to
+emerge after 10months [12], Japanese phonemic vowel duration (e.g., long versus short vow-
+els)[11] and geminate obstruent [10] discrimination abilities were observed after around 9
+months, and theEnglish /d/-/ð/ discrimination after 12months [9].
+Asillustrated earlier, theKorean fricative contrast /s/-/s/, forwhich both fricatives are
+voiceless, isararely observed contrast among thelanguages oftheworld [23±26, 28,29]. How-
+ever, thefactthat Korean infants became capable ofdiscriminating thiscontrast with atiming
+similar tothat seen inEnglish indicates that therarity ofthecontrast does notnecessarily
+make itmore difficult forinfants todiscriminate than themore common voiced-voiceless con-
+trast (e.g., /z/-/s/). This isdifferent from another rare contrast, theFilipino /n/-/η/ nasal
+sounds, thediscrimination ofwhich does notemerge until 10±12 months ofage[12]. The late
+emergence ofthiscontrast hasbeen attributed tothelowacoustic salience ofthispair com-
+pared tothe/m/-/n/ contrast, which ismore common and higher inacoustic salience. While
+acoustic salience may play arole inthediscrimination ofsome contrasts, thesimilarity inthe
+ageatwhich infants become able todiscriminate the/s/-/s/ and /s/-/z/ contrasts cannot be
+attributed totheacoustic salience ofthese sounds.
+Asdiscussed above, thekeyacoustic cues that areused todistinguish English /z/-/s/ are
+similar tothose used inKorean fricative perception, although each language utilizes adifferent
+setofacoustic parameters fortheir unique identifications. Among other cues, frication noise
+duration hasbeen reported tobekeytodiscriminating both theKorean /s/-/s/ and the
+English /z/-/s/ pairs [23±25, 29,34]. Considering thissimilarity, wefind itinteresting that the
+onset oftheability todiscriminate these fricative pairs wasobserved atsimilar developmental
+Develo pment offricative sound perception inKorean infants
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01990 45 June 13,2018 8/12
+periods. This suggests thepossibility that thedevelopment ofinfants' ability todiscriminate
+certain segments isrelated totheir developing sensitivity tothespecific type ofacoustic param-
+eters associated with each categorical identification/distinction .Forinstance, theability toreli-
+ably apply frication noise duration tofricative sound discrimination may develop relatively
+slowly compared toother cues such asvoicing [15, 16,18,19]orsalient formant cues innasal
+contrast discrimination asin/m/-/n/ [12].
+Our data point totheidea that infants' developing sensitivity toadiverse setofcues can
+play amajor role inthedevelopment ofnative phonology. Forinstance, Japanese infants' use
+ofvowel duration cues atthephonemic level didnotdevelop until 9months ofage[11]. When
+itcomes toutilizing closure duration cues todiscriminate geminate consonants inJapanese,
+Japanese infants took about 11months tobecome able todosounless there were redundant
+co-varying cues available tofacilitate theperception oftheyounger infants (9.5 months) [10].
+Inarecent study, Choi and hercolleagues [35] also showed that Korean infants' ability to
+discriminate three-way stop contrasts emerged atdifferent times depending onvarious acous-
+ticcues that areassociated with each contrast. Forstop contrasts (i.e., fortis-aspirated pairs)
+that could bediscriminated onthebasis oftheVOT cue, Korean infants could reliably distin-
+guish them from 4months ofage. However, they could notdiscriminate thestop contrasts
+(i.e., lenis-aspirated pairs) that require them tointegrate VOT cues and f0cues until theageof
+10±12 months. Taken together with ourcurrent data, these findings point toward thepossibil-
+itythat developing sensitivity todifferent acoustic cues and abilities toutilize these cues may
+beresponsible fordetermining which sound contrasts/categories emerge earlier orlater.
+Clearly, many more studies areneeded toidentify thespecific acoustic parameters towhich
+infants aresensitive atvarious developmental stages. Forfricative discrimination, forexample,
+itneeds tobeexamined whether frication noise duration isthecuethat Korean/English infants
+relyon,asreported inanearly study with asmall sample ofEnglish infants [21]. Aspiration
+duration isanother cuethat could play animportant role inKorean fricative perception [24,
+25]. Korean adults start perceiving therespective sound as/s/astheaspiration duration
+becomes longer. Chang [24] also reported that f0atthevowel onset following fricative conso-
+nants cancontribute toKorean fricative discrimination, although itscontribution wassmaller
+than frication noise duration oraspiration duration inadults' perception. Therefore, itisalso
+possible that infants need todevelop theability toconsider and utilize multiple cues (e.g., frica-
+tivenoise duration, aspiration duration, f0,etc.) inidentifying thefricative sounds based on
+their experience with thelanguage.
+Inproduction, fricatives arethesounds known totake thelongest before children canpro-
+duce them correctly. InEnglish-learning children's production, fricatives areoften replaced
+with other sounds (e.g., /s/replaced with thestop /t/)early on.Among children with speech
+sound disorders inEnglish, fricative sounds areknown tobethehardest sounds tolearn to
+pronounce. Asimilar difficulty inproduction hasbeen observed inKorean children aswell
+[36±38]. Itisestimated that after going through periods inwhich they omit and substitute the
+fricative sounds early on,ittakes Korean children 6±7years tomaster their production [36].
+Although children's production ofsegments develops atamuch slower pace than their percep-
+tion, itisinteresting tonote theparallel pattern between stops and fricatives. Ingeneral, infants
+have generally been found todiscriminate stop contrasts from avery young age, while thedis-
+crimination offricatives seems toemerge later. When mothers talktoinfants inIDS, they tend
+toproduce fricatives lessfrequently than inADS inmany languages, including English [39],
+Korean [40], and Japanese [41]. The dominant explanation ofwhy thishappens isthat mothers
+adjust their speech tomatch young children's production. Itisaninteresting question whether
+thelessfrequent occurrence offricatives intheir input isrelated toaslower development of
+infants' discrimination offricative contrasts.
+Develo pment offricative sound perception inKorean infants
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01990 45 June 13,2018 9/12
+The current data present anadditional case inwhich infants cannot discriminate native
+sound pairs early intheir development and need additional input todevelop native phoneme
+categories. Our data, together with agrowing body ofother evidence, seem topoint toward the
+idea that theearly repertoires ofphonemes that infants candiscriminate might actually be
+somewhat limited, suggesting that earlier perceptual capacities aremore limited than hasbeen
+believed [1,10±13, 35]. This calls fortheneed totestwider setsofcontrasts used across thevar-
+ious languages oftheworld, and totestinfants learning awider range oflanguages that have
+notyetbeen tested. The current report onKorean infants' development ofarare fricative con-
+trast isthefirst step toward thisgoal ofilluminating more precise nature ofinfants atearlier
+ages astheir abilities develop during their development ofnative phonology.
+Acknowledgmen ts
+Wewould liketothank alltheparents and infants who participated inthisstudy. Wewould
+also liketothank Minji Nam and Sujin Kim fortheir tremendous assistance inthedata
+collection.
+Author Contributions
+Conceptualization: Minha Shin, Youngon Choi, Reiko Mazuka.
+Formal analysis: Minha Shin, Youngon Choi.
+Investigation: Minha Shin.
+Project administration: Minha Shin, Youngon Choi.
+Supervision: Youngon Choi.
+Writing ±original draft: Minha Shin, Youngon Choi, Reiko Mazuka.
+Writing ±review &editing: Youngon Choi, Reiko Mazuka.
+References
+1. Kuhl PK,Stevens E,Hayashi A,Deguchi T,Kiritani S,Iverson P.Infants show afacilitatio neffect for
+native language phonetic percepti onbetween 6and12months. Dev Sci.2006; 9.Available: http://
+onlinelibra ry.wiley.c om/doi/10.1 111/j.1467-7 687.2006 .00468.x/ful l
+2. Maurer D,Werker JF.Perceptua lnarrowi ngduring infancy: Acomparison oflanguage andfaces. Dev
+Psychobiol .2014; 56:154±178. https://doi.or g/10.100 2/dev.211 77PMID: 24519366
+3. Werker JF,Yeung HH, Yoshida KA.How DoInfants Become Experts atNative-Sp eech Perception?
+Curr DirPsychol Sci.2012; 21:221±22 6.https://doi.or g/10.117 7/0963721412 449459
+4. Best CT.The Emergence ofNative-Lan guage Phonological Influences inInfants: APercep tualAssimi-
+lation Model. Haskins Laborat ories Status Report onSpeech Research. 1991.
+5. Best CT,McRobe rtsGW. Infant Perception ofNon-Native Consonant Contrasts thatAdults Assimilate
+inDifferent Ways. Lang Speech .2003; 46:183±21 6.https://doi.or g/10.1177 /00238309030 46002070 1
+PMID: 147484 44
+6. Best CT.The emergenc eofnative-langua gephonol ogical influences ininfants: APercep tualAssimila-
+tionModel. In:Goodm anJC,Nusbaum HC, editors. The develop ment ofspeech perception: The transi-
+tionfrom speech sounds tospoken words. Cambridge ,MA: MIT Press; 1994. pp.167±224.
+7. Kuhl PK,Conboy BT,Coffey-Co rinaS,Padden D,Rivera-Gax iolaM,Nelson T.Phone ticlearning asa
+pathway tolangua ge:new data andnative language magnet theory expanded (NLM-e). Philos Trans R
+Soc Lond BBiolSci.2008; 363: 979±1000. https:// doi.org/10.10 98/rstb.20 07.2154 PMID: 17846016
+8. Werker JF,Curtin S.PRIMIR: ADevelopmental Framew orkofInfant Speech Processin g.Lang Learn
+Dev. 2005; 1:197±234. https://doi.or g/10.108 0/15475441.20 05.9684216
+9. Polka L,Colantoni oC,Sundara M.Across-lang uage compariso nof/d/-/th/ percepti on:evidence fora
+new developme ntalpattern. JAcoust Soc Am. 2001; 109: 2190±2201. https://d oi.org/10.112 1/1.
+1362689 PMID: 11386570
+Develo pment offricative sound perception inKorean infants
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01990 45 June 13,2018 10/12
+10. Sato Y,Kato M,Mazuka R.Developme ntofsingle/gem inate obstruen tdiscrimina tionbyJapanese
+infants: Early integration ofdurational andnondurat ional cues. Dev Psych ol.2012; 48:18±34. https:/ /
+doi.org/10.10 37/a0025528 PMID: 219675 61
+11. Sato Y,Sogabe Y,Mazuka R.Discrimi nation ofphonemi cvowel length byJapanese infants. Dev Psy-
+chol. 2010; 46:106±119. https:// doi.org/10.10 37/a001 6718 PMID: 20053010
+12. Narayan CR, Werker JF,Beddor PS.The interaction between acoustic salience andlanguage experi-
+ence indevelop mental speech percepti on:Evidence from nasal place discrimina tion. Dev Sci.2010;
+13:407±420. https://doi.or g/10.1111/ j.1467-7687 .2009.00898 .xPMID: 204439 62
+13. Burns TC,Yoshida KA,HillK,Werker JF.The develop ment ofphonetic represen tation inbilingual and
+monolin gual infants. Appl Psycholing uist. 2007; 28:455±47 4.Available: https://ww w.cambridge.o rg/
+core/journal s/applied -psycholin guistics/artic le/the-develop ment-of- phonetic-rep resentati on-in-
+bilingual-a nd-monolingu al-infants /6BAB8D8 F7C1A6BE769 3865E C9466B030
+14. Reiko M,Hasegawa M,Tsuji S.Developm entofnon-nat ivevowel discrimina tion: Improveme ntwithout
+exposure .Dev Psychobiol .2014; 56:192±209. https://doi.or g/10.100 2/dev.211 93PMID: 24374789
+15. Eimas PD,Siqueland ER,Jusczyk P,Vigorito J.Speech perceptio nininfants. Science (80-). 1971; 171:
+303±306. Availab le:http://pubman .mpdl.m pg.de/pubm an/item/escido c:231642 7/compon ent/
+escidoc:2316 425/Ei mas_1971_ Speech_perc eption.pdf
+16. Werker JF,Tees RC. Cross-lang uage speech-p erceptio nÐevidenc eforperceptu alreorganizati ondur-
+ingthe1styear oflife.Infant Behav Dev. 1984; 7:49±63. https://doi.or g/10.101 6/S0163-63 83(84)
+80022-3
+17. Eilers RE,Gavin W,Wilson WR. Linguistic Experience andPhonemic Percep tioninInfancy: ACrosslin-
+guistic Study. Child Dev. 1979; 50:14.https://doi.or g/10.230 7/1129035 PMID: 446199
+18. Hoonhor stI,Colin C,Markessis E,Radeau M,Deltenre P,Sernic laes W.French native speakers inthe
+making: From language-g eneral tolanguage-spe cific voicing boundaries. JExp Child Psychol. 2009;
+104: 353±366 .https://doi.or g/10.1016/ j.jecp.2009. 07.005 PMID: 19709671
+19. LiuL,Kager R.Bilingual exposure influence sinfant VOT percepti on.Infant Behav Dev. 2015; 38:27±
+36.https://doi. org/10.1016/j .infbeh.2 014.12.004 PMID: 25555248
+20. Eilers RE,Minifie FD.Fricative discrimina tioninearly infancy. JSpeech Hear Res. 1975; 18:158±167.
+PMID: 116882 7
+21. Eilers RE,Wilson WR, Moore JM.Developmenta lchanges inspeech discrimina tionininfants. J
+Speech, Lang Hear Res. 1977; 20:766±780.
+22. Eilers RE.Context-sens itive perceptio nofnaturally produced stop andfricative consonants byinfants. J
+Acoust Soc Am. 1977; 61:1321±133 6.PMID: 889607
+23. Chang CB.Korean fricatives: Production, perceptio n,andlaryngeal typology. Phonology .2007; 20±70.
+24. Chang CB.The production andpercepti onofcoronal fricatives inSeoul Korean: The case forafourth
+laryngeal category. Korean Linguist. 2013; 15:7±49. https://doi.or g/10.1075/k l.15.1.02ch a
+25. Yoon K.AStudy ofKorean alveolar fricatives: Anacoustic analysis, synthes isandpercepti onexperi-
+ment. Mid-Ame ricaLinguistics Conferen ce.1999.
+26. Shin J,Cha J.우리말소리의 체계:국어음운론연구의기초를위하여 (The system ofourspeech: for
+thebasis ofKorean phonology research, unofficial English title). 2nded.Seoul: Link Korean; 2004.
+27. Cho T,JunS-A, Ladefog edP.Acoustic andaerodynam iccorrelates ofKorean stops andfricatives. J
+Phon. 2002; 30:193±228. https://doi.or g/10.100 6/jpho.2001. 0153
+28. LeeK,LeeB.Acoustic character istics forKorean laxvstense Fricative. Korean Linguist. 1999; 10:47±
+66.
+29. Hyunkee A.Acomparati vephonetic investigatio nofEnglish andKorean fricatives in/CV/ context.
+English Linguist. 2009; 9:281±30 2.
+30. Stager CL,Werker JF.Infants listen formore phonetic detail inspeech percepti onthan inword-learni ng
+tasks. Nature. 1997; 388: 381±382. https://doi.o rg/10.1038/41 102PMID: 9237755
+31. Lasky RE,Syrdal-Lask yA,Klein RE.VOT Discrimi nation byfour tosixandahalfmonth oldinfants from
+Spanish environ ments. JExp Child Psychol. 1975; 20:215±225. https://doi.or g/10.101 6/0022-0965 (75)
+90099-5 PMID: 119484 3
+32. Schneider W,Eschman A,Zuccolotto A.E-Prime 2.0. Pittsburgh: Psychology Software Tools, Inc.
+[Internet ].2012. Available: http://w ww.pstnet.c om
+33. Polka L,Bohn O-S. Across language comparison ofvowel percepti oninEnglish learning andGerman
+learning infants. JAcoust Soc Am. 1996; 100: 577±59 2.PMID: 8675849
+34. Jongman A,Wayland R,Wong S.Acoustic character istics ofEnglish fricatives .JAcoust Soc Am. 2000;
+108: 1252. https://doi.or g/10.1121/1 .1288413 PMID: 1100882 5
+Develo pment offricative sound perception inKorean infants
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01990 45 June 13,2018 11/12
+35. Choi Y,Nam M,Shin M,Yamane N,Mazuka R.Emergenc eofKorean infants' ability todiscrimina tethe
+three-wa ystop contrasts :Contributi onofinitial biases andnature ofinput. Interna tional congress forthe
+Study ofChild Language .Lyon, France; 2017. p.37.
+36. Cheon H,LeeS.The developme ntofKorean /s/(/ㅅ/) and/s'/(/ㅆ/) innormal children ofages 2±7
+Years. Commun SciDisord. 1998;
+37. Hong G,Sim H.Alongitudinal study ofdevelopme ntoftheinfant's speech sounds: 18to24months.
+Commun SciDisord. 2002; 7:106±125 .Available: http://www .e-csd.org/ journal/view .php?numb er=160
+38. Kim M,Stoel-Gamm onC.Phonolog icaldevelopme ntofword-init ialKorean obstruen tsinyoung Korean
+children. JChild Lang. 2011; 38:316±340. https:// doi.org/10.10 17/S030500 0909990353 PMID:
+20214843
+39. LeeS,Davis BL.Segmen taldistribut ionpatterns ofEnglish infant- andadult-directe dspeech. JChild
+Lang. 2010; 37:767±791. https://doi. org/10.1017/S 0305000909 009568 PMID: 19570319
+40. LeeS,Davis BL,MacNei lage PF.Segmen talproperties ofinput toinfants: astudy ofKorean. JChild
+Lang. 2008; 35:591±617. https://doi. org/10.1017/S 0305000908 008684 PMID: 18588716
+41. Tsuji S,Nishikawa K,Mazuka R.Segmen taldistribu tions andconsonant- vowel association pattern sin
+Japanese infant- andadult-direct edspeech. JChild Lang. 2014; 41:1276±1 304. https://doi.or g/10.
+1017/S03050 009130 00469 PMID: 2422953 4
+Develo pment offricative sound perception inKorean infants
+PLOS ONE |https://doi.or g/10.137 1/journal.po ne.01990 45 June 13,2018 12/12

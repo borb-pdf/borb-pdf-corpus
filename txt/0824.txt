@@ -1,0 +1,312 @@
+Stamp Duty Land Tax 
+Act 2015
+CHAPTER 1
+Explanatory Notes have been produced to assist in the
+understanding of this Act and are available separately
+£. 600
+
+Stamp Duty Land Tax Act 2015
+CHAPTER 1
+CONTENTS
+1 Change in method of calculating tax on residential property transactions
+2 Citation, commencement an d transitional provision etc
+Schedule — Consequential amendments
+
+ELIZABETH II c. 1
+Stamp Duty Land Tax Act 2015
+2015 CHAPTER 1
+An Act to make provision about stamp duty land tax on residential property
+transactions; and for connecte d purposes. [12th February 2015]
+Most Gracious Sovereign
+E,  Your Majesty’s most dutiful and loyal subjects, the Commons of the
+United Kingdom in Parliament assembled, towards raising the necessary
+supplies to defray Your Majesty’s pub lic expenses, have freely and voluntarily
+resolved to make the provision hereinafter mentioned; and do therefore most humbly
+beseech Your Majesty that it may be enacte d, and be it enacted by the Queen’s most
+Excellent Majesty, by and wi th the advice and consent of the Lords Spiritual and
+Temporal, and Commons, in this present Parl iament assembled, and by the authority
+of the same, as follows:— 
+1 Change in method of calculating tax on residential property transactions
+(1) Section 55 of the Finance Act 2003 (gen eral rules on calcul ating the amount of
+stamp duty land tax chargeab le) is amended as follows.
+(2) In subsection (1) for “a percentage of the chargeable consideration for the
+transaction” substitute “determined in accordance with subsections (1B), (1C)
+and (2)”.
+(3) After subsecti on (1A) insert—
+“(1B) If the relevant land consists entirely of residential property and the
+transaction is not one of a number of linked transactio ns, the amount of
+tax chargeable is determined as follows—
+Step 1
+Apply the rates specified in the seco nd column of Table A below to the
+parts of the relevant consideration sp ecified in the first column of that
+Table.W
+Stamp Duty Land Tax Act 2015 (c. 1) 2
+Step 2
+Add together the amounts calculated at Step 1 (if there are two or more
+such amounts).
+TABLE A: RESIDENTIAL
+(1C) If the relevant land consists enti rely of residential property and the
+transaction is one of a number of linked transactions, the amount of taxchargeable in respect of the partic ular transaction under consideration
+is determined as follows—
+Step 1Apply the rates specified in the seco nd column of Table A in subsection
+(1B) to the parts of the relevant consideration specified in the first
+column of that Table.
+Step 2
+Add together the amounts calculated at Step 1 (if there are two or more
+such amounts).
+Step 3
+Multiply the amount given by Step 1 or Step 2, as the case may be, by—
+where—
+C is the chargeable consideration for the transaction, and
+R is the relevant consideration.”
+(4) In subsection (2) fo r the words from the beginning of  that subsection to the end
+of Table A substitute—
+   “If the relevant land consists of or  includes land that is not residential
+property, the amount of tax charge able is the percentage of the
+chargeable consideratio n for the transaction de termined in accordance
+with Table B below by reference to the amount of the relevantconsideration.”
+(5) In subsection (3) for “sub section (2)” substitute “s ubsections (1B) and (2)”.
+(6) In subsection (4) at the beginning inse rt “For the purposes of subsections (1C)
+and (2),”.Part of relevant consideration Rate
+So much as does not exceed £125,000 0%
+So much as exceeds £125,000 but does
+not exceed £250,0002%
+So much as exceeds £250,000 but does
+not exceed £925,0005%
+So much as exceeds £925,000 but does
+not exceed £1,500,00010%
+The remainder (if any) 12%
+C
+R----
+Stamp Duty Land Tax Act 2015 (c. 1) 3
+(7) Omit subsection (7).
+(8) The Schedule, which makes amendments consequential on the amendments
+made by this section, has effect.
+2 Citation, commencement and transitional pr ovision etc
+(1) This Act may be cited as the Stamp Duty Land Tax Act 2015.
+(2) The amendments made by this Act have effect in relation to any land
+transaction of which the effective date is, or is after, 4 December 2014.
+(3) But those amendments do not have effe ct in relation to a transaction if the
+purchaser so elec ts and either—
+(a) the transaction is effe cted in pursuance of a contract entered into and
+substantially performed before 4 December 2014, or
+(b) the transaction is effected in purs uance of a contract entered into before
+that date and is not excluded by subsection (5).
+(4) An election under subsection (3)—
+(a) must be included in the land transa ction return made in respect of the
+transaction or in an amendment of that return, and
+(b) must comply with any requiremen ts specified by the Commissioners
+for Her Majesty’s Revenue and Customs as to its form or the manner ofits inclusion.
+(5) A transaction effected in pursuance of a contract entered into before 4
+December 2014 is excluded  by this subsection if—
+(a) there is any variation of the contract, or assignment (or assignation) of
+rights under the contract, on  or after 4 December 2014,
+(b) the transaction is effected in conseq uence of the exercise on or after that
+date of any option, right of pr e-emption or similar right, or
+(c) on or after that date there is an assignment (or assignation), subsale or
+other transaction relating to the wh ole or part of th e subject-matter of
+the contract as a result of which a person other than the purchaserunder the contract becomes entitled to call for a conveyance.
+(6) In subsections (3) to (5)—
+“land transaction return”, in relation  to a transaction,  means the return
+under section 76 of the Finance Act 2003 in respect of that transaction;
+“purchaser” has the same meaning as in Part 4 of that Act (see section
+43(4) of that Act);
+“substantially performed”, in relation to a contract, has the same meaning
+as in that Part (see section 44(5) of that Act).
+Stamp Duty Land Tax Act 2015 (c. 1)
+Schedule — Conseq uential amendments4
+SCHEDULE Section 1
+CONSEQUENTIAL  AMENDMENTS
+Introductory
+1 Part 4 of the Finance Act 2003 (stamp du ty land tax) is amended as follows.
+Reliefs
+2 (1) Section 74 (exercise of collective rights by tenants of flats) is amended as
+follows.
+(2) In subsection (1A)—
+(a) in the opening words, for “rate” substitute “amount”,
+(b) in Step 2—
+(i) for “rate of tax and the”  substitute “amount of”, and
+(ii) for “subsections (2) and (3)”  substitute “subsection (1B)”,
+(c) in Step 3—
+(i) for “rate of tax and the”  substitute “amount of”, and
+(ii) for “subsections (2) and (3)” substitute “subsection (1B)”, and
+(d) in Step 4 for “subsections (2) an d (3) do” substitute “subsection (1B)
+does”.
+(3) For subsections (2 ) and (3) substitute—
+“(1B) Where step 2 or 3 of subsection  (1A) requires the amount of tax
+chargeable to be determined in acco rdance with this subsection, it is
+determined as follows.
+Step 1
+Determine the amount of tax chargeable under section 55 as if the
+relevant consideration for the chargeable transaction were thefraction of the relevant consideration calculated under step 1 ofsubsection (1A).
+Step 2
+Multiply the amount determined at step 1 by the number of
+qualifying flats contained in the premises.”
+3 In section 75 (crofting community righ t to buy) for subsections (2) and (3)
+substitute—
+“(1A) In that case, the amount of  tax is determined as follows—
+Step 1
+Determine the amount of tax chargeable under section 55 as if the
+relevant consideration for the chargeable transaction were thefraction of the relevant considerat ion produced by dividing the total
+amount of that consideration by the number of crofts being bought.
+Step 2
+Stamp Duty Land Tax Act 2015 (c. 1)
+Schedule — Conseq uential amendments5
+Multiply the amount determined at step 1 by the number of crofts
+being bought under that transaction.”
+4 (1) In section 80(2) (requirement to make return where contingency ceases, or
+consideration is ascertained, and tax or additional tax is payable etc)—
+(a) in the opening words, after “before” insert “(calculated in either case
+according to the effective date of the transaction)”, and
+(b) omit paragraph (c), but not the “and” at the end.
+(2) In section 80(4) (cases where less tax payable) after “in respect of a
+transaction” insert “(calculated according to its effective date)”.
+5 In section 81ZA(1)(c) (alternative fi nance arrangements: additional tax
+where reliefs withdrawn to be calculated  by reference to effective date) for
+“by reference to the rates in forc e at” substitute “according to”.
+6 In section 81A(1) (requirement to make return in consequence of later linked
+transactions where tax or addi tional tax is payable etc)—
+(a) in the opening words, after “before” insert “(calculated in either case
+according to the effective date of the earlier transaction)”, and
+(b) omit paragraph (c), but not the “and” at the end.
+7 (1) Schedule 6B (transfers involving mult iple dwellings) is amended as follows.
+(2) For paragraph 4(1) substitute—
+ “(1) If relief under this Schedule is claimed for a relevant transaction,
+the amount of tax chargeable in respect of the transaction is the
+sum of—
+(a) the tax related to the co nsideration attributable to
+dwellings (see paragraph 5(1) and (2)), and
+(b) the tax related to the remain ing consideration (if any) (see
+paragraph 5(7)).”
+(3) Omit paragraph 4(4).
+(4) For the italic heading before paragr aph 5 substitute “The amount of tax
+chargeable”.
+(5) For paragraph 5(1) and (2) substitute—
+ “(1) For the purposes of paragraph 4(1)(a), “the tax related to the
+consideration attributable to dwellings” is determined as
+follows—
+Step 1Determine the amount of tax that would be chargeable under
+section 55 on the assumption that—
+(a) the relevant land consisted entirely of residential
+property, and
+(b) the relevant consideration were the fraction
+produced by dividing total dwellingsconsideration by total dwellings.
+Step 2
+Multiply the amount determined at Step 1 by total dwellings.
+Step 3
+Stamp Duty Land Tax Act 2015 (c. 1)
+Schedule — Conseq uential amendments6
+If the relevant transaction is  one of a number of linked
+transactions, go to Step 4.
+Otherwise, the amount found at Step 2 is the tax related to the
+consideration attributable to dwellings.
+Step 4
+Multiply the amount found at Step 2 by—
+where—
+“CD” is the consideration attr ibutable to dwellings for the
+relevant transaction, and
+“TDC” is total dwellings consideration.
+(2) But if the amount found at Step 2 of sub-paragraph (1) is less than
+1% of total dwellings consideratio n, for the purposes of paragraph
+4(1)(a) “the tax related to the consideration attributable todwellings” is an amount equal to 1% of the considerationattributable to dwellings.”
+(6) For paragraph 5(7) substitute—
+ “(7) For the purposes of paragraph 4(1)(b), “the tax related to the
+remaining consideration” is the appropriate fraction of theamount of tax which (but for this Schedule) would be due in
+respect of the rele vant transaction.
+(8) In subsection (7) “the appropriate fraction” means—
+where—
+“RC” is the remaining cons ideration for the relevant
+transaction,
+“TDC” is total dwellings consideration, and
+“TRC” is total remaining consideration.
+(9) For a transaction that is not one of a number of linked transactions,
+“total remaining consideration” is  the remaining consideration for
+that transaction (see paragraph 4(3)).
+(10) For one of a number of linked  transactions, “total remaining
+consideration” is—
+(a) the total of the chargeable  consideration for all those
+transactions, less
+(b) total dwellings consideration.”
+(7) In paragraph 6(1) (change of circumst ances after relief given) for paragraph
+(c) substitute—
+“(c) had the event occurred imme diately before the effective
+date of the transaction, more tax (calculated according tothe effective date of the transaction) would have beenpayable, whether because th e transaction would not have
+been a relevant transaction or otherwise.”
+(8) In paragraph 6(3) (requirement to ma ke return where mo re tax payable than
+was paid) omit paragraph (c), but not the “and” at the end.CD
+TDC------------
+RC
+TDC TRC +--------------- --------------- -
+Stamp Duty Land Tax Act 2015 (c. 1)
+Schedule — Conseq uential amendments7
+8 In paragraph 8(1) of Schedule 7 (acquisition relief)—
+(a) for “rate” substitute “amount”, and
+(b) for “0.5%” substitute “an amount  equal to 0.5% of the chargeable
+consideration for the transaction”.
+Further consequential amendments
+9 In section 77(1)(b) (notifia ble transactions) for “which  tax is chargeable at a
+rate of 1% or higher” substitute “any pa rt of which tax is chargeable at a rate
+of more than 0%”.
+10 In section 77A(2)(a) (notifiable transa ctions: exception of certain acquisitions
+of major interests in land: interpretati on) for “1% or higher” substitute “more
+than 0%”.
+11 In section 109(2)(b) (general power to vary Part 4 of the 2003 Act: power to
+alter descriptions of transaction chargeable at any existing rate or amount)after “amount” insert “, or in respect of which tax is calculated in accordance
+with any particular provision”.
+12 In section 122 omit the entry for “rate of tax”.
+13 In paragraph 3(1)(b) of Schedule 4A (certain high-value transactions not
+linked to other transactions for purp oses of section 55(4)) for “55(4)”
+substitute “55(1B),  (1C) and (4)”.
+14 In paragraph 4B(1) of Schedule 9 (shared ownership transactions) for “rate”
+substitute “amount”.
+15 In paragraph 12 of Schedule 9 (shared ownership trusts) for “rate” substitute
+“amount”.
+16 In paragraph 30(2) of Schedule 15 (partnerships) in paragraph (a) for “rate of
+tax chargeable under that section is 1%  or higher” substitute “amount of tax
+chargeable under that section is not zero”.
+17 In paragraph 3(3) of Schedule 17A (leases that continue after a fixed term:
+additional tax to be calculated by reference to effective date)—
+(a) in the opening words, after “before” insert “(calculated in either case
+according to the effective date of the transaction)”, and
+(b) omit paragraph (c), but not the “and” at the end.
+18 In paragraph 4(3) of Schedule 17A (treatment of leases for indefinite term:
+additional tax to be calculated by reference to effective date)—
+(a) in the opening words, after “before” insert “(calculated in either case
+according to the effective date of the transaction)”, and
+(b) omit paragraph (c), but not the “and” at the end.
+19 In paragraph 7(1) of Schedule 19 (old  linked transactions relevant to rate of
+tax) for “rate” su bstitute “amount”.
+20 In paragraph 9(4) of Schedule 19 (exe rcise of option or right of pre-emption
+acquired before implementation date ) for “rate” subs titute “amount”.
+Consequential amendments of amending enactments
+21 In consequence of amendments made by preceding provisions of this Act—
+(a) in the Finance Act 2006, omit section 162(1),
+Stamp Duty Land Tax Act 2015 (c. 1)
+Schedule — Conseq uential amendments8
+(b) in the Finance Act 2010, omit section 7(1), and
+(c) in the Finance Act 2012—
+(i) omit section 213(1), and
+(ii) in Schedule 35, omit paragraphs 2(4) and (6) and 5(3).
+Printed in the UK by The Stationery O Yce Limited under the authority and superintendence of Carol Tullo, Controller
+of Her Majesty’s Stationery O Yce and Queen’s Printer of Acts of Parliament
+19585 02/201  ?Crowncopyright201
+45
+5 7368
+Published by TSO (The Stationery Office) and available from:
+Online
+www.tsoshop.co.uk
+Mail, Telephone, Fax & E-mail
+TSO
+PO Box 29, Norwich, NR3 1GN
+Telephone orders/General enquiries: 0870 600 5522
+Fax orders: 0870 600 5533
+E-mail: customer.services@tso.co.uk
+Textphone: 0870 240 3701
+The Houses of Parliament Shop
+12 Bridge Street, Parliament Square
+London SW1A 2JX
+Telephone orders/General enquiries: 020 7219 3890
+Fax orders: 020 7219 3866
+Email: shop@parliament.uk
+Internet: http://www.shop.parliament.uk
+TSO@Blackwell and other Accredited Agents

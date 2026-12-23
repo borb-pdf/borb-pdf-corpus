@@ -1,0 +1,107 @@
+Userid: CPM Schema: 
+instrxLeadpct: 100% Pt. size: 10  Draft  Ok to Print
+AH XSL/XML Fileid: … iw-2-&-w-3/2026/a/xml/cycle06/source (Init. & Date) _______
+Page 1 of 36  13:53 - 29-Jan-2026
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+2026
+General Instructions for 
+Forms W -2 and W -3
+(Including Forms W -2AS, W -2CM, W -2GU, W -2VI, W -3SS, W -2c, and W -3c)
+Section references are to the Internal Revenue Code 
+unless otherwise noted.
+Contents Page
+Future Developments ........................ 1
+What’s New ............................... 1
+Reminders ................................ 2
+Need Help? ............................... 5
+How T o Get Forms and Publications .............. 6
+Common Errors on Forms W-2 ................. 6
+General Instructions for Forms W-2 and W-3 ........ 6
+Special Reporting Situations for Form W-2 ......... 8
+Penalties ................................ 15
+Specific Instructions for Form W-2 .............. 16
+Specific Instructions for Form W-3 .............. 24
+General Instructions for Forms W-2c and W-3c ..... 27
+Special Situations for Forms W-2c and W-3c ...... 27
+Specific Instructions for Form W-2c ............. 29
+Specific Instructions for Form W-3c ............. 30
+Form W-2 Reference Guide for Box 12 Codes ..... 32
+Form W-2 Box 13 Retirement Plan Checkbox 
+Decision Chart ......................... 32
+Nonqualified Deferred Compensation Reporting 
+Example Chart ......................... 33
+Index ................................... 35
+Future Developments
+For the latest information about developments related to 
+Forms W-2 and W-3 and their instructions, such as 
+legislation enacted after they were published, go to 
+IRS.gov/FormW2 .
+What’s New
+State Paid Family and Medical Leave Act (PFML Act). 
+The PFML Act provides wage replacement to workers for 
+periods in which they need to take time off from work due 
+to their nonoccupational injuries, illnesses, or medical 
+conditions, or to care for a family member with a serious 
+health condition or other prescribed circumstance. Y ou 
+must include the employee contribution and the employer 
+voluntary payment as wages on the Form W-2. See Rev. 
+Rul. 2025-4, I.R.B. 758  and Notice 2026-6  for more 
+information.
+Public Law 119-21, commonly known as the One Big 
+Beautiful Bill Act, changes. P .L. 119-21, enacted July 4, 
+2025, contains several new items that may affect 
+employers.
+Wage reporting threshold increased. For wages 
+paid after calendar year 2025, P .L. 119-21 increases the wage reporting threshold from $600 to $2,000 if no federal 
+income, social security, or Medicare tax was withheld. 
+This threshold will be adjusted for inflation each calendar 
+year after 2026.
+Box 14 on the 2026 Forms W-2, W-2AS, W-2GU, 
+W-2VI, and W-2c has been revised. Box 14 has been 
+split into box 14a and box 14b. Information that was 
+reported in box 14—Other will now be reported in 
+box 14a—Other. Box 14b was created to report the 
+T reasury Tipped Occupation Code(s).
+The Form W-2c was released in January 2026 and has 
+a revision date (Rev. 1-2026) to the right of the bold W-2c.
+Changes to boxes 9 and 14a on the 2026 Forms 
+W-2, W-2AS, W-2GU, W-2VI, and W-2c. Box 9 was 
+reduced in size so that an additional entry can be input 
+into box 14a.
+Deduction for qualified tips. For tax years beginning 
+after 2024 and ending before 2029, P .L. 119-21 allows 
+certain employees and self-employed individuals to 
+deduct up to $25,000 of qualified tips received in 
+occupations that are listed by the IRS as having 
+customarily and regularly received tips on or before 
+December 31, 2024, on their income tax return. Qualified 
+tips are cash tips, which include voluntary cash or charged 
+tips received from customers or, in the case of employees, 
+through tip-sharing arrangements. Mandatory service 
+charges added to the bill are not qualified tips. Tips are 
+generally subject to federal income tax withholding and 
+both the employer share and employee share of social 
+security tax and Medicare tax if the tips received are $20 
+or more per month. Employers must file Forms W-2 with 
+the SSA and furnish statements to tip recipients showing 
+cash tips received and the T reasury Tipped Occupation 
+Code(s) of the tip recipient.
+New box 12, code TP , will be used to report the total 
+amount of cash tips reported to the employer. See Code 
+TP—T otal amount of cash tips reported to the employer , 
+for more information.
+New box 14b will be used to report the T reasury Tipped 
+Occupation Code(s). See Box 14b —T reasury Tipped 
+Occupation Code(s) , for more information.
+Deduction for qualified overtime. For tax years 
+beginning after 2024 and ending before 2029, P .L. 119-21 
+allows individuals (employees and other workers not 
+treated as employees) to deduct up to $12,500 ($25,000 if 
+married filing jointly) in qualified overtime compensation 
+from their income subject to federal income tax on their 
+income tax return. Qualified overtime is compensation that 
+exceeds the regular rate of pay (such as the “and-a-half” 
+portion of time-and-a-half compensation) that is paid to an 
+individual required under section 7 of the Fair Labor 
+Instructions for Form W-2 and Form W-3 (2026)  Catalog Number 25979S
+Jan 29, 2026 Department of the T reasury  Internal Revenue Service   www.irs.gov
